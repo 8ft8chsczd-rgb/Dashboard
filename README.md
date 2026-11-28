@@ -49,7 +49,7 @@ Lokal testen: `python3 -m http.server` im Projektordner, dann `http://localhost:
 Jedes Fach ist eine JSON-Datei in `data/`. Neue Fächer zusätzlich in `data/index.json` eintragen:
 
 ```json
-{ "subjects": ["technische-mechanik.json", "baustoffkunde.json", "neues-fach.json"] }
+{ "subjects": ["geotechnik.json", "neues-fach.json"] }
 ```
 
 ### Aufbau einer Fach-Datei
