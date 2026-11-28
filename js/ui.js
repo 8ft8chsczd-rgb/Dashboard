@@ -7,7 +7,7 @@ export function esc(value) {
 }
 
 // Inline-Formatierung: **fett**, *kursiv*, x_{tief}, x^{hoch}, x^2
-function inline(text) {
+export function inline(text) {
   return esc(text)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*\p{L}\p{N}])\*(?=\S)([^*]*?\S)\*(?![*\p{L}\p{N}])/gu, '$1<em>$2</em>')

@@ -359,5 +359,725 @@
       "back": "- Lage aller Aufschlusspunkte\n  → **Lageplan**\n- Ergebnisse in **maßstäblichen, höhengerechten Schnitten**\n  - Schürfe, Bohrungen\n  - Sondierungen (Stufendiagramm)\n- Feld- und Laborergebnisse\n  → **tabellarisch** + soweit möglich in die Schnitte eintragen\n- Kurzzeichen:\n  - **TP** = Schurf\n  - **B** = Bohrung\n\n💡 TP = „trial pit“ (englisch für Schurfgrube)"
     }
   ],
-  "quiz": []
+  "quiz": [
+    {
+      "id": "F1",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.1",
+      "question": "Welcher Begriff ist der Oberbegriff für Bodenmechanik und Grundbau?",
+      "options": [
+        "Felsmechanik",
+        "Geotechnik",
+        "Erdbau",
+        "Ingenieurgeologie"
+      ],
+      "correct": [
+        "B"
+      ]
+    },
+    {
+      "id": "F2",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.1",
+      "question": "Die Bodenmechanik unterscheidet zwischen Boden als Baugrund und Boden als Baustoff.",
+      "correct": false,
+      "explanation": "Die Bodenmechanik unterscheidet **nicht** zwischen Boden als Baugrund und als Baustoff."
+    },
+    {
+      "id": "F3",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.2",
+      "type": "cloze",
+      "question": "Unter „Boden“ werden in der Geotechnik alle {{Lockergesteine}} zusammengefasst. Für Festgesteine gelten die Gesetze der {{Felsmechanik}}."
+    },
+    {
+      "id": "F4",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.3",
+      "type": "open",
+      "question": "Ab welcher Höhe gelten Stützwände und Böschungen als Ingenieurbauwerk?",
+      "answer": "ab h ≥ 2 m"
+    },
+    {
+      "id": "F5",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.4",
+      "type": "match",
+      "question": "Ordne die Bohrpfahlwände ihrer Beschreibung zu.",
+      "items": [
+        "überschnitten",
+        "tangierend",
+        "aufgelöst"
+      ],
+      "columns": [
+        {
+          "title": "Beschreibung",
+          "choices": [
+            "Pfähle mit Abstand, Zwischenräume mit Spritzbeton ausgefacht",
+            "unbewehrte Primärpfähle, bewehrte Sekundärpfähle schneiden sie an",
+            "Pfähle berühren sich, alle bewehrt"
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B",
+            "C",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.5",
+      "question": "Welche Stützwand ist auch bei mäßigem Baugrund geeignet?",
+      "options": [
+        "Schwergewichtswand",
+        "geneigte Schwergewichtswand",
+        "Schwergewichtswand mit Konsole",
+        "Winkelstützwand"
+      ],
+      "correct": [
+        "D"
+      ]
+    },
+    {
+      "id": "F7",
+      "topic": "Kap. 1 – Einteilung",
+      "ref": "Karte 1.5",
+      "type": "open",
+      "question": "Wodurch erhält eine Schwergewichtswand ihre Standsicherheit, und wodurch eine Winkelstützwand?",
+      "answer": "Schwergewichtswand durch ihr **Eigengewicht**, Winkelstützwand durch das **Erdgewicht auf dem Sporn** (Hinterfüllung)."
+    },
+    {
+      "id": "F8",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.1",
+      "question": "Wie mächtig ist die Schicht lockerer Sedimente auf der festen Erdkruste höchstens?",
+      "options": [
+        "60 m",
+        "600 m",
+        "6000 m",
+        "30 km"
+      ],
+      "correct": [
+        "C"
+      ]
+    },
+    {
+      "id": "F9",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.1",
+      "question": "Die Grenze zwischen Erdkruste und Erdmantel liegt überall gleich tief.",
+      "correct": false,
+      "explanation": "Sie liegt unterschiedlich tief: Festland vs. Meer, Flachland vs. Faltengebirge."
+    },
+    {
+      "id": "F10",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.2",
+      "type": "match",
+      "question": "Ordne Gesteinsgruppe, Entstehung und Beispiel zu.",
+      "items": [
+        "Magmatite",
+        "Sedimentgesteine",
+        "metamorphe Gesteine"
+      ],
+      "columns": [
+        {
+          "title": "Entstehung",
+          "choices": [
+            "Abtragung, Transport, Ablagerung",
+            "Umwandlung durch Druck und Temperatur",
+            "magmatischer Schmelzfluss"
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "title": "Beispiel",
+          "choices": [
+            "Gneis",
+            "Granit",
+            "Sandstein"
+          ],
+          "labels": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "answers": [
+            "Y",
+            "Z",
+            "X"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.2",
+      "question": "Welche der folgenden Gesteine sind metamorphe Gesteine?",
+      "options": [
+        "Gneis",
+        "Granit",
+        "Marmor",
+        "Sandstein"
+      ],
+      "correct": [
+        "A",
+        "C"
+      ],
+      "multi": true
+    },
+    {
+      "id": "F12",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.3",
+      "type": "open",
+      "question": "Wie grenzt man Festgestein von Lockergestein ab? Nenne das Prüfkriterium mit Zahlenwert.",
+      "answer": "Probe 24 h unter Wasser lagern. Verliert sie höchstens 20 % ihrer Masse durch Zerfall, ist es Festgestein; sonst veränderliches / pseudofestes Gestein."
+    },
+    {
+      "id": "F13",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.4",
+      "question": "Zu welcher Art der Verwitterung gehört der Wurzeldruck von Bäumen?",
+      "options": [
+        "physikalisch",
+        "chemisch",
+        "biologisch (biologisch-physikalisch)",
+        "biologisch-chemisch"
+      ],
+      "correct": [
+        "C"
+      ]
+    },
+    {
+      "id": "F14",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.5",
+      "type": "match",
+      "question": "Ordne die Gefüge den Böden zu.",
+      "items": [
+        "Einzelkorngefüge",
+        "Wabengefüge",
+        "Flockengefüge"
+      ],
+      "columns": [
+        {
+          "title": "Boden",
+          "choices": [
+            "Ton aus Salzwasser",
+            "Sand und Kies",
+            "Ton aus Süßwasser"
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "B",
+            "C",
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.5",
+      "question": "Tonböden mit Flockengefüge sind dichter aufgebaut als Tonböden mit Wabengefüge.",
+      "correct": false,
+      "explanation": "Flockengefüge ist **lockerer** als Wabengefüge."
+    },
+    {
+      "id": "F16",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.5",
+      "type": "cloze",
+      "question": "Böden mit Einzelkorngefüge heißen {{nichtbindige}} Böden. Böden mit nennenswerten Bindungskräften der Tonpartikel heißen {{bindige}} Böden."
+    },
+    {
+      "id": "F17",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "ref": "Karte 2.6",
+      "type": "open",
+      "question": "Nenne zwei organische Böden und womit die Poren im Boden gefüllt sein können.",
+      "answer": "z. B. Torf, Faulschlamm (auch Lignit, Klei, organischer Ton); Poren sind mit **Wasser und Luft** gefüllt."
+    },
+    {
+      "id": "F18",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.1",
+      "type": "open",
+      "question": "Warum liefert eine Baugrunderkundung für die Bereiche zwischen den Aufschlüssen nur Wahrscheinlichkeitsaussagen?",
+      "answer": "Erkundungen sind immer nur eine **Stichprobe** an einzelnen Punkten. Was dazwischen liegt, wird nicht direkt erkundet."
+    },
+    {
+      "id": "F19",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.2",
+      "type": "match",
+      "question": "Wer macht was?",
+      "items": [
+        "Entwurfsverfasser",
+        "Bauherr",
+        "Sachverständiger für Geotechnik"
+      ],
+      "columns": [
+        {
+          "title": "Aufgabe",
+          "choices": [
+            "beauftragt die Untersuchungen",
+            "plant und überwacht die Untersuchungen",
+            "veranlasst die Untersuchungen rechtzeitig"
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C"
+          ],
+          "answers": [
+            "C",
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.3",
+      "question": "Eine Ortsbegehung ist nur bei Bauvorhaben der GK 3 vorgeschrieben.",
+      "correct": false,
+      "explanation": "Die Ortsbegehung ist **immer** Pflicht."
+    },
+    {
+      "id": "F21",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.5",
+      "question": "Wonach richtet sich die Einstufung in eine geotechnische Kategorie?",
+      "options": [
+        "nach den Baukosten",
+        "nach dem Schwierigkeitsgrad von Bauwerk und Baugrund",
+        "nach der Anzahl der Geschosse",
+        "nach der Größe des Grundstücks"
+      ],
+      "correct": [
+        "B"
+      ]
+    },
+    {
+      "id": "F22",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karten 3.6–3.8",
+      "type": "match",
+      "question": "Ordne die Bauvorhaben GK 1, GK 2 oder GK 3 zu.",
+      "items": [
+        "Gartenmauer, 1,5 m hoch, keine Auflast dahinter",
+        "normales Bürogebäude",
+        "Tiefgarage mit tiefer Baugrube",
+        "Deponie",
+        "setzungsunempfindliche Halle mit Stützenlasten von 200 kN, bekannter Baugrund"
+      ],
+      "columns": [
+        {
+          "choices": [
+            "GK 1",
+            "GK 2",
+            "GK 3"
+          ],
+          "answers": [
+            "GK 1",
+            "GK 2",
+            "GK 3",
+            "GK 3",
+            "GK 1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F23",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.7",
+      "question": "Bei GK 2 müssen die Bodenkennwerte immer durch Laborversuche bestimmt werden.",
+      "correct": false,
+      "explanation": "Die Kennwerte dürfen auch **über Korrelationen abgeschätzt** werden."
+    },
+    {
+      "id": "F24",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karten 3.6, 3.8",
+      "question": "Welche Punkte führen zu einer Einstufung in GK 3?",
+      "options": [
+        "hohe Verformungsempfindlichkeit des Bauwerks",
+        "Stützenlasten bis 250 kN",
+        "besonders schwierige Grundwasserverhältnisse",
+        "Gebiet mit hohem Erdbebenrisiko"
+      ],
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "multi": true,
+      "explanation": "Stützenlasten bis 250 kN sind ein Kriterium für GK 1."
+    },
+    {
+      "id": "F25",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karten 3.9, 3.10",
+      "question": "Was gehört NICHT zur Hauptuntersuchung?",
+      "options": [
+        "geologische Beurteilung",
+        "Erkundung der Nachbarbebauung",
+        "weitmaschiges Untersuchungsnetz mit stichprobenhaften Feststellungen",
+        "Laborversuche"
+      ],
+      "correct": [
+        "C"
+      ],
+      "explanation": "Das weitmaschige Netz mit stichprobenhaften Feststellungen gehört zur Voruntersuchung."
+    },
+    {
+      "id": "F26",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.11",
+      "type": "open",
+      "question": "Welche baubegleitende Untersuchung ist immer nötig, und wonach richten sich die übrigen?",
+      "answer": "Die **Überprüfung der angetroffenen Bodenverhältnisse** auf Übereinstimmung mit der Vorhersage ist immer nötig. Die übrigen richten sich nach besonderen Normen und werden im Einzelfall festgelegt."
+    },
+    {
+      "id": "F27",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.12",
+      "type": "open",
+      "question": "Warum gibt es für die Erkundungsabstände keine exakte normative Festlegung?",
+      "answer": "Die nötigen Abstände hängen stark von der **Gleichmäßigkeit bzw. Ungleichmäßigkeit des Baugrunds** ab, deshalb gibt es nur Richtwerte."
+    },
+    {
+      "id": "F28",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.13",
+      "type": "cloze",
+      "question": "Richtwerte für Erkundungsabstände: Hoch- und Industriebau {{20–40}} m, Linienbauwerke {{50–200}} m, Sonderbauwerke {{2–4}} Aufschlüsse je Fundament."
+    },
+    {
+      "id": "F29",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.14",
+      "type": "open",
+      "question": "Wo werden direkte Aufschlüsse bevorzugt angeordnet, und wann erkundet man auch außerhalb des Grundrisses?",
+      "answer": "Bevorzugt an den **Eckpunkten des Grundrisses**. Außerhalb des Grundrisses bei Hängen, Geländesprüngen und Baugruben (Standsicherheit) sowie bei Linienbauwerken außerhalb der Bauwerksachse."
+    },
+    {
+      "id": "F30",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.16",
+      "type": "calc",
+      "question": "Einzelfundament 1,8 m × 2,5 m. Wie tief muss mindestens erkundet werden?",
+      "fields": [
+        {
+          "label": "z_{a} =",
+          "value": 6,
+          "unit": "m"
+        }
+      ],
+      "explanation": "b_{F} = 1,8 m (kleinere Abmessung) → 3 · 1,8 = 5,4 m < 6 m → **z_{a} = 6 m**"
+    },
+    {
+      "id": "F31",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.16",
+      "type": "calc",
+      "question": "Streifenfundament mit b = 2,4 m. Wie tief muss mindestens erkundet werden?",
+      "fields": [
+        {
+          "label": "z_{a} =",
+          "value": 7.2,
+          "unit": "m"
+        }
+      ],
+      "explanation": "3 · 2,4 = 7,2 m > 6 m → **z_{a} = 7,2 m**"
+    },
+    {
+      "id": "F32",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.17",
+      "type": "calc",
+      "question": "Damm mit h = 8 m. In welchem Bereich muss z_{a} liegen?",
+      "fields": [
+        {
+          "label": "z_{a} >",
+          "value": 6.4,
+          "unit": "m"
+        },
+        {
+          "label": "z_{a} <",
+          "value": 9.6,
+          "unit": "m"
+        }
+      ],
+      "explanation": "0,8 · 8 = 6,4 m und 1,2 · 8 = 9,6 m; z_{a} ≥ 6 m ist damit erfüllt → **6,4 m < z_{a} < 9,6 m**"
+    },
+    {
+      "id": "F33",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.17",
+      "type": "calc",
+      "question": "Graben mit Aushubbreite b_{Ah} = 1,0 m. Wie tief muss unter der Aushubsohle erkundet werden?",
+      "fields": [
+        {
+          "label": "z_{a} =",
+          "value": 2,
+          "unit": "m"
+        }
+      ],
+      "explanation": "1,5 · 1,0 = 1,5 m < 2 m → **z_{a} = 2 m** unter Aushubsohle"
+    },
+    {
+      "id": "F34",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.18",
+      "type": "calc",
+      "question": "Baugrube h = 6 m, Grundwasser unterhalb der Sohle, Einbindetiefe der Wand t = 3 m. Wie tief muss erkundet werden?",
+      "fields": [
+        {
+          "label": "z_{a} =",
+          "value": 5,
+          "unit": "m"
+        }
+      ],
+      "explanation": "0,4 · 6 = 2,4 m; t + 2 = 5 m → größerer Wert: **z_{a} = 5 m** unter der Sohle"
+    },
+    {
+      "id": "F35",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.18",
+      "type": "calc",
+      "question": "Baugrube, Grundwasser 4 m über der Sohle (H = 4 m), Einbindetiefe t = 5 m.\n- a) Wie tief muss erkundet werden?\n- b) Wie tief, wenn bis dahin kein Grundwasserstauer erreicht wird?",
+      "fields": [
+        {
+          "label": "a) z_{a} =",
+          "value": 7,
+          "unit": "m"
+        },
+        {
+          "label": "b) z_{a} =",
+          "value": 10,
+          "unit": "m"
+        }
+      ],
+      "explanation": "a) 1,0 · 4 = 4 m; t + 2 = 7 m → **z_{a} = 7 m** unter der Sohle. b) ohne Grundwasserstauer: **z_{a} ≥ t + 5 = 10 m**"
+    },
+    {
+      "id": "F36",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.19",
+      "question": "Welche Bedingung gilt für die Erkundungstiefe bei Pfahlgründungen (neben z_{a} ≥ 1,0 · b_{g} und z_{a} ≥ 3 · D_{F})?",
+      "options": [
+        "z_{a} ≥ 6 m",
+        "4 m ≤ z_{a} ≤ 10 m",
+        "z_{a} ≥ t + 2 m",
+        "0,8 · h < z_{a} < 1,2 · h"
+      ],
+      "correct": [
+        "B"
+      ]
+    },
+    {
+      "id": "F37",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.20",
+      "type": "match",
+      "question": "Direkter oder indirekter Aufschluss?",
+      "items": [
+        "Schurf",
+        "Rammsondierung",
+        "Kernbohrung",
+        "Refraktionsseismik",
+        "natürliche Böschung",
+        "Drucksondierung"
+      ],
+      "columns": [
+        {
+          "choices": [
+            "direkt",
+            "indirekt"
+          ],
+          "answers": [
+            "direkt",
+            "indirekt",
+            "direkt",
+            "indirekt",
+            "direkt",
+            "indirekt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F38",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.21b",
+      "question": "Wofür werden Kriegsluftbilder bei der Baugrunderkundung vor allem ausgewertet?",
+      "options": [
+        "Grundwasserstand",
+        "Hinweise auf Blindgänger",
+        "Kornverteilung",
+        "Setzungen der Nachbarbebauung"
+      ],
+      "correct": [
+        "B"
+      ]
+    },
+    {
+      "id": "F39",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.22",
+      "type": "open",
+      "question": "Warum werden Schürfe ab ca. 1,75 m Tiefe unwirtschaftlich? Nenne die zulässigen Böschungswinkel.",
+      "answer": "Ab dieser Tiefe ist ein **Verbau** nötig oder die Grube muss **abgeböscht** werden: höchstens 45° bei nichtbindigem, 60° bei bindigem Boden."
+    },
+    {
+      "id": "F40",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.23",
+      "type": "order",
+      "question": "Ordne die Bohrverfahren nach der Qualität der Bodenprobe, von der besten zur schlechtesten.",
+      "items": [
+        "Gewinnung unvollständiger Proben",
+        "Kleinbohrung / Sondierbohrung",
+        "durchgehende Gewinnung gekernter Proben",
+        "durchgehende Gewinnung nicht gekernter Proben"
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "F41",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.24",
+      "question": "Welche Güteklasse braucht man mindestens für die Bestimmung der Scherparameter (laut Karte)?",
+      "options": [
+        "Güteklasse 1–2",
+        "Güteklasse 3",
+        "Güteklasse 4",
+        "Güteklasse 5"
+      ],
+      "correct": [
+        "A"
+      ]
+    },
+    {
+      "id": "F42",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.25",
+      "type": "open",
+      "question": "Warum reicht eine Sondierung allein für die Baugrunderkundung nicht aus?",
+      "answer": "Sondierungen sagen nicht, **welcher Boden** ansteht. Für eine quantitative Auswertung braucht man benachbarte direkte Aufschlüsse."
+    },
+    {
+      "id": "F43",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.26",
+      "type": "order",
+      "question": "Bringe den Ablauf der Rammsondierung in die richtige Reihenfolge.",
+      "items": [
+        "Schläge je 10 cm Eindringung zählen",
+        "Gerät senkrecht ausrichten, Spitze aufsetzen",
+        "neue 1-m-Stange aufschrauben",
+        "Fallgewicht bis zum Anschlag heben und fallen lassen",
+        "wiederholen bis Solltiefe oder kein Vortrieb mehr"
+      ],
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": [
+        "B",
+        "D",
+        "A",
+        "C",
+        "E"
+      ]
+    },
+    {
+      "id": "F44",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.26",
+      "type": "open",
+      "question": "Was erkennst du im Stufendiagramm einer Rammsondierung an vielen Schlägen, an wenigen Schlägen und an Sprüngen?",
+      "answer": "viele Schläge → dicht / fest; wenige Schläge → locker / weich; Sprünge → Schichtgrenzen"
+    },
+    {
+      "id": "F45",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.27",
+      "question": "Geophysikalische Verfahren liefern Flächenmessungen und brauchen deshalb keine Kalibrierung an Bohrungen.",
+      "correct": false,
+      "explanation": "Sie müssen **immer an direkten Aufschlüssen kalibriert** werden."
+    },
+    {
+      "id": "F46",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.28",
+      "type": "open",
+      "question": "Nenne die zwei Zwecke von Laborversuchen und je ein Beispiel.",
+      "answer": "1) **Klassifikation** der Böden, z. B. Kornverteilung; 2) **bodenmechanische Kennwerte**, z. B. Steifemodul (Oedometer)"
+    },
+    {
+      "id": "F47",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karte 3.29",
+      "question": "Welchen Kennwert liefert die Flügelsondierung?",
+      "options": [
+        "Verformungsmodul E_{v2}",
+        "Verdichtungsgrad D_{Pr}",
+        "undränierte Scherfestigkeit c_{u}",
+        "Lagerungsdichte nichtbindiger Böden"
+      ],
+      "correct": [
+        "C"
+      ]
+    },
+    {
+      "id": "F48",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "ref": "Karten 3.30, 3.31",
+      "type": "cloze",
+      "question": "Probebelastungen sind sinnvoll, wenn das Tragverhalten nicht ausreichend sicher {{prognostizierbar}} ist oder deutlich {{günstigere}} Verhältnisse als nach Norm zu erwarten sind. Üblich sind sie bei {{Pfählen}} und {{Ankern}}. In der Darstellung der Ergebnisse steht TP für {{Schurf}} und B für {{Bohrung}}."
+    }
+  ]
 }

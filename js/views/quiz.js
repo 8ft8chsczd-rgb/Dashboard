@@ -2,11 +2,11 @@ import {
   getSubject, getPrefs, setPrefs, getQuizStats, saveQuizResult, getChapterSelection, inSelection, chapterSummary,
 } from '../store.js';
 import {
-  esc, fmt, icons, navbar, shuffle, notFound, observeLargeTitle, segmented, figureHtml, plainLength,
+  esc, fmt, inline, icons, navbar, shuffle, notFound, observeLargeTitle, segmented, figureHtml, plainLength,
 } from '../ui.js';
 import { openChapterSheet } from '../chapters.js';
 
-const LETTERS = 'ABCDEFGHIJ';
+const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const RING_C = 2 * Math.PI * 52;
 
 // Nur Karten mit kurzer Rückseite taugen als Multiple-Choice-Frage
@@ -42,18 +42,63 @@ function cardQuestions(s, sel) {
     }
     const options = shuffle([own, ...wrong]);
     return {
-      id: `card:${c.id}`, kind: 'card', question: c.front, image: c.frontImage, invert: c.invert, topic: c.topic,
+      id: `card:${c.id}`, kind: 'card', type: 'mc', question: c.front, image: c.frontImage, invert: c.invert, topic: c.topic,
       options, correct: [options.indexOf(own)], explanation: '', shuffle: false,
     };
   });
 }
 
+const TYPE_TAG = {
+  cloze: 'Lückentext', match: 'Zuordnung', order: 'Reihenfolge', open: 'Offene Frage', calc: 'Rechenaufgabe',
+};
+
+// Antwortreihenfolge mischen (Multiple Choice) bzw. Reihenfolge-Aufgaben durcheinanderbringen
 function prepare(q) {
+  if (q.type === 'order') {
+    if (!q.shuffle) return { ...q };
+    let disp = shuffle(q.items.map((_, k) => k));
+    if (disp.every((k, n) => k === n)) disp = [...disp.slice(1), disp[0]];
+    return {
+      ...q, items: disp.map((k) => q.items[k]), labels: disp.map((_, n) => LETTERS[n]), order: q.order.map((k) => disp.indexOf(k)),
+    };
+  }
+  if (q.type !== 'mc') return { ...q };
   const idx = q.options.map((_, k) => k);
   const ord = q.shuffle ? shuffle(idx) : idx;
   const correct = q.correct.map((c) => ord.indexOf(c)).sort((a, b) => a - b);
-  return { ...q, options: ord.map((k) => q.options[k]), correct, multi: correct.length > 1 };
+  return { ...q, options: ord.map((k) => q.options[k]), correct, multi: Boolean(q.multi) || correct.length > 1 };
 }
+
+// ---------- Prüfen ----------
+
+const plain = (s) => String(s).replace(/\*\*|_\{|\^\{|\}/g, '');
+
+// Tippfehler-tolerant vergleichen: Groß/klein, Umlaute, Bindestriche, Leerzeichen, Satzzeichen
+function normAnswer(s) {
+  return plain(s).toLowerCase().normalize('NFC')
+    .replace(/[–—−]/g, '-').replace(/\s*-\s*/g, '-')
+    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
+    .replace(/[„“”"'.!?:;]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function clozeOk(input, alternatives) {
+  const v = normAnswer(input);
+  if (!v) return false;
+  return alternatives.some((a) => {
+    const n = normAnswer(a);
+    // Einheit zusätzlich eingetippt („20-40 m“) zählt auch
+    return v === n || (v.startsWith(n) && /^ ?(m|cm|mm|kn|%|°|grad)$/.test(v.slice(n.length)));
+  });
+}
+
+function parseNum(s) {
+  const t = String(s).trim().replace(/\s/g, '').replace(/[a-zA-Z%°]+$/, '').replace(',', '.');
+  return t === '' ? NaN : Number(t);
+}
+
+const fmtNum = (v) => String(v).replace('.', ',');
 
 export async function renderQuiz(el, id) {
   const s = await getSubject(id);
@@ -79,10 +124,14 @@ export async function renderQuiz(el, id) {
   let qs = [];
   let i = 0;
   let results = [];
-  let selected = new Set();
   let revealed = false;
   let isRetry = false;
   let stopObserver = () => {};
+  // Antwort-Zustand der aktuellen Frage
+  let selected = new Set(); // Multiple Choice
+  let picks = []; // Zuordnung: [Spalte][Zeile] = gewählter Index
+  let seq = []; // Reihenfolge: angetippte Elemente
+  let shown = false; // Offene Frage: Lösung aufgedeckt
 
   const available = (src) => (src === 'quiz' ? nQuiz() : src === 'cards' ? nCards() : nQuiz() + nCards());
 
@@ -164,97 +213,271 @@ export async function renderQuiz(el, id) {
 
   // ---------- Frage ----------
 
+  const lastResult = () => results[results.length - 1];
+
+  function tagHtml(q) {
+    const kind = q.kind === 'card' ? 'Aus Karteikarte' : TYPE_TAG[q.type] || (q.tf ? 'Richtig oder falsch?' : 'Quizfrage');
+    const extra = q.type === 'mc' && q.multi ? 'Eine oder mehrere Antworten richtig'
+      : q.type === 'order' ? 'Der Reihe nach antippen' : null;
+    return [kind, q.topic, extra].filter(Boolean).map(esc).join(' · ');
+  }
+
+  function questionTextHtml(q) {
+    if (q.type !== 'cloze') return fmt(q.question);
+    let k = 0;
+    const marked = q.question.replace(/\{\{(.+?)\}\}/g, () => `⟦${k++}⟧`);
+    return fmt(marked).replace(/⟦(\d+)⟧/g, (_, n) => {
+      const w = Math.max(5, Math.min(18, plain(q.answers[n][0]).length + 2));
+      return `<span class="gap-wrap"><input class="gap-in" data-gap="${n}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" aria-label="Lücke ${Number(n) + 1}" style="--w:${w}ch"></span>`;
+    });
+  }
+
+  // --- Multiple Choice ---
   function optClass(q, k) {
     if (!revealed) return selected.has(k) ? 'selected' : '';
     const isCorrect = q.correct.includes(k);
     if (isCorrect) return selected.has(k) ? 'correct' : 'correct missed';
     return selected.has(k) ? 'wrong' : 'dim';
   }
-
   function letterHtml(q, k) {
     if (revealed && q.correct.includes(k)) return icons.check;
     if (revealed && selected.has(k)) return icons.xmark;
     return LETTERS[k] ?? String(k + 1);
   }
+  const mcHtml = (q) => `<div class="options" role="group">
+    ${q.options.map((o, k) => `<button class="option ${optClass(q, k)}" data-opt="${k}" ${revealed ? 'disabled' : ''}>
+      <span class="letter">${letterHtml(q, k)}</span><span class="opt-text">${fmt(o)}</span>
+    </button>`).join('')}
+  </div>`;
+
+  // --- Zuordnung ---
+  const compact = (col) => col.choices.every((c) => plain(c).length <= 14);
+  function chipClass(col, ci, r, k) {
+    const chosen = picks[ci][r] === k;
+    if (!revealed) return chosen ? 'on' : '';
+    const right = col.answers[r] === k;
+    if (right) return chosen ? 'ok' : 'should';
+    return chosen ? 'bad' : 'dim';
+  }
+  function matchHtml(q) {
+    const legends = q.columns.filter((c) => !compact(c)).map((c) => `<div class="legend">
+      ${c.title ? `<div class="legend-title">${esc(c.title)}</div>` : ''}
+      ${c.choices.map((ch, k) => `<div class="legend-row"><b>${esc(c.labels[k])}</b><div>${inline(ch)}</div></div>`).join('')}
+    </div>`).join('');
+    return `<div class="match">
+      ${legends}
+      <div class="match-rows">
+        ${q.items.map((it, r) => `<div class="match-row">
+          <div class="match-item">${inline(it)}</div>
+          ${q.columns.map((c, ci) => `<div class="chips${compact(c) ? ' wide' : ''}" role="group" aria-label="${esc(c.title || 'Auswahl')}">
+            ${c.choices.map((ch, k) => `<button type="button" class="chip ${chipClass(c, ci, r, k)}" data-match="${ci}:${r}:${k}" ${revealed ? 'disabled' : ''}
+              aria-pressed="${picks[ci][r] === k}">${compact(c) ? inline(ch) : esc(c.labels[k])}</button>`).join('')}
+          </div>`).join('')}
+        </div>`).join('')}
+      </div>
+    </div>`;
+  }
+
+  // --- Reihenfolge ---
+  function orderHtml(q) {
+    if (!revealed) {
+      return `<div class="order-list">
+        ${q.items.map((it, k) => {
+          const p = seq.indexOf(k);
+          return `<button type="button" class="order-item${p >= 0 ? ' picked' : ''}" data-order="${k}">
+            <span class="order-num">${p >= 0 ? p + 1 : ''}</span><span class="opt-text">${fmt(it)}</span></button>`;
+        }).join('')}
+      </div>`;
+    }
+    // Aufgelöst: in richtiger Reihenfolge, eigene Position zum Vergleich
+    return `<div class="order-list">
+      ${q.order.map((k, pos) => {
+        const mine = seq.indexOf(k);
+        const ok = mine === pos;
+        return `<div class="order-item ${ok ? 'ok' : 'bad'}">
+          <span class="order-num">${pos + 1}</span><span class="opt-text">${fmt(q.items[k])}</span>
+          ${ok ? '' : `<span class="order-mine">du: ${mine + 1}</span>`}</div>`;
+      }).join('')}
+    </div>`;
+  }
+
+  // --- Offene Frage ---
+  const openHtml = (q) => (shown
+    ? `<div class="solution"><div class="sol-title">Lösung</div><div class="sol-text">${fmt(q.answer)}</div>
+        ${q.ref ? `<div class="fb-ref">${esc(q.ref)}</div>` : ''}</div>`
+    : '<p class="open-hint">Überleg dir die Antwort (gern laut oder auf Papier) und deck dann die Lösung auf.</p>');
+
+  // --- Rechnen ---
+  const calcHtml = (q) => `<div class="calc">
+    ${q.fields.map((f, k) => `<label class="calc-row">
+      <span class="calc-label">${inline(f.label || 'Ergebnis')}</span>
+      <span class="calc-box"><input class="calc-in" data-field="${k}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${k + 1 < q.fields.length ? 'next' : 'done'}" aria-label="${esc(plain(f.label || 'Ergebnis'))}">
+      ${f.unit ? `<span class="calc-unit">${esc(f.unit)}</span>` : ''}</span>
+    </label>`).join('')}
+  </div>`;
+
+  function answerHtml(q) {
+    if (q.type === 'match') return matchHtml(q);
+    if (q.type === 'order') return orderHtml(q);
+    if (q.type === 'open') return openHtml(q);
+    if (q.type === 'calc') return calcHtml(q);
+    if (q.type === 'cloze') return '';
+    return mcHtml(q);
+  }
+
+  function canCheck(q) {
+    if (q.type === 'mc') return selected.size > 0;
+    if (q.type === 'match') return picks.every((col) => col.every((v) => v !== null));
+    if (q.type === 'order') return seq.length === q.items.length;
+    return true;
+  }
 
   function footerHtml(q) {
+    if (q.type === 'open' && !revealed) {
+      return shown
+        ? `<div class="self-rate"><button class="rate-btn bad" data-act="rate-bad">${icons.xmark}<span>Nicht gewusst</span></button>
+            <button class="rate-btn good" data-act="rate-good">${icons.check}<span>Gewusst</span></button></div>`
+        : '<button class="primary-btn" data-act="show">Lösung aufdecken</button>';
+    }
     if (!revealed) {
-      return q.multi
-        ? `<button class="primary-btn" data-act="check" ${selected.size ? '' : 'disabled'}>Antwort prüfen</button>`
-        : '<p class="tap-hint">Tippe auf die richtige Antwort</p>';
+      if (q.type === 'mc' && !q.multi) return '<p class="tap-hint">Tippe auf die richtige Antwort</p>';
+      return `<button class="primary-btn" data-act="check" ${canCheck(q) ? '' : 'disabled'}>${q.type === 'mc' ? 'Antwort prüfen' : 'Prüfen'}</button>`;
     }
     return `<button class="primary-btn" data-act="next">${i + 1 < qs.length ? 'Weiter' : 'Ergebnis anzeigen'}</button>`;
   }
 
   function feedbackHtml(q) {
-    if (!revealed) return '';
-    const r = results[results.length - 1];
+    if (!revealed || q.type === 'open') return '';
+    const r = lastResult();
+    const title = r.ok ? (r.overridden ? 'Als richtig gewertet' : 'Richtig!') : 'Leider falsch';
+    const fix = !r.ok && (q.type === 'cloze' || q.type === 'calc')
+      ? '<button class="link-btn" data-act="override">Doch richtig? Als richtig werten</button>' : '';
     return `<div class="feedback ${r.ok ? 'ok' : 'bad'}">
-      <div class="fb-title">${r.ok ? icons.checkCircle : icons.xCircle}<span>${r.ok ? 'Richtig!' : 'Leider falsch'}</span></div>
+      <div class="fb-title">${r.ok ? icons.checkCircle : icons.xCircle}<span>${title}</span></div>
       ${q.explanation ? `<div class="fb-text">${fmt(q.explanation)}</div>` : ''}
+      ${q.ref ? `<div class="fb-ref">${esc(q.ref)}</div>` : ''}
+      ${fix}
     </div>`;
   }
 
   function drawQuestion() {
     state = 'question';
-    selected = new Set();
-    revealed = false;
     const q = qs[i];
-    const tag = [q.kind === 'card' ? 'Aus Karteikarte' : 'Quizfrage', q.topic, q.multi && 'Mehrere Antworten richtig']
-      .filter(Boolean).map(esc).join(' · ');
+    selected = new Set();
+    picks = q.type === 'match' ? q.columns.map(() => q.items.map(() => null)) : [];
+    seq = [];
+    shown = false;
+    revealed = false;
 
     setView(`<main class="quiz">
       <div class="meter quiz-meter"><span style="width:${(i / qs.length) * 100}%"></span></div>
       <section class="q-card">
-        <div class="q-tag">${tag}</div>
+        <div class="q-tag">${tagHtml(q)}</div>
         ${figureHtml(q.image, { invert: q.invert, cls: 'tap-zoom' })}
-        <div class="q-text">${fmt(q.question)}</div>
+        <div class="q-text${q.type === 'cloze' ? ' cloze' : ''}">${questionTextHtml(q)}</div>
       </section>
-      <div class="options" role="group">
-        ${q.options.map((o, k) => `<button class="option" data-opt="${k}">
-          <span class="letter">${letterHtml(q, k)}</span><span class="opt-text">${fmt(o)}</span>
-        </button>`).join('')}
-      </div>
+      <div class="answer-area">${answerHtml(q)}</div>
       <div class="feedback-slot"></div>
       <div class="quiz-footer">${footerHtml(q)}</div>
     </main>`, { title: `Frage ${i + 1} von ${qs.length}` });
     window.scrollTo(0, 0);
   }
 
-  function updateQuestion() {
+  // Antwortbereich neu zeichnen (Eingabefelder bleiben stehen)
+  function update({ area = true } = {}) {
     const q = qs[i];
-    el.querySelectorAll('.option').forEach((btn) => {
-      const k = Number(btn.dataset.opt);
-      btn.className = `option ${optClass(q, k)}`;
-      btn.disabled = revealed;
-      btn.querySelector('.letter').innerHTML = letterHtml(q, k);
-    });
+    if (area && q.type !== 'cloze' && q.type !== 'calc') el.querySelector('.answer-area').innerHTML = answerHtml(q);
     el.querySelector('.feedback-slot').innerHTML = feedbackHtml(q);
     el.querySelector('.quiz-footer').innerHTML = footerHtml(q);
-    if (revealed) {
-      el.querySelector('.quiz-meter > span').style.width = `${((i + 1) / qs.length) * 100}%`;
-      el.querySelector('.quiz-footer').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
+  }
+
+  function markInputs(q, r) {
+    const sel = q.type === 'cloze' ? '.gap-in' : '.calc-in';
+    el.querySelectorAll(sel).forEach((inp, k) => {
+      inp.disabled = true;
+      const ok = r.detail[k];
+      inp.classList.add(ok ? 'ok' : 'bad');
+      if (!ok) {
+        const fix = document.createElement('span');
+        fix.className = q.type === 'cloze' ? 'gap-fix' : 'calc-fix';
+        fix.innerHTML = q.type === 'cloze' ? inline(q.answers[k][0]) : `${esc(fmtNum(q.fields[k].value))}${q.fields[k].unit ? `&nbsp;${esc(q.fields[k].unit)}` : ''}`;
+        inp.parentElement.append(fix);
+      }
+    });
+  }
+
+  function record(q, ok, given, detail) {
+    results.push({ q, ok, given, detail });
   }
 
   function reveal() {
     const q = qs[i];
+    if (state !== 'question' || revealed || !canCheck(q)) return;
+    if (q.type === 'mc') {
+      const ok = q.correct.length === selected.size && q.correct.every((c) => selected.has(c));
+      record(q, ok, [...selected]);
+    } else if (q.type === 'match') {
+      const ok = q.columns.every((c, ci) => c.answers.every((a, r) => picks[ci][r] === a));
+      record(q, ok, picks.map((col) => [...col]));
+    } else if (q.type === 'order') {
+      record(q, seq.every((k, pos) => q.order[pos] === k), [...seq]);
+    } else if (q.type === 'cloze') {
+      const given = [...el.querySelectorAll('.gap-in')].map((inp) => inp.value);
+      const detail = given.map((v, k) => clozeOk(v, q.answers[k]));
+      record(q, detail.every(Boolean), given, detail);
+    } else if (q.type === 'calc') {
+      const given = [...el.querySelectorAll('.calc-in')].map((inp) => inp.value);
+      const detail = given.map((v, k) => Math.abs(parseNum(v) - q.fields[k].value) <= q.fields[k].tol);
+      record(q, detail.every(Boolean), given, detail);
+    }
     revealed = true;
-    const ok = q.correct.length === selected.size && q.correct.every((c) => selected.has(c));
-    results.push({ q, chosen: [...selected], ok });
-    updateQuestion();
+    document.activeElement?.blur?.();
+    if (q.type === 'cloze' || q.type === 'calc') markInputs(q, lastResult());
+    update();
+    el.querySelector('.quiz-meter > span').style.width = `${((i + 1) / qs.length) * 100}%`;
+    el.querySelector('.quiz-footer').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
   function choose(k) {
     if (state !== 'question' || revealed) return;
     const q = qs[i];
+    if (q.type !== 'mc') return;
     if (q.multi) {
       if (selected.has(k)) selected.delete(k); else selected.add(k);
-      updateQuestion();
+      update();
     } else {
       selected = new Set([k]);
       reveal();
     }
+  }
+
+  function pickMatch(ci, r, k) {
+    if (revealed) return;
+    picks[ci][r] = picks[ci][r] === k ? null : k;
+    update();
+  }
+
+  function pickOrder(k) {
+    if (revealed) return;
+    const p = seq.indexOf(k);
+    if (p >= 0) seq.splice(p, 1); else seq.push(k);
+    update();
+  }
+
+  function rateOpen(ok) {
+    const q = qs[i];
+    if (q.type !== 'open' || revealed) return;
+    record(q, ok, null);
+    revealed = true;
+    next();
+  }
+
+  function override() {
+    const r = lastResult();
+    if (!r || r.ok) return;
+    r.ok = true;
+    r.overridden = true;
+    update({ area: false });
   }
 
   function next() {
@@ -263,7 +486,48 @@ export async function renderQuiz(el, id) {
     else drawResult();
   }
 
+  // Eingabefelder: Enter springt zur nächsten Lücke, im letzten Feld wird geprüft
+  function onInputEnter(inp) {
+    const all = [...el.querySelectorAll('.gap-in, .calc-in')];
+    const k = all.indexOf(inp);
+    const nextEmpty = all.slice(k + 1).find((x) => !x.value.trim());
+    if (nextEmpty) nextEmpty.focus();
+    else reveal();
+  }
+
   // ---------- Ergebnis ----------
+
+  function reviewHtml({ q, given }) {
+    const row = (label, cls, html) => `<div class="review-a ${cls}"><span>${label}</span>${html}</div>`;
+    if (q.type === 'mc') {
+      const ans = (list) => list.map((k) => `<div class="ans"><b>${LETTERS[k]}</b><div>${fmt(q.options[k])}</div></div>`).join('');
+      return (given.length ? row('Deine Antwort', 'bad', ans(given)) : '') + row('Richtig', 'ok', ans(q.correct));
+    }
+    if (q.type === 'cloze') {
+      return row('Deine Antwort', 'bad', `<div>${given.map((v) => esc(v.trim() || '–')).join(' · ')}</div>`)
+        + row('Richtig', 'ok', fmt(q.question.replace(/\{\{(.+?)\}\}/g, (_, a) => `**${a.split('|')[0]}**`)));
+    }
+    if (q.type === 'match') {
+      const line = (r, pick) => `<div class="ans"><b>•</b><div>${inline(q.items[r])} → ${q.columns.map((c, ci) => {
+        const k = pick(ci, r);
+        return k === null || k === undefined ? '–' : inline(c.choices[k]);
+      }).join(' · ')}</div></div>`;
+      const wrongRows = q.items.map((_, r) => r).filter((r) => q.columns.some((c, ci) => given[ci][r] !== c.answers[r]));
+      return row('Deine Antwort', 'bad', wrongRows.map((r) => line(r, (ci, rr) => given[ci][rr])).join(''))
+        + row('Richtig', 'ok', q.items.map((_, r) => line(r, (ci, rr) => q.columns[ci].answers[rr])).join(''));
+    }
+    if (q.type === 'order') {
+      const list = (ids) => ids.map((k, n) => `<div class="ans"><b>${n + 1}.</b><div>${fmt(q.items[k])}</div></div>`).join('');
+      return row('Deine Reihenfolge', 'bad', list(given)) + row('Richtig', 'ok', list(q.order));
+    }
+    if (q.type === 'calc') {
+      const val = (k, v) => `<div class="ans"><b>•</b><div>${inline(q.fields[k].label || 'Ergebnis')} ${v}</div></div>`;
+      return row('Deine Antwort', 'bad', given.map((v, k) => val(k, esc(v.trim() || '–'))).join(''))
+        + row('Richtig', 'ok', q.fields.map((f, k) => val(k, `${esc(fmtNum(f.value))} ${esc(f.unit)}`)).join(''));
+    }
+    if (q.type === 'open') return row('Lösung', 'ok', fmt(q.answer));
+    return '';
+  }
 
   function drawResult() {
     state = 'result';
@@ -274,9 +538,6 @@ export async function renderQuiz(el, id) {
     const wrong = results.filter((r) => !r.ok);
     const color = pct >= 80 ? 'var(--green)' : pct >= 50 ? 'var(--orange)' : 'var(--red)';
     const msg = pct === 100 ? 'Perfekt!' : pct >= 80 ? 'Sehr gut!' : pct >= 50 ? 'Gut, weiter so!' : 'Dranbleiben!';
-
-    const answerHtml = (q, list) => list
-      .map((k) => `<div class="ans"><b>${LETTERS[k]}</b><div>${fmt(q.options[k])}</div></div>`).join('');
 
     setView(`<main class="page narrow result">
       <div class="ring" style="--ring:${color}">
@@ -295,11 +556,11 @@ export async function renderQuiz(el, id) {
       </div>
 
       ${wrong.length ? `<div class="group-header">Falsch beantwortet</div>
-        <div class="group review">${wrong.map(({ q, chosen }) => `<div class="review-item">
-          <div class="review-q">${fmt(q.question)}</div>
-          ${chosen.length ? `<div class="review-a bad"><span>Deine Antwort</span>${answerHtml(q, chosen)}</div>` : ''}
-          <div class="review-a ok"><span>Richtig</span>${answerHtml(q, q.correct)}</div>
-          ${q.explanation ? `<div class="review-x">${fmt(q.explanation)}</div>` : ''}
+        <div class="group review">${wrong.map((r) => `<div class="review-item">
+          <div class="review-q">${fmt(r.q.type === 'cloze' ? r.q.question.replace(/\{\{.+?\}\}/g, '_____') : r.q.question)}</div>
+          ${reviewHtml(r)}
+          ${r.q.explanation && r.q.type !== 'open' ? `<div class="review-x">${fmt(r.q.explanation)}</div>` : ''}
+          ${r.q.ref ? `<div class="fb-ref">${esc(r.q.ref)}</div>` : ''}
         </div>`).join('')}</div>` : ''}
     </main>`, { title: 'Ergebnis' });
 
@@ -325,13 +586,21 @@ export async function renderQuiz(el, id) {
     }
     const opt = e.target.closest('.option');
     if (opt) { choose(Number(opt.dataset.opt)); return; }
+    const chip = e.target.closest('[data-match]');
+    if (chip) { const [ci, r, k] = chip.dataset.match.split(':').map(Number); pickMatch(ci, r, k); return; }
+    const ord = e.target.closest('[data-order]');
+    if (ord) { pickOrder(Number(ord.dataset.order)); return; }
 
     const act = e.target.closest('[data-act]');
     if (!act || act.disabled) return;
     switch (act.dataset.act) {
       case 'start': startNew(); break;
-      case 'chapters': openChapterSheet(s, sel, (next) => { sel = next; drawSetup(); }); break;
-      case 'check': if (selected.size) reveal(); break;
+      case 'chapters': openChapterSheet(s, sel, (nextSel) => { sel = nextSel; drawSetup(); }); break;
+      case 'check': reveal(); break;
+      case 'show': shown = true; update(); el.querySelector('.quiz-footer').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); break;
+      case 'rate-good': rateOpen(true); break;
+      case 'rate-bad': rateOpen(false); break;
+      case 'override': override(); break;
       case 'next': next(); break;
       case 'retry': start(results.filter((r) => !r.ok).map((r) => r.q), true); break;
       case 'restart': drawSetup(); window.scrollTo(0, 0); break;
@@ -341,14 +610,20 @@ export async function renderQuiz(el, id) {
 
   function onKey(e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (state === 'question' && !revealed) {
+    const inInput = e.target.matches?.('input, textarea');
+    if (inInput) {
+      if (e.key === 'Enter' && e.target.matches('.gap-in, .calc-in')) { e.preventDefault(); onInputEnter(e.target); }
+      return;
+    }
+    const q = qs[i];
+    if (state === 'question' && !revealed && q?.type === 'mc') {
       let k = -1;
       if (/^[1-9]$/.test(e.key)) k = Number(e.key) - 1;
       else if (/^[a-j]$/i.test(e.key)) k = e.key.toLowerCase().charCodeAt(0) - 97;
-      if (k >= 0 && k < qs[i].options.length) { e.preventDefault(); choose(k); return; }
+      if (k >= 0 && k < q.options.length) { e.preventDefault(); choose(k); return; }
     }
     if (e.key === 'Enter' && !e.target.closest?.('button, a')) {
-      const btn = el.querySelector('.primary-btn:not([disabled])');
+      const btn = el.querySelector('.quiz-footer .primary-btn:not([disabled]), .result .primary-btn, .page .primary-btn');
       if (btn) { e.preventDefault(); btn.click(); }
     }
   }

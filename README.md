@@ -13,8 +13,10 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - Gekonnt-Stapel ansehen und Karten mit **„Wieder lernen“** zurücklegen
   - Rückgängig, Mischen, Fortschritt zurücksetzen
   - **Skizzen** auf Vorder- oder Rückseite; Lupe oben rechts öffnet sie im Vollbild (Zwei-Finger-Zoom, Doppeltippen)
-- **Quiz** (Multiple Choice)
-  - eigene Quizfragen (auch mit mehreren richtigen Antworten und Erklärung)
+- **Quiz**
+  - Fragetypen: Multiple Choice (auch mehrere richtige), Richtig/Falsch, Lückentext (eintippen), Zuordnung (antippen), Reihenfolge (der Reihe nach antippen), Rechenaufgabe (Ergebnis eintippen), offene Frage (Lösung aufdecken und selbst bewerten)
+  - Lückentext und Rechnen werden tolerant geprüft (Groß/klein, Umlaute, Bindestriche, Einheit, Komma/Punkt); bei einem Tippfehler lässt sich die Antwort mit „Doch richtig?“ als richtig werten
+  - Nach jeder Frage Erklärung bzw. Rechenweg und Verweis auf die passende Karteikarte
   - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten; nur Karten mit kurzer Rückseite, lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar)
   - Auswertung mit Liste der falschen Antworten und „Falsche wiederholen“
 
@@ -95,6 +97,8 @@ Jedes Fach ist eine JSON-Datei in `data/`. Neue Fächer zusätzlich in `data/ind
 | `quiz[].explanation` | optional: Erklärung nach dem Beantworten |
 | `quiz[].image` | optional: Skizze zur Frage |
 | `quiz[].topic` | Kapitel, **genau gleich geschrieben** wie bei den Karten |
+| `quiz[].type` | optional: `cloze` (Lücken im Fragetext als `{{Antwort}}`), `match` (`items` + `columns` mit `choices`/`answers`), `order` (`items` + `answer` als Buchstabenfolge), `calc` (`fields`: `label`, `value`, `unit`), `open` (`answer`). Ohne `type`: Multiple Choice bzw. Richtig/Falsch. |
+| `quiz[].ref` | optional: Verweis auf die Karteikarte, z. B. `"Karte 3.16"` |
 | `invertImages` | optional (pro Fach): `true` färbt Schwarz-auf-weiß-Skizzen für den Dark Mode um (helle Linien auf Kartenfarbe). Pro Karte/Frage mit `"invert": true/false` überschreibbar. |
 
 Die Antworten im Quiz werden automatisch gemischt (außer bei „Alle genannten“, „Keine der …“ usw.).
@@ -136,15 +140,17 @@ Zwei Möglichkeiten, beide funktionieren:
 
 Passt ein langer Text nicht auf die Karte, wird die Schrift etwas kleiner; reicht das nicht, lässt sich die Karte scrollen (unten blendet der Text dann sanft aus).
 
-## Karteikarten aus Markdown importieren
+## Inhalte aus Markdown importieren
 
-Karteikarten, die in einem Claude-Projekt als Markdown entstehen, wandelt `tools/karten-import.mjs` in eine Fach-Datei um (benötigt Node.js). Die Markdown-Quellen liegen in `inhalte/<fach>/`.
+Karteikarten und Quizfragen, die in einem Claude-Projekt als Markdown entstehen, wandelt `tools/import.mjs` in die Fach-Datei um (benötigt Node.js). Die Markdown-Quellen liegen in `inhalte/<fach>/`, das Skript liest alle `.md`-Dateien dort ein und erkennt selbst, ob es Karteikarten oder Quizfragen sind:
 
 ```bash
-node tools/karten-import.mjs data/geotechnik.json inhalte/geotechnik/*.md
+node tools/import.mjs geotechnik      # inhalte/geotechnik/*.md → data/geotechnik.json
 ```
 
-Erwartetes Format:
+Name, Icon, Farbe und Beschreibung in der Fach-Datei bleiben erhalten, Karten und Quiz werden komplett neu erzeugt. Ein neues Fach wird automatisch in `data/index.json` eingetragen.
+
+### Karteikarten
 
 ```markdown
 ## Kapitel 3 – Erkundung des Baugrunds
@@ -164,7 +170,33 @@ Erwartetes Format:
 - Kapitel werden zu „Kap. 3 – Erkundung des Baugrunds“, die Kartennummer wird zur festen Kennung (Fortschritt bleibt bei Textänderungen erhalten).
 - Unicode-Indizes (zₐ, cᵤ, Eᵥ₁) werden zu echter Tiefstellung. Steht im Dateikopf „bF, DF stehen für b_F, D_F.“, werden auch diese Abkürzungen tiefgestellt.
 - **Skizzen:** Liegt `data/bilder/<fach>/<Kartennummer>.svg` (oder `.png`, `.jpg`, `.webp`) vor, z. B. `3.16.svg`, kommt sie oben auf die Rückseite (`3.16-vorne.png` für die Vorderseite). Fehlt die Datei, bleibt der Platzhalter `*(oben Skizze: …)*` als Hinweis auf der Karte stehen und das Skript meldet die fehlende Skizze.
-- Name, Icon, Farbe und Quizfragen in der vorhandenen Fach-Datei bleiben beim erneuten Import erhalten. Neue Fächer werden automatisch in `data/index.json` eingetragen.
+
+### Quizfragen
+
+Teil A enthält die Fragen (nach Kapiteln), Teil B die Lösungen mit Verweis auf die Karte:
+
+```markdown
+# Teil A – Fragen
+## Kapitel 1 – Einteilung
+
+**F1 (MC)** Welcher Begriff ist der Oberbegriff für Bodenmechanik und Grundbau?
+- a) Felsmechanik
+- b) Geotechnik
+
+# Teil B – Lösungen
+
+**F1:** b) Geotechnik · *Karte 1.1*
+```
+
+| Typ | Frage | Lösung in Teil B |
+|---|---|---|
+| `MC` / `MA` | Optionen `- a) …` | `b) …` bzw. `a), c). Erklärung …` |
+| `R/F` | Aussage | `Richtig.` / `Falsch. Korrektur …` |
+| `Lücke` | Lücken als `________` | Lösungen mit `;` getrennt |
+| `Zuordnung` | Tabelle (`1)` links, `A)`/`X)` in den Spalten) oder Liste `- a) …` | `1–B, 2–C` bzw. `1–C–Y` oder `a) GK 1, b) GK 2` bzw. `direkt: a), c); indirekt: b)` |
+| `Reihenfolge` | Liste `- A) …` | `C → D → A → B` |
+| `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnis **fett** (`**zₐ = 6 m**`, Bereich `**6,4 m < zₐ < 9,6 m**`) |
+| `Offen` | Frage | Musterlösung |
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 

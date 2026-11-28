@@ -113,17 +113,101 @@ function toIndex(v, options) {
   return -1;
 }
 
+const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const arr = (v) => (Array.isArray(v) ? v : []);
+const num = (v) => (typeof v === 'number' ? v : Number(String(v ?? '').trim().replace(/\s/g, '').replace(',', '.')));
+
+// Index einer Antwort: Buchstabe, eigene Kennzeichnung (z. B. „X“), Text oder Zahl
+function choiceIndex(v, choices, labels) {
+  if (labels) {
+    const k = labels.findIndex((l) => String(l).trim().toLowerCase() === String(v).trim().toLowerCase());
+    if (k >= 0) return k;
+  }
+  return toIndex(v, choices);
+}
+
+// Zuordnung: Elemente links, je Spalte eine Auswahl (Beschreibungen, Beispiele oder Kategorien)
+function normMatch(q) {
+  const items = arr(pick(q, 'items', 'elemente', 'begriffe')).map(toText);
+  let columns = pick(q, 'columns', 'spalten');
+  if (!Array.isArray(columns)) columns = [{ choices: pick(q, 'choices', 'kategorien', 'categories', 'optionen', 'options'), answers: pick(q, 'answers', 'correct', 'lösung', 'loesung') }];
+  const cols = columns.map((c) => {
+    const cc = lowerKeys(c);
+    const choices = arr(pick(cc, 'choices', 'options', 'optionen', 'kategorien')).map(toText);
+    const labels = Array.isArray(cc.labels) && cc.labels.length === choices.length ? cc.labels.map(String) : null;
+    const answers = arr(pick(cc, 'answers', 'correct', 'lösung', 'loesung')).map((a) => choiceIndex(a, choices, labels));
+    return { title: String(pick(cc, 'title', 'titel') ?? ''), choices, labels: labels || choices.map((_, k) => LETTERS[k]), answers };
+  });
+  const ok = items.length >= 2 && cols.length && cols.every((c) => c.choices.length >= 2
+    && c.answers.length === items.length && c.answers.every((a) => Number.isInteger(a) && a >= 0 && a < c.choices.length));
+  return ok ? { type: 'match', items, columns: cols } : null;
+}
+
+// Reihenfolge: items in Anzeige-Reihenfolge + answer (richtige Abfolge); ohne answer sind items schon richtig sortiert
+function normOrder(q) {
+  const items = arr(pick(q, 'items', 'elemente', 'schritte')).map(toText);
+  const labels = Array.isArray(q.labels) && q.labels.length === items.length ? q.labels.map(String) : items.map((_, k) => LETTERS[k]);
+  const given = pick(q, 'answer', 'correct', 'order', 'lösung', 'loesung', 'reihenfolge');
+  const order = Array.isArray(given) ? given.map((a) => choiceIndex(a, items, labels)) : items.map((_, k) => k);
+  const ok = items.length >= 2 && order.length === items.length && new Set(order).size === items.length
+    && order.every((a) => Number.isInteger(a) && a >= 0 && a < items.length);
+  return ok ? { type: 'order', items, labels, order, shuffle: !Array.isArray(given) } : null;
+}
+
+// Rechnen: Eingabefelder mit Sollwert (Toleranz 1 %, mindestens 0,01)
+function normCalc(q) {
+  let fields = pick(q, 'fields', 'felder', 'ergebnisse');
+  if (!Array.isArray(fields)) fields = [{ value: pick(q, 'value', 'wert', 'ergebnis', 'answer', 'lösung'), unit: pick(q, 'unit', 'einheit'), label: pick(q, 'label') }];
+  const f = fields.map((x) => {
+    const c = lowerKeys(x);
+    const value = num(pick(c, 'value', 'wert', 'ergebnis'));
+    const tol = pick(c, 'tol', 'toleranz');
+    return {
+      label: String(pick(c, 'label', 'name') ?? ''),
+      value,
+      unit: String(pick(c, 'unit', 'einheit') ?? ''),
+      tol: tol !== undefined ? num(tol) : Math.max(0.01, Math.abs(value) * 0.01),
+    };
+  });
+  return f.length && f.every((x) => Number.isFinite(x.value)) ? { type: 'calc', fields: f } : null;
+}
+
 function normQuiz(raw) {
   const q = lowerKeys(raw);
   const question = pick(q, 'question', 'frage');
   if (question === undefined) return null;
+  const questionText = toText(question);
+  const type = String(pick(q, 'type', 'typ') ?? '').trim().toLowerCase();
+  const base = {
+    id: String(q.id ?? `q${hash(questionText)}`),
+    question: questionText,
+    explanation: toText(pick(q, 'explanation', 'erklärung', 'erklaerung', 'begründung', 'begruendung', 'hinweis', 'rechenweg') ?? ''),
+    image: imgPath(pick(q, 'image', 'bild', 'skizze')),
+    invert: bool(pick(q, 'invert', 'invertieren')),
+    topic: String(pick(q, 'topic', 'kapitel', 'thema') ?? '').trim(),
+    ref: String(pick(q, 'ref', 'karte', 'quelle') ?? '').trim(),
+  };
+
+  if (['cloze', 'lücke', 'luecke', 'lückentext', 'lueckentext'].includes(type)) {
+    const answers = [...questionText.matchAll(/\{\{(.+?)\}\}/g)].map((m) => m[1].split('|').map((a) => a.trim()).filter(Boolean));
+    return answers.length && answers.every((a) => a.length) ? { ...base, type: 'cloze', answers } : null;
+  }
+  if (['match', 'zuordnung', 'zuordnen'].includes(type)) { const m = normMatch(q); return m && { ...base, ...m }; }
+  if (['order', 'reihenfolge'].includes(type)) { const m = normOrder(q); return m && { ...base, ...m }; }
+  if (['calc', 'rechnen', 'rechnung'].includes(type)) { const m = normCalc(q); return m && { ...base, ...m }; }
+  if (['open', 'offen', 'frei'].includes(type)) {
+    const answer = pick(q, 'answer', 'antwort', 'lösung', 'loesung', 'musterlösung');
+    return answer === undefined ? null : { ...base, type: 'open', answer: toText(answer) };
+  }
+
+  // Multiple Choice / Richtig-Falsch
   let options = pick(q, 'options', 'optionen', 'antworten', 'answers', 'choices', 'auswahl');
   let correct = pick(q, 'correct', 'richtig', 'lösung', 'loesung', 'answer', 'antwort', 'korrekt');
-
-  // Richtig/Falsch-Fragen: "richtig": true/false ohne Optionen
+  let tf = false;
   if (!Array.isArray(options) && typeof correct === 'boolean') {
     options = ['Richtig', 'Falsch'];
     correct = correct ? 0 : 1;
+    tf = true;
   }
   if (!Array.isArray(options) || options.length < 2 || correct === undefined) return null;
   options = options.map((o) => toText(o));
@@ -134,17 +218,14 @@ function normQuiz(raw) {
     .sort((a, b) => a - b);
   if (!idx.length) return null;
 
-  const questionText = toText(question);
   const explicitShuffle = pick(q, 'shuffle', 'mischen');
   return {
-    id: String(q.id ?? `q${hash(questionText)}`),
-    question: questionText,
+    ...base,
+    type: 'mc',
+    tf,
     options,
     correct: idx,
-    explanation: toText(pick(q, 'explanation', 'erklärung', 'erklaerung', 'begründung', 'begruendung', 'hinweis') ?? ''),
-    image: imgPath(pick(q, 'image', 'bild', 'skizze')),
-    invert: bool(pick(q, 'invert', 'invertieren')),
-    topic: String(pick(q, 'topic', 'kapitel', 'thema') ?? '').trim(),
+    multi: bool(pick(q, 'multi', 'mehrfach', 'mehrfachauswahl')) || idx.length > 1,
     shuffle: explicitShuffle !== undefined
       ? Boolean(explicitShuffle)
       : options.length > 2 && !options.some((o) => NO_SHUFFLE.test(o)),
