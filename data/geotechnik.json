@@ -1,0 +1,363 @@
+{
+  "id": "geotechnik",
+  "name": "Geotechnik",
+  "icon": "🪨",
+  "color": "braun",
+  "description": "Geotechnik 1 · Teil 1",
+  "chapters": [
+    "Kap. 1 – Einteilung",
+    "Kap. 2 – Entstehung der Böden",
+    "Kap. 3 – Erkundung des Baugrunds"
+  ],
+  "cards": [
+    {
+      "id": "1.1",
+      "nr": "1.1",
+      "title": "Bodenmechanik, Grundbau, Geotechnik",
+      "topic": "Kap. 1 – Einteilung",
+      "front": "Was ist der Unterschied zwischen Bodenmechanik, Grundbau und Geotechnik?",
+      "back": "- **Bodenmechanik**\n  → befasst sich mit den **mechanischen Eigenschaften von Böden**\n  → Erkundung der Bodenverhältnisse, Bestimmung der Eigenschaften durch **Versuche**, **Gesetze der Mechanik** (Festigkeit, Formänderung)\n- **Grundbau**\n  → liefert die **Bau- und Herstellungsverfahren** zur Umsetzung der Baumaßnahme (auf Basis der Bodenmechanik)\n- **Geotechnik**\n  → **Oberbegriff** für beides, da die Trennung nicht immer eindeutig ist\n- Bodenmechanik unterscheidet nicht zwischen Boden als **Baugrund** und als **Baustoff**\n\n💡 Bodenmechanik = verstehen, Grundbau = bauen"
+    },
+    {
+      "id": "1.2",
+      "nr": "1.2",
+      "title": "Boden und Fels",
+      "topic": "Kap. 1 – Einteilung",
+      "front": "Was versteht man in der Geotechnik unter „Boden“ und unter „Fels“?",
+      "back": "- **Boden** = alle **Lockergesteine**\n  → natürliche Haufwerke mineralischer Körner, mit oder ohne organische Bestandteile\n- **Fels** = **Festgesteine**\n  → hier gelten die Gesetze der **Felsmechanik**"
+    },
+    {
+      "id": "1.3",
+      "nr": "1.3",
+      "title": "Grundbauaufgaben",
+      "topic": "Kap. 1 – Einteilung",
+      "front": "Nenne typische Grundbauaufgaben. Ab wann gelten Stützwände und Böschungen als Ingenieurbauwerk?",
+      "back": "- **Gründungen**\n  → Flachgründungen, Pfahlgründungen\n- **Baugrubenumschließungen**\n  → z. B. Berliner Verbau, Spundwand, Bohrpfahlwand\n- **Stützwände**, **Böschungen**\n- **Wasserhaltung**, **Erdbau**, **Tunnelbau**, **Umwelttechnik** (Deponieabdichtung)\n- Stützwände und Böschungen ab **h ≥ 2 m**\n  → **Ingenieurbauwerk**\n\n💡 Alles, was Lasten in den Boden bringt, Boden stützt oder Boden bewegt"
+    },
+    {
+      "id": "1.4",
+      "nr": "1.4",
+      "title": "Bohrpfahlwände",
+      "topic": "Kap. 1 – Einteilung",
+      "front": "Welche Varianten von Bohrpfahlwänden gibt es, und wie unterscheiden sie sich?",
+      "back": "- **überschnittene** Bohrpfahlwand\n  → unbewehrte **Primärpfähle**, dazwischen bewehrte **Sekundärpfähle**, die die Primärpfähle anschneiden\n  → geschlossene, dichte Wand\n- **tangierende** Bohrpfahlwand\n  → Pfähle berühren sich, **alle bewehrt**\n- **aufgelöste** Bohrpfahlwand\n  → Pfähle mit Abstand, bewehrt\n  → Zwischenräume mit **Spritzbeton ausgefacht**\n\n💡 Von überschnitten über tangierend bis aufgelöst werden die Pfähle immer lockerer gestellt."
+    },
+    {
+      "id": "1.5",
+      "nr": "1.5",
+      "title": "Stützwände",
+      "topic": "Kap. 1 – Einteilung",
+      "front": "Welche Arten von Stützwänden gibt es, und wofür eignen sie sich?",
+      "back": "- **Schwergewichtswand**\n  → unbewehrt oder bewehrt, **lotrechte Rückwand**\n  → Grundtyp für kleinere und mittlere Wände bei günstigem Baugrund\n- **geneigte Schwergewichtswand**\n  → unbewehrt, **geneigte Rückwand**\n  → für höhere Wände bei günstigem Baugrund\n- **Schwergewichtswand mit Konsole**\n  → **Erdauflast auf der Konsole** sorgt für guten Momentenausgleich\n  → für höhere Mauern auf gut tragfähigem Untergrund\n- **Winkelstützwand**\n  → Hinterfüllung auf dem **erdseitigen Sporn**\n  → auch bei **mäßigem Baugrund** geeignet\n\n💡 Schwergewichtswand hält durch ihr Eigengewicht, Winkelstützwand durch das Erdgewicht auf dem Sporn."
+    },
+    {
+      "id": "2.1",
+      "nr": "2.1",
+      "title": "Aufbau der Erdkruste",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "Wo liegt der bautechnisch relevante Baugrund, und wie ist die Erdkruste aufgebaut?",
+      "back": "- Baugrund gehört vollständig zur **äußersten Schicht der festen Erdkruste**\n  → Gesteine aller Art + deren **Umlagerungs- und Verwitterungsprodukte**\n- feste Erdkruste im Verhältnis zur Erde so dünn wie die **Schale zum Apfel**\n- darüber: lockere Sedimente mit **bis zu 6000 m Mächtigkeit**\n- Grenze Erdkruste / Erdmantel liegt unterschiedlich tief\n  → Festland vs. Meer, Flachland vs. Faltengebirge\n\n💡 Mächtigkeit = Dicke einer Schicht"
+    },
+    {
+      "id": "2.2",
+      "nr": "2.2",
+      "title": "Gesteinsgruppen",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "In welche drei Hauptgruppen werden Festgesteine nach ihrer Entstehung eingeteilt? Nenne je zwei Beispiele.",
+      "back": "- **Magmatite** (Eruptivgesteine)\n  → aus **magmatischem Schmelzfluss**\n  → z. B. Granit, Basalt\n- **Sedimentgesteine**\n  → aus **Abtragung, Transport und Ablagerung**\n  → z. B. Sandstein, Kalk\n- **metamorphe Gesteine**\n  → aus **Umwandlung durch Druck und Temperatur**\n  → z. B. Gneis, Marmor\n- häufigste gesteinsbildende Minerale: **Feldspate** (ca. 67 %), **Quarz** (ca. 11 %)\n\n💡 heiß erstarrt → abgelagert → umgewandelt"
+    },
+    {
+      "id": "2.3",
+      "nr": "2.3",
+      "title": "Fest- oder Lockergestein",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "Wie grenzt man Festgestein von Lockergestein ab?",
+      "back": "- Festgestein hat eine **mineralische Bindung**\n  → i. d. R. hohe Festigkeit\n- Abgrenzung über **24 h Wasserlagerung**:\n  - ≤ **20 %** Massenverlust durch Zerfall → **Festgestein**\n  - > 20 % → **veränderliches / pseudofestes Gestein**\n- veränderliches Gestein\n  → verhält sich eher wie Lockergestein"
+    },
+    {
+      "id": "2.4",
+      "nr": "2.4",
+      "title": "Verwitterung",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "Wie entstehen Lockerböden? Nenne die Arten der Verwitterung mit Beispielen.",
+      "back": "- Lockerböden entstehen aus Festgestein durch **Verwitterung**\n- **physikalisch**\n  → mechanischer Abrieb (Wind, Flugsand, Wasser)\n  → Zerlegung durch Temperatur, **Frost**, Salz\n- **chemisch**\n  → Gestein wird durch Salze, Säuren, Basen oder Gase **gelöst oder umgewandelt**\n- **biologisch**\n  → **Wurzeldruck** (biologisch-physikalisch)\n  → Zersetzung durch **Humussäuren** (biologisch-chemisch)\n- Geschwindigkeit hängt ab von **Mineralbestand** und **Kornbindung**\n- Kreislauf: abgelagerte Sedimente\n  → durch Druck und Temperatur in der Tiefe wieder Festgestein"
+    },
+    {
+      "id": "2.5",
+      "nr": "2.5",
+      "title": "Gefüge der Lockerböden",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "Welche drei Gefügearten gibt es bei Lockerböden, und was bedeuten „bindig“ und „nichtbindig“?",
+      "back": "- **Einzelkorngefüge**\n  → **Sand und Kies**, Anziehungskräfte unbedeutend\n  → **nichtbindige** Böden\n- **Wabengefüge**\n  → **Ton aus Süßwasser**\n  → Tonminerale (Rand positiv, Seiten negativ geladen) haften aneinander, **„Kartenhaus“**\n- **Flockengefüge**\n  → **Ton aus Salzwasser**\n  → Teilchen bilden schon beim Absetzen Flocken, **lockerer** als Wabengefüge\n- Bindungskräfte der Tonpartikel\n  → **bindige** Böden\n- Einzelkorn mit bloßem Auge sichtbar, Waben / Flocken nur mit **Rasterelektronenmikroskop**\n\n💡 Süßwasser → Waben, Salzwasser → Flocken"
+    },
+    {
+      "id": "2.6",
+      "nr": "2.6",
+      "title": "Organische Böden und Porenfüllung",
+      "topic": "Kap. 2 – Entstehung der Böden",
+      "front": "Woraus können organische Böden bestehen, und womit sind die Hohlräume im Boden gefüllt?",
+      "back": "- **organische Böden**\n  → vollständig organisch: **Torf**, Lignit\n  → Gemisch aus Mineralkörnern + organischen Bestandteilen: **Faulschlamm**, Klei, organischer Ton\n- Hohlräume (Poren) zwischen den Körnern\n  → gefüllt mit **Wasser und Luft** in unterschiedlichen Anteilen\n\n💡 Boden = Feststoff + Wasser + Luft (Dreiphasensystem, kommt in Kap. 5 wieder)"
+    },
+    {
+      "id": "3.1",
+      "nr": "3.1",
+      "title": "Aussagefähigkeit",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Welche Aussagekraft haben Baugrunderkundungen, und warum?",
+      "back": "- Erkundungen sind immer nur eine **Stichprobe**\n  → für Bereiche dazwischen nur **Wahrscheinlichkeitsaussagen**\n- Umfang (Lage, Anzahl, Art, Tiefe der Aufschlüsse, Anzahl der Versuche) richtet sich nach:\n  - Vorkenntnissen, **örtlichen Erfahrungen**\n  - **Abmessungen und Lasten** des Bauwerks\n\n💡 Wie eine Umfrage: Man fragt nicht alle, sondern schätzt aus Stichproben."
+    },
+    {
+      "id": "3.2",
+      "nr": "3.2",
+      "title": "Wer macht was?",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wer veranlasst, wer beauftragt, und wer plant und überwacht die Baugrunduntersuchung?",
+      "back": "- **Entwurfsverfasser**\n  → **veranlasst** rechtzeitig, schlägt Sachverständigen vor\n- **Bauherr**\n  → **beauftragt** Erkundungen, Labor- und Feldversuche\n- **Sachverständiger für Geotechnik**\n  → **plant** die Untersuchungen, **überwacht** die Ausführung, teilt Folgerungen dem Entwurfsverfasser mit\n- Ergänzende Untersuchungen in der Bauphase\n  → dem Bauherrn vorschlagen\n\n💡 Planer veranlasst, Bauherr bezahlt, Gutachter macht."
+    },
+    {
+      "id": "3.3",
+      "nr": "3.3",
+      "title": "Wann?",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wann wird die Baugrunderkundung durchgeführt, und was ist dabei immer Pflicht?",
+      "back": "- während **Grundlagenermittlung oder Vorplanung**\n- **Ortsbegehung ist immer Pflicht**\n- Erkundung dem jeweiligen **Planungsstand anpassen**\n  → Zwischenergebnisse **unverzüglich** an Entwurfsverfasser\n- während der Bauausführung\n  → prüfen, ob angetroffener Baugrund den Erkundungsergebnissen entspricht"
+    },
+    {
+      "id": "3.4",
+      "nr": "3.4",
+      "title": "Grundwasser",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was muss bei anstehendem Grundwasser erkundet werden, und was beurteilt man damit?",
+      "back": "**Feststellen**\n\n- Tiefenlage, Mächtigkeit, Ausdehnung und **Durchlässigkeit** der wasserführenden Schichten\n- Höhe der Grundwasseroberfläche + **jahreszeitliche Schwankungen**\n- ggf. chemische Beschaffenheit und Temperatur\n\n**→ daraus beurteilen**\n\n- Art und Umfang der **Wasserhaltung**\n- Gefährdung von Baugrube / Böschung (z. B. Erosion)\n- Maßnahmen am Bauwerk (Abdichtung, Dränung)\n- Auswirkungen auf die Umgebung (Absenkung, Aufstau)"
+    },
+    {
+      "id": "3.5",
+      "nr": "3.5",
+      "title": "Geotechnische Kategorien allgemein",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was sind geotechnische Kategorien, und wonach richtet sich die Einstufung?",
+      "back": "- Einteilung jedes Bauvorhabens in eine von **drei geotechnischen Kategorien (GK 1–3)**\n  → regeln die **Anforderungen und den Umfang** der Baugrunduntersuchung\n- Einstufung nach dem **Schwierigkeitsgrad von Bauwerk und Baugrund**\n  → unter Berücksichtigung der Randbedingungen (Grundwasser, Umgebung, Erdbeben …)\n- durchgeführte Untersuchungen können eine **Korrektur der Einstufung** erfordern\n\n💡 GK 1 = einfach, GK 2 = normal, GK 3 = schwierig"
+    },
+    {
+      "id": "3.6",
+      "nr": "3.6",
+      "title": "GK 1",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wann wird ein Bauvorhaben GK 1 zugeordnet, und wie wird erkundet? Nenne Grenzwerte und Beispiele.",
+      "back": "**Definition (GK 1)**\n\n- kleine, einfache Baumaßnahmen\n- einfache, **überschaubare Baugrundverhältnisse** (örtliche Erfahrung)\n- **keine nennenswerten Einflüsse** auf Umgebung / Nachbarbebauung\n\n**Erkundung**\n\n- **Nachweis, ob Baugrundverhältnisse den örtlichen Erfahrungen entsprechen**\n  → bspw. durch Besichtigung der Baugrube\n\n**Beispiele**\n\n- setzungsunempfindliche Bauwerke: Stützenlast **≤ 250 kN**, Streifenlast **≤ 100 kN/m**\n- Stützmauern / Baugrubenwände **< 2 m**\n\n💡 Garage, kleine Gartenmauer"
+    },
+    {
+      "id": "3.7",
+      "nr": "3.7",
+      "title": "GK 2",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wann wird ein Bauvorhaben GK 2 zugeordnet, und wie wird erkundet?",
+      "back": "**Definition (GK 2)**\n\n- Baumaßnahmen **mittlerer Schwierigkeit**\n- Bodenverhältnisse **nicht** durch örtliche Erfahrung ausreichend beschreibbar\n- **Sicherheit gegen Grenzzustände zahlenmäßig nachweisen**\n  → ingenieurmäßige Bearbeitung mit geotechnischen Kenntnissen\n\n**Erkundung**\n\n- **direkte Aufschlüsse mindestens an den Bauwerksbegrenzungen**\n  → möglichst ergänzt durch indirekte Aufschlüsse\n- Bodenkennwerte **durch Versuche bestimmt** oder **über Korrelationen abgeschätzt**\n\n💡 normales Wohn- oder Bürogebäude"
+    },
+    {
+      "id": "3.8",
+      "nr": "3.8",
+      "title": "GK 3",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wann wird ein Bauvorhaben GK 3 zugeordnet, und wie wird erkundet? Nenne Beispiele.",
+      "back": "**Definition (GK 3)**\n\n- **große oder nicht herkömmliche** Konstruktionen\n- **hoher Sicherheitsanspruch** oder **hohe Verformungsempfindlichkeit**\n- **ungewöhnliche / schwierige Baugrund- oder Grundwasserverhältnisse**\n- ungewöhnliche Beanspruchungen, Gebiete mit **hohem Erdbebenrisiko**\n\n**Erkundung**\n\n- vertiefte Kenntnisse auf dem Spezialgebiet nötig\n- Erkundung **besonders sorgfältig und lückenlos**\n  → Sonderfragen durch **Probebelastungen / Modellversuche**\n\n**Beispiele**\n\n- tiefe Baugruben (Tiefgarage), Tunnel, Staudämme / Deiche, Deponien\n- weitgespannte Brücken, hohe Türme, kerntechnische Anlagen\n\n💡 Bauwerk **oder** Baugrund schwierig → eins reicht für GK 3"
+    },
+    {
+      "id": "3.9",
+      "nr": "3.9",
+      "title": "Voruntersuchung",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was umfasst eine Voruntersuchung?",
+      "back": "- **Sichtung und Bewertung** vorhandener Unterlagen\n- **weitmaschiges** Untersuchungsnetz (z. B. bei Ausweisung neuer Baugebiete)\n- **stichprobenhafte** Feststellung maßgebender Baugrundkennwerte\n- keine allgemein gültige Festlegung von Art und Umfang möglich\n- dient der Grundlagenermittlung\n- GK 1\n  → Voruntersuchung mit **Besichtigung der Gründungssohle** reicht i. d. R."
+    },
+    {
+      "id": "3.10",
+      "nr": "3.10",
+      "title": "Hauptuntersuchung",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was umfasst eine Hauptuntersuchung?",
+      "back": "- **Sichtung und Bewertung** vorhandener Unterlagen\n- Erkundung der **Nachbarbebauung** im Einflussbereich (Konstruktion, Gründung)\n- **geologische Beurteilung**\n- **direkte Aufschlüsse**\n  → Schürfe, Bohrungen\n- **indirekte Aufschlüsse**\n  → Ramm-, Druck-, Flügelsondierungen, Geophysik\n- **Feldversuche**\n  → z. B. Plattendruckversuch, Proberammung, Probeabsenkung\n- **Messungen**\n  → z. B. Grundwasserschwankungen, Hangbewegungen\n- **Laborversuche**\n  → Klassifizierung + Bodenkennwerte\n- Art und Umfang plant der **Sachverständige für Geotechnik**\n\n💡 Papier → Boden aufmachen → testen"
+    },
+    {
+      "id": "3.11",
+      "nr": "3.11",
+      "title": "Baubegleitende Untersuchungen",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was gehört zu den baubegleitenden Untersuchungen, und welche davon ist immer nötig?",
+      "back": "- stark **je nach Baumaßnahme** zu differenzieren\n- **Überprüfung der angetroffenen Bodenverhältnisse** auf Übereinstimmung mit der Vorhersage\n  → **immer nötig**\n- spezielle Versuche bei **Pfählen, Bodenverbesserung, Erdbau, Verankerungen, Stauanlagen**\n- fortlaufende **Setzungsmessungen** bei setzungsempfindlichen Bauwerken\n- Kraft-, Spannungs-, Verschiebungs-, Verformungsmessungen\n  → **Beweissicherung**\n- Beobachtung des **Grundwasserspiegels** während der Bauzeit\n- **Hohlraumbauten**\n  → Verformungsmessungen im Hohlraum + an der Geländeoberkante\n- außer der Überprüfung des Baugrunds\n  → nach besonderen Normen, im Einzelfall"
+    },
+    {
+      "id": "3.12",
+      "nr": "3.12",
+      "title": "Wovon hängen die Abstände ab?",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wovon hängen die Erkundungsabstände ab, und warum gibt es keine feste Norm dafür?",
+      "back": "- Abstände der **direkten Aufschlüsse** von Fall zu Fall wählen nach:\n  - **geologischen Gegebenheiten**\n  - **Bauwerksabmessungen**\n  - **bautechnischen Fragestellungen**\n- **keine exakte normative Festlegung**\n  → stark abhängig von der **Gleichmäßigkeit / Ungleichmäßigkeit** des Baugrunds\n- es gibt nur **Richtwerte**\n  → Abweichung bei schwierigen oder sehr gleichmäßigen Verhältnissen erlaubt"
+    },
+    {
+      "id": "3.13",
+      "nr": "3.13",
+      "title": "Richtwerte",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Welche Richtwerte gelten für die Erkundungsabstände?",
+      "back": "- Hoch- und Industriebau\n  → **20–40 m** Raster\n- großflächige Bauwerke\n  → **≤ 60 m** Raster\n- Linienbauwerke (Straßen, Gräben, Tunnel, Mauern)\n  → **50–200 m**\n- Sonderbauwerke (Brücken, Schornsteine, Maschinenfundamente)\n  → **2–4 Aufschlüsse je Fundament**\n- Staumauern, -dämme, Wehre\n  → **25–75 m** in charakteristischen Schnitten\n\n💡 je länger und gleichförmiger das Bauwerk → desto größer der Abstand"
+    },
+    {
+      "id": "3.14",
+      "nr": "3.14",
+      "title": "Anordnung",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie sind die Aufschlüsse anzuordnen?",
+      "back": "- im **Raster oder in Schnitten**\n  → räumlichen Verlauf der Schichten erfassen\n- bevorzugt an den **Eckpunkten des Grundrisses** (direkte Aufschlüsse)\n- Linienbauwerke\n  → auch **außerhalb der Bauwerksachse** (Trassen-, Dammbreite)\n- Hänge, Geländesprünge, Baugruben\n  → auch **außerhalb des Grundrisses** (Standsicherheit)\n- Aufschlüsse dürfen Bauwerk, Bauablauf und Umgebung **nicht gefährden**"
+    },
+    {
+      "id": "3.15",
+      "nr": "3.15",
+      "title": "Grundsätze Erkundungstiefe",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Welche Grundsätze gelten für die Erkundungstiefe z_{a}?",
+      "back": "- z_{a} muss **alle Schichten erfassen, die durch das Bauwerk beansprucht werden**\n- Staudämme, Wehre, **Baugruben im Grundwasser**\n  → hydrogeologische Verhältnisse ausreichend tief einbeziehen\n- Böschungen, Geländesprünge\n  → nach Lage **möglicher Gleitflächen** wählen\n- zwei Bedingungen\n  → **der größere Wert für z_{a}** ist maßgebend"
+    },
+    {
+      "id": "3.16",
+      "nr": "3.16",
+      "title": "Fundamente und Platten",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie tief muss unter Einzel- und Streifenfundamenten sowie unter Plattengründungen erkundet werden?",
+      "back": "- Einzel- / Streifenfundament\n  → **z_{a} ≥ 3 · b_{F}** und **z_{a} ≥ 6 m**\n  b_{F} = **kleinere** Fundamentabmessung\n- Plattengründung / mehrere Fundamente mit überlagertem Einfluss\n  → **z_{a} ≥ 1,5 · b_{B}**\n  b_{B} = **kleinere** Grundrissabmessung\n- z_{a} ab Gründungssohle\n\n💡 bis b = 2 m gelten immer 6 m, darüber wird 3 · b maßgebend",
+      "backImage": "bilder/geotechnik/3.16.svg"
+    },
+    {
+      "id": "3.17",
+      "nr": "3.17",
+      "title": "Erd- und Linienbauwerke",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie tief muss bei Dämmen, Einschnitten, Straßen und Gräben erkundet werden?",
+      "back": "- Damm\n  → **0,8 · h < z_{a} < 1,2 · h** und **z_{a} ≥ 6 m**\n- Einschnitt\n  → **z_{a} ≥ 0,4 · h** und **z_{a} ≥ 2 m**\n- Straße\n  → **z_{a} ≥ 2 m** unter Aushubsohle\n- Graben\n  → **z_{a} ≥ 1,5 · b_{Ah}** und **z_{a} ≥ 2 m** unter Aushubsohle\n  b_{Ah} = Aushubbreite",
+      "backImage": "bilder/geotechnik/3.17.svg"
+    },
+    {
+      "id": "3.18",
+      "nr": "3.18",
+      "title": "Baugruben",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie tief muss bei Baugruben erkundet werden (Grundwasser unter bzw. über der Sohle)?",
+      "back": "- GW **unterhalb** der Baugrubensohle\n  → **z_{a} ≥ 0,4 · h** und **z_{a} ≥ t + 2,0 m**\n- GW **oberhalb** der Baugrubensohle\n  → **z_{a} ≥ 1,0 · H** und **z_{a} ≥ t + 2,0 m**\n- kein Grundwasserstauer bis dahin erreicht\n  → **z_{a} ≥ t + 5,0 m**\n- z_{a} und t ab Baugrubensohle gemessen\n  h = Baugrubentiefe, H = Höhe des Grundwasserspiegels über der Sohle, t = Einbindetiefe der Wand unter der Sohle",
+      "backImage": "bilder/geotechnik/3.18.svg"
+    },
+    {
+      "id": "3.19",
+      "nr": "3.19",
+      "title": "Pfähle, Dichtwände, Hohlräume",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie tief muss bei Pfahlgründungen, Dichtwänden und Hohlraumbauten erkundet werden?",
+      "back": "- Pfahlgründung (unter Pfahlfuß)\n  → **z_{a} ≥ 1,0 · b_{g}**, **4 m ≤ z_{a} ≤ 10 m** und **z_{a} ≥ 3 · D_{F}**\n  b_{g} = kleineres Maß des Rechtecks um die Pfahlaufstandsfläche, D_{F} = Pfahlfußdurchmesser\n- Dichtwand\n  → **z_{a} ≥ 2 m** unter Oberkante Grundwasserstauer\n- Hohlraumbau (Tunnel)\n  → **1,0 · b_{Ab} < z_{a} < 2,0 · b_{Ab}**\n  b_{Ab} = Ausbruchbreite",
+      "backImage": "bilder/geotechnik/3.19.svg"
+    },
+    {
+      "id": "3.20",
+      "nr": "3.20",
+      "title": "Aufschlüsse: direkt und indirekt",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was ist ein Aufschluss, und was ist der Unterschied zwischen direkten und indirekten Aufschlüssen? Nenne je Beispiele.",
+      "back": "**Aufschluss**\n\n- Stelle, an der der **Baugrund erkundet** wird\n  → Schichtenfolge und Bodeneigenschaften feststellen\n\n**Direkt**\n\n- Boden wird **gesehen und beprobt**\n  → Proben fürs Labor\n- Schürfe, Bohrungen, natürliche Aufschlüsse (Böschungen)\n\n**Indirekt**\n\n- **physikalische Messgröße**\n  → Rückschluss über Korrelation\n- Sondierungen (Ramm-, Druck-, Flügelsondierung), Geophysik\n- immer an direkten Aufschlüssen **kalibrieren**\n\n💡 Direkt = Boden in der Hand. Indirekt = nur ein Messwert."
+    },
+    {
+      "id": "3.21a",
+      "nr": "3.21a",
+      "title": "Vorerkundung: Karten, Vorgeschichte, Ortsbegehung",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Welche Informationen liefern geologische Karten, die bautechnische Vorgeschichte und die Ortsbegehung?",
+      "back": "- **geologische Karten**\n  - 1 : 50 000 → nur grob, für weiträumige Trassenplanung\n  - ingenieurgeologische Karten 1 : 10 000 / 1 : 5 000 → hilfreich für Planung der Erkundung\n- **bautechnische Vorgeschichte**\n  → Zustand der **Alt- / Nachbarbebauung**\n  → Rückschlüsse auf Baugrund\n- **Ortsbegehung** (fester Bestandteil)\n  Bewuchs, Oberfläche (z. B. Erosion)\n  → Hinweise auf **Oberflächenwasser** und **Oberflächendynamik** (Rutschhänge)"
+    },
+    {
+      "id": "3.21b",
+      "nr": "3.21b",
+      "title": "Luftbilder",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wofür nutzt man Luftbilder bei der Baugrunderkundung?",
+      "back": "- Vorerkundung bei **großräumigen** Aufgaben und in **schlecht zugänglichen** Gebieten\n- erkennbar: Oberflächenbeschaffenheit, **verschüttete Flussläufe, Rutschungen, geologische Störungen**\n- **Kriegsluftbilder**\n  → Hinweise auf **Blindgänger**\n- historische Luftbilder\n  → **verschüttete Altbebauung**"
+    },
+    {
+      "id": "3.22",
+      "nr": "3.22",
+      "title": "Natürliche und künstliche Aufschlüsse",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was sind natürliche und künstliche Aufschlüsse, und warum werden Schürfe ab ca. 1,75 m unwirtschaftlich?",
+      "back": "- **nur Aufschlüsse liefern Bodenproben**\n  → unverzichtbar bei jeder Erkundung\n- **natürlich**: einsehbare Oberflächen (Böschungen, Flussufer)\n  → günstig per Oberflächenkartierung, aber Erosion / Verwitterung beachten\n- **künstlich**: **Schürfe** (oberflächennah) und **Bohrungen** (tiefer)\n- Schurf ab **t ≥ 1,75 m** unwirtschaftlich\n  → Verbau nötig **oder** abböschen: max. **45° nichtbindig**, **60° bindig**"
+    },
+    {
+      "id": "3.23",
+      "nr": "3.23",
+      "title": "Bohrverfahren",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie werden Bohrverfahren nach Art der Probengewinnung eingeteilt? Nenne Beispiele.",
+      "back": "4 Gruppen, nach **Vollständigkeit und Güte der Bodenprobe**:\n\n1. durchgehende Gewinnung **gekernter** Proben\n   → Boden kommt als zusammenhängender Kern, beste Qualität\n   → z. B. Rammkernbohrung, Kernbohrung\n2. durchgehende Gewinnung **nicht gekernter** Proben\n   → Boden kommt durchgehend, aber umgelagert\n   → z. B. Schneckenbohrung\n3. Gewinnung **unvollständiger** Proben\n   → nur Bruchstücke, z. B. aus der Spülung\n   → z. B. Spülbohrung\n4. **Kleinbohrung / Sondierbohrung**\n   → kleine Handgeräte, sehr wenig Material\n   → zeigt nur die **Schichtenfolge**, **keine Laborversuche** möglich\n\n💡 Je weiter unten in der Liste, desto schlechter die Probe."
+    },
+    {
+      "id": "3.24",
+      "nr": "3.24",
+      "title": "Entnahmekategorien und Güteklassen",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was sagen Entnahmekategorien und Güteklassen aus?",
+      "back": "- Bohrverfahren liefern **Entnahmekategorien A–E**\n  → daraus **Güteklassen 1–5** der Bodenproben\n- Güteklasse bestimmt, welche Bodeneigenschaften **unverändert** bleiben\n  → und welche Laborversuche möglich sind\n- **1** = nahezu ungestört (z. B. Scherversuch, Steifemodul) … **5** = nur Schichtenfolge\n\n💡 Kornverteilung braucht nur Güteklasse 4, Scherparameter Güteklasse 1–2"
+    },
+    {
+      "id": "3.25",
+      "nr": "3.25",
+      "title": "Sondierungen",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was liefern Sondierungen, und warum reichen sie allein nicht aus?",
+      "back": "- **indirekte Aufschlüsse**\n  → Korrelation zwischen Messgröße und Bodenkennwerten\n- genormt: **Ramm-, Druck-, Flügelsondierung** (+ SPT, CPT im Bohrloch)\n- liefern:\n  - qualitativ: **Schichtgrenzen, Hindernisse, Hohlräume**\n  - **Lagerungsdichte** nichtbindiger Böden, **Konsistenz** bindiger Böden\n  - in gewissem Umfang Scherfestigkeit, Zusammendrückbarkeit\n- **allein nicht ausreichend**\n  → keine Angabe, **welcher Boden** ansteht\n  → quantitative Auswertung braucht **benachbarte direkte Aufschlüsse**\n\n💡 Bohrung sagt **was**, Sondierung sagt **wie fest** und **wo die Schicht weitergeht**."
+    },
+    {
+      "id": "3.26",
+      "nr": "3.26",
+      "title": "Rammsondierung: Aufbau und Durchführung",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie ist eine Rammsondierung aufgebaut, wie läuft sie ab, und wie wird das Ergebnis dargestellt?",
+      "back": "**Aufbau**\n\n- Grundplatte, **1 m Sondierstange** mit genormter **Spitze**\n- **Aufschlagstück** (Amboss) oben auf der Stange\n- **Führungsstange** mit Anschlag **50 cm** über dem Aufschlagstück (Handgerät)\n- **Fallgewicht** läuft an der Führungsstange\n\n**Ablauf**\n\n1. Gerät auf Grundplatte **senkrecht ausrichten**, Spitze aufsetzen\n2. Fallgewicht bis Anschlag heben\n   → fallen lassen\n   → schlägt auf Aufschlagstück\n3. **Schläge n je 10 cm** Eindringung zählen (Markierungen)\n4. Stange fast eingetrieben\n   → Aufschlagstück ab, **neue 1-m-Stange** drauf, Aufschlagstück wieder drauf\n5. wiederholen bis **Solltiefe** oder **kein Vortrieb** mehr\n\n**Ergebnis**\n\n- **Stufendiagramm**: n über Tiefe z\n- viele Schläge\n  → dicht / fest\n- wenige Schläge\n  → locker / weich\n- Sprünge\n  → Schichtgrenzen\n- 4 genormte Geräte (leicht bis superschwer)"
+    },
+    {
+      "id": "3.27",
+      "nr": "3.27",
+      "title": "Geophysikalische Verfahren",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was sind geophysikalische Verfahren? Nenne Beispiele und ihre Voraussetzung.",
+      "back": "- **indirekte Aufschlüsse**, **Flächenmessungen** (statt Punktmessung)\n- Beispiele: **Refraktionsseismik**, **Geoelektrik**; selten Geothermik, Gravimetrie, Geomagnetik\n- Refraktionsseismik: Schallwellen + Geophone\n  → Laufzeiten → Schichtgrenzen (Fels schnell, weicher Boden langsam)\n- große Baufelder\n  → **Kostenersparnis** (weniger Bohrungen)\n- Voraussetzung: **immer an direkten Aufschlüssen kalibrieren**"
+    },
+    {
+      "id": "3.28",
+      "nr": "3.28",
+      "title": "Laborversuche",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wozu dienen Laborversuche, und wann sind sie unverzichtbar?",
+      "back": "- **Klassifikation** der Böden\n  → z. B. Kornverteilung, Zustandsgrenzen\n- **bodenmechanische Kennwerte**\n  → z. B. Steifemodul (Oedometer), Scherparameter (Scher-, Triaxialversuch), Durchlässigkeit\n- **unverzichtbar für GK 2 und GK 3**\n  → dort rechnerische Nachweise\n- mögliche Versuche hängen von der **Güteklasse** der Probe ab\n- Details: Kap. 5–7"
+    },
+    {
+      "id": "3.29",
+      "nr": "3.29",
+      "title": "Feldversuche",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Was sind Feldversuche? Nenne drei Beispiele.",
+      "back": "- Versuche **direkt im Boden auf der Baustelle**\n  → Boden im **natürlichen, ungestörten Zustand**\n  → erfasst einen **größeren Bodenbereich** als eine Laborprobe\n- **Statischer Plattendruckversuch**\n  → Verformungsmodul E_{v1}/E_{v2}, Verdichtungskontrolle\n- **Flügelsondierung**\n  → Flügelsonde eindrücken + drehen, Drehmoment beim Abscheren messen\n  → undränierte Scherfestigkeit c_{u} weicher bindiger Böden\n- **Dichtebestimmung vor Ort** durch Ausstechzylinder-, Sandersatz- oder Ballonverfahren\n  → Dichte, Verdichtungsgrad D_{Pr}"
+    },
+    {
+      "id": "3.30",
+      "nr": "3.30",
+      "title": "Probebelastung, Probeschüttung, Modellversuch",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wann sind Probebelastungen, Probeschüttungen und Modellversuche sinnvoll?",
+      "back": "- **Probebelastung**, wenn:\n  Tragverhalten **nicht ausreichend sicher prognostizierbar**\n  oder\n  **deutlich günstigere** Verhältnisse als nach Norm zu erwarten\n  → wirtschaftlicher\n  → üblich bei **Pfählen und Ankern**\n- **Probeschüttung**\n  → Einbau- und **Verdichtungsmöglichkeiten** von Erdbaustoffen, **Zeit-Setzungs-Verhalten**\n- **Modellversuch**\n  → **neuartige Konstruktionen**, möglichst großer Maßstab\n  → Vorteil: **klare Randbedingungen** (planmäßig eingebauter Boden, kein Wetter)"
+    },
+    {
+      "id": "3.31",
+      "nr": "3.31",
+      "title": "Darstellung der Erkundungsergebnisse",
+      "topic": "Kap. 3 – Erkundung des Baugrunds",
+      "front": "Wie werden die Erkundungsergebnisse dargestellt?",
+      "back": "- Lage aller Aufschlusspunkte\n  → **Lageplan**\n- Ergebnisse in **maßstäblichen, höhengerechten Schnitten**\n  - Schürfe, Bohrungen\n  - Sondierungen (Stufendiagramm)\n- Feld- und Laborergebnisse\n  → **tabellarisch** + soweit möglich in die Schnitte eintragen\n- Kurzzeichen:\n  - **TP** = Schurf\n  - **B** = Bohrung\n\n💡 TP = „trial pit“ (englisch für Schurfgrube)"
+    }
+  ],
+  "quiz": []
+}

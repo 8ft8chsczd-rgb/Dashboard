@@ -15,7 +15,7 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - **Skizzen** auf Vorder- oder Rückseite; Lupe oben rechts öffnet sie im Vollbild (Zwei-Finger-Zoom, Doppeltippen)
 - **Quiz** (Multiple Choice)
   - eigene Quizfragen (auch mit mehreren richtigen Antworten und Erklärung)
-  - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten)
+  - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten; nur Karten mit kurzer Rückseite, lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar)
   - Auswertung mit Liste der falschen Antworten und „Falsche wiederholen“
 
 **Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter.
@@ -87,6 +87,8 @@ Jedes Fach ist eine JSON-Datei in `data/`. Neue Fächer zusätzlich in `data/ind
 | `name`, `icon`, `color` | Anzeigename, Emoji, Farbe (`blau`, `grün`, `orange`, `rot`, `lila`, `pink`, `türkis`, `indigo`, `gelb` oder `#hex`) |
 | `cards[].front` / `back` | Vorder- und Rückseite (`vorne`/`hinten` geht auch) |
 | `cards[].topic` | Kapitel (`kapitel` geht auch), wird klein oben auf der Karte angezeigt |
+| `cards[].nr`, `cards[].title` | optional: Kartennummer und Titel (z. B. `"3.16"`, `"Fundamente und Platten"`), stehen dann statt des Kapitels oben auf der Karte |
+| `cards[].id` | optional: feste Kennung (z. B. die Kartennummer). Damit bleibt der Lernfortschritt erhalten, auch wenn der Text der Karte geändert wird. |
 | `cards[].frontImage` / `backImage` | optional: Skizze auf Vorder-/Rückseite. Eine Seite darf auch nur aus einer Skizze bestehen. |
 | `quiz[].options` | 2–10 Antwortmöglichkeiten |
 | `quiz[].correct` | Buchstabe (`"B"`), Liste (`["A","C"]`) bei mehreren richtigen Antworten, oder `true`/`false` für Richtig/Falsch-Fragen ohne `options` |
@@ -125,8 +127,44 @@ Zwei Möglichkeiten, beide funktionieren:
 
 - Zeilenumbruch: `\n`, Leerzeile: `\n\n`
 - Aufzählung: Zeilen mit `- ` beginnen, nummeriert mit `1. `
-- **Fett**: `**Text**`
+- Unterpunkt: Zeile einrücken (`  - …`)
+- Eingerückte Zeile ohne Aufzählungszeichen gehört zum Stichpunkt darüber, `  → …` wird als Folgerung mit Pfeil angezeigt
+- Zwischenüberschrift: Zeile nur aus `**Fett**` (z. B. `**Ablauf**`)
+- Merkhilfe: Zeile mit `💡` beginnen → farbig hinterlegt
+- **Fett**: `**Text**`, *kursiv*: `*Text*`
 - Tiefgestellt: `f_{ck}` → f<sub>ck</sub>, hochgestellt: `m^2` oder `m^{-1}` → m<sup>2</sup>
+
+Passt ein langer Text nicht auf die Karte, wird die Schrift etwas kleiner; reicht das nicht, lässt sich die Karte scrollen (unten blendet der Text dann sanft aus).
+
+## Karteikarten aus Markdown importieren
+
+Karteikarten, die in einem Claude-Projekt als Markdown entstehen, wandelt `tools/karten-import.mjs` in eine Fach-Datei um (benötigt Node.js). Die Markdown-Quellen liegen in `inhalte/<fach>/`.
+
+```bash
+node tools/karten-import.mjs data/geotechnik.json inhalte/geotechnik/*.md
+```
+
+Erwartetes Format:
+
+```markdown
+## Kapitel 3 – Erkundung des Baugrunds
+
+### Karte 3.16 – Fundamente und Platten
+
+**Vorderseite:** Wie tief muss unter Einzelfundamenten erkundet werden?
+
+**Rückseite:** *(oben Skizze: Fundament, Breite markieren, Pfeil für zₐ)*
+
+- Einzel- / Streifenfundament
+  → **zₐ ≥ 3 · bF** und **zₐ ≥ 6 m**
+
+💡 Merkhilfe
+```
+
+- Kapitel werden zu „Kap. 3 – Erkundung des Baugrunds“, die Kartennummer wird zur festen Kennung (Fortschritt bleibt bei Textänderungen erhalten).
+- Unicode-Indizes (zₐ, cᵤ, Eᵥ₁) werden zu echter Tiefstellung. Steht im Dateikopf „bF, DF stehen für b_F, D_F.“, werden auch diese Abkürzungen tiefgestellt.
+- **Skizzen:** Liegt `data/bilder/<fach>/<Kartennummer>.svg` (oder `.png`, `.jpg`, `.webp`) vor, z. B. `3.16.svg`, kommt sie oben auf die Rückseite (`3.16-vorne.png` für die Vorderseite). Fehlt die Datei, bleibt der Platzhalter `*(oben Skizze: …)*` als Hinweis auf der Karte stehen und das Skript meldet die fehlende Skizze.
+- Name, Icon, Farbe und Quizfragen in der vorhandenen Fach-Datei bleiben beim erneuten Import erhalten. Neue Fächer werden automatisch in `data/index.json` eingetragen.
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 

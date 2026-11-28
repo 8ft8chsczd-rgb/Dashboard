@@ -2,7 +2,7 @@ import {
   getSubject, getKnown, setKnown, getPrefs, setPrefs, getChapterSelection, inSelection, chapterSummary,
 } from '../store.js';
 import {
-  fmt, plainLength, isListy, icons, navbar, shuffle, toast, notFound, reducedMotion, figureHtml, zoomBtn,
+  esc, fmt, plainLength, isListy, icons, navbar, shuffle, toast, notFound, reducedMotion, figureHtml, zoomBtn,
 } from '../ui.js';
 import { openChapterSheet } from '../chapters.js';
 
@@ -22,10 +22,39 @@ function faceHtml(side) {
   </div>`;
 }
 
-const SMALLER = { xl: 'lg', lg: 'md', md: 'sm', sm: 'sm' };
+const SIZES = ['xl', 'lg', 'md', 'sm', 'xs'];
+const SMALLER = { xl: 'lg', lg: 'md', md: 'sm', sm: 'sm', xs: 'xs' };
+
+// Kopfzeile der Karte: „3.16 · Titel“ – sonst das Kapitel
+function headHtml(c) {
+  if (!c.nr && !c.title) return esc(c.topic);
+  return `${c.nr ? `<span class="face-nr">${esc(c.nr)}</span>` : ''}${esc(c.title)}`;
+}
+
+function setSize(body, size) {
+  for (const k of SIZES) body.classList.toggle(`size-${k}`, k === size);
+}
+
+// Schrift so weit verkleinern, bis der Text auf die Karte passt (höchstens bis „xs“, danach scrollen)
+function fit(body) {
+  if (!body.dataset.size) return;
+  let i = SIZES.indexOf(body.dataset.size);
+  setSize(body, SIZES[i]);
+  if (body.clientHeight) {
+    while (i < SIZES.length - 1 && body.scrollHeight > body.clientHeight + 1) setSize(body, SIZES[++i]);
+  }
+  updateMore(body);
+}
+
+// Verlauf am unteren Rand, solange noch Text darunter kommt
+function updateMore(body) {
+  body.classList.toggle('more', body.scrollTop + body.clientHeight < body.scrollHeight - 4);
+}
 
 // face: Kartenseite (oder die darunterliegende Karte im Stapel)
-function fillFace(face, text, image, invert, topic) {
+function fillFace(face, c, side) {
+  const text = side === 'front' ? c.front : c.back;
+  const image = side === 'front' ? c.frontImage : c.backImage;
   const body = face.querySelector('.face-body');
   const hasText = String(text).trim() !== '';
   const len = plainLength(text);
@@ -33,12 +62,18 @@ function fillFace(face, text, image, invert, topic) {
   if (image && hasText) size = SMALLER[size];
   const left = isListy(text) || len > 140;
   const imgCls = image ? (hasText ? ' with-img' : ' img-only') : '';
-  body.className = `face-body size-${size}${left ? ' left' : ''}${imgCls}`;
-  body.innerHTML = `<div class="txt">${figureHtml(image, { invert, button: false })}${hasText ? fmt(text) : ''}</div>`;
+  body.className = `face-body${left ? ' left' : ''}${imgCls}`;
+  body.dataset.size = size;
+  body.innerHTML = `<div class="txt">${figureHtml(image, { invert: c.invert, button: false })}${hasText ? fmt(text) : ''}</div>`;
   body.scrollTop = 0;
-  face.querySelector('.face-topic').textContent = topic;
+  const topic = face.querySelector('.face-topic');
+  topic.innerHTML = headHtml(c);
+  topic.classList.toggle('titled', Boolean(c.nr || c.title));
   const zoom = face.querySelector('.face-zoom');
-  if (zoom) zoom.innerHTML = image ? zoomBtn(image, invert, 'in-head') : '';
+  if (zoom) zoom.innerHTML = image ? zoomBtn(image, c.invert, 'in-head') : '';
+  fit(body);
+  const img = body.querySelector('img');
+  if (img && !img.complete) img.addEventListener('load', () => fit(body), { once: true });
 }
 
 export async function renderFlashcards(el, id) {
@@ -199,11 +234,11 @@ export async function renderFlashcards(el, id) {
     empty.hidden = Boolean(c);
 
     if (c) {
-      fillFace(frontFace, c.front, c.frontImage, c.invert, c.topic);
-      fillFace(backFace, c.back, c.backImage, c.invert, c.topic);
+      fillFace(frontFace, c, 'front');
+      fillFace(backFace, c, 'back');
       // Nächste Karte liegt sichtbar darunter (sieht man beim Wischen)
       const next = list.length > 1 ? byId.get(list[(pos[mode] + 1) % list.length]) : null;
-      if (next) fillFace(peek, next.front, next.frontImage, next.invert, next.topic);
+      if (next) fillFace(peek, next, 'front');
       el.querySelectorAll('.swipe-badge.good span').forEach((b) => { b.textContent = LABELS[mode].good; });
       el.querySelectorAll('.swipe-badge.bad span').forEach((b) => { b.textContent = LABELS[mode].bad; });
       deck.dataset.depth = String(Math.min(list.length - 1, 2));
@@ -468,6 +503,16 @@ export async function renderFlashcards(el, id) {
   card.addEventListener('pointerup', endDrag);
   card.addEventListener('pointercancel', endDrag);
 
+  // Beim Drehen des Geräts / Ändern der Fenstergröße die Schriftgröße neu anpassen
+  const bodies = [frontFace, backFace, peek].map((f) => f.querySelector('.face-body'));
+  bodies.forEach((b) => b.addEventListener('scroll', () => updateMore(b), { passive: true }));
+  let fitFrame = 0;
+  const resizeObs = new ResizeObserver(() => {
+    cancelAnimationFrame(fitFrame);
+    fitFrame = requestAnimationFrame(() => bodies.forEach(fit));
+  });
+  resizeObs.observe(deck);
+
   function onKey(e) {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -493,5 +538,8 @@ export async function renderFlashcards(el, id) {
   document.addEventListener('keydown', onKey);
 
   render();
-  return () => document.removeEventListener('keydown', onKey);
+  return () => {
+    document.removeEventListener('keydown', onKey);
+    resizeObs.disconnect();
+  };
 }

@@ -96,6 +96,8 @@ function normCard(raw) {
     backImage,
     invert: bool(pick(c, 'invert', 'invertieren')),
     topic: String(pick(c, 'topic', 'kapitel', 'thema') ?? '').trim(),
+    nr: String(pick(c, 'nr', 'nummer', 'number') ?? '').trim(),
+    title: String(pick(c, 'title', 'titel', 'überschrift', 'ueberschrift') ?? '').trim(),
   };
 }
 

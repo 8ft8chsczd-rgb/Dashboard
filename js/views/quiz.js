@@ -2,16 +2,22 @@ import {
   getSubject, getPrefs, setPrefs, getQuizStats, saveQuizResult, getChapterSelection, inSelection, chapterSummary,
 } from '../store.js';
 import {
-  esc, fmt, icons, navbar, shuffle, notFound, observeLargeTitle, segmented, figureHtml,
+  esc, fmt, icons, navbar, shuffle, notFound, observeLargeTitle, segmented, figureHtml, plainLength,
 } from '../ui.js';
 import { openChapterSheet } from '../chapters.js';
 
 const LETTERS = 'ABCDEFGHIJ';
 const RING_C = 2 * Math.PI * 52;
 
-// Nur Karten mit Text auf der Rückseite taugen als Multiple-Choice-Frage.
+// Nur Karten mit kurzer Rückseite taugen als Multiple-Choice-Frage
+// (lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar).
+const MAX_ANSWER_CHARS = 320;
+const MAX_ANSWER_LINES = 8;
 function answerCards(s) {
-  const withBack = s.cards.filter((c) => c.back.trim());
+  const withBack = s.cards.filter((c) => {
+    const b = c.back.trim();
+    return b && plainLength(b) <= MAX_ANSWER_CHARS && b.split('\n').length <= MAX_ANSWER_LINES;
+  });
   return new Set(withBack.map((c) => c.back.trim())).size >= 2 ? withBack : [];
 }
 

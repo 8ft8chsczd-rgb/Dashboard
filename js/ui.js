@@ -6,45 +6,86 @@ export function esc(value) {
   })[c]);
 }
 
-// Inline-Formatierung: **fett**, x_{tief}, x^{hoch}, x^2
+// Inline-Formatierung: **fett**, *kursiv*, x_{tief}, x^{hoch}, x^2
 function inline(text) {
   return esc(text)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\p{L}\p{N}])\*(?=\S)([^*]*?\S)\*(?![*\p{L}\p{N}])/gu, '$1<em>$2</em>')
     .replace(/_\{([^}]+)\}/g, '<sub>$1</sub>')
     .replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>')
     .replace(/\^(-?\d+)/g, '<sup>$1</sup>');
 }
 
-// Mini-Markdown: Absätze, Aufzählungen (- / •) und nummerierte Listen (1.)
+const GAP = '<div class="gap"></div>';
+const ARROW = /^(→|⇒|->)\s*(.*)$/;
+const TIP = /^(?:💡\uFE0F?|Merke:|Merkhilfe:)\s*(.*)$/u;
+
+// Zeile innerhalb eines Stichpunkts, „→ …“ mit hängendem Einzug
+function lineHtml(body) {
+  const m = body.match(ARROW);
+  return m
+    ? `<div class="ln arr"><span class="arr-m">→</span><span>${inline(m[2])}</span></div>`
+    : `<div class="ln">${inline(body)}</div>`;
+}
+
+function paraHtml(body) {
+  let m;
+  if ((m = body.match(TIP))) return `<p class="tip"><span class="tip-i" aria-hidden="true">💡</span><span>${inline(m[1])}</span></p>`;
+  if (/^\*\*[^*]+\*\*:?$/.test(body)) return `<p class="lead">${inline(body)}</p>`;
+  if (ARROW.test(body)) return lineHtml(body);
+  return `<p>${inline(body)}</p>`;
+}
+
+// Mini-Markdown: Absätze, Aufzählungen (- / •), nummerierte Listen (1.), Einrückung = Unterpunkt,
+// eingerückte Zeilen ohne Aufzählungszeichen gehören zum Stichpunkt darüber (z. B. „→ Folgerung“),
+// **Überschrift** als eigene Zeile, 💡 Merkhilfe.
 export function fmt(text) {
-  const lines = String(text ?? '').replace(/\r\n?/g, '\n').trim().split('\n');
+  const lines = String(text ?? '').replace(/\r\n?/g, '\n').replace(/\t/g, '    ').split('\n');
   const out = [];
-  let list = null;
-  const close = () => { if (list) { out.push(`</${list}>`); list = null; } };
+  const stack = []; // offene Listen: { tag, indent, content }
+  const closeTo = (n) => { while (stack.length > n) out.push(`</li></${stack.pop().tag}>`); };
 
   for (const raw of lines) {
-    const line = raw.trimEnd();
-    let m;
-    if ((m = line.match(/^\s*[-•*]\s+(.*)$/))) {
-      if (list !== 'ul') { close(); out.push('<ul>'); list = 'ul'; }
-      out.push(`<li>${inline(m[1])}</li>`);
-    } else if ((m = line.match(/^\s*(\d+)[.)]\s+(.*)$/))) {
-      if (list !== 'ol') { close(); out.push(`<ol start="${Number(m[1])}">`); list = 'ol'; }
-      out.push(`<li>${inline(m[2])}</li>`);
-    } else if (line.trim() === '') {
-      close();
-      if (out[out.length - 1] !== '<div class="gap"></div>') out.push('<div class="gap"></div>');
+    const line = raw.replace(/\s+$/, '');
+    const body = line.trim();
+    if (!body) {
+      closeTo(0);
+      const last = out[out.length - 1];
+      // keine Lücke direkt nach einer Zwischenüberschrift
+      if (last && last !== GAP && !last.startsWith('<p class="lead">')) out.push(GAP);
+      continue;
+    }
+    const indent = line.length - line.trimStart().length;
+    const m = line.match(/^(\s*)([-•*]|(\d+)[.)])(\s+)(.*)$/);
+    if (m) {
+      const tag = m[3] ? 'ol' : 'ul';
+      while (stack.length && stack[stack.length - 1].indent > indent) closeTo(stack.length - 1);
+      let top = stack[stack.length - 1];
+      if (top && top.indent === indent && top.tag !== tag) { closeTo(stack.length - 1); top = null; }
+      if (top && top.indent === indent) {
+        out.push('</li><li>');
+      } else {
+        out.push(tag === 'ol' ? `<ol start="${Number(m[3])}"><li>` : '<ul><li>');
+        stack.push({ tag, indent, content: m[1].length + m[2].length + m[4].length });
+      }
+      out.push(inline(m[5]));
+    } else if (stack.length && indent > 0) {
+      let k = stack.length;
+      while (k > 1 && stack[k - 1].content > indent) k -= 1;
+      closeTo(k);
+      out.push(lineHtml(body));
     } else {
-      close();
-      out.push(`<p>${inline(line)}</p>`);
+      closeTo(0);
+      out.push(paraHtml(body));
     }
   }
-  close();
+  closeTo(0);
+  while (out[out.length - 1] === GAP) out.pop();
   return out.join('');
 }
 
 export function plainLength(text) {
-  return String(text ?? '').replace(/\*\*|_\{|\^\{|\}/g, '').length;
+  return String(text ?? '').replace(/\*\*|_\{|\^\{|\}|^\s+/gm, '').length;
 }
 
 export function isListy(text) {

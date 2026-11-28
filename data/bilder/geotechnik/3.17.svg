@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="Erkundungstiefe bei Damm, Einschnitt, Straße und Graben">
+<title>Erkundungstiefe bei Damm, Einschnitt, Straße und Graben</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.t{font-size:24px;font-weight:600;fill:#ebebf5;fill-opacity:.88}
+.v{font-size:27px;font-style:italic;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:6px;stroke-linejoin:round}
+.v tspan{font-style:normal;font-size:19px}
+.za{fill:#ff9f0a;font-weight:700}
+.s{font-size:17px;fill:#ebebf5;fill-opacity:.62;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.gok{stroke:#c9b28f;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.con{fill:#4a4a4f;stroke:#d1d1d6;stroke-width:2.5}
+.wall{fill:#6c6c71;stroke:#d1d1d6;stroke-width:1.5}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.ext{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.zl{stroke:#ff9f0a;stroke-width:3;fill:none}
+.zb{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:9 6;fill:none;stroke-opacity:.85}
+.gw{stroke:#64d2ff;stroke-width:2.5;fill:none}
+.sep{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.5}
+</style>
+<defs>
+<pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".07"/><line x1="0" y1="0" x2="0" y2="14" stroke="#ac8e68" stroke-opacity=".38" stroke-width="2"/></pattern>
+<pattern id="clay" width="26" height="13" patternUnits="userSpaceOnUse">
+<rect width="26" height="13" fill="#8e8e93" fill-opacity=".1"/><line x1="3" y1="4" x2="15" y2="4" stroke="#aeaeb2" stroke-opacity=".45" stroke-width="2"/><line x1="16" y1="10.5" x2="25" y2="10.5" stroke="#aeaeb2" stroke-opacity=".45" stroke-width="2"/></pattern>
+<pattern id="fill" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+<pattern id="gravel" width="12" height="12" patternUnits="userSpaceOnUse">
+<rect width="12" height="12" fill="#3c3c41"/><circle cx="3" cy="4" r="2" fill="#8e8e93" fill-opacity=".6"/><circle cx="9" cy="9" r="1.6" fill="#8e8e93" fill-opacity=".6"/></pattern>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity=".8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity=".8"/></marker>
+<marker id="zs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ff9f0a"/></marker>
+<marker id="ze" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="15" markerHeight="15" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+</defs>
+<text class="t" x="24" y="40">Damm</text>
+<rect x="20" y="180" width="410" height="110" fill="url(#soil)"/>
+<polygon points="95,180 170,100 280,100 355,180" fill="url(#fill)" stroke="#c9b28f" stroke-width="2.5" stroke-linejoin="round"/>
+<line class="gok" x1="20" y1="180" x2="430" y2="180"/>
+<line class="ext" x1="170" y1="100" x2="58" y2="100"/>
+<line class="dim" x1="70" y1="100" x2="70" y2="180" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="v" x="58" y="150" text-anchor="end">h</text>
+<line class="zb" x1="150" y1="270" x2="300" y2="270"/>
+<line class="zl" x1="225" y1="180" x2="225" y2="270" marker-start="url(#zs)" marker-end="url(#ze)"/>
+<text class="v za" x="240" y="238" text-anchor="start">z<tspan dy="7">a</tspan></text>
+<line class="sep" x1="450" y1="24" x2="450" y2="590"/>
+<text class="t" x="474" y="40">Einschnitt</text>
+<polygon points="470,110 565,110 625,180 725,180 785,110 880,110 880,290 470,290" fill="url(#soil)"/>
+<polyline class="gok" points="470,110 565,110 625,180 725,180 785,110 880,110"/>
+<line class="ext" x1="725" y1="180" x2="828" y2="180"/>
+<line class="dim" x1="815" y1="110" x2="815" y2="180" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="v" x="828" y="156" text-anchor="start">h</text>
+<line class="zb" x1="610" y1="252" x2="740" y2="252"/>
+<line class="zl" x1="675" y1="180" x2="675" y2="252" marker-start="url(#zs)" marker-end="url(#ze)"/>
+<text class="v za" x="690" y="228" text-anchor="start">z<tspan dy="7">a</tspan></text>
+<line class="sep" x1="20" y1="300" x2="880" y2="300"/>
+<text class="t" x="24" y="340">Straße</text>
+<rect x="20" y="430" width="410" height="170" fill="url(#soil)"/>
+<line class="gok" x1="20" y1="430" x2="110" y2="430"/>
+<line class="gok" x1="340" y1="430" x2="430" y2="430"/>
+<rect x="110" y="440" width="230" height="26" fill="url(#gravel)" stroke="#aeaeb2" stroke-width="1.5"/>
+<rect x="110" y="430" width="230" height="10" fill="#7c7c80" stroke="#d1d1d6" stroke-width="1.5"/>
+<text class="s" x="118" y="494" text-anchor="start">Aushubsohle</text>
+<line class="zb" x1="200" y1="556" x2="362" y2="556"/>
+<line class="zl" x1="290" y1="466" x2="290" y2="556" marker-start="url(#zs)" marker-end="url(#ze)"/>
+<text class="v za" x="305" y="522" text-anchor="start">z<tspan dy="7">a</tspan></text>
+<text class="t" x="474" y="340">Graben</text>
+<polygon points="470,420 645,420 645,490 715,490 715,420 880,420 880,610 470,610" fill="url(#soil)"/>
+<polyline class="gok" points="470,420 645,420 645,490 715,490 715,420 880,420"/>
+<circle cx="680" cy="474" r="13" fill="none" stroke="#d1d1d6" stroke-width="2.5"/>
+<line class="ext" x1="645" y1="416" x2="645" y2="388"/>
+<line class="ext" x1="715" y1="416" x2="715" y2="388"/>
+<line class="dim" x1="645" y1="398" x2="715" y2="398" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="v" x="680" y="382" text-anchor="middle">b<tspan dy="7">Ah</tspan></text>
+<line class="zb" x1="610" y1="595" x2="750" y2="595"/>
+<line class="zl" x1="680" y1="490" x2="680" y2="595" marker-start="url(#zs)" marker-end="url(#ze)"/>
+<text class="v za" x="695" y="556" text-anchor="start">z<tspan dy="7">a</tspan></text>
+</svg>
