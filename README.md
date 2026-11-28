@@ -16,7 +16,7 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
 - **Quiz**
   - Fragetypen: Multiple Choice (auch mehrere richtige), Richtig/Falsch, Lückentext (eintippen), Zuordnung (antippen), Reihenfolge (der Reihe nach antippen), Rechenaufgabe (Ergebnis eintippen), offene Frage (Lösung aufdecken und selbst bewerten)
   - Lückentext und Rechnen werden tolerant geprüft (Groß/klein, Umlaute, Bindestriche, Einheit, Komma/Punkt); bei einem Tippfehler lässt sich die Antwort mit „Doch richtig?“ als richtig werten
-  - Nach jeder Frage Erklärung bzw. Rechenweg und Verweis auf die passende Karteikarte
+  - Nach jeder Frage Erklärung bzw. Rechenweg und Knopf „Karte … ansehen“: öffnet die passende Karteikarte (zum Umdrehen, bei mehreren Karten zum Durchblättern), auch in der Auswertung
   - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten; nur Karten mit kurzer Rückseite, lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar)
   - Auswertung mit Liste der falschen Antworten und „Falsche wiederholen“
 

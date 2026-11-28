@@ -2,9 +2,12 @@ import {
   getSubject, getKnown, setKnown, getPrefs, setPrefs, getChapterSelection, inSelection, chapterSummary,
 } from '../store.js';
 import {
-  esc, fmt, plainLength, isListy, icons, navbar, shuffle, toast, notFound, reducedMotion, figureHtml, zoomBtn,
+  icons, navbar, shuffle, toast, notFound, reducedMotion,
 } from '../ui.js';
 import { openChapterSheet } from '../chapters.js';
+import {
+  fillFace, fit, updateMore, flipAnimated,
+} from '../cardface.js';
 
 // Rechts = positiv (kann ich / weiter), links = zurück auf den Lernstapel.
 const LABELS = {
@@ -20,60 +23,6 @@ function faceHtml(side) {
     <div class="swipe-badge good">${icons.check}<span></span></div>
     <div class="swipe-badge bad">${icons.undo}<span></span></div>
   </div>`;
-}
-
-const SIZES = ['xl', 'lg', 'md', 'sm', 'xs'];
-const SMALLER = { xl: 'lg', lg: 'md', md: 'sm', sm: 'sm', xs: 'xs' };
-
-// Kopfzeile der Karte: „3.16 · Titel“ – sonst das Kapitel
-function headHtml(c) {
-  if (!c.nr && !c.title) return esc(c.topic);
-  return `${c.nr ? `<span class="face-nr">${esc(c.nr)}</span>` : ''}${esc(c.title)}`;
-}
-
-function setSize(body, size) {
-  for (const k of SIZES) body.classList.toggle(`size-${k}`, k === size);
-}
-
-// Schrift so weit verkleinern, bis der Text auf die Karte passt (höchstens bis „xs“, danach scrollen)
-function fit(body) {
-  if (!body.dataset.size) return;
-  let i = SIZES.indexOf(body.dataset.size);
-  setSize(body, SIZES[i]);
-  if (body.clientHeight) {
-    while (i < SIZES.length - 1 && body.scrollHeight > body.clientHeight + 1) setSize(body, SIZES[++i]);
-  }
-  updateMore(body);
-}
-
-// Verlauf am unteren Rand, solange noch Text darunter kommt
-function updateMore(body) {
-  body.classList.toggle('more', body.scrollTop + body.clientHeight < body.scrollHeight - 4);
-}
-
-// face: Kartenseite (oder die darunterliegende Karte im Stapel)
-function fillFace(face, c, side) {
-  const text = side === 'front' ? c.front : c.back;
-  const image = side === 'front' ? c.frontImage : c.backImage;
-  const body = face.querySelector('.face-body');
-  const hasText = String(text).trim() !== '';
-  const len = plainLength(text);
-  let size = len <= 36 ? 'xl' : len <= 100 ? 'lg' : len <= 240 ? 'md' : 'sm';
-  if (image && hasText) size = SMALLER[size];
-  const left = isListy(text) || len > 140;
-  const imgCls = image ? (hasText ? ' with-img' : ' img-only') : '';
-  body.className = `face-body${left ? ' left' : ''}${imgCls}`;
-  body.dataset.size = size;
-  body.innerHTML = `<div class="txt">${figureHtml(image, { invert: c.invert, button: false })}${hasText ? fmt(text) : ''}</div>`;
-  body.scrollTop = 0;
-  const topic = face.querySelector('.face-topic');
-  topic.innerHTML = headHtml(c);
-  topic.classList.toggle('titled', Boolean(c.nr || c.title));
-  const zoom = face.querySelector('.face-zoom');
-  if (zoom) zoom.innerHTML = image ? zoomBtn(image, c.invert, 'in-head') : '';
-  fit(body);
-  const img = body.querySelector('img');
-  if (img && !img.complete) img.addEventListener('load', () => fit(body), { once: true });
 }
 
 export async function renderFlashcards(el, id) {
@@ -298,29 +247,11 @@ export async function renderFlashcards(el, id) {
 
   // ---------- Aktionen ----------
 
-  // Umdrehen in zwei Hälften: bis 90° (hochkant) drehen, Seite tauschen, von −90° zurück auf 0°.
-  // So wird nie eine Seite von hinten gezeigt – funktioniert in Safari zuverlässig.
-  async function flip() {
+  function flip() {
     if (busy || !currentCard()) return;
     const mine = ++flipToken;
     const target = !flipped;
-    const show = () => { flipped = target; card.classList.toggle('flipped', target); };
-    if (reducedMotion()) { show(); return; }
-
-    flipper.getAnimations().forEach((a) => a.cancel());
-    const dir = target ? 1 : -1;
-    const first = flipper.animate(
-      [{ transform: 'rotateY(0deg)' }, { transform: `rotateY(${dir * 90}deg)` }],
-      { duration: 160, easing: 'cubic-bezier(.45,0,.9,.6)', fill: 'forwards' },
-    );
-    try { await first.finished; } catch { return; } // abgebrochen
-    if (mine !== flipToken) return;
-    show();
-    flipper.animate(
-      [{ transform: `rotateY(${-dir * 90}deg)` }, { transform: 'rotateY(0deg)' }],
-      { duration: 260, easing: 'cubic-bezier(.1,.6,.25,1)' },
-    );
-    first.cancel();
+    flipAnimated(flipper, target, () => { flipped = target; card.classList.toggle('flipped', target); }, () => mine === flipToken);
   }
 
   function know() {

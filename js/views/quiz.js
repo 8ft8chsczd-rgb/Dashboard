@@ -5,6 +5,7 @@ import {
   esc, fmt, inline, icons, navbar, shuffle, notFound, observeLargeTitle, segmented, figureHtml, plainLength,
 } from '../ui.js';
 import { openChapterSheet } from '../chapters.js';
+import { openCardSheet } from '../cardsheet.js';
 
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const RING_C = 2 * Math.PI * 52;
@@ -215,6 +216,38 @@ export async function renderQuiz(el, id) {
 
   const lastResult = () => results[results.length - 1];
 
+  // ---------- Verweis auf Karteikarten ----------
+
+  const cardById = new Map(s.cards.map((c) => [c.id, c]));
+  function findCard(token) {
+    const exact = s.cards.findIndex((c) => c.id === token || c.nr === token);
+    if (exact >= 0) return [exact];
+    // „Karte 3.21“ → 3.21a, 3.21b
+    return s.cards.map((c, k) => (new RegExp(`^${token.replace(/\./g, '\\.')}[a-z]$`).test(c.nr || c.id) ? k : -1)).filter((k) => k >= 0);
+  }
+  // „Karte 1.1“, „Karten 3.6–3.8“, „Karten 3.6, 3.8“ → Karten-IDs
+  function refCards(q) {
+    if (q.kind === 'card') return cardById.has(q.id.slice(5)) ? [q.id.slice(5)] : [];
+    const ids = [];
+    for (const m of String(q.ref || '').matchAll(/(\d+(?:\.\d+)*[a-z]?)(?:\s*[–—-]\s*(\d+(?:\.\d+)*[a-z]?))?/g)) {
+      const a = findCard(m[1]);
+      const b = m[2] ? findCard(m[2]) : [];
+      if (a.length && b.length) {
+        for (let k = Math.min(a[0], b[0]); k <= Math.max(a[a.length - 1], b[b.length - 1]); k++) ids.push(s.cards[k].id);
+      } else {
+        a.forEach((k) => ids.push(s.cards[k].id));
+      }
+    }
+    return [...new Set(ids)];
+  }
+  // Knopf „Karte 3.16 ansehen“ – ohne passende Karte bleibt der Verweis reiner Text
+  function refHtml(q) {
+    const ids = refCards(q);
+    if (!ids.length) return q.ref ? `<div class="fb-ref">${esc(q.ref)}</div>` : '';
+    const label = q.ref || 'Karteikarte';
+    return `<button type="button" class="fb-ref-btn" data-cards="${ids.map(encodeURIComponent).join(',')}">${icons.cards}<span>${esc(label)} ansehen</span>${icons.chevronRight}</button>`;
+  }
+
   function tagHtml(q) {
     const kind = q.kind === 'card' ? 'Aus Karteikarte' : TYPE_TAG[q.type] || (q.tf ? 'Richtig oder falsch?' : 'Quizfrage');
     const extra = q.type === 'mc' && q.multi ? 'Eine oder mehrere Antworten richtig'
@@ -304,7 +337,7 @@ export async function renderQuiz(el, id) {
   // --- Offene Frage ---
   const openHtml = (q) => (shown
     ? `<div class="solution"><div class="sol-title">Lösung</div><div class="sol-text">${fmt(q.answer)}</div>
-        ${q.ref ? `<div class="fb-ref">${esc(q.ref)}</div>` : ''}</div>`
+        ${refHtml(q)}</div>`
     : '<p class="open-hint">Überleg dir die Antwort (gern laut oder auf Papier) und deck dann die Lösung auf.</p>');
 
   // --- Rechnen ---
@@ -355,8 +388,8 @@ export async function renderQuiz(el, id) {
     return `<div class="feedback ${r.ok ? 'ok' : 'bad'}">
       <div class="fb-title">${r.ok ? icons.checkCircle : icons.xCircle}<span>${title}</span></div>
       ${q.explanation ? `<div class="fb-text">${fmt(q.explanation)}</div>` : ''}
-      ${q.ref ? `<div class="fb-ref">${esc(q.ref)}</div>` : ''}
       ${fix}
+      ${refHtml(q)}
     </div>`;
   }
 
@@ -560,7 +593,7 @@ export async function renderQuiz(el, id) {
           <div class="review-q">${fmt(r.q.type === 'cloze' ? r.q.question.replace(/\{\{.+?\}\}/g, '_____') : r.q.question)}</div>
           ${reviewHtml(r)}
           ${r.q.explanation && r.q.type !== 'open' ? `<div class="review-x">${fmt(r.q.explanation)}</div>` : ''}
-          ${r.q.ref ? `<div class="fb-ref">${esc(r.q.ref)}</div>` : ''}
+          ${refHtml(r.q)}
         </div>`).join('')}</div>` : ''}
     </main>`, { title: 'Ergebnis' });
 
@@ -586,6 +619,11 @@ export async function renderQuiz(el, id) {
     }
     const opt = e.target.closest('.option');
     if (opt) { choose(Number(opt.dataset.opt)); return; }
+    const refBtn = e.target.closest('[data-cards]');
+    if (refBtn) {
+      openCardSheet(refBtn.dataset.cards.split(',').map(decodeURIComponent).map((cid) => cardById.get(cid)).filter(Boolean));
+      return;
+    }
     const chip = e.target.closest('[data-match]');
     if (chip) { const [ci, r, k] = chip.dataset.match.split(':').map(Number); pickMatch(ci, r, k); return; }
     const ord = e.target.closest('[data-order]');

@@ -150,7 +150,7 @@ export function openViewer(src, { invert = false } = {}) {
 
   function close() {
     document.removeEventListener('keydown', onKey, true);
-    document.body.classList.remove('no-scroll');
+    if (!document.querySelector('.card-sheet, .sheet-backdrop')) document.body.classList.remove('no-scroll');
     ov.classList.add('closing');
     const done = () => { ov.remove(); prevFocus?.focus?.({ preventScroll: true }); };
     if (reducedMotion()) done(); else setTimeout(done, 200);
