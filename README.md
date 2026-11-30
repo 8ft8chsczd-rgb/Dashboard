@@ -189,14 +189,16 @@ Teil A enthält die Fragen (nach Kapiteln), Teil B die Lösungen mit Verweis auf
 **F1:** b) Geotechnik · *Karte 1.1*
 ```
 
+Fragen dürfen als `**F1 (MC)**` oder `**1. (MC)**` beginnen, Lösungen als `**F1:**` oder `**1.**`. „Teil A/B“ darf eine Haupt- oder Unterüberschrift sein. Fehlt eine Kapitelüberschrift, wird das Kapitel aus dem Kartenverweis (`*Karte 5.3*`) übernommen. Tabellen in der Frage (z. B. Messwerte) werden mit angezeigt.
+
 | Typ | Frage | Lösung in Teil B |
 |---|---|---|
-| `MC` / `MA` | Optionen `- a) …` | `b) …` bzw. `a), c). Erklärung …` |
-| `R/F` | Aussage | `Richtig.` / `Falsch. Korrektur …` |
-| `Lücke` | Lücken als `________` | Lösungen mit `;` getrennt |
-| `Zuordnung` | Tabelle (`1)` links, `A)`/`X)` in den Spalten) oder Liste `- a) …` | `1–B, 2–C` bzw. `1–C–Y` oder `a) GK 1, b) GK 2` bzw. `direkt: a), c); indirekt: b)` |
-| `Reihenfolge` | Liste `- A) …` | `C → D → A → B` |
-| `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnis **fett** (`**zₐ = 6 m**`, Bereich `**6,4 m < zₐ < 9,6 m**`) |
+| `MC` / `MA` | Optionen `- a) …` | `b) …`, `a), c). Erklärung …` oder `a, b, d. Erklärung …` |
+| `R/F` | Aussage (auch in „…“) | `Richtig.` / `Falsch. Korrektur …` |
+| `Lücke` | Lücken als `______` | Lösungen mit `;` getrennt – oder die ganze Formel (`CU = d₆₀ / d₁₀; …`), die Lücken werden dann zugeordnet |
+| `Zuordnung` | Tabelle (`1)`/`A)` links, `A)`/`1)`/`X)` in den Spalten) oder Liste `- a) …` | `1–B, 2–C`, `A–2, B–3`, `1–C–Y` oder `a) GK 1, b) GK 2` bzw. `direkt: a), c); indirekt: b)` |
+| `Reihenfolge` | Liste `- A) …` oder eine Zeile `breiig – fest – flüssig` | `C → D → A → B` bzw. `fest – halbfest – …` |
+| `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnisse **fett** (`**zₐ = 6 m**`, `**0,25 = 25 %**`, Bereich `**6,4 m < zₐ < 9,6 m**`). Eine fette Einordnung (`**weit gestuft**`, `**weich**`, `**erfüllt**`, `**ungeeignet**`, `**locker**`) wird zur Auswahl zum Antippen. |
 | `Offen` | Frage | Musterlösung |
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)

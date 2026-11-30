@@ -161,45 +161,122 @@ function parseCards(lines, chapters) {
 const cells = (row) => row.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
 const labelled = (s) => { const m = String(s).match(/^([A-Za-z]|\d+)\)\s*(.*)$/); return m ? { label: m[1], text: m[2] } : { label: null, text: s }; };
 const letterIdx = (l) => l.toLowerCase().charCodeAt(0) - 97;
+const isOptionLine = (l) => /^\s*[-*]\s+(?:[A-Za-z]|\d+)\)\s/.test(l);
+const isTableLine = (l) => /^\s*\|/.test(l);
+const capitalize = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
 
-// „b) Geotechnik“ / „a), c), d). Erklärung …“ → Buchstaben + Erklärung
+// „b) Geotechnik“ / „a), c), d). Erklärung …“ / „a, b, d, e. Erklärung …“ → Buchstaben + Erklärung
 function splitLetters(sol) {
   const [head, ...rest] = sol.split(/(?<!(?:^|\s)\p{L})\.\s+(?=\p{Lu})/u);
-  const letters = [...head.matchAll(/(?:^|[\s,(])([a-j])\)/g)].map((m) => m[1]);
+  let letters = [...head.matchAll(/(?:^|[\s,(])([a-j])\)/g)].map((m) => m[1]);
+  if (!letters.length) {
+    // „a, b, d, e. Erklärung …“
+    const m = sol.match(/^\s*([a-j](?:\s*,\s*[a-j])*)(?:\.\s*|\s*$)([\s\S]*)$/);
+    if (m) return { letters: m[1].split(/\s*,\s*/), explanation: m[2].trim() };
+  }
   return { letters, explanation: rest.join('. ').trim() };
 }
 
 function parseNumber(s) { return Number(String(s).replace(/\s/g, '').replace(',', '.')); }
 
-function quizItem(q, sol, warn) {
-  const body = [];
-  const list = [];
-  const table = [];
-  for (const l of q.lines) {
-    let m;
-    if (/^\s*\|/.test(l)) { if (!/^\s*\|[\s|:-]+\|\s*$/.test(l)) table.push(cells(l)); }
-    else if ((m = l.match(/^\s*[-*]\s+(.*)$/))) list.push(labelled(m[1]));
-    else body.push(l);
+// Lückentext, dessen Lösung die ganze Formel wiederholt („CU = d₆₀ / d₁₀; CC = …“):
+// Lücken anhand der Zeichen davor/danach in der Lösung wiederfinden
+function alignCloze(parts, sol) {
+  const flex = (t) => t.trim().split(/\s+/).filter(Boolean).map(escapeRe).join('\\s*');
+  const words = (t) => /\p{L}{2,}/u.test(t);
+  const tail = (t) => { const tok = t.trim().split(/\s+/); return tok.slice(/^[=≈<>≤≥]$/.test(tok[tok.length - 1]) ? -2 : -1).join(' '); };
+  const lead = (t) => (t.match(/^\s*([²³)\]·/×+−]+)/) || [null, ''])[1];
+  const END = '(?=\\s*[;.,(]|\\s*$)';
+  let re = '';
+  parts.forEach((seg, k) => {
+    const last = k === parts.length - 1;
+    if (k === 0) re += words(seg) ? `${flex(tail(seg))}\\s*` : (seg.trim() ? `${flex(seg)}\\s*` : '');
+    else if (last) re += !seg.trim() || /^[\s.;,:!?]+$/.test(seg) || words(seg) ? `${lead(seg) ? `\\s*${flex(lead(seg))}` : ''}${END}` : `\\s*${flex(seg)}`;
+    else re += words(seg) ? `${lead(seg) ? `\\s*${flex(lead(seg))}` : ''}\\s*(?:[;,.]|\\bund\\b|\\bsowie\\b).*?${flex(tail(seg))}\\s*` : `\\s*${flex(seg)}\\s*`;
+    if (!last) re += '(.+?)';
+  });
+  const m = sol.match(new RegExp(re, 'u'));
+  return m ? m.slice(1).map((x) => x.trim()) : null;
+}
+
+// Einordnungen in Rechenaufgaben („→ weit gestuft“) werden zur Auswahl zum Antippen
+const SCALES = [
+  { name: 'Stufung', options: ['eng gestuft', 'weit gestuft', 'intermittierend gestuft'] },
+  { name: 'Konsistenz', options: ['flüssig', 'breiig', 'weich', 'steif', 'halbfest', 'fest'] },
+  { name: 'Lagerung', options: ['locker', 'mitteldicht', 'dicht'] },
+  { name: 'Anforderung', options: ['erfüllt', 'nicht erfüllt'] },
+  { name: 'Eignung', options: ['geeignet', 'ungeeignet'] },
+];
+function scaleOf(text) {
+  const t = text.toLowerCase().replace(/^(?:noch|eher|gerade noch)\s+/, '').trim();
+  return SCALES.find((sc) => sc.options.includes(t)) ? { ...SCALES.find((sc) => sc.options.includes(t)), answer: t } : null;
+}
+
+const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|g\\/cm³|t\\/m³|m\\/s|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
+
+// Ergebnisse einer Rechenaufgabe: fett gedruckte Werte der Lösung, beschriftet mit Teilaufgabe und Formelzeichen
+function calcFields(sol) {
+  const fields = [];
+  for (const line of sol.split('\n')) {
+    let boldSub = '';
+    for (const m of line.matchAll(/\*\*(.+?)\*\*/g)) {
+      const b = m[1].trim();
+      const before = line.slice(0, m.index);
+      if (/^[A-Za-z][):]$/.test(b)) { boldSub = b; continue; } // „**A:**“ = Teilaufgabe A
+      const marks = [...before.matchAll(/(?:^|[\s(-])([a-z])\)\s/g)];
+      const sub = marks.length ? `${marks[marks.length - 1][1]})` : boldSub;
+      const range = b.match(new RegExp(`^([\\d,]+)\\s*${UNIT}?\\s*<\\s*(.+?)\\s*<\\s*([\\d,]+)\\s*${UNIT}?$`));
+      if (range) {
+        fields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} >`, value: parseNumber(range[1]), unit: range[2] || range[5] });
+        fields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} <`, value: parseNumber(range[4]), unit: range[5] || range[2] });
+        continue;
+      }
+      const scale = scaleOf(b);
+      if (scale) {
+        const ctx = [...before.matchAll(/(\p{L}{2,}[\p{L}-]*):/gu)].pop();
+        fields.push({ label: `${sub ? `${sub} ` : ''}${ctx ? `${ctx[1]}: ` : ''}${scale.name}`, options: scale.options, answer: scale.answer });
+        continue;
+      }
+      const nums = [...b.matchAll(new RegExp(`(\\d+(?:,\\d+)?)\\s*${UNIT}?`, 'g'))];
+      if (!nums.length) continue;
+      const lastNum = nums[nums.length - 1];
+      const value = parseNumber(lastNum[1]);
+      const unit = lastNum[2];
+      // „0,25 = 25 %“ → beides gilt
+      const alt = unit === '%' ? nums.slice(0, -1).map((n) => parseNumber(n[1])).filter((v) => Math.abs(v * 100 - value) < 1e-6) : [];
+      const seg = before.split(/[;→]/).pop().replace(/^[\s\-*]*(?:\*\*)?(?:[a-zA-Z][):])?(?:\*\*)?\s*/, '');
+      const lhs = (b.match(/^([^\s\d=≈≥≤<>,][^\s=≈≥≤<>]*)\s*[=≈≥≤]/) || seg.match(/^([^\s=≈≥≤<>]+)\s*[=≈]/) || [])[1];
+      fields.push({ label: `${sub ? `${sub} ` : ''}${lhs || 'Ergebnis'} =`, value, unit, alt: alt.length ? alt : undefined });
+    }
   }
+  return fields;
+}
+
+function quizItem(q, sol, warn, idPrefix) {
+  const list = q.lines.filter(isOptionLine).map((l) => labelled(l.replace(/^\s*[-*]\s+/, '')));
+  const table = q.lines.filter(isTableLine).filter((l) => !/^\s*\|[\s|:-]+\|\s*$/.test(l)).map(cells);
   let ref;
   sol = sol.replace(/\s*·\s*\*([^*]+)\*\s*$/, (_, r) => { ref = r.trim(); return ''; }).trim();
-  const question = trimBlock(body);
-  const base = { id: `F${q.nr}`, topic: q.topic || undefined, ref };
+  const full = trimBlock(q.lines); // Frage mit Tabellen und Teilaufgaben
+  const withoutOptions = trimBlock(q.lines.filter((l) => !isOptionLine(l)));
+  const base = { id: `${idPrefix}${q.nr}`, topic: q.topic || undefined, ref };
   const kind = q.kind.toLowerCase().replace(/\s/g, '');
 
   if (kind === 'mc' || kind === 'ma') {
     const { letters, explanation } = splitLetters(sol);
     if (!letters.length) return warn('keine Lösungsbuchstaben gefunden');
-    return { ...base, question, options: list.map((o) => o.text), correct: letters.map((l) => l.toUpperCase()), multi: kind === 'ma' || undefined, explanation: explanation || undefined };
+    return { ...base, question: withoutOptions, options: list.map((o) => o.text), correct: letters.map((l) => l.toUpperCase()), multi: kind === 'ma' || undefined, explanation: explanation || undefined };
   }
   if (kind === 'r/f' || kind === 'rf') {
-    const m = sol.match(/^(richtig|falsch)\b[.!:,]?\s*(.*)$/i);
+    const m = sol.match(/^(richtig|falsch)\b[.!:,]?\s*([\s\S]*)$/i);
     if (!m) return warn('„Richtig“ oder „Falsch“ fehlt in der Lösung');
-    return { ...base, question, correct: /^richtig$/i.test(m[1]), explanation: m[2] || undefined };
+    const statement = full.replace(/^\s*[„"“]\s*([\s\S]*?)\s*[“"”]\s*$/, '$1');
+    return { ...base, question: statement, correct: /^richtig$/i.test(m[1]), explanation: capitalize(m[2].trim()) || undefined };
   }
   if (kind === 'lücke' || kind === 'luecke') {
-    const answers = sol.split(/\s*;\s*/).map((a) => a.trim()).filter(Boolean);
-    const parts = question.split(/_{3,}/);
+    const parts = full.split(/_{3,}/);
+    let answers = sol.split(/\s*;\s*/).map((a) => a.trim()).filter(Boolean);
+    if (parts.length - 1 !== answers.length) answers = alignCloze(parts, sol) || answers;
     if (parts.length - 1 !== answers.length) return warn(`${parts.length - 1} Lücken, aber ${answers.length} Lösungen`);
     let text = parts[0];
     answers.forEach((a, k) => {
@@ -212,16 +289,18 @@ function quizItem(q, sol, warn) {
     return { ...base, type: 'cloze', question: text };
   }
   if (kind === 'zuordnung') {
+    const question = trimBlock(q.lines.filter((l) => !isOptionLine(l) && !isTableLine(l)));
     if (table.length > 1) {
       const [head, ...rows] = table;
       const items = rows.map((r) => labelled(r[0]));
       const columns = head.slice(1).map((title, c) => ({
         title, choices: rows.map((r) => labelled(r[c + 1]).text), labels: rows.map((r) => labelled(r[c + 1]).label), answers: [],
       }));
-      for (const m of sol.matchAll(/(\d+)\s*[–-]\s*([A-Z])(?:\s*[–-]\s*([A-Z]))?/g)) {
+      // „1–B, 2–C“ oder „A–2, B–3“ oder „1–C–Y“
+      for (const m of sol.matchAll(/([A-Z]|\d+)\s*[–-]\s*([A-Z]|\d+)(?:\s*[–-]\s*([A-Z]|\d+))?/g)) {
         const row = items.findIndex((it) => it.label === m[1]);
         if (row < 0) continue;
-        [m[2], m[3]].forEach((letter, c) => { if (letter && columns[c]) columns[c].answers[row] = letter; });
+        [m[2], m[3]].forEach((l, c) => { if (l && columns[c]) columns[c].answers[row] = l; });
       }
       if (columns.some((c) => c.answers.filter(Boolean).length !== items.length)) return warn('Zuordnung unvollständig');
       return { ...base, type: 'match', question, items: items.map((i) => i.text), columns };
@@ -247,70 +326,66 @@ function quizItem(q, sol, warn) {
     return { ...base, type: 'match', question, items: list.map((i) => i.text), columns: [{ choices: cats, answers }] };
   }
   if (kind === 'reihenfolge') {
-    const order = [...sol.matchAll(/\b([A-Z])\b/g)].map((m) => m[1]);
-    if (order.length !== list.length) return warn('Reihenfolge unvollständig');
-    return { ...base, type: 'order', question, items: list.map((i) => i.text), labels: list.map((i) => i.label), answer: order };
+    if (list.length) {
+      const order = [...sol.matchAll(/\b([A-Z])\b/g)].map((m) => m[1]);
+      if (order.length !== list.length) return warn('Reihenfolge unvollständig');
+      return { ...base, type: 'order', question: withoutOptions, items: list.map((i) => i.text), labels: list.map((i) => i.label), answer: order };
+    }
+    // Elemente in einer Zeile: „breiig – fest – flüssig …“
+    const lines = q.lines.filter((l) => l.trim());
+    const split = (t) => t.split(/\s+[–—→-]\s+|\s*,\s*/).map((x) => x.trim()).filter(Boolean);
+    const items = split(lines[lines.length - 1]);
+    const answer = split(sol.split('\n')[0]);
+    if (items.length < 2 || answer.length !== items.length || !answer.every((a) => items.includes(a))) return warn('Reihenfolge nicht erkannt');
+    return { ...base, type: 'order', question: trimBlock(lines.slice(0, -1)), items, answer };
   }
   if (kind === 'rechnen') {
-    const sub = list.filter((i) => i.label);
-    const text = [question, ...sub.map((i) => `- ${i.label}) ${i.text}`)].join('\n');
-    const fields = [];
-    const bolds = [...sol.matchAll(/\*\*(.+?)\*\*/g)].map((m) => m[1]);
-    const UNIT = '(m|cm|mm|kN\\/m|kN|MN|kPa|MPa|%|°)';
-    for (const [k, b] of bolds.entries()) {
-      const range = b.match(new RegExp(`^([\\d,]+)\\s*${UNIT}?\\s*<\\s*(.+?)\\s*<\\s*([\\d,]+)\\s*${UNIT}?$`));
-      if (range) {
-        fields.push({ label: `${range[3]} >`, value: parseNumber(range[1]), unit: range[2] || range[5] });
-        fields.push({ label: `${range[3]} <`, value: parseNumber(range[4]), unit: range[5] || range[2] });
-        continue;
-      }
-      const nums = [...b.matchAll(new RegExp(`([\\d]+(?:,\\d+)?)\\s*${UNIT}?`, 'g'))];
-      if (!nums.length) continue;
-      const last = nums[nums.length - 1];
-      const v = b.match(/^(.+?)\s*[=≥≤]/);
-      const name = v ? v[1].trim() : 'Ergebnis';
-      const prefix = sub.length > 1 && sub[k] ? `${sub[k].label}) ` : '';
-      fields.push({ label: `${prefix}${name} =`, value: parseNumber(last[1]), unit: last[2] });
-    }
-    if (!fields.length) return { ...base, type: 'open', question: text, answer: sol };
-    return { ...base, type: 'calc', question: text, fields, explanation: sol };
+    const fields = calcFields(sol);
+    if (!fields.length) return { ...base, type: 'open', question: full, answer: sol };
+    return { ...base, type: 'calc', question: full, fields, explanation: sol };
   }
-  if (kind === 'offen') return { ...base, type: 'open', question, answer: sol };
+  if (kind === 'offen') return { ...base, type: 'open', question: full, answer: sol };
   return warn(`unbekannter Fragetyp „${q.kind}“`);
 }
 
-function parseQuiz(lines, chapters) {
+const QUESTION_MARK = /^\*\*(?:F|Frage\s*)?(\d+[a-z]?)\.?\s*\(([^)]+)\)\*\*\s*(.*)$/;
+const SOLUTION_MARK = /^\*\*(?:F|Frage\s*)?(\d+[a-z]?)[.:)]?\*\*:?\s*(.*)$/;
+
+function parseQuiz(lines, chapters, file) {
   const qs = [];
   const sols = {};
   let part = 'A';
   let chapter = null;
   let q = null;
   let solNr = null;
+  // eindeutige IDs je Datei („kap05-12“)
+  const idPrefix = `${path.basename(file, '.md').replace(/^quiz-?/i, '')}-`;
   for (const line of lines) {
     let m;
-    if (/^#\s+Teil\s+B\b/i.test(line)) { part = 'B'; q = null; continue; }
+    if (/^#{1,3}\s+Teil\s+B\b/i.test(line)) { part = 'B'; q = null; continue; }
+    if (/^#{1,3}\s+Teil\s+A\b/i.test(line)) { part = 'A'; q = null; continue; }
     if (/^#\s/.test(line) || /^\s*-{3,}\s*$/.test(line)) { q = null; solNr = null; continue; }
     if (part === 'A') {
       const ch = /^##\s/.test(line) ? chapterOf(line) : null;
       if (ch) { chapter = ch; if (!chapters.includes(ch)) chapters.push(ch); q = null; continue; }
       if (/^###\s/.test(line)) { q = null; continue; }
-      if ((m = line.match(/^\*\*F(\d+[a-z]?)\s*\(([^)]+)\)\*\*\s*(.*)$/))) {
+      if ((m = line.match(QUESTION_MARK))) {
         q = { nr: m[1], kind: m[2].trim(), lines: [m[3]], topic: chapter };
         qs.push(q);
       } else if (q) q.lines.push(line);
-    } else if ((m = line.match(/^\*\*F(\d+[a-z]?):\*\*\s*(.*)$/))) {
+    } else if ((m = line.match(SOLUTION_MARK))) {
       solNr = m[1];
       sols[solNr] = m[2];
-    } else if (solNr && line.trim() && !/^##/.test(line)) {
+    } else if (solNr && line.trim() && !/^#/.test(line)) {
       sols[solNr] += `\n${line}`;
-    } else if (/^##/.test(line)) solNr = null;
+    } else if (/^#/.test(line)) solNr = null;
   }
 
   const out = [];
   for (const item of qs) {
-    const warn = (msg) => { warnings.push(`F${item.nr} (${item.kind}): ${msg} – übersprungen`); return null; };
+    const warn = (msg) => { warnings.push(`${path.basename(file)} Frage ${item.nr} (${item.kind}): ${msg} – übersprungen`); return null; };
     if (sols[item.nr] === undefined) { warn('Lösung fehlt'); continue; }
-    const r = quizItem(item, sols[item.nr], warn);
+    const r = quizItem(item, sols[item.nr].trim(), warn, idPrefix);
     if (r) out.push(JSON.parse(JSON.stringify(r, (k, v) => (typeof v === 'string' ? clean(v) : v))));
   }
   return out;
@@ -329,9 +404,17 @@ const quiz = [];
 files.forEach((f, k) => {
   const lines = texts[k];
   if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
-  else if (lines.some((l) => /^\*\*F\d+[a-z]?\s*\(/.test(l))) quiz.push(...parseQuiz(lines, chapters));
+  else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));
   else warnings.push(`${f}: weder Karteikarten noch Quizfragen erkannt`);
 });
+
+// Fragen ohne Kapitelüberschrift: Kapitel der verwiesenen Karte übernehmen
+for (const q of quiz) {
+  if (q.topic || !q.ref) continue;
+  const nr = (q.ref.match(/\d+(?:\.\d+)*[a-z]?/) || [])[0];
+  const card = cards.find((c) => c.nr === nr);
+  if (card) q.topic = card.topic;
+}
 
 // Kapitel nach Nummer sortieren (auch wenn ein Kapitel später nachgereicht wird)
 const chapterNo = (name) => { const m = String(name).match(/^Kap\. (\d+)/); return m ? Number(m[1]) : Infinity; };

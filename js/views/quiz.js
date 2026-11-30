@@ -75,8 +75,9 @@ function prepare(q) {
 const plain = (s) => String(s).replace(/\*\*|_\{|\^\{|\}/g, '');
 
 // Tippfehler-tolerant vergleichen: Groß/klein, Umlaute, Bindestriche, Leerzeichen, Satzzeichen
+const SUBSCRIPT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', 'ₐ': 'a', 'ₑ': 'e', 'ₒ': 'o', 'ᵤ': 'u', 'ᵥ': 'v' };
 function normAnswer(s) {
-  return plain(s).toLowerCase().normalize('NFC')
+  return plain(s).replace(/[₀-₉ₐₑₒᵤᵥ]/g, (c) => SUBSCRIPT[c]).replace(/_/g, '').toLowerCase().normalize('NFC')
     .replace(/[–—−]/g, '-').replace(/\s*-\s*/g, '-')
     .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .replace(/[„“”"'.!?:;]/g, '')
@@ -94,9 +95,10 @@ function clozeOk(input, alternatives) {
   });
 }
 
+// Zahl am Anfang der Eingabe, Einheit dahinter wird ignoriert („19,9 kN/m³“, „25 %“, „-0,5“)
 function parseNum(s) {
-  const t = String(s).trim().replace(/\s/g, '').replace(/[a-zA-Z%°]+$/, '').replace(',', '.');
-  return t === '' ? NaN : Number(t);
+  const m = String(s).replace(/\s/g, '').replace(/^−/, '-').replace(',', '.').match(/^-?(\d+\.?\d*|\.\d+)/);
+  return m ? Number(m[0]) : NaN;
 }
 
 const fmtNum = (v) => String(v).replace('.', ',');
@@ -133,6 +135,7 @@ export async function renderQuiz(el, id) {
   let picks = []; // Zuordnung: [Spalte][Zeile] = gewählter Index
   let seq = []; // Reihenfolge: angetippte Elemente
   let shown = false; // Offene Frage: Lösung aufgedeckt
+  let calcPick = []; // Rechnen: gewählte Einordnung je Auswahlfeld
 
   const available = (src) => (src === 'quiz' ? nQuiz() : src === 'cards' ? nCards() : nQuiz() + nCards());
 
@@ -258,7 +261,7 @@ export async function renderQuiz(el, id) {
   function questionTextHtml(q) {
     if (q.type !== 'cloze') return fmt(q.question);
     let k = 0;
-    const marked = q.question.replace(/\{\{(.+?)\}\}/g, () => `⟦${k++}⟧`);
+    const marked = q.question.replace(/\{\{((?:[^{}]|\{[^{}]*\})+)\}\}/g, () => `⟦${k++}⟧`);
     return fmt(marked).replace(/⟦(\d+)⟧/g, (_, n) => {
       const w = Math.max(5, Math.min(18, plain(q.answers[n][0]).length + 2));
       return `<span class="gap-wrap"><input class="gap-in" data-gap="${n}" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" aria-label="Lücke ${Number(n) + 1}" style="--w:${w}ch"></span>`;
@@ -341,13 +344,38 @@ export async function renderQuiz(el, id) {
     : '<p class="open-hint">Überleg dir die Antwort (gern laut oder auf Papier) und deck dann die Lösung auf.</p>');
 
   // --- Rechnen ---
+  function calcChipsHtml(q, k) {
+    const f = q.fields[k];
+    return f.options.map((o, j) => {
+      const chosen = calcPick[k] === j;
+      let cls = chosen ? 'on' : '';
+      if (revealed) cls = f.answer === j ? (chosen ? 'ok' : 'should') : (chosen ? 'bad' : 'dim');
+      return `<button type="button" class="chip ${cls}" data-calc="${k}:${j}" ${revealed ? 'disabled' : ''} aria-pressed="${chosen}">${inline(o)}</button>`;
+    }).join('');
+  }
   const calcHtml = (q) => `<div class="calc">
-    ${q.fields.map((f, k) => `<label class="calc-row">
-      <span class="calc-label">${inline(f.label || 'Ergebnis')}</span>
-      <span class="calc-box"><input class="calc-in" data-field="${k}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${k + 1 < q.fields.length ? 'next' : 'done'}" aria-label="${esc(plain(f.label || 'Ergebnis'))}">
-      ${f.unit ? `<span class="calc-unit">${esc(f.unit)}</span>` : ''}</span>
-    </label>`).join('')}
+    ${q.fields.map((f, k) => (f.kind === 'choice'
+    ? `<div class="calc-row choice">
+        <span class="calc-label">${inline(f.label || 'Einordnung')}</span>
+        <div class="chips calc-choice" data-field="${k}" role="group" aria-label="${esc(plain(f.label || 'Einordnung'))}">${calcChipsHtml(q, k)}</div>
+      </div>`
+    : `<label class="calc-row">
+        <span class="calc-label">${inline(f.label || 'Ergebnis')}</span>
+        <span class="calc-box"><input class="calc-in" data-field="${k}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${k + 1 < q.fields.length ? 'next' : 'done'}" aria-label="${esc(plain(f.label || 'Ergebnis'))}">
+        ${f.unit ? `<span class="calc-unit">${esc(f.unit)}</span>` : ''}</span>
+      </label>`)).join('')}
   </div>`;
+  const refreshCalcChips = (q) => el.querySelectorAll('.calc-choice').forEach((box) => {
+    box.innerHTML = calcChipsHtml(q, Number(box.dataset.field));
+  });
+  const tolFor = (f, v) => f.tol ?? Math.max(0.011, Math.abs(v) * 0.015);
+  const calcOk = (f, input) => {
+    const x = parseNum(input);
+    return Number.isFinite(x) && f.values.some((v) => Math.abs(x - v) <= tolFor(f, v));
+  };
+  const calcAnswerText = (f) => (f.kind === 'choice'
+    ? inline(f.options[f.answer])
+    : `${esc(fmtNum(f.value))}${f.unit ? `&nbsp;${esc(f.unit)}` : ''}`);
 
   function answerHtml(q) {
     if (q.type === 'match') return matchHtml(q);
@@ -400,6 +428,7 @@ export async function renderQuiz(el, id) {
     picks = q.type === 'match' ? q.columns.map(() => q.items.map(() => null)) : [];
     seq = [];
     shown = false;
+    calcPick = [];
     revealed = false;
 
     setView(`<main class="quiz">
@@ -426,17 +455,19 @@ export async function renderQuiz(el, id) {
 
   function markInputs(q, r) {
     const sel = q.type === 'cloze' ? '.gap-in' : '.calc-in';
-    el.querySelectorAll(sel).forEach((inp, k) => {
+    el.querySelectorAll(sel).forEach((inp, n) => {
+      const k = q.type === 'cloze' ? n : Number(inp.dataset.field);
       inp.disabled = true;
       const ok = r.detail[k];
       inp.classList.add(ok ? 'ok' : 'bad');
       if (!ok) {
         const fix = document.createElement('span');
         fix.className = q.type === 'cloze' ? 'gap-fix' : 'calc-fix';
-        fix.innerHTML = q.type === 'cloze' ? inline(q.answers[k][0]) : `${esc(fmtNum(q.fields[k].value))}${q.fields[k].unit ? `&nbsp;${esc(q.fields[k].unit)}` : ''}`;
+        fix.innerHTML = q.type === 'cloze' ? inline(q.answers[k][0]) : calcAnswerText(q.fields[k]);
         inp.parentElement.append(fix);
       }
     });
+    if (q.type === 'calc') refreshCalcChips(q);
   }
 
   function record(q, ok, given, detail) {
@@ -459,8 +490,10 @@ export async function renderQuiz(el, id) {
       const detail = given.map((v, k) => clozeOk(v, q.answers[k]));
       record(q, detail.every(Boolean), given, detail);
     } else if (q.type === 'calc') {
-      const given = [...el.querySelectorAll('.calc-in')].map((inp) => inp.value);
-      const detail = given.map((v, k) => Math.abs(parseNum(v) - q.fields[k].value) <= q.fields[k].tol);
+      const given = q.fields.map((f, k) => (f.kind === 'choice'
+        ? calcPick[k] ?? null
+        : el.querySelector(`.calc-in[data-field="${k}"]`)?.value ?? ''));
+      const detail = q.fields.map((f, k) => (f.kind === 'choice' ? given[k] === f.answer : calcOk(f, given[k])));
       record(q, detail.every(Boolean), given, detail);
     }
     revealed = true;
@@ -524,7 +557,10 @@ export async function renderQuiz(el, id) {
     const all = [...el.querySelectorAll('.gap-in, .calc-in')];
     const k = all.indexOf(inp);
     const nextEmpty = all.slice(k + 1).find((x) => !x.value.trim());
+    const q = qs[i];
+    const openChoice = q.type === 'calc' && q.fields.some((f, n) => f.kind === 'choice' && calcPick[n] === undefined);
     if (nextEmpty) nextEmpty.focus();
+    else if (openChoice) inp.blur(); // erst noch die Einordnung antippen
     else reveal();
   }
 
@@ -538,7 +574,7 @@ export async function renderQuiz(el, id) {
     }
     if (q.type === 'cloze') {
       return row('Deine Antwort', 'bad', `<div>${given.map((v) => esc(v.trim() || '–')).join(' · ')}</div>`)
-        + row('Richtig', 'ok', fmt(q.question.replace(/\{\{(.+?)\}\}/g, (_, a) => `**${a.split('|')[0]}**`)));
+        + row('Richtig', 'ok', fmt(q.question.replace(/\{\{((?:[^{}]|\{[^{}]*\})+)\}\}/g, (_, a) => `**${a.split('|')[0]}**`)));
     }
     if (q.type === 'match') {
       const line = (r, pick) => `<div class="ans"><b>•</b><div>${inline(q.items[r])} → ${q.columns.map((c, ci) => {
@@ -555,8 +591,11 @@ export async function renderQuiz(el, id) {
     }
     if (q.type === 'calc') {
       const val = (k, v) => `<div class="ans"><b>•</b><div>${inline(q.fields[k].label || 'Ergebnis')} ${v}</div></div>`;
-      return row('Deine Antwort', 'bad', given.map((v, k) => val(k, esc(v.trim() || '–'))).join(''))
-        + row('Richtig', 'ok', q.fields.map((f, k) => val(k, `${esc(fmtNum(f.value))} ${esc(f.unit)}`)).join(''));
+      const mine = (f, k) => (f.kind === 'choice'
+        ? (given[k] === null || given[k] === undefined ? '–' : inline(f.options[given[k]]))
+        : esc(String(given[k]).trim() || '–'));
+      return row('Deine Antwort', 'bad', q.fields.map((f, k) => val(k, mine(f, k))).join(''))
+        + row('Richtig', 'ok', q.fields.map((f, k) => val(k, calcAnswerText(f))).join(''));
     }
     if (q.type === 'open') return row('Lösung', 'ok', fmt(q.answer));
     return '';
@@ -590,7 +629,7 @@ export async function renderQuiz(el, id) {
 
       ${wrong.length ? `<div class="group-header">Falsch beantwortet</div>
         <div class="group review">${wrong.map((r) => `<div class="review-item">
-          <div class="review-q">${fmt(r.q.type === 'cloze' ? r.q.question.replace(/\{\{.+?\}\}/g, '_____') : r.q.question)}</div>
+          <div class="review-q">${fmt(r.q.type === 'cloze' ? r.q.question.replace(/\{\{(?:[^{}]|\{[^{}]*\})+\}\}/g, '_____') : r.q.question)}</div>
           ${reviewHtml(r)}
           ${r.q.explanation && r.q.type !== 'open' ? `<div class="review-x">${fmt(r.q.explanation)}</div>` : ''}
           ${refHtml(r.q)}
@@ -622,6 +661,14 @@ export async function renderQuiz(el, id) {
     const refBtn = e.target.closest('[data-cards]');
     if (refBtn) {
       openCardSheet(refBtn.dataset.cards.split(',').map(decodeURIComponent).map((cid) => cardById.get(cid)).filter(Boolean));
+      return;
+    }
+    const calcChip = e.target.closest('[data-calc]');
+    if (calcChip) {
+      if (revealed) return;
+      const [k, j] = calcChip.dataset.calc.split(':').map(Number);
+      calcPick[k] = calcPick[k] === j ? undefined : j;
+      refreshCalcChips(qs[i]);
       return;
     }
     const chip = e.target.closest('[data-match]');

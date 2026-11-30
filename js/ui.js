@@ -51,9 +51,21 @@ export function fmt(text) {
   const stack = []; // offene Listen: { tag, indent, content }
   const closeTo = (n) => { while (stack.length > n) out.push(`</li></${stack.pop().tag}>`); };
 
+  let table = []; // Zeilen einer Markdown-Tabelle
+  const flushTable = () => {
+    if (!table.length) return;
+    const rows = table.filter((r) => !/^\|?[\s:|-]+\|?$/.test(r)).map((r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim()));
+    const [head, ...bodyRows] = rows;
+    out.push(`<div class="md-table-wrap"><table class="md-table"><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead>
+      <tbody>${bodyRows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+    table = [];
+  };
+
   for (const raw of lines) {
     const line = raw.replace(/\s+$/, '');
     const body = line.trim();
+    if (body.startsWith('|')) { closeTo(0); table.push(body); continue; }
+    flushTable();
     if (!body) {
       closeTo(0);
       const last = out[out.length - 1];
@@ -86,6 +98,7 @@ export function fmt(text) {
     }
   }
   closeTo(0);
+  flushTable();
   while (out[out.length - 1] === GAP) out.pop();
   return out.join('');
 }

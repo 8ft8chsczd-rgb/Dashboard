@@ -570,7 +570,7 @@
   ],
   "quiz": [
     {
-      "id": "F1",
+      "id": "kap01-03-1",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.1",
       "question": "Welcher Begriff ist der Oberbegriff für Bodenmechanik und Grundbau?",
@@ -585,7 +585,7 @@
       ]
     },
     {
-      "id": "F2",
+      "id": "kap01-03-2",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.1",
       "question": "Die Bodenmechanik unterscheidet zwischen Boden als Baugrund und Boden als Baustoff.",
@@ -593,14 +593,14 @@
       "explanation": "Die Bodenmechanik unterscheidet **nicht** zwischen Boden als Baugrund und als Baustoff."
     },
     {
-      "id": "F3",
+      "id": "kap01-03-3",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.2",
       "type": "cloze",
       "question": "Unter „Boden“ werden in der Geotechnik alle {{Lockergesteine}} zusammengefasst. Für Festgesteine gelten die Gesetze der {{Felsmechanik}}."
     },
     {
-      "id": "F4",
+      "id": "kap01-03-4",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.3",
       "type": "open",
@@ -608,7 +608,7 @@
       "answer": "ab h ≥ 2 m"
     },
     {
-      "id": "F5",
+      "id": "kap01-03-5",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.4",
       "type": "match",
@@ -640,7 +640,7 @@
       ]
     },
     {
-      "id": "F6",
+      "id": "kap01-03-6",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.5",
       "question": "Welche Stützwand ist auch bei mäßigem Baugrund geeignet?",
@@ -655,7 +655,7 @@
       ]
     },
     {
-      "id": "F7",
+      "id": "kap01-03-7",
       "topic": "Kap. 1 – Einteilung",
       "ref": "Karte 1.5",
       "type": "open",
@@ -663,7 +663,7 @@
       "answer": "Schwergewichtswand durch ihr **Eigengewicht**, Winkelstützwand durch das **Erdgewicht auf dem Sporn** (Hinterfüllung)."
     },
     {
-      "id": "F8",
+      "id": "kap01-03-8",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.1",
       "question": "Wie mächtig ist die Schicht lockerer Sedimente auf der festen Erdkruste höchstens?",
@@ -678,7 +678,7 @@
       ]
     },
     {
-      "id": "F9",
+      "id": "kap01-03-9",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.1",
       "question": "Die Grenze zwischen Erdkruste und Erdmantel liegt überall gleich tief.",
@@ -686,7 +686,7 @@
       "explanation": "Sie liegt unterschiedlich tief: Festland vs. Meer, Flachland vs. Faltengebirge."
     },
     {
-      "id": "F10",
+      "id": "kap01-03-10",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.2",
       "type": "match",
@@ -736,7 +736,7 @@
       ]
     },
     {
-      "id": "F11",
+      "id": "kap01-03-11",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.2",
       "question": "Welche der folgenden Gesteine sind metamorphe Gesteine?",
@@ -753,7 +753,7 @@
       "multi": true
     },
     {
-      "id": "F12",
+      "id": "kap01-03-12",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.3",
       "type": "open",
@@ -761,7 +761,7 @@
       "answer": "Probe 24 h unter Wasser lagern. Verliert sie höchstens 20 % ihrer Masse durch Zerfall, ist es Festgestein; sonst veränderliches / pseudofestes Gestein."
     },
     {
-      "id": "F13",
+      "id": "kap01-03-13",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.4",
       "question": "Zu welcher Art der Verwitterung gehört der Wurzeldruck von Bäumen?",
@@ -776,7 +776,7 @@
       ]
     },
     {
-      "id": "F14",
+      "id": "kap01-03-14",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.5",
       "type": "match",
@@ -808,7 +808,7 @@
       ]
     },
     {
-      "id": "F15",
+      "id": "kap01-03-15",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.5",
       "question": "Tonböden mit Flockengefüge sind dichter aufgebaut als Tonböden mit Wabengefüge.",
@@ -816,14 +816,14 @@
       "explanation": "Flockengefüge ist **lockerer** als Wabengefüge."
     },
     {
-      "id": "F16",
+      "id": "kap01-03-16",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.5",
       "type": "cloze",
       "question": "Böden mit Einzelkorngefüge heißen {{nichtbindige}} Böden. Böden mit nennenswerten Bindungskräften der Tonpartikel heißen {{bindige}} Böden."
     },
     {
-      "id": "F17",
+      "id": "kap01-03-17",
       "topic": "Kap. 2 – Entstehung der Böden",
       "ref": "Karte 2.6",
       "type": "open",
@@ -831,7 +831,7 @@
       "answer": "z. B. Torf, Faulschlamm (auch Lignit, Klei, organischer Ton); Poren sind mit **Wasser und Luft** gefüllt."
     },
     {
-      "id": "F18",
+      "id": "kap01-03-18",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.1",
       "type": "open",
@@ -839,7 +839,7 @@
       "answer": "Erkundungen sind immer nur eine **Stichprobe** an einzelnen Punkten. Was dazwischen liegt, wird nicht direkt erkundet."
     },
     {
-      "id": "F19",
+      "id": "kap01-03-19",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.2",
       "type": "match",
@@ -871,7 +871,7 @@
       ]
     },
     {
-      "id": "F20",
+      "id": "kap01-03-20",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.3",
       "question": "Eine Ortsbegehung ist nur bei Bauvorhaben der GK 3 vorgeschrieben.",
@@ -879,7 +879,7 @@
       "explanation": "Die Ortsbegehung ist **immer** Pflicht."
     },
     {
-      "id": "F21",
+      "id": "kap01-03-21",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.5",
       "question": "Wonach richtet sich die Einstufung in eine geotechnische Kategorie?",
@@ -894,7 +894,7 @@
       ]
     },
     {
-      "id": "F22",
+      "id": "kap01-03-22",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karten 3.6–3.8",
       "type": "match",
@@ -924,7 +924,7 @@
       ]
     },
     {
-      "id": "F23",
+      "id": "kap01-03-23",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.7",
       "question": "Bei GK 2 müssen die Bodenkennwerte immer durch Laborversuche bestimmt werden.",
@@ -932,7 +932,7 @@
       "explanation": "Die Kennwerte dürfen auch **über Korrelationen abgeschätzt** werden."
     },
     {
-      "id": "F24",
+      "id": "kap01-03-24",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karten 3.6, 3.8",
       "question": "Welche Punkte führen zu einer Einstufung in GK 3?",
@@ -951,7 +951,7 @@
       "explanation": "Stützenlasten bis 250 kN sind ein Kriterium für GK 1."
     },
     {
-      "id": "F25",
+      "id": "kap01-03-25",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karten 3.9, 3.10",
       "question": "Was gehört NICHT zur Hauptuntersuchung?",
@@ -967,7 +967,7 @@
       "explanation": "Das weitmaschige Netz mit stichprobenhaften Feststellungen gehört zur Voruntersuchung."
     },
     {
-      "id": "F26",
+      "id": "kap01-03-26",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.11",
       "type": "open",
@@ -975,7 +975,7 @@
       "answer": "Die **Überprüfung der angetroffenen Bodenverhältnisse** auf Übereinstimmung mit der Vorhersage ist immer nötig. Die übrigen richten sich nach besonderen Normen und werden im Einzelfall festgelegt."
     },
     {
-      "id": "F27",
+      "id": "kap01-03-27",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.12",
       "type": "open",
@@ -983,14 +983,14 @@
       "answer": "Die nötigen Abstände hängen stark von der **Gleichmäßigkeit bzw. Ungleichmäßigkeit des Baugrunds** ab, deshalb gibt es nur Richtwerte."
     },
     {
-      "id": "F28",
+      "id": "kap01-03-28",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.13",
       "type": "cloze",
       "question": "Richtwerte für Erkundungsabstände: Hoch- und Industriebau {{20–40}} m, Linienbauwerke {{50–200}} m, Sonderbauwerke {{2–4}} Aufschlüsse je Fundament."
     },
     {
-      "id": "F29",
+      "id": "kap01-03-29",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.14",
       "type": "open",
@@ -998,7 +998,7 @@
       "answer": "Bevorzugt an den **Eckpunkten des Grundrisses**. Außerhalb des Grundrisses bei Hängen, Geländesprüngen und Baugruben (Standsicherheit) sowie bei Linienbauwerken außerhalb der Bauwerksachse."
     },
     {
-      "id": "F30",
+      "id": "kap01-03-30",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.16",
       "type": "calc",
@@ -1013,7 +1013,7 @@
       "explanation": "b_{F} = 1,8 m (kleinere Abmessung) → 3 · 1,8 = 5,4 m < 6 m → **z_{a} = 6 m**"
     },
     {
-      "id": "F31",
+      "id": "kap01-03-31",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.16",
       "type": "calc",
@@ -1028,7 +1028,7 @@
       "explanation": "3 · 2,4 = 7,2 m > 6 m → **z_{a} = 7,2 m**"
     },
     {
-      "id": "F32",
+      "id": "kap01-03-32",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.17",
       "type": "calc",
@@ -1048,7 +1048,7 @@
       "explanation": "0,8 · 8 = 6,4 m und 1,2 · 8 = 9,6 m; z_{a} ≥ 6 m ist damit erfüllt → **6,4 m < z_{a} < 9,6 m**"
     },
     {
-      "id": "F33",
+      "id": "kap01-03-33",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.17",
       "type": "calc",
@@ -1063,7 +1063,7 @@
       "explanation": "1,5 · 1,0 = 1,5 m < 2 m → **z_{a} = 2 m** unter Aushubsohle"
     },
     {
-      "id": "F34",
+      "id": "kap01-03-34",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.18",
       "type": "calc",
@@ -1078,7 +1078,7 @@
       "explanation": "0,4 · 6 = 2,4 m; t + 2 = 5 m → größerer Wert: **z_{a} = 5 m** unter der Sohle"
     },
     {
-      "id": "F35",
+      "id": "kap01-03-35",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.18",
       "type": "calc",
@@ -1098,7 +1098,7 @@
       "explanation": "a) 1,0 · 4 = 4 m; t + 2 = 7 m → **z_{a} = 7 m** unter der Sohle. b) ohne Grundwasserstauer: **z_{a} ≥ t + 5 = 10 m**"
     },
     {
-      "id": "F36",
+      "id": "kap01-03-36",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.19",
       "question": "Welche Bedingung gilt für die Erkundungstiefe bei Pfahlgründungen (neben z_{a} ≥ 1,0 · b_{g} und z_{a} ≥ 3 · D_{F})?",
@@ -1113,7 +1113,7 @@
       ]
     },
     {
-      "id": "F37",
+      "id": "kap01-03-37",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.20",
       "type": "match",
@@ -1144,7 +1144,7 @@
       ]
     },
     {
-      "id": "F38",
+      "id": "kap01-03-38",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.21b",
       "question": "Wofür werden Kriegsluftbilder bei der Baugrunderkundung vor allem ausgewertet?",
@@ -1159,7 +1159,7 @@
       ]
     },
     {
-      "id": "F39",
+      "id": "kap01-03-39",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.22",
       "type": "open",
@@ -1167,7 +1167,7 @@
       "answer": "Ab dieser Tiefe ist ein **Verbau** nötig oder die Grube muss **abgeböscht** werden: höchstens 45° bei nichtbindigem, 60° bei bindigem Boden."
     },
     {
-      "id": "F40",
+      "id": "kap01-03-40",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.23",
       "type": "order",
@@ -1192,7 +1192,7 @@
       ]
     },
     {
-      "id": "F41",
+      "id": "kap01-03-41",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.24",
       "question": "Welche Güteklasse braucht man mindestens für die Bestimmung der Scherparameter (laut Karte)?",
@@ -1207,7 +1207,7 @@
       ]
     },
     {
-      "id": "F42",
+      "id": "kap01-03-42",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.25",
       "type": "open",
@@ -1215,7 +1215,7 @@
       "answer": "Sondierungen sagen nicht, **welcher Boden** ansteht. Für eine quantitative Auswertung braucht man benachbarte direkte Aufschlüsse."
     },
     {
-      "id": "F43",
+      "id": "kap01-03-43",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.26",
       "type": "order",
@@ -1243,7 +1243,7 @@
       ]
     },
     {
-      "id": "F44",
+      "id": "kap01-03-44",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.26",
       "type": "open",
@@ -1251,7 +1251,7 @@
       "answer": "viele Schläge → dicht / fest; wenige Schläge → locker / weich; Sprünge → Schichtgrenzen"
     },
     {
-      "id": "F45",
+      "id": "kap01-03-45",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.27",
       "question": "Geophysikalische Verfahren liefern Flächenmessungen und brauchen deshalb keine Kalibrierung an Bohrungen.",
@@ -1259,7 +1259,7 @@
       "explanation": "Sie müssen **immer an direkten Aufschlüssen kalibriert** werden."
     },
     {
-      "id": "F46",
+      "id": "kap01-03-46",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.28",
       "type": "open",
@@ -1267,7 +1267,7 @@
       "answer": "1) **Klassifikation** der Böden, z. B. Kornverteilung; 2) **bodenmechanische Kennwerte**, z. B. Steifemodul (Oedometer)"
     },
     {
-      "id": "F47",
+      "id": "kap01-03-47",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karte 3.29",
       "question": "Welchen Kennwert liefert die Flügelsondierung?",
@@ -1282,11 +1282,702 @@
       ]
     },
     {
-      "id": "F48",
+      "id": "kap01-03-48",
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "ref": "Karten 3.30, 3.31",
       "type": "cloze",
       "question": "Probebelastungen sind sinnvoll, wenn das Tragverhalten nicht ausreichend sicher {{prognostizierbar}} ist oder deutlich {{günstigere}} Verhältnisse als nach Norm zu erwarten sind. Üblich sind sie bei {{Pfählen}} und {{Ankern}}. In der Darstellung der Ergebnisse steht TP für {{Schurf}} und B für {{Bohrung}}."
+    },
+    {
+      "id": "kap05-1",
+      "ref": "Karte 5.1",
+      "question": "Für welche Korngrößen wird die Siebung angewendet?",
+      "options": [
+        "< 0,002 mm",
+        "< 0,063 mm",
+        "> 0,063 mm",
+        "nur > 2 mm"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-2",
+      "ref": "Karte 5.2",
+      "question": "Bei der Siebanalyse darf die Summe der Siebrückstände um bis zu 5 % von der Ausgangsmasse abweichen.",
+      "correct": false,
+      "explanation": "Zulässig sind **≤ 1 %**, sonst wiederholen.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-3",
+      "ref": "Karte 5.3",
+      "type": "cloze",
+      "question": "Die Sedimentationsanalyse beruht auf dem Gesetz von {{Stokes}}: Große Körner sinken {{schneller}} als kleine. Gemessen wird die {{Dichte}} der Suspension mit dem {{Aräometer}}.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-4",
+      "ref": "Karte 5.3",
+      "type": "open",
+      "question": "Wozu gibt man bei der Sedimentationsanalyse ein Dispergierungsmittel zu?",
+      "answer": "Es verhindert **Flockenbildung**. Flocken würden wie große Körner zu schnell absinken und das Ergebnis verfälschen.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-5",
+      "ref": "Karte 5.3",
+      "question": "Was bedeutet es, wenn das Aräometer kurz nach Versuchsbeginn eine hohe Suspensionsdichte anzeigt?",
+      "options": [
+        "Die Körner haben sich im Wasser gelöst.",
+        "Ein großer Anteil der Probe schwebt noch.",
+        "Die Probe ist bereits vollständig abgesunken.",
+        "Das Dispergierungsmittel war zu hoch dosiert."
+      ],
+      "correct": [
+        "B"
+      ],
+      "explanation": "Die Körner lösen sich nicht.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-6",
+      "ref": "Karte 5.4",
+      "type": "open",
+      "question": "Eine Probe enthält ca. 35 % Grobkorn (> 0,063 mm) und viel Feinkorn. Wie gehst du bei der kombinierten Analyse vor, und warum?",
+      "answer": "Grobkorn > ca. 20 %\n→ Grobkorn **vorher durch Nasssiebung** abtrennen, sonst verwirbeln die großen Körner die Suspension\n→ Filtrat in die Sedimentation, Siebrückstände trocken sieben\n→ Anteile der Sedimentation auf die Gesamtprobe umrechnen",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-7",
+      "ref": "Karte 5.5",
+      "type": "cloze",
+      "question": "d_{60} = 2 mm bedeutet: {{60}} % der Probenmasse sind {{kleiner}} als 2 mm.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-8",
+      "ref": "Karte 5.5",
+      "type": "open",
+      "question": "Beschreibe, wie du d_{30} aus einer Körnungslinie abliest.",
+      "answer": "Bei **30 %** auf der y-Achse waagerecht bis zur Körnungslinie, dann senkrecht nach unten auf die (logarithmische) x-Achse und die Korngröße ablesen.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-9",
+      "ref": "Karte 5.5",
+      "type": "match",
+      "question": "Ordne die Form der Körnungslinie der Stufung zu:",
+      "items": [
+        "steil",
+        "flach, gleichmäßig",
+        "mit Knick / waagerechter Stufe"
+      ],
+      "columns": [
+        {
+          "title": "Stufung",
+          "choices": [
+            "intermittierend gestuft",
+            "eng gestuft",
+            "weit gestuft"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-10",
+      "ref": "Karte 5.5",
+      "type": "cloze",
+      "question": "CU = {{d_{60}}} / {{d_{10}}} und CC = {{d_{30}}}² / ({{d_{10}}} · {{d_{60}}})",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-11",
+      "ref": "Karte 5.5",
+      "question": "Was sagt eine große Ungleichförmigkeitszahl CU aus?",
+      "options": [
+        "Fast alle Körner sind gleich groß.",
+        "Der Boden enthält viele verschiedene Korngrößen.",
+        "Mittlere Korngrößen fehlen.",
+        "Der Boden ist bindig."
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-12",
+      "ref": "Karte 5.5",
+      "type": "calc",
+      "question": "Aus einer Körnungslinie liest du ab: Bei 0,08 mm erreicht die Linie 10 %, bei 0,2 mm 30 %, bei 0,5 mm 60 %.\n- a) Gib d_{10}, d_{30} und d_{60} an.\n- b) Berechne CU und CC.\n- c) Wie ist der Boden gestuft?",
+      "fields": [
+        {
+          "label": "b) CU =",
+          "value": 6.25
+        },
+        {
+          "label": "b) CC =",
+          "value": 1
+        },
+        {
+          "label": "c) Stufung",
+          "options": [
+            "eng gestuft",
+            "weit gestuft",
+            "intermittierend gestuft"
+          ],
+          "answer": "weit gestuft"
+        }
+      ],
+      "explanation": "- a) d_{10} = 0,08 mm, d_{30} = 0,2 mm, d_{60} = 0,5 mm\n- b) CU = 0,5 / 0,08 = **6,25**; CC = 0,2² / (0,08 · 0,5) = 0,04 / 0,04 = **1,0**\n- c) CU ≥ 6 und 1 ≤ CC ≤ 3 → **weit gestuft**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-13",
+      "ref": "Karte 5.5",
+      "type": "calc",
+      "question": "Ordne die drei Böden ein (eng / weit / intermittierend gestuft). Rechne CU und CC.\n\n| Boden | d_{10} [mm] | d_{30} [mm] | d_{60} [mm] |\n|---|---|---|---|\n| A | 0,1 | 0,3 | 0,8 |\n| B | 0,2 | 0,25 | 0,4 |\n| C | 0,1 | 0,8 | 2,0 |",
+      "fields": [
+        {
+          "label": "A: CU =",
+          "value": 8
+        },
+        {
+          "label": "A: CC =",
+          "value": 1.13
+        },
+        {
+          "label": "A: Stufung",
+          "options": [
+            "eng gestuft",
+            "weit gestuft",
+            "intermittierend gestuft"
+          ],
+          "answer": "weit gestuft"
+        },
+        {
+          "label": "B: CU =",
+          "value": 2
+        },
+        {
+          "label": "B: Stufung",
+          "options": [
+            "eng gestuft",
+            "weit gestuft",
+            "intermittierend gestuft"
+          ],
+          "answer": "eng gestuft"
+        },
+        {
+          "label": "C: CU =",
+          "value": 20
+        },
+        {
+          "label": "C: CC =",
+          "value": 3.2
+        },
+        {
+          "label": "C: Stufung",
+          "options": [
+            "eng gestuft",
+            "weit gestuft",
+            "intermittierend gestuft"
+          ],
+          "answer": "intermittierend gestuft"
+        }
+      ],
+      "explanation": "- **A:** CU = 0,8 / 0,1 = **8**; CC = 0,09 / 0,08 ≈ **1,13** → CU ≥ 6, CC zwischen 1 und 3 → **weit gestuft**\n- **B:** CU = 0,4 / 0,2 = **2** → CU < 6 → **eng gestuft** (CC ≈ 0,78 spielt dann keine Rolle)\n- **C:** CU = 2,0 / 0,1 = **20**; CC = 0,64 / 0,2 = **3,2** → CU ≥ 6, aber CC > 3 → **intermittierend gestuft**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-14",
+      "ref": "Karte 5.5",
+      "question": "Ein Boden mit CU = 20 ist immer weit gestuft.",
+      "correct": false,
+      "explanation": "Auch CC muss zwischen 1 und 3 liegen. Liegt CC außerhalb, ist der Boden **intermittierend gestuft** (siehe Boden C in Frage 13).",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-15",
+      "ref": "Karte 5.6",
+      "question": "Welche Korngröße geht in die Formel nach Hazen zur Abschätzung der Durchlässigkeit ein?",
+      "options": [
+        "d_{60}",
+        "d_{30}",
+        "d_{10}",
+        "Größtkorn"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-16",
+      "ref": "Karte 5.6",
+      "question": "Was kann man aus der Korngrößenverteilung ableiten?",
+      "options": [
+        "Benennung des Bodens",
+        "Wasserdurchlässigkeit (Abschätzung)",
+        "Konsistenzzahl",
+        "Frostempfindlichkeit",
+        "Filterstabilität",
+        "Proctordichte"
+      ],
+      "correct": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "multi": true,
+      "explanation": "Konsistenzzahl (Atterberg) und Proctordichte (Proctorversuch) brauchen eigene Versuche.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-17",
+      "ref": "Karte 5.7",
+      "type": "calc",
+      "question": "Eine feuchte Probe wiegt 250 g, nach dem Trocknen 200 g. Wie groß ist der Wassergehalt w?",
+      "fields": [
+        {
+          "label": "w =",
+          "value": 25,
+          "unit": "%",
+          "alt": [
+            0.25
+          ]
+        }
+      ],
+      "explanation": "w = (250 − 200) / 200 = 50 / 200 = **0,25 = 25 %**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-18",
+      "ref": "Karte 5.7",
+      "question": "Bei welcher Temperatur trocknet man organische Proben?",
+      "options": [
+        "105 °C",
+        "40–60 °C",
+        "550 °C",
+        "Raumtemperatur, eine Woche lang"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-19",
+      "ref": "Karte 5.7",
+      "type": "open",
+      "question": "Warum muss die Trocknungstemperatur von 105 °C genau eingehalten werden?",
+      "answer": "Bei höheren Temperaturen entweicht **Kristallwasser** aus den Tonmineralen. Dann wäre der gemessene Wassergehalt zu groß.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-20",
+      "ref": "Karte 5.8",
+      "type": "order",
+      "question": "Bring die Zustandsformen in die Reihenfolge von trocken nach nass:",
+      "items": [
+        "breiig",
+        "fest",
+        "flüssig",
+        "halbfest",
+        "steif",
+        "weich"
+      ],
+      "answer": [
+        "fest",
+        "halbfest",
+        "steif",
+        "weich",
+        "breiig",
+        "flüssig"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-21",
+      "ref": "Karte 5.8",
+      "type": "match",
+      "question": "Welche Grenze trennt welche Zustände?",
+      "items": [
+        "Schrumpfgrenze w_{S}",
+        "Ausrollgrenze w_{P}",
+        "Fließgrenze w_{L}"
+      ],
+      "columns": [
+        {
+          "title": "trennt",
+          "choices": [
+            "bildsam ↔ flüssig",
+            "fest ↔ halbfest",
+            "halbfest ↔ bildsam"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-22",
+      "ref": "Karten 5.9, 5.10",
+      "type": "cloze",
+      "question": "Die Fließgrenze ist der Wassergehalt, bei dem sich die Furche im Casagrande-Gerät nach {{25}} Schlägen schließt. Die Ausrollgrenze ist erreicht, wenn Walzen mit {{3}} mm Dicke zerbröckeln.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-23",
+      "ref": "Karte 5.11",
+      "type": "calc",
+      "question": "Ein Ton hat w_{L} = 0,45, w_{P} = 0,20 und den natürlichen Wassergehalt w = 0,30.\n- a) Berechne I_{P} und I_{C}.\n- b) Welche Konsistenz hat der Boden?",
+      "fields": [
+        {
+          "label": "a) I_{P} =",
+          "value": 0.25
+        },
+        {
+          "label": "a) I_{C} =",
+          "value": 0.6
+        },
+        {
+          "label": "b) Konsistenz",
+          "options": [
+            "flüssig",
+            "breiig",
+            "weich",
+            "steif",
+            "halbfest",
+            "fest"
+          ],
+          "answer": "weich"
+        }
+      ],
+      "explanation": "- a) I_{P} = 0,45 − 0,20 = **0,25**; I_{C} = (0,45 − 0,30) / 0,25 = **0,60**\n- b) 0,5 ≤ I_{C} < 0,75 → **weich**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-24",
+      "ref": "Karte 5.11",
+      "type": "calc",
+      "question": "Ein Boden hat w_{L} = 0,40, w_{P} = 0,22 und w = 0,18. Berechne I_{C} und ordne die Konsistenz ein.",
+      "fields": [
+        {
+          "label": "I_{C} =",
+          "value": 1.22
+        },
+        {
+          "label": "Konsistenz",
+          "options": [
+            "flüssig",
+            "breiig",
+            "weich",
+            "steif",
+            "halbfest",
+            "fest"
+          ],
+          "answer": "halbfest"
+        }
+      ],
+      "explanation": "I_{P} = 0,40 − 0,22 = 0,18; I_{C} = (0,40 − 0,18) / 0,18 ≈ **1,22** → I_{C} > 1 → **halbfest** (sofern w noch über der Schrumpfgrenze liegt)",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-25",
+      "ref": "Karte 5.12",
+      "question": "Im Plastizitätsdiagramm liegen Tone unterhalb der A-Linie.",
+      "correct": false,
+      "explanation": "Tone liegen **oberhalb**, Schluffe unterhalb der A-Linie.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-26",
+      "ref": "Karte 5.10",
+      "type": "open",
+      "question": "Was bedeutet es, wenn w_{P} und w_{S} dicht beieinander liegen?",
+      "answer": "Der Boden kann bei Trockenheit **stark schrumpfen**.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-27",
+      "ref": "Karte 5.13",
+      "question": "Welchen Wert hat die Korndichte von Quarzsand ungefähr?",
+      "options": [
+        "1,00 g/cm³",
+        "1,80 g/cm³",
+        "2,65 g/cm³",
+        "3,50 g/cm³"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-28",
+      "ref": "Karten 5.14–5.16",
+      "type": "calc",
+      "question": "Eine Sandprobe hat die Feuchtdichte ρ = 2,0 g/cm³, den Wassergehalt w = 0,20 und die Korndichte ρ_{s} = 2,65 g/cm³. Berechne:\n- a) Trockendichte ρ_{d}\n- b) Porenanteil n und Porenzahl e\n- c) Sättigungsgrad S_{r}",
+      "fields": [
+        {
+          "label": "a) ρ_{d} =",
+          "value": 1.67,
+          "unit": "g/cm³"
+        },
+        {
+          "label": "b) n =",
+          "value": 0.37
+        },
+        {
+          "label": "b) e =",
+          "value": 0.59
+        },
+        {
+          "label": "c) S_{r} =",
+          "value": 0.9
+        }
+      ],
+      "explanation": "- a) ρ_{d} = 2,0 / 1,2 ≈ **1,67 g/cm³**\n- b) n = 1 − 1,67 / 2,65 ≈ **0,37**; e = 2,65 / 1,67 − 1 ≈ **0,59**\n- c) n_{W} = 1,67 · 0,20 ≈ 0,33 → S_{r} = 0,33 / 0,37 ≈ **0,90**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-29",
+      "ref": "Karte 5.15",
+      "type": "calc",
+      "question": "Ein Boden hat die Porenzahl e = 0,6. Wie groß ist der Porenanteil n?",
+      "fields": [
+        {
+          "label": "e) n =",
+          "value": 0.375
+        }
+      ],
+      "explanation": "n = e / (1 + e) = 0,6 / 1,6 = **0,375**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-30",
+      "ref": "Karte 5.15",
+      "question": "Die Porenzahl e ist immer kleiner als der Porenanteil n.",
+      "correct": false,
+      "explanation": "E bezieht sich nur auf das Feststoffvolumen und ist deshalb immer **größer** als n.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-31",
+      "ref": "Karte 5.17",
+      "type": "calc",
+      "question": "Für einen Sand gilt: max n = 0,45, min n = 0,30, natürlicher Porenanteil n = 0,39. Berechne die Lagerungsdichte D. Liegt er eher locker oder eher dicht?",
+      "fields": [
+        {
+          "label": "D =",
+          "value": 0.4
+        }
+      ],
+      "explanation": "D = (0,45 − 0,39) / (0,45 − 0,30) = 0,06 / 0,15 = **0,40**. Liegt etwa in der Mitte, eher locker bis mitteldicht (genaue Grenzen laut Skript-Abb. 5.4.8).",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-32",
+      "ref": "Karte 5.18",
+      "question": "Den minimalen Porenanteil min n berechnet man mit der kleinsten Trockendichte min ρ_{d}.",
+      "correct": false,
+      "explanation": "Min n ergibt sich aus der **größten** Trockendichte: min n = 1 − max ρ_{d} / ρ_{s}. Im Skript steht es dort fälschlich anders.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-33",
+      "ref": "Karte 5.20",
+      "question": "Wo liest man im Proctordiagramm die Proctordichte ab?",
+      "options": [
+        "am ersten Messpunkt",
+        "am Scheitel der Ausgleichsparabel",
+        "am Schnittpunkt mit der Sättigungslinie",
+        "beim größten Wassergehalt"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-34",
+      "ref": "Karte 5.21",
+      "type": "calc",
+      "question": "Auf der Baustelle wird ρ_{d} = 1,85 g/cm³ gemessen, die Proctordichte ist ρ_{Pr} = 1,92 g/cm³. Ist die übliche Anforderung an den Verdichtungsgrad erfüllt?",
+      "fields": [
+        {
+          "label": "D_{Pr} =",
+          "value": 0.96
+        },
+        {
+          "label": "Anforderung",
+          "options": [
+            "erfüllt",
+            "nicht erfüllt"
+          ],
+          "answer": "erfüllt"
+        }
+      ],
+      "explanation": "D_{Pr} = 1,85 / 1,92 ≈ **0,96** ≥ 0,95 → **erfüllt**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-35",
+      "ref": "Karte 5.21",
+      "type": "open",
+      "question": "Warum ist ein feinkörniger Boden auf der Baustelle schwieriger zu verdichten als ein grobkörniger? Begründe mit der Form der Proctorkurve.",
+      "answer": "Feinkörnige Böden haben eine **steile** Proctorkurve\n→ schon kleine Wassergehaltsänderungen (z. B. ein Regenschauer) senken die erreichbare Dichte stark\n→ grobkörnige Böden haben eine flache Kurve und lassen sich über einen weiten Wassergehaltsbereich gut verdichten",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-36",
+      "ref": "Karte 5.22",
+      "type": "calc",
+      "question": "Ein Boden hat die Kornwichte γ_{s} = 26,5 kN/m³ und den Porenanteil n = 0,40 (γ_{w} = 10 kN/m³). Berechne γ_{d}, γ_{r} und γ'.",
+      "fields": [
+        {
+          "label": "γ_{d} =",
+          "value": 15.9,
+          "unit": "kN/m³"
+        },
+        {
+          "label": "γ_{r} =",
+          "value": 19.9,
+          "unit": "kN/m³"
+        },
+        {
+          "label": "γ' =",
+          "value": 9.9,
+          "unit": "kN/m³"
+        }
+      ],
+      "explanation": "- γ_{d} = (1 − 0,4) · 26,5 = **15,9 kN/m³**\n- γ_{r} = 15,9 + 0,4 · 10 = **19,9 kN/m³**\n- γ' = (1 − 0,4) · (26,5 − 10) = **9,9 kN/m³**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-37",
+      "ref": "Karte 5.22",
+      "question": "γ_{r} − γ' ist immer gleich γ_{w} = 10 kN/m³.",
+      "correct": true,
+      "explanation": "(Probe: 19,9 − 9,9 = 10).",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-38",
+      "ref": "Karte 5.23",
+      "type": "cloze",
+      "question": "Nach Darcy gilt k = {{v}} / {{i}}. Das hydraulische Gefälle ist i = {{h}} / {{l}}.",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-39",
+      "ref": "Karte 5.24",
+      "question": "Warum verwendet man beim Durchlässigkeitsversuch entlüftetes Wasser?",
+      "options": [
+        "damit sich der Boden nicht löst",
+        "weil Luftbläschen die Poren verstopfen und k verfälschen",
+        "damit die Temperatur konstant bleibt",
+        "um Umläufigkeit am Rand zu vermeiden"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-40",
+      "ref": "Karte 5.25",
+      "type": "calc",
+      "question": "Eine getrocknete Probe wiegt 50 g, nach dem Glühen bei 550 °C noch 48 g. Wie groß ist der Glühverlust? Wäre der Boden als Baugrund geeignet, wenn er nichtbindig bzw. bindig ist?",
+      "fields": [
+        {
+          "label": "V_{gl} =",
+          "value": 4,
+          "unit": "%",
+          "alt": [
+            0.04
+          ]
+        },
+        {
+          "label": "nichtbindig: Eignung",
+          "options": [
+            "geeignet",
+            "ungeeignet"
+          ],
+          "answer": "ungeeignet"
+        },
+        {
+          "label": "bindig: Eignung",
+          "options": [
+            "geeignet",
+            "ungeeignet"
+          ],
+          "answer": "geeignet"
+        }
+      ],
+      "explanation": "V_{gl} = (50 − 48) / 50 = **0,04 = 4 %**\n→ nichtbindig: > 3 % → **ungeeignet**\n→ bindig: ≤ 5 % → **noch geeignet**",
+      "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap05-41",
+      "ref": "Karte 5.26",
+      "type": "match",
+      "question": "Welche Mindest-Güteklasse braucht die Probe?",
+      "items": [
+        "Wassergehalt",
+        "Trockendichte",
+        "Durchlässigkeit",
+        "Korngrößenverteilung"
+      ],
+      "columns": [
+        {
+          "title": "Güteklasse",
+          "choices": [
+            "Güteklasse 1",
+            "Güteklasse 2",
+            "Güteklasse 3",
+            "Güteklasse 4"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answers": [
+            "3",
+            "2",
+            "1",
+            "4"
+          ]
+        }
+      ],
+      "topic": "Kap. 5 – Laborversuche"
     }
   ]
 }

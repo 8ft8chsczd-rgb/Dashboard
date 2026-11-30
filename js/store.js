@@ -154,22 +154,34 @@ function normOrder(q) {
   return ok ? { type: 'order', items, labels, order, shuffle: !Array.isArray(given) } : null;
 }
 
-// Rechnen: Eingabefelder mit Sollwert (Toleranz 1 %, mindestens 0,01)
+// Rechnen: Zahlenfelder (Sollwert, optional Alternativwerte wie 0,25 statt 25 %) und Auswahlfelder für die Einordnung
+// Toleranz ohne Angabe: 1,5 % des Werts, mindestens 0,011 (Rundung)
 function normCalc(q) {
   let fields = pick(q, 'fields', 'felder', 'ergebnisse');
   if (!Array.isArray(fields)) fields = [{ value: pick(q, 'value', 'wert', 'ergebnis', 'answer', 'lösung'), unit: pick(q, 'unit', 'einheit'), label: pick(q, 'label') }];
   const f = fields.map((x) => {
     const c = lowerKeys(x);
+    const label = String(pick(c, 'label', 'name') ?? '');
+    const options = pick(c, 'options', 'optionen', 'auswahl');
+    if (Array.isArray(options)) {
+      const opts = options.map((o) => toText(o));
+      return { kind: 'choice', label, options: opts, answer: toIndex(pick(c, 'answer', 'correct', 'lösung', 'loesung', 'richtig') ?? '', opts) };
+    }
     const value = num(pick(c, 'value', 'wert', 'ergebnis'));
     const tol = pick(c, 'tol', 'toleranz');
     return {
-      label: String(pick(c, 'label', 'name') ?? ''),
+      kind: 'number',
+      label,
+      values: [value, ...arr(pick(c, 'alt', 'alternativen')).map(num)].filter(Number.isFinite),
       value,
       unit: String(pick(c, 'unit', 'einheit') ?? ''),
-      tol: tol !== undefined ? num(tol) : Math.max(0.01, Math.abs(value) * 0.01),
+      tol: tol !== undefined ? num(tol) : null,
     };
   });
-  return f.length && f.every((x) => Number.isFinite(x.value)) ? { type: 'calc', fields: f } : null;
+  const ok = f.length && f.every((x) => (x.kind === 'choice'
+    ? x.options.length >= 2 && x.answer >= 0 && x.answer < x.options.length
+    : Number.isFinite(x.value)));
+  return ok ? { type: 'calc', fields: f } : null;
 }
 
 function normQuiz(raw) {
@@ -189,7 +201,7 @@ function normQuiz(raw) {
   };
 
   if (['cloze', 'lücke', 'luecke', 'lückentext', 'lueckentext'].includes(type)) {
-    const answers = [...questionText.matchAll(/\{\{(.+?)\}\}/g)].map((m) => m[1].split('|').map((a) => a.trim()).filter(Boolean));
+    const answers = [...questionText.matchAll(/\{\{((?:[^{}]|\{[^{}]*\})+)\}\}/g)].map((m) => m[1].split('|').map((a) => a.trim()).filter(Boolean));
     return answers.length && answers.every((a) => a.length) ? { ...base, type: 'cloze', answers } : null;
   }
   if (['match', 'zuordnung', 'zuordnen'].includes(type)) { const m = normMatch(q); return m && { ...base, ...m }; }
