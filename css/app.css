@@ -554,10 +554,8 @@ code { font: 0.9em ui-monospace, "SF Mono", Menlo, monospace; background: var(--
 .arr > span:last-child { min-width: 0; }
 p.lead {
   margin: 0.1em 0 0.2em;
-  font-size: 0.8em;
+  font-size: 0.9em;
   font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--label2);
 }
 p.lead strong { font-weight: inherit; }
@@ -573,6 +571,7 @@ p.tip {
   text-align: left;
 }
 .tip-i { flex: none; }
+p.tip.warn { background: rgba(255, 159, 10, 0.1); box-shadow: inset 0 0 0 1px rgba(255, 159, 10, 0.22); }
 li::marker { color: var(--label2); }
 em { font-style: italic; color: var(--label2); }
 

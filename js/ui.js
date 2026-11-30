@@ -19,6 +19,8 @@ export function inline(text) {
 const GAP = '<div class="gap"></div>';
 const ARROW = /^(→|⇒|->)\s*(.*)$/;
 const TIP = /^(?:💡\uFE0F?|Merke:|Merkhilfe:)\s*(.*)$/u;
+const WARN = /^(?:⚠\uFE0F?\s*)?(Achtung:|Vorsicht:|Hinweis:)?\s*(.*)$/u;
+const IS_WARN = /^(?:⚠|Achtung:|Vorsicht:)/u;
 
 // Zeile innerhalb eines Stichpunkts, „→ …“ mit hängendem Einzug
 function lineHtml(body) {
@@ -31,6 +33,10 @@ function lineHtml(body) {
 function paraHtml(body) {
   let m;
   if ((m = body.match(TIP))) return `<p class="tip"><span class="tip-i" aria-hidden="true">💡</span><span>${inline(m[1])}</span></p>`;
+  if (IS_WARN.test(body)) {
+    const w = body.match(WARN);
+    return `<p class="tip warn"><span class="tip-i" aria-hidden="true">⚠️</span><span>${w[1] ? `<strong>${esc(w[1])}</strong> ` : ''}${inline(w[2])}</span></p>`;
+  }
   if (/^\*\*[^*]+\*\*:?$/.test(body)) return `<p class="lead">${inline(body)}</p>`;
   if (ARROW.test(body)) return lineHtml(body);
   return `<p>${inline(body)}</p>`;

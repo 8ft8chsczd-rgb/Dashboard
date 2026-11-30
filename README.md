@@ -135,6 +135,7 @@ Zwei Möglichkeiten, beide funktionieren:
 - Eingerückte Zeile ohne Aufzählungszeichen gehört zum Stichpunkt darüber, `  → …` wird als Folgerung mit Pfeil angezeigt
 - Zwischenüberschrift: Zeile nur aus `**Fett**` (z. B. `**Ablauf**`)
 - Merkhilfe: Zeile mit `💡` beginnen → farbig hinterlegt
+- Warnhinweis: Zeile mit `⚠️` oder `Achtung:` beginnen → orange hinterlegt
 - **Fett**: `**Text**`, *kursiv*: `*Text*`
 - Tiefgestellt: `f_{ck}` → f<sub>ck</sub>, hochgestellt: `m^2` oder `m^{-1}` → m<sup>2</sup>
 

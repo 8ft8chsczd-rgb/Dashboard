@@ -68,7 +68,8 @@ function clean(text) {
   for (const [from, to] of abbreviations) {
     t = t.replace(new RegExp(`(?<![\\p{L}\\p{N}_])${escapeRe(from)}(?![\\p{L}\\p{N}_])`, 'gu'), to);
   }
-  return t.replace(/(\p{L})_([\p{L}\p{N}]+)/gu, '$1_{$2}'); // b_Ah → b_{Ah}
+  // b_Ah → b_{Ah}, m_d,sed → m_{d,sed}
+  return t.replace(/(\p{L})_([\p{L}\p{N}]+(?:,[\p{L}\p{N}]+)*)/gu, '$1_{$2}');
 }
 
 function trimBlock(lines) {
@@ -331,6 +332,13 @@ files.forEach((f, k) => {
   else if (lines.some((l) => /^\*\*F\d+[a-z]?\s*\(/.test(l))) quiz.push(...parseQuiz(lines, chapters));
   else warnings.push(`${f}: weder Karteikarten noch Quizfragen erkannt`);
 });
+
+// Kapitel nach Nummer sortieren (auch wenn ein Kapitel später nachgereicht wird)
+const chapterNo = (name) => { const m = String(name).match(/^Kap\. (\d+)/); return m ? Number(m[1]) : Infinity; };
+chapters.sort((a, b) => chapterNo(a) - chapterNo(b));
+const rank = (t) => { const k = chapters.indexOf(t); return k < 0 ? chapters.length : k; };
+cards.sort((a, b) => rank(a.topic) - rank(b.topic));
+quiz.sort((a, b) => rank(a.topic) - rank(b.topic));
 
 const dupes = (list) => { const ids = list.map((x) => x.id).filter(Boolean); return [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))]; };
 for (const d of dupes(cards)) warnings.push(`Kartennummer ${d} kommt mehrfach vor`);

@@ -7,7 +7,8 @@
   "chapters": [
     "Kap. 1 – Einteilung",
     "Kap. 2 – Entstehung der Böden",
-    "Kap. 3 – Erkundung des Baugrunds"
+    "Kap. 3 – Erkundung des Baugrunds",
+    "Kap. 5 – Laborversuche"
   ],
   "cards": [
     {
@@ -357,6 +358,214 @@
       "topic": "Kap. 3 – Erkundung des Baugrunds",
       "front": "Wie werden die Erkundungsergebnisse dargestellt?",
       "back": "- Lage aller Aufschlusspunkte\n  → **Lageplan**\n- Ergebnisse in **maßstäblichen, höhengerechten Schnitten**\n  - Schürfe, Bohrungen\n  - Sondierungen (Stufendiagramm)\n- Feld- und Laborergebnisse\n  → **tabellarisch** + soweit möglich in die Schnitte eintragen\n- Kurzzeichen:\n  - **TP** = Schurf\n  - **B** = Bohrung\n\n💡 TP = „trial pit“ (englisch für Schurfgrube)"
+    },
+    {
+      "id": "5.1",
+      "nr": "5.1",
+      "title": "Korngrößenverteilung: Verfahren",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was beschreibt die Korngrößenverteilung, und mit welchen Verfahren wird sie bestimmt?",
+      "back": "- Beziehung zwischen den **Massenanteilen der Korngrößengruppen** und der **Gesamtmasse** der Probe\n- **Siebung**\n  → für Korngrößen **> 0,063 mm**\n- **Sedimentation** (Schlämmanalyse)\n  → für Korngrößen **< 0,125 mm**, bis ca. 0,001 mm\n- beide Bereiche vorhanden\n  → **kombinierte Sieb- und Sedimentationsanalyse**\n\n💡 Grob wird gesiebt, fein wird geschlämmt."
+    },
+    {
+      "id": "5.2",
+      "nr": "5.2",
+      "title": "Siebanalyse",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie läuft eine Siebanalyse ab?",
+      "back": "1. Probe bei **105 °C** bis zur Gewichtskonstanz trocknen, wiegen\n2. nennenswerter Feinanteil vorhanden\n   → vorher über Sieb 0,063 mm **auswaschen**, Filtrat trocknen und wiegen\n3. Probe auf den **Siebsatz** (Siebweiten von oben nach unten abnehmend)\n4. rütteln, bis die Probe vollständig in Kornfraktionen zerlegt ist\n5. **Siebrückstände wiegen**\n   → Massendifferenz zur Ausgangsprobe **≤ 1 %**, sonst wiederholen\n6. Rückstände in % der Trockenmasse\n   → als **Körnungslinie** (Summenkurve) auftragen\n\n- Siebweiten: 0,063 / 0,125 / 0,25 / 0,5 / 1 / 2 mm (Maschen), 4 / 8 / 16 / 31,5 / 63 mm (Lochplatten)\n- Mindestprobenmenge hängt vom **Größtkorn** ab"
+    },
+    {
+      "id": "5.3",
+      "nr": "5.3",
+      "title": "Sedimentationsanalyse",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Nach welchem Prinzip funktioniert die Sedimentationsanalyse, und wie wird gemessen?",
+      "back": "- Gesetz von **Stokes**\n  → große Körner sinken in Flüssigkeit **schneller** als kleine\n  → man rechnet mit **äquivalenten Kugeldurchmessern**\n- Probe in Wasser zur **Suspension** aufrühren, in Standzylinder (1000 cm³ = 1 l)\n- **Dispergierungsmittel**\n  → verhindert **Flockenbildung**, sonst sinken Flocken zu schnell\n- Messung mit dem **Aräometer** (Verfahren nach Bouyoucos-Casagrande)\n  → misst die **Dichte der Suspension**, die mit der Zeit abnimmt\n  → hohe Dichte = großer Anteil der Probe **schwebt noch**, geringe Dichte = nur noch wenig Probe in Schwebe (die Körner schweben, sie lösen sich nicht)\n- Ablesungen von **30 s bis 24 h**, dazu **Temperatur** messen\n  → Auswertung mit dem **Nomogramm von Casagrande**\n\n💡 Je länger gewartet, desto feiner die Körner, die noch schweben."
+    },
+    {
+      "id": "5.4",
+      "nr": "5.4",
+      "title": "Kombinierte Sieb- und Sedimentationsanalyse",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie geht man vor, wenn eine Probe Grob- und Feinkorn enthält?",
+      "back": "- Körner > 0,125 mm → **Siebung**, Körner < 0,125 mm → **Sedimentation**\n- Grobkorn (> 0,063 mm) **< ca. 20 %**\n  → erst Sedimentation, danach Inhalt des Zylinders nass sieben\n- Grobkorn **> ca. 20 %**\n  → Grobkorn **vorher** durch Nasssiebung abtrennen, sonst verwirbeln große Körner die Suspension\n  → Filtrat für die Sedimentation, Siebrückstände trocken sieben\n- Massenanteile der Sedimentation auf die **Gesamtprobe** umrechnen:\n  a_{tot} = a · (m_{d,sed} / m_{d,ges})"
+    },
+    {
+      "id": "5.5",
+      "nr": "5.5",
+      "title": "Körnungslinie und d₁₀, d₃₀, d₆₀",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie liest man die Körnungslinie, was bedeuten d_{10}, d_{30} und d_{60}, und was sagt die Form der Linie aus?",
+      "back": "- **Körnungslinie** = Summenkurve\n  → x-Achse: Korngröße (logarithmisch), y-Achse: Massenanteil der Körner **kleiner** als diese Korngröße\n- **d_{x}** = Korngröße, bei der die Körnungslinie **x % Massenanteil** erreicht\n  → bei x % auf der y-Achse waagerecht zur Linie, dann senkrecht runter und Korngröße ablesen\n  → Beispiel: d_{60} = 2 mm → **60 %** der Probe sind kleiner als 2 mm\n- damit berechnen (Kap. 4):\n  - **Ungleichförmigkeitszahl** CU = d_{60} / d_{10}\n    → Spannweite der Korngrößen: groß = viele verschiedene Korngrößen, klein = fast alle Körner gleich groß\n  - **Krümmungszahl** CC = d_{30}² / (d_{10} · d_{60})\n    → Verlauf der Linie zwischen d_{10} und d_{60}: außerhalb 1–3 fehlen mittlere Korngrößen oder ein Bereich überwiegt\n- Form der Linie:\n  - **steil** → wenige Korngrößen → **eng gestuft** (CU < 6)\n  - **flach** → viele Korngrößen → **weit gestuft** (CU ≥ 6, 1 ≤ CC ≤ 3)\n  - **mit Knick / Stufe** → Korngrößen fehlen → **intermittierend gestuft**\n\n💡 d_{10} = „wirksame Korngröße“: Die feinsten 10 % bestimmen, wie gut Wasser durchkommt."
+    },
+    {
+      "id": "5.6",
+      "nr": "5.6",
+      "title": "Ableitungen aus der Korngrößenverteilung",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was kann man aus der Korngrößenverteilung ableiten?",
+      "back": "- **Benennung** des Bodens (Kap. 4)\n- **Wasserdurchlässigkeit** abschätzen\n  → nach **Hazen**: k = 116 · d_{10}²\n- **Frostempfindlichkeit** beurteilen\n- **Filterstabilität** beurteilen\n  → z. B. mit der **Filterregel von Terzaghi**\n\n💡 Kornverteilung = Steckbrief: Name, Durchlässigkeit, Frost, Filter."
+    },
+    {
+      "id": "5.7",
+      "nr": "5.7",
+      "title": "Wassergehalt",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie ist der Wassergehalt definiert, und wie wird er bestimmt?",
+      "back": "- **w = m_{w} / m_{d}** (Masse Wasser / Masse trockene Probe)\n  → m_{w} = m − m_{d}\n- **Ofentrocknung** bei ca. **105 °C** bis zur Massenkonstanz\n  → Temperatur genau einhalten, sonst entweicht **Kristallwasser** aus Tonmineralen\n  → organische Proben bei **40–60 °C**\n- Trocknungsdauer: Sand ca. 6 h, Ton ca. 12 h, plastischer Ton > 24 h\n- typische Werte:\n  - nichtbindig bis ca. 10 %\n  - schwach bindig ca. 10–20 %\n  - stark bindig ca. 20–100 %\n  - organisch teils **w ≫ 100 %**\n\n💡 Allein wenig aussagekräftig, aber wichtig für Konsistenz und Verdichtbarkeit."
+    },
+    {
+      "id": "5.8",
+      "nr": "5.8",
+      "title": "Konsistenz und Zustandsgrenzen",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Welche Zustandsformen kann ein bindiger Boden annehmen, und wo liegen die Zustandsgrenzen nach Atterberg?",
+      "back": "- mit steigendem Wassergehalt wird ein bindiger Boden immer weicher\n  → **Tragfähigkeit nimmt ab**\n- Zustandsformen: **fest – halbfest – steif – weich – breiig – flüssig**\n  → steif, weich, breiig = **bildsamer Bereich**\n- Zustandsgrenzen:\n  - **Schrumpfgrenze w_{S}**: fest ↔ halbfest\n  - **Ausrollgrenze w_{P}**: halbfest ↔ bildsam\n  - **Fließgrenze w_{L}**: bildsam ↔ flüssig\n\n💡 S – P – L: Schrumpfen, Plastisch, Liquid (flüssig), von trocken nach nass"
+    },
+    {
+      "id": "5.9",
+      "nr": "5.9",
+      "title": "Fließgrenze",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie wird die Fließgrenze w_{L} bestimmt?",
+      "back": "- Gerät nach **Casagrande**: Messingschale, die per Kurbel 1 cm angehoben wird und auf einen Hartgummiblock fällt\n- Ablauf:\n  1. Körner > 0,4 mm entfernen, Boden mit Wasser zu **Paste** aufbereiten\n  2. in die Schale streichen (ca. 10 mm), **Furche** bis zum Grund ziehen\n  3. Schale 2-mal pro Sekunde fallen lassen, bis sich die Furche auf **10 mm** schließt\n  4. Schläge zählen (15–40), Wassergehalt bestimmen\n  5. mit **4 verschiedenen Wassergehalten** wiederholen\n- Schlagzahl über Wassergehalt halblogarithmisch auftragen, Ausgleichsgerade\n  → **w_{L} = Wassergehalt bei 25 Schlägen**"
+    },
+    {
+      "id": "5.10",
+      "nr": "5.10",
+      "title": "Ausroll- und Schrumpfgrenze",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie werden Ausroll- und Schrumpfgrenze bestimmt, und was sagt die Schrumpfgrenze aus?",
+      "back": "**Ausrollgrenze w_{P}**\n\n- Boden auf saugender Unterlage zu **3 mm dicken Walzen** ausrollen, zusammenkneten, wieder ausrollen\n  → bis die Walzen bei 3 mm **zerbröckeln**, dann Wassergehalt bestimmen\n- an **3 Teilproben**, Mittelwert = w_{P} (Abweichung ≤ 0,02)\n\n**Schrumpfgrenze w_{S}**\n\n- Probe mit ca. **1,1 · w_{L}** luftporenfrei in Ring, trocknen (erst Raumluft, dann 105 °C)\n- Trockenmasse m_{d} und Trockenvolumen V_{d} bestimmen\n  → w_{S} = (V_{d} / m_{d} − 1 / ρ_{s}) · ρ_{w}\n- liegen w_{P} und w_{S} **dicht beieinander**\n  → Boden kann bei Trockenheit **stark schrumpfen**"
+    },
+    {
+      "id": "5.11",
+      "nr": "5.11",
+      "title": "Plastizitätszahl und Konsistenzzahl",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie berechnet man Plastizitätszahl und Konsistenzzahl, und wie ordnet man die Konsistenz ein?",
+      "back": "- **Plastizitätszahl** I_{P} = w_{L} − w_{P}\n  → Breite des bildsamen Bereichs\n- **Konsistenzzahl** I_{C} = (w_{L} − w) / (w_{L} − w_{P}) = (w_{L} − w) / I_{P}\n  → mit natürlichem Wassergehalt w\n- Einordnung (Konsistenzbalken, mit Skript-Abb. 5.3.3 abgleichen):\n  - I_{C} < 0 → flüssig\n  - 0–0,5 → breiig\n  - 0,5–0,75 → weich\n  - 0,75–1,0 → steif\n  - > 1,0 → halbfest (bis zur Schrumpfgrenze), darunter fest\n- Grenzen werden an **aufbereiteten** Proben bestimmt\n  → im ungestörten Zustand ist der Boden meist **günstiger**, als I_{C} vermuten lässt\n\n💡 I_{C} = 1 bedeutet w = w_{P}, I_{C} = 0 bedeutet w = w_{L}."
+    },
+    {
+      "id": "5.12",
+      "nr": "5.12",
+      "title": "Plastizitätsdiagramm nach Casagrande",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie werden feinkörnige Böden mit dem Plastizitätsdiagramm klassifiziert?",
+      "back": "- Achsen: **w_{L}** (x) und **I_{P}** (y)\n  → Lage des Punkts ergibt die **Bodengruppe**\n- **A-Linie** trennt Ton (oberhalb) von Schluff (unterhalb)\n- Fließgrenze bestimmt die Plastizität (mit Skript-Abb. 5.3.5 abgleichen):\n  - w_{L} < 35 % → leicht plastisch (TL, UL)\n  - 35–50 % → mittelplastisch (TM, UM)\n  - > 50 % → ausgeprägt plastisch (TA, UA)\n\n💡 Hoch im Diagramm = Ton, weit rechts = stark plastisch."
+    },
+    {
+      "id": "5.13",
+      "nr": "5.13",
+      "title": "Korndichte",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was ist die Korndichte, wie wird sie bestimmt, und wofür braucht man sie?",
+      "back": "- **Korndichte** ρ_{s} = m_{d} / V_{k}\n  → Rohdichte der **festen Einzelkörner** (inkl. innerer Hohlräume)\n- Bestimmung mit dem **Pyknometer**:\n  1. Pyknometervolumen vorher mit Wasser **kalibrieren** (temperaturabhängig)\n  2. trockene Probe einfüllen, wiegen → m_{d}\n  3. mit destilliertem Wasser auffüllen, durch **Abkochen entlüften**, wiegen\n  4. Wasservolumen berechnen → V_{k} = V_{Pyknometer} − V_{Wasser}\n- Hilfsgröße für viele Versuche\n  → Schrumpfgrenze, Sedimentation, Porenanteil, Proctor\n\n💡 Quarzsand liegt bei etwa 2,65 g/cm³."
+    },
+    {
+      "id": "5.14",
+      "nr": "5.14",
+      "title": "Feucht- und Trockendichte",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie sind Feucht- und Trockendichte definiert, und wie bestimmt man das Volumen der Probe?",
+      "back": "- **Feuchtdichte** ρ = m / V\n  → Masse der feuchten Probe inkl. Wasser und Luft in den Poren\n- **Trockendichte** ρ_{d} = m_{d} / V = **ρ / (1 + w)**\n- Volumenbestimmung z. B.:\n  - **Ausstechzylinder** (am häufigsten, Probe vor Austrocknen schützen)\n  - Sandersatz-, Ballonverfahren, Tauchwägung\n- benötigt für **Porenanteil, Sättigungsgrad** und die **Wichte**"
+    },
+    {
+      "id": "5.15",
+      "nr": "5.15",
+      "title": "Porenanteil und Porenzahl",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was sind Porenanteil n und Porenzahl e, und wie hängen sie zusammen?",
+      "back": "- Boden = **Dreiphasensystem**: Feststoff V_{k} + Wasser V_{W} + Luft V_{L}\n- **Porenanteil** n = Porenvolumen / **Gesamtvolumen**\n  → n = 1 − ρ_{d} / ρ_{s}\n- **Porenzahl** e = Porenvolumen / **Feststoffvolumen**\n  → e = ρ_{s} / ρ_{d} − 1\n- Umrechnung: **n = e / (1 + e)**, **e = n / (1 − n)**\n- beide **ohne Einheit**\n\n💡 n bezieht sich aufs Ganze, e auf die Körner. Deshalb ist e immer größer als n."
+    },
+    {
+      "id": "5.16",
+      "nr": "5.16",
+      "title": "Sättigungsgrad",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie berechnet man den wasser- und luftgefüllten Porenanteil und den Sättigungsgrad?",
+      "back": "- wassergefüllter Porenanteil n_{W} = (ρ_{d} / ρ_{w}) · w\n- luftgefüllter Porenanteil n_{L} = n − n_{W}\n- **Sättigungsgrad** S_{r} = n_{W} / n = (ρ_{d} · w) / (ρ_{w} · n)\n  → S_{r} = 1 bedeutet: alle Poren mit Wasser gefüllt"
+    },
+    {
+      "id": "5.17",
+      "nr": "5.17",
+      "title": "Lagerungsdichte",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was beschreibt die Lagerungsdichte, und wie wird sie berechnet?",
+      "back": "- setzt den natürlichen Porenanteil eines **nichtbindigen** Bodens ins Verhältnis zur **lockersten** und **dichtesten** Lagerung im Labor\n  → wichtiges Maß für die **Festigkeit** nichtbindiger Böden\n- **Lagerungsdichte** D = (max n − n) / (max n − min n)\n- **bezogene Lagerungsdichte** I_{D} = (max e − e) / (max e − min e)\n- n nahe max n → **locker**, n nahe min n → **dicht**\n  → Einteilung locker / mitteldicht / dicht laut Skript-Abb. 5.4.8\n\n💡 D = 0 ist lockerste, D = 1 dichteste Lagerung."
+    },
+    {
+      "id": "5.18",
+      "nr": "5.18",
+      "title": "Lockerste und dichteste Lagerung im Versuch",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie bestimmt man im Labor die lockerste und die dichteste Lagerung?",
+      "back": "**Lockerste Lagerung (max n)**\n\n- trockene Probe möglichst **locker** in Zylinder mit bekanntem Volumen einfüllen\n  → Sand mit Trichter, Kies mit Schaufel, **geringe Fallhöhe**\n- Überstand abstreifen, wiegen, **3 Versuche** mitteln → min ρ_{d}\n  → max n = 1 − min ρ_{d} / ρ_{s}\n\n**Dichteste Lagerung (min n)**\n\n- Probe in **5 Lagen** einbauen, jede Lage mit Wasser überspülen und **rütteln**\n- Wasser absaugen, Füllhöhe messen → max ρ_{d}\n  → min n = 1 − max ρ_{d} / ρ_{s}\n\nAchtung: Im Skript steht bei min n fälschlich min ρ_{d}."
+    },
+    {
+      "id": "5.19",
+      "nr": "5.19",
+      "title": "Proctordichte",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was sind Proctordichte und optimaler Wassergehalt?",
+      "back": "- **Proctordichte** ρ_{Pr} = größte Trockendichte, die ein Boden mit einer **festgelegten Verdichtungsenergie** erreicht\n- **optimaler Wassergehalt** w_{Pr} = Wassergehalt, bei dem diese Dichte erreicht wird\n- einfacher Proctorversuch: ca. **0,6 MNm/m³**\n  → entspricht üblichen Verdichtungsgeräten auf der Baustelle\n- modifizierter Versuch: ca. **2,7 MNm/m³**\n  → schwere Geräte, selten durchgeführt\n\n💡 Zu trocken: Körner reiben. Zu nass: Wasser nimmt Platz ein. Dazwischen liegt das Optimum."
+    },
+    {
+      "id": "5.20",
+      "nr": "5.20",
+      "title": "Proctorversuch: Durchführung",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie läuft der Proctorversuch ab, und wie wertet man ihn aus?",
+      "back": "1. Probe mit Wassergehalt **deutlich unter** dem erwarteten Optimum lagenweise in den Versuchszylinder einbauen\n   → mit genormtem **Stampfer** (definiertes Fallgewicht, Fallhöhe) verdichten\n2. Aufsatzring ab, abstreifen, wiegen → ρ = m / V\n3. Wassergehalt bestimmen → ρ_{d} = ρ / (1 + w)\n4. Wassergehalt um **Δw = 2–3 %** erhöhen, wiederholen\n   → mindestens **4-mal**, bis die Masse im Zylinder deutlich abnimmt\n5. ρ_{d} über w auftragen, **Ausgleichsparabel**\n   → **Scheitel** = Proctordichte ρ_{Pr} und optimaler Wassergehalt w_{Pr}"
+    },
+    {
+      "id": "5.21",
+      "nr": "5.21",
+      "title": "Verdichtungsgrad",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was ist der Verdichtungsgrad, welcher Wert wird meist gefordert, und was zeigt die Proctorkurve noch?",
+      "back": "- **Verdichtungsgrad** D_{Pr} = ρ_{d} / ρ_{Pr}\n  → Maß für die **Güte der Verdichtung** im Erdbau\n- üblich gefordert: **D_{Pr} ≥ 0,95** (95 %)\n  → sonst spätere **Sackungen** möglich\n- Form der Proctorkurve zeigt die **Empfindlichkeit gegenüber Wassergehaltsschwankungen**\n  → grobkörnig: flache Kurve, gut verdichtbar über weiten Wassergehaltsbereich\n  → feinkörnig: steile Kurve, schon ein Regenschauer erschwert die Verdichtung"
+    },
+    {
+      "id": "5.22",
+      "nr": "5.22",
+      "title": "Bodenwichten",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Welche Bodenwichten gibt es, und wie werden sie berechnet?",
+      "back": "- Wichte = Dichte · Erdbeschleunigung, **g ≈ 10 m/s²**, γ_{w} = 10 kN/m³\n- **Kornwichte** γ_{s} = ρ_{s} · g\n- **Trockenwichte** γ_{d} = (1 − n) · γ_{s}\n- **wassergesättigt** γ_{r} = γ_{d} + n · γ_{w}\n- **unter Auftrieb** γ' = (1 − n) · (γ_{s} − γ_{w})\n- **feucht** γ = (1 + w) / (1 + e) · γ_{s}\n- immer: **γ_{r} − γ' = γ_{w} = 10 kN/m³**\n  → γ − γ' ist höchstens 10 kN/m³\n\n💡 γ' brauchst du unter dem Grundwasserspiegel, γ darüber."
+    },
+    {
+      "id": "5.23",
+      "nr": "5.23",
+      "title": "Wasserdurchlässigkeit",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie ist der Durchlässigkeitsbeiwert k definiert, und wovon hängt er ab?",
+      "back": "- Gesetz von **Darcy**: k = v / i\n  → Durchflussrate steigt **linear** mit dem hydraulischen Gefälle\n- **Filtergeschwindigkeit** v = q / A\n  → tatsächliche Fließgeschwindigkeit in den Poren ist **größer**\n- **hydraulisches Gefälle** i = h / l\n  → Höhenunterschied der Standrohrspiegel / Länge der Messstrecke\n- k hängt ab von **Größe, Anzahl und Vernetzung der Poren**\n  → also von Korngrößen, Kornverteilung, Lagerungsdichte, Porenanteil, Sättigung\n\n💡 Größenordnungen: Kies ~10⁻² m/s, Sand ~10⁻⁴ m/s, Schluff ~10⁻⁷ m/s, Ton < 10⁻⁹ m/s (mit Skript-Abb. 5.5.5 abgleichen)"
+    },
+    {
+      "id": "5.24",
+      "nr": "5.24",
+      "title": "Durchlässigkeitsversuch",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Wie wird die Durchlässigkeit im Labor mit konstantem Gefälle bestimmt, und worauf muss man achten?",
+      "back": "- Probe im Zylinder, oben und unten **Lochplatte + Siebgewebe** (gegen Auswaschen)\n- **Überlaufgefäß** erzeugt konstantes Gefälle\n  → zwei **Standrohre** zeigen den Druckunterschied → i\n- durchflossene Wassermenge im Messzylinder mit Zeit messen → q\n- mehrmals mit unterschiedlichem Gefälle wiederholen\n- worauf achten:\n  - **entlüftetes Wasser** (Luftbläschen verstopfen Poren)\n  - **Temperatur**: 10 °C Unterschied → ca. 25 % Abweichung\n  - Probengröße: 5- bzw. 10-faches Größtkorn\n  - **Umläufigkeit** am Zylinderrand vermeiden"
+    },
+    {
+      "id": "5.25",
+      "nr": "5.25",
+      "title": "Glühverlust",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Was gibt der Glühverlust an, wie wird er bestimmt, und ab wann ist ein Boden als Baugrund ungeeignet?",
+      "back": "- Maß für den **Anteil organischer Substanz**\n  → V_{gl} = (m_{d} − m_{gl}) / m_{d}\n- Probe bei 105 °C trocknen, dann bei **550 °C** 1–3 h glühen, Massenverlust wiegen\n- „V“ ist irreführend: **Massenverlust**, kein Volumen\n  → aber 10 % Glühverlust kann bis zu **50 % Volumenverlust** bedeuten\n- als Baugrund **ungeeignet**: nichtbindig > 3 %, bindig > 5 %\n  → organische Anteile zersetzen sich, **Setzungen**\n- bei Tonen können andere Reaktionen das Ergebnis **verfälschen**"
+    },
+    {
+      "id": "5.26",
+      "nr": "5.26",
+      "title": "Mindest-Güteklassen der Proben",
+      "topic": "Kap. 5 – Laborversuche",
+      "front": "Welche Güteklasse muss eine Bodenprobe für die einzelnen Laborversuche mindestens haben?",
+      "back": "- **Güteklasse 4**: Korngrößenverteilung, Zustandsgrenzen, Korndichte, Lagerungsdichte (locker/dicht), Proctor, Glühverlust\n- **Güteklasse 3**: Wassergehalt, Konsistenz eines Bodens\n- **Güteklasse 2**: Feucht- und Trockendichte\n- **Güteklasse 1**: Durchlässigkeit\n  → Güteklasse 4 reicht, wenn die Probe im Versuch auf die erforderliche Dichte gebracht wird\n\n💡 Alles, was die natürliche Lagerung braucht (Dichte, Durchlässigkeit), braucht eine fast ungestörte Probe."
     }
   ],
   "quiz": [
