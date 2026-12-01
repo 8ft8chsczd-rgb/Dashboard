@@ -198,6 +198,7 @@ function normQuiz(raw) {
     invert: bool(pick(q, 'invert', 'invertieren')),
     topic: String(pick(q, 'topic', 'kapitel', 'thema') ?? '').trim(),
     ref: String(pick(q, 'ref', 'karte', 'quelle') ?? '').trim(),
+    tag: String(pick(q, 'tag') ?? '').trim(),
   };
 
   if (['cloze', 'lücke', 'luecke', 'lückentext', 'lueckentext'].includes(type)) {

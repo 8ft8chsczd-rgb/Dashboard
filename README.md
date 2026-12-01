@@ -199,6 +199,7 @@ Fragen dürfen als `**F1 (MC)**` oder `**1. (MC)**` beginnen, Lösungen als `**F
 | `Zuordnung` | Tabelle (`1)`/`A)` links, `A)`/`1)`/`X)` in den Spalten) oder Liste `- a) …` | `1–B, 2–C`, `A–2, B–3`, `1–C–Y` oder `a) GK 1, b) GK 2` bzw. `direkt: a), c); indirekt: b)` |
 | `Reihenfolge` | Liste `- A) …` oder eine Zeile `breiig – fest – flüssig` | `C → D → A → B` bzw. `fest – halbfest – …` |
 | `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnisse **fett** (`**zₐ = 6 m**`, `**0,25 = 25 %**`, Bereich `**6,4 m < zₐ < 9,6 m**`). Eine fette Einordnung (`**weit gestuft**`, `**weich**`, `**erfüllt**`, `**ungeeignet**`, `**locker**`) wird zur Auswahl zum Antippen. |
+| `Anwenden` | Boden benennen / einordnen | Wie `Rechnen`: fette Einordnung (z. B. `**bindig**`, Kurzzeichen `**SW**`) wird zur Auswahl, sonst Selbstbewertung wie `Offen` |
 | `Offen` | Frage | Musterlösung |
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)

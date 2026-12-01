@@ -78,6 +78,7 @@ const plain = (s) => String(s).replace(/\*\*|_\{|\^\{|\}/g, '');
 const SUBSCRIPT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', 'ₐ': 'a', 'ₑ': 'e', 'ₒ': 'o', 'ᵤ': 'u', 'ᵥ': 'v' };
 function normAnswer(s) {
   return plain(s).replace(/[₀-₉ₐₑₒᵤᵥ]/g, (c) => SUBSCRIPT[c]).replace(/_/g, '').toLowerCase().normalize('NFC')
+    .replace(/(\d)[.,](\d)/g, '$1,$2') // 0.002 = 0,002
     .replace(/[–—−]/g, '-').replace(/\s*-\s*/g, '-')
     .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .replace(/[„“”"'.!?:;]/g, '')
@@ -252,7 +253,7 @@ export async function renderQuiz(el, id) {
   }
 
   function tagHtml(q) {
-    const kind = q.kind === 'card' ? 'Aus Karteikarte' : TYPE_TAG[q.type] || (q.tf ? 'Richtig oder falsch?' : 'Quizfrage');
+    const kind = q.kind === 'card' ? 'Aus Karteikarte' : q.tag || TYPE_TAG[q.type] || (q.tf ? 'Richtig oder falsch?' : 'Quizfrage');
     const extra = q.type === 'mc' && q.multi ? 'Eine oder mehrere Antworten richtig'
       : q.type === 'order' ? 'Der Reihe nach antippen' : null;
     return [kind, q.topic, extra].filter(Boolean).map(esc).join(' · ');

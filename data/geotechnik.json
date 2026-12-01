@@ -1387,6 +1387,613 @@
       "question": "Probebelastungen sind sinnvoll, wenn das Tragverhalten nicht ausreichend sicher {{prognostizierbar}} ist oder deutlich {{günstigere}} Verhältnisse als nach Norm zu erwarten sind. Üblich sind sie bei {{Pfählen}} und {{Ankern}}. In der Darstellung der Ergebnisse steht TP für {{Schurf}} und B für {{Bohrung}}."
     },
     {
+      "id": "kap04-1",
+      "ref": "Karte 4.1",
+      "type": "match",
+      "question": "Ordne zu:",
+      "items": [
+        "Boden",
+        "Fels",
+        "Auffüllung"
+      ],
+      "columns": [
+        {
+          "title": "Beschreibung",
+          "choices": [
+            "Sammelbegriff für alle Festgesteine",
+            "durch Aufschütten oder Aufspülen entstanden",
+            "durch abgeklungenen, erdgeschichtlichen Ablagerungsvorgang entstanden"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "3",
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-2",
+      "ref": "Karte 4.1",
+      "question": "Eine verdichtete Schüttung aus Bauschutt zählt zu den Böden, weil sie verdichtet wurde.",
+      "correct": false,
+      "explanation": "Schüttungen sind von Menschenhand entstanden und zählen zu den **Auffüllungen**, egal ob verdichtet oder nicht.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-3",
+      "ref": "Karte 4.2",
+      "type": "cloze",
+      "question": "Ein Boden ist nichtbindig, wenn der Feinkornanteil (< {{0,063}} mm) höchstens {{15}} % beträgt.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-4",
+      "ref": "Karte 4.2",
+      "question": "Ab welchem organischen Anteil gilt ein **bindiger** Boden als organisch?",
+      "options": [
+        "> 1 %",
+        "> 3 %",
+        "> 5 %",
+        "> 15 %"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-5",
+      "ref": "Karte 4.2",
+      "tag": "Anwenden",
+      "type": "calc",
+      "question": "Ein Boden hat 22 % Feinkorn und 2 % organische Bestandteile. Ist er nichtbindig, bindig oder organisch?",
+      "fields": [
+        {
+          "label": "Bodenart",
+          "options": [
+            "nichtbindig",
+            "bindig",
+            "organisch"
+          ],
+          "answer": "bindig"
+        }
+      ],
+      "explanation": "Feinkorn > 15 % → **bindig**. Organischer Anteil 2 % ≤ 5 % → nicht organisch.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-6",
+      "ref": "Karte 4.3",
+      "type": "order",
+      "question": "Ordne von fein nach grob:",
+      "items": [
+        "Kies",
+        "Ton",
+        "Steine",
+        "Sand",
+        "Schluff",
+        "Blöcke"
+      ],
+      "answer": [
+        "Ton",
+        "Schluff",
+        "Sand",
+        "Kies",
+        "Steine",
+        "Blöcke"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-7",
+      "ref": "Karte 4.3",
+      "type": "cloze",
+      "question": "Ton < {{0,002}} mm · Schluff {{0,002}}–{{0,063}} mm · Sand {{0,063}}–{{2}} mm · Kies {{2}}–{{63}} mm",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-8",
+      "ref": "Karte 4.3",
+      "question": "Wo liegt die Grenze zwischen Mittelsand und Grobsand?",
+      "options": [
+        "0,2 mm",
+        "0,63 mm",
+        "2 mm",
+        "6,3 mm"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-9",
+      "ref": "Karte 4.3",
+      "type": "match",
+      "question": "Mit welchem Verfahren bestimmt man die Korngröße?",
+      "items": [
+        "sehr grobkörnig (Steine, Blöcke)",
+        "grobkörnig (Sand, Kies)",
+        "feinkörnig (Schluff, Ton)"
+      ],
+      "columns": [
+        {
+          "title": "Verfahren",
+          "choices": [
+            "Sedimentation",
+            "Abmessen",
+            "Siebung"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-10",
+      "ref": "Karte 4.4",
+      "type": "open",
+      "question": "Warum teilt man feinkörnige Böden nach der Plastizität ein und nicht nur nach der Korngröße?",
+      "answer": "Die bautechnischen Eigenschaften feinkörniger Böden werden maßgeblich von der **Plastizität** bestimmt\n→ die Korngröße allein erfasst das nicht\n→ erst Fließ- und Ausrollgrenze ermöglichen die genaue Einteilung in Ton oder Schluff",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-11",
+      "ref": "Karte 4.4",
+      "question": "Welche Plastizitätsstufen gibt es für bautechnische Zwecke?",
+      "options": [
+        "nicht plastisch",
+        "leicht plastisch",
+        "schwach plastisch",
+        "mittelplastisch",
+        "ausgeprägt plastisch",
+        "hochplastisch"
+      ],
+      "correct": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "multi": true,
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-12",
+      "ref": "Karte 4.5",
+      "type": "match",
+      "question": "Ordne den Feinkornanteil der Bodenart zu:",
+      "items": [
+        "< 5 %",
+        "5–40 %",
+        "> 40 %"
+      ],
+      "columns": [
+        {
+          "title": "Bodenart",
+          "choices": [
+            "feinkörnig",
+            "grobkörnig",
+            "gemischtkörnig"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-13",
+      "ref": "Karte 4.5",
+      "type": "open",
+      "question": "Ein gemischtkörniger Boden: Wann ist der Hauptanteil die nach Masse stärkste Bodenart, und wann ist es Ton oder Schluff?",
+      "answer": "Feinkorn prägt das Verhalten **nicht** (keine / niedrige Trockenfestigkeit, nicht knetbar)\n→ **stärkste Bodenart nach Masse**\n\nFeinkorn prägt das Verhalten (mind. mittlere Trockenfestigkeit und / oder knetbar)\n→ **Ton oder Schluff**",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-14",
+      "ref": "Karte 4.6",
+      "type": "cloze",
+      "question": "Der Hauptanteil wird als {{Substantiv}} genannt, Nebenanteile als {{Adjektive}}.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-15",
+      "ref": "Karte 4.6",
+      "type": "match",
+      "question": "Was bedeuten die Zusätze bei grobkörnigen Nebenanteilen?",
+      "items": [
+        "„schwach …“",
+        "„stark …“",
+        "„… und …“"
+      ],
+      "columns": [
+        {
+          "title": "Massenanteil",
+          "choices": [
+            "> 30 %",
+            "< 15 %",
+            "zwei Bereiche mit je etwa 40–60 %"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "1",
+            "3"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-16",
+      "ref": "Karten 4.5, 4.6",
+      "tag": "Anwenden",
+      "type": "open",
+      "question": "Ein Boden besteht aus 55 % Kies, 35 % Sand und 10 % Schluff. Benenne ihn in Worten.",
+      "answer": "Hauptanteil Kies. Sand 35 % > 30 % → „stark sandig“. Schluff 10 % < 15 % → „schwach schluffig“.\n→ **Kies, stark sandig, schwach schluffig**",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-17",
+      "ref": "Karte 4.5",
+      "question": "Bei feinkörnigen Böden (> 40 % Feinkorn) ist der Hauptanteil immer die Bodenart mit dem größten Massenanteil.",
+      "correct": false,
+      "explanation": "Bei feinkörnigen Böden ist der Hauptanteil die Bodenart, die die **plastischen Eigenschaften prägt**.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-18",
+      "ref": "Karte 4.7",
+      "question": "Bei der Bodenklassifikation für bautechnische Zwecke spielen Wassergehalt und Dichte eine wichtige Rolle.",
+      "correct": false,
+      "explanation": "Die Einteilung erfolgt **nur nach stofflicher Zusammensetzung**, unabhängig von Wassergehalt und Dichte.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-19",
+      "ref": "Karte 4.7",
+      "question": "Nach welchen Merkmalen wird klassifiziert?",
+      "options": [
+        "Korngrößenbereiche",
+        "Korngrößenverteilung",
+        "Lagerungsdichte",
+        "plastische Eigenschaften",
+        "organische Bestandteile",
+        "Konsistenz"
+      ],
+      "correct": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "multi": true,
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-20",
+      "ref": "Karte 4.7",
+      "type": "cloze",
+      "question": "Es gibt {{6}} Hauptgruppen und {{29}} Bodengruppen.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-21",
+      "ref": "Karte 4.8",
+      "type": "match",
+      "question": "Was bedeuten die Kurzzeichen?",
+      "items": [
+        "GW",
+        "SE",
+        "TA",
+        "UL"
+      ],
+      "columns": [
+        {
+          "title": "Bedeutung",
+          "choices": [
+            "enggestufter Sand",
+            "ausgeprägt plastischer Ton",
+            "weitgestufter Kies",
+            "leicht plastischer Schluff"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answers": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-22",
+      "ref": "Karte 4.8",
+      "question": "Was gibt der **zweite** Buchstabe des Kurzzeichens an?",
+      "options": [
+        "die Haupteigenschaft",
+        "die Nebeneigenschaft",
+        "den Wassergehalt",
+        "die Homogenbereichsnummer"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-23",
+      "ref": "Karte 4.8",
+      "tag": "Anwenden",
+      "type": "calc",
+      "question": "Ein Sand hat C_{U} = 9 und C_{C} = 1,8. Welches Kurzzeichen bekommt er?",
+      "fields": [
+        {
+          "label": "Kurzzeichen",
+          "options": [
+            "GE",
+            "GW",
+            "GI",
+            "SE",
+            "SW",
+            "SI"
+          ],
+          "answer": "SW"
+        }
+      ],
+      "explanation": "C_{U} ≥ 6 und 1 ≤ C_{C} ≤ 3 → weit gestuft → **SW**",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-24",
+      "ref": "Karte 4.8",
+      "tag": "Anwenden",
+      "type": "calc",
+      "question": "Ein Kies hat C_{U} = 15 und C_{C} = 0,5. Welches Kurzzeichen bekommt er, und warum?",
+      "fields": [
+        {
+          "label": "Kurzzeichen",
+          "options": [
+            "GE",
+            "GW",
+            "GI",
+            "SE",
+            "SW",
+            "SI"
+          ],
+          "answer": "GI"
+        }
+      ],
+      "explanation": "C_{U} ≥ 6, aber C_{C} = 0,5 < 1 → intermittierend gestuft → **GI**",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-25",
+      "ref": "Karte 4.8",
+      "question": "Ein Sand hat 25 % Feinkorn (schluffig). Welches Kurzzeichen passt?",
+      "options": [
+        "SE",
+        "SU",
+        "SU\\*",
+        "UL"
+      ],
+      "correct": [
+        "C"
+      ],
+      "explanation": "Bei 5–15 % wäre es SU.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-26",
+      "ref": "Karte 4.8",
+      "question": "Böden der Gruppen H und F können getrocknet brennen oder schwelen.",
+      "correct": true,
+      "explanation": "(O i. d. R. nicht).",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-27",
+      "ref": "Karte 4.9",
+      "type": "open",
+      "question": "Was ist ein Homogenbereich?",
+      "answer": "Begrenzter Bereich aus einer oder mehreren Schichten mit **vergleichbaren Eigenschaften für Erdarbeiten**\n→ Einteilung nach dem Zustand **vor dem Lösen**, umweltrelevante Inhaltsstoffe werden berücksichtigt",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-28",
+      "ref": "Karte 4.9",
+      "question": "Aus der Angabe ‚Homogenbereich 2‘ kann man direkt ablesen, wie schwer der Boden zu lösen ist.",
+      "correct": false,
+      "explanation": "Die Nummer allein sagt **nichts über den Boden** aus. Für die Kalkulation muss man das **Baugrundgutachten** einsehen.",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-29",
+      "ref": "Karte 4.9",
+      "question": "Welche Angaben gehören (mit Bandbreite) zu einem Homogenbereich im Lockerboden?",
+      "options": [
+        "Korngrößenverteilung",
+        "Wassergehalt",
+        "Baujahr des Nachbargebäudes",
+        "Konsistenz",
+        "Lagerungsdichte",
+        "Bodengruppe"
+      ],
+      "correct": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "multi": true,
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-30",
+      "ref": "Karte 4.10",
+      "type": "match",
+      "question": "Ordne die alten Bodenklassen zu:",
+      "items": [
+        "Klasse 1",
+        "Klasse 2",
+        "Klasse 3",
+        "Klasse 5",
+        "Klasse 7"
+      ],
+      "columns": [
+        {
+          "title": "Bezeichnung",
+          "choices": [
+            "schwer lösbarer Fels",
+            "leicht lösbare Bodenarten",
+            "Oberboden",
+            "fließende Bodenarten",
+            "schwer lösbare Bodenarten"
+          ],
+          "labels": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "answers": [
+            "C",
+            "D",
+            "B",
+            "E",
+            "A"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-31",
+      "ref": "Karte 4.10",
+      "question": "Wodurch wurden die alten Bodenklassen ersetzt?",
+      "options": [
+        "Bodengruppen",
+        "Homogenbereiche",
+        "Geotechnische Kategorien",
+        "Güteklassen"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-32",
+      "ref": "Karte 4.11",
+      "type": "match",
+      "question": "Bodenansprache: Was prüfst du mit welchem Handgriff?",
+      "items": [
+        "Sehen",
+        "Fühlen",
+        "Kneten",
+        "Riechen"
+      ],
+      "columns": [
+        {
+          "title": "Eigenschaft",
+          "choices": [
+            "organische Beimengungen",
+            "Plastizität",
+            "Korngröße",
+            "Rauigkeit"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answers": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-33",
+      "ref": "Karte 4.11",
+      "type": "order",
+      "question": "Ordne die Vergleichsgrößen von groß nach klein und nenne jeweils die Korngröße:",
+      "items": [
+        "Erbse",
+        "Grieß",
+        "Hühnerei",
+        "Streichholzkopf",
+        "Haselnuss"
+      ],
+      "answer": [
+        "Hühnerei",
+        "Haselnuss",
+        "Erbse",
+        "Streichholzkopf",
+        "Grieß"
+      ],
+      "explanation": "→ Hühnerei bis Haselnuss = Grobkies, Haselnuss bis Erbse = Mittelkies, Erbse bis Streichholzkopf = Feinkies, Streichholzkopf bis Grieß = Grobsand, etwa Grieß = Mittelsand",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
+      "id": "kap04-34",
+      "ref": "Karte 4.11",
+      "question": "Du kannst die einzelnen Körner mit bloßem Auge nicht mehr erkennen. Um welche Bodenart handelt es sich wahrscheinlich?",
+      "options": [
+        "Feinkies",
+        "Mittelsand",
+        "Feinsand",
+        "Schluff oder Ton"
+      ],
+      "correct": [
+        "D"
+      ],
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten"
+    },
+    {
       "id": "kap05-1",
       "ref": "Karte 5.1",
       "question": "Für welche Korngrößen wird die Siebung angewendet?",

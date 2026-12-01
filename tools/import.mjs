@@ -183,6 +183,13 @@ function parseNumber(s) { return Number(String(s).replace(/\s/g, '').replace(','
 // Lücken anhand der Zeichen davor/danach in der Lösung wiederfinden
 function alignCloze(parts, sol) {
   const flex = (t) => t.trim().split(/\s+/).filter(Boolean).map(escapeRe).join('\\s*');
+  // 1. Versuch: Die Lösung wiederholt den Satz wörtlich („Ton < 0,002 mm · Schluff 0,002–0,063 mm …“)
+  const endSeg = parts[parts.length - 1];
+  const exact = parts.slice(0, -1).map((seg) => `${seg.trim() ? `\\s*${flex(seg)}\\s*` : '\\s*'}(.+?)`).join('')
+    + (endSeg.trim() && !/^[\s.;,:!?]+$/.test(endSeg) ? `\\s*${flex(endSeg)}` : '(?=\\s*[;.,(]|\\s*$)');
+  const m1 = sol.match(new RegExp(exact, 'u'));
+  if (m1) return m1.slice(1).map((x) => x.trim());
+  // 2. Versuch: nur die Zeichen direkt vor/nach den Lücken (Formeln wie „CU = d₆₀ / d₁₀; CC = …“)
   const words = (t) => /\p{L}{2,}/u.test(t);
   const tail = (t) => { const tok = t.trim().split(/\s+/); return tok.slice(/^[=≈<>≤≥]$/.test(tok[tok.length - 1]) ? -2 : -1).join(' '); };
   const lead = (t) => (t.match(/^\s*([²³)\]·/×+−]+)/) || [null, ''])[1];
@@ -206,10 +213,16 @@ const SCALES = [
   { name: 'Lagerung', options: ['locker', 'mitteldicht', 'dicht'] },
   { name: 'Anforderung', options: ['erfüllt', 'nicht erfüllt'] },
   { name: 'Eignung', options: ['geeignet', 'ungeeignet'] },
+  { name: 'Bodenart', options: ['nichtbindig', 'bindig', 'organisch'] },
+  { name: 'Kurzzeichen', options: ['GE', 'GW', 'GI', 'SE', 'SW', 'SI'] },
 ];
 function scaleOf(text) {
   const t = text.toLowerCase().replace(/^(?:noch|eher|gerade noch)\s+/, '').trim();
-  return SCALES.find((sc) => sc.options.includes(t)) ? { ...SCALES.find((sc) => sc.options.includes(t)), answer: t } : null;
+  for (const sc of SCALES) {
+    const hit = sc.options.find((o) => o.toLowerCase() === t);
+    if (hit) return { ...sc, answer: hit };
+  }
+  return null;
 }
 
 const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|g\\/cm³|t\\/m³|m\\/s|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
@@ -303,7 +316,18 @@ function quizItem(q, sol, warn, idPrefix) {
         [m[2], m[3]].forEach((l, c) => { if (l && columns[c]) columns[c].answers[row] = l; });
       }
       if (columns.some((c) => c.answers.filter(Boolean).length !== items.length)) return warn('Zuordnung unvollständig');
-      return { ...base, type: 'match', question, items: items.map((i) => i.text), columns };
+      // „Klasse 1, 2, 3“ mit Antworten „1) … 2) …“ wäre verwechselbar → Antworten mit Buchstaben
+      const numericItems = items.some((it) => /^\d+$/.test(it.text.trim()));
+      if (numericItems) {
+        for (const c of columns) {
+          if (!c.labels.every((l) => /^\d+$/.test(l ?? ''))) continue;
+          const letters = c.labels.map((_, k) => 'ABCDEFGHIJ'[k]);
+          c.answers = c.answers.map((a) => letters[c.labels.indexOf(a)]);
+          c.labels = letters;
+        }
+      }
+      const itemText = (it) => (/^\d+$/.test(it.text.trim()) ? `${head[0]} ${it.text.trim()}` : it.text);
+      return { ...base, type: 'match', question, items: items.map(itemText), columns };
     }
     // Liste a) … mit Kategorien: „a) GK 1, b) GK 2“ oder „direkt: a), c); indirekt: b)“
     const cats = [];
@@ -337,12 +361,18 @@ function quizItem(q, sol, warn, idPrefix) {
     const items = split(lines[lines.length - 1]);
     const answer = split(sol.split('\n')[0]);
     if (items.length < 2 || answer.length !== items.length || !answer.every((a) => items.includes(a))) return warn('Reihenfolge nicht erkannt');
-    return { ...base, type: 'order', question: trimBlock(lines.slice(0, -1)), items, answer };
+    const rest = sol.split('\n').slice(1).join('\n').trim();
+    return { ...base, type: 'order', question: trimBlock(lines.slice(0, -1)), items, answer, explanation: rest || undefined };
   }
   if (kind === 'rechnen') {
     const fields = calcFields(sol);
     if (!fields.length) return { ...base, type: 'open', question: full, answer: sol };
     return { ...base, type: 'calc', question: full, fields, explanation: sol };
+  }
+  if (kind === 'anwenden') {
+    const fields = calcFields(sol);
+    if (!fields.length) return { ...base, tag: 'Anwenden', type: 'open', question: full, answer: sol };
+    return { ...base, tag: 'Anwenden', type: 'calc', question: full, fields, explanation: sol };
   }
   if (kind === 'offen') return { ...base, type: 'open', question: full, answer: sol };
   return warn(`unbekannter Fragetyp „${q.kind}“`);
@@ -376,7 +406,7 @@ function parseQuiz(lines, chapters, file) {
     } else if ((m = line.match(SOLUTION_MARK))) {
       solNr = m[1];
       sols[solNr] = m[2];
-    } else if (solNr && line.trim() && !/^#/.test(line)) {
+    } else if (solNr && !/^#/.test(line)) {
       sols[solNr] += `\n${line}`;
     } else if (/^#/.test(line)) solNr = null;
   }
