@@ -7,13 +7,18 @@ export function esc(value) {
 }
 
 // Inline-Formatierung: **fett**, *kursiv*, x_{tief}, x^{hoch}, x^2
+// Mit \ maskierte Zeichen (\*, \_, \^) bleiben unformatiert stehen, z. B. „SU\*“
+const ESCAPED = { '*': '\uE001', _: '\uE002', '^': '\uE003', '{': '\uE004', '}': '\uE005' };
+const UNESCAPED = Object.fromEntries(Object.entries(ESCAPED).map(([k, v]) => [v, k]));
+
 export function inline(text) {
-  return esc(text)
+  return esc(String(text ?? '').replace(/\\([*_^{}])/g, (_, c) => ESCAPED[c]))
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[^*\p{L}\p{N}])\*(?=\S)([^*]*?\S)\*(?![*\p{L}\p{N}])/gu, '$1<em>$2</em>')
     .replace(/_\{([^}]+)\}/g, '<sub>$1</sub>')
     .replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>')
-    .replace(/\^(-?\d+)/g, '<sup>$1</sup>');
+    .replace(/\^(-?\d+)/g, '<sup>$1</sup>')
+    .replace(/[\uE001-\uE005]/g, (c) => UNESCAPED[c]);
 }
 
 const GAP = '<div class="gap"></div>';

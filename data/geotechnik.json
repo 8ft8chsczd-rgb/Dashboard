@@ -8,6 +8,7 @@
     "Kap. 1 – Einteilung",
     "Kap. 2 – Entstehung der Böden",
     "Kap. 3 – Erkundung des Baugrunds",
+    "Kap. 4 – Benennung und Beschreibung von Bodenarten",
     "Kap. 5 – Laborversuche"
   ],
   "cards": [
@@ -360,6 +361,94 @@
       "back": "- Lage aller Aufschlusspunkte\n  → **Lageplan**\n- Ergebnisse in **maßstäblichen, höhengerechten Schnitten**\n  - Schürfe, Bohrungen\n  - Sondierungen (Stufendiagramm)\n- Feld- und Laborergebnisse\n  → **tabellarisch** + soweit möglich in die Schnitte eintragen\n- Kurzzeichen:\n  - **TP** = Schurf\n  - **B** = Bohrung\n\n💡 TP = „trial pit“ (englisch für Schurfgrube)"
     },
     {
+      "id": "4.1",
+      "nr": "4.1",
+      "title": "Arten des Baugrunds",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "In welche drei Arten wird der Baugrund eingeteilt, und was versteht man jeweils darunter?",
+      "back": "- **Böden** (Lockerböden, gewachsene Böden)\n  → durch einen **abgeklungenen, erdgeschichtlichen Ablagerungsvorgang** entstanden\n  → nichtbindige, bindige und organische Böden\n- **Fels**\n  → Sammelbegriff für alle **Festgesteine**\n- **Auffüllungen** (anthropogene Ablagerungen)\n  → durch **Aufschütten oder Aufspülen** entstanden, also von Menschenhand\n  → unverdichtete Schüttungen beliebiger Zusammensetzung oder verdichtete Schüttungen (z. B. Boden, Bauschutt)\n\n💡 Boden = Natur, locker · Fels = Natur, fest · Auffüllung = Mensch"
+    },
+    {
+      "id": "4.2",
+      "nr": "4.2",
+      "title": "Nichtbindig, bindig, organisch",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Ab welchen Grenzwerten ist ein Boden nichtbindig, bindig oder organisch?",
+      "back": "- **nichtbindig**: Sande, Kiese, Steine\n  → Feinkorn (< 0,063 mm) **≤ 15 %**\n- **bindig**: Schluffe, Tone und ihre Mischungen\n  → Feinkorn (< 0,063 mm) **> 15 %**\n- **organisch**: Torf, Faulschlamm, Böden mit organischen Beimengungen\n  → organischer Anteil **> 3 %** bei nichtbindigen Böden\n  → organischer Anteil **> 5 %** bei bindigen Böden\n\n💡 Die Grenze 0,063 mm trennt Sand von Schluff, also grob von fein."
+    },
+    {
+      "id": "4.3",
+      "nr": "4.3",
+      "title": "Korngrößenbereiche",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Welche Korngrößenbereiche gibt es, und wie werden die Korngrößen bestimmt?",
+      "back": "- **Ton** < 0,002 mm\n- **Schluff** 0,002–0,063 mm\n- **Sand** 0,063–2 mm\n  → Fein-, Mittel-, Grobsand: Grenzen bei 0,2 und 0,63 mm\n- **Kies** 2–63 mm\n  → Fein-, Mittel-, Grobkies: Grenzen bei 6,3 und 20 mm\n- **Steine** 63–200 mm, **Blöcke** 200–630 mm, **große Blöcke** > 630 mm\n- Bestimmung:\n  - sehr grobkörnig → **Abmessen**\n  - grobkörnig → **Siebung**\n  - feinkörnig → **Sedimentation** (Schlämmanalyse)\n\n💡 Jede Grenze ist ungefähr ein Drittel der nächsten: 0,063 → 0,2 → 0,63 → 2 → 6,3 → 20 → 63"
+    },
+    {
+      "id": "4.4",
+      "nr": "4.4",
+      "title": "Benennung nach der Plastizität",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Warum werden feinkörnige Böden nach der Plastizität eingeteilt, und welche Stufen gibt es?",
+      "back": "- bautechnische Eigenschaften feinkörniger Böden werden maßgeblich von der **Plastizität** bestimmt\n  → Einteilung nur nach Korngröße würde das nicht erfassen\n- Stufen für bautechnische Zwecke:\n  - **nicht plastisch** (Kies, Sand)\n  - **leicht plastisch** (meist Schluff)\n  - **mittelplastisch** (Schluff und Ton)\n  - **ausgeprägt plastisch** (Ton)\n- Bestimmung im **Laborversuch** (Fließ- und Ausrollgrenze)\n  → erst damit ist eine genaue Einteilung in **Ton oder Schluff** möglich (Kap. 5)"
+    },
+    {
+      "id": "4.5",
+      "nr": "4.5",
+      "title": "Hauptanteil bestimmen",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Wie bestimmt man bei einem zusammengesetzten Boden den Hauptanteil?",
+      "back": "- **grobkörnig** (Feinkorn < 5 %)\n  → die nach **Massenanteil stärkste** Bodenart\n- **gemischtkörnig** (Feinkorn 5–40 %)\n  → Feinkorn prägt das Verhalten **nicht** (keine / niedrige Trockenfestigkeit, nicht knetbar): **stärkste Bodenart nach Masse**\n  → Feinkorn prägt das Verhalten (mind. mittlere Trockenfestigkeit und / oder knetbar): **Ton oder Schluff**\n- **feinkörnig** (Feinkorn > 40 %)\n  → die Bodenart, die die **plastischen Eigenschaften prägt**\n\n💡 Ab einem gewissen Feinkornanteil zählt nicht mehr die Masse, sondern das Verhalten."
+    },
+    {
+      "id": "4.6",
+      "nr": "4.6",
+      "title": "Nebenanteile benennen",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Wie werden Nebenanteile benannt? Was bedeuten „schwach“, „stark“ und „und“?",
+      "back": "- Hauptanteil = **Substantiv**, Nebenanteile = **Adjektive**, nach Bedeutung geordnet\n  → z. B. „Kies, sandig“ oder „sandiger Kies“\n- grobkörnige Nebenanteile:\n  - **„schwach“** → < 15 % Massenanteil\n  - **„stark“** → > 30 % Massenanteil\n- zwei grobkörnige Bereiche mit etwa gleichem Anteil (**40–60 %**)\n  → mit **„und“** verbinden, z. B. „Kies und Sand“\n\n💡 Beispiel: „Mittelkies, stark feinsandig, grobsandig“"
+    },
+    {
+      "id": "4.7",
+      "nr": "4.7",
+      "title": "Bodenklassifikation für bautechnische Zwecke",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Nach welchen Merkmalen werden Böden für bautechnische Zwecke klassifiziert, und wie bewertet man die Kornverteilungslinie?",
+      "back": "- Einteilung **nur nach stofflicher Zusammensetzung**\n  → **unabhängig von Wassergehalt und Dichte**\n- Merkmale: Korngrößenbereiche, Korngrößenverteilung, plastische Eigenschaften, organische Bestandteile\n- **Ungleichförmigkeitszahl** C_{U} = d_{60} / d_{10}\n- **Krümmungszahl** C_{C} = d_{30}² / (d_{10} · d_{60})\n  → d_{10}, d_{30}, d_{60} = Korngröße bei 10, 30, 60 % Massenanteil der Körnungslinie\n- feinkörnige Böden\n  → Einteilung über das **Plastizitätsdiagramm nach Casagrande** (w_{L} und I_{P})\n- **6 Hauptgruppen**, **29 Bodengruppen**"
+    },
+    {
+      "id": "4.8",
+      "nr": "4.8",
+      "title": "Kurzzeichen der Bodengruppen",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Wie sind die Kurzzeichen der Bodengruppen aufgebaut? Nenne die wichtigsten Buchstaben.",
+      "back": "- zwei Großbuchstaben: **1. = Haupteigenschaft**, **2. = Nebeneigenschaft**\n- erster Buchstabe:\n  - **G** Kies, **S** Sand, **U** Schluff, **T** Ton\n  - **O** organogen, **H** Torf, **F** Mudde (Faulschlamm)\n- zweiter Buchstabe:\n  - **E** eng gestuft (C_{U} < 6)\n  - **W** weit gestuft (C_{U} ≥ 6 und 1 ≤ C_{C} ≤ 3)\n  - **I** intermittierend gestuft (C_{U} ≥ 6, C_{C} außerhalb 1–3)\n  - **U** schluffig, **T** tonig\n  - **L** leicht, **M** mittel, **A** ausgeprägt plastisch\n- gemischtkörnig: 5–15 % Feinkorn → z. B. **SU**, 15–40 % → **SU\\***\n- H und F können getrocknet **brennen oder schwelen**, O i. d. R. nicht\n\n💡 GW = weitgestufter Kies, SE = enggestufter Sand, TA = ausgeprägt plastischer Ton"
+    },
+    {
+      "id": "4.9",
+      "nr": "4.9",
+      "title": "Homogenbereiche",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Was ist ein Homogenbereich, und was muss für ihn angegeben werden?",
+      "back": "- Einteilung von Boden und Fels nach ihrem **Zustand vor dem Lösen**\n  → für Lösen, Laden, Fördern, Einbauen, Verdichten\n- **Homogenbereich** = begrenzter Bereich aus einer oder mehreren Schichten mit **vergleichbaren Eigenschaften für Erdarbeiten**\n  → umweltrelevante Inhaltsstoffe werden berücksichtigt\n- Angaben für Lockerböden (mit Bandbreite), z. B.:\n  - Korngrößenverteilung, Anteil Steine / Blöcke\n  - Wassergehalt, Konsistenz, Lagerungsdichte\n  - Bodengruppe\n- „Homogenbereich 1, 2, 3 …“ sagt allein **nichts über den Boden** aus\n  → für die Kalkulation immer das **Baugrundgutachten** einsehen"
+    },
+    {
+      "id": "4.10",
+      "nr": "4.10",
+      "title": "Alte Bodenklassen",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Welche Bodenklassen nach Lösbarkeit galten früher (bis 2012)?",
+      "back": "- **1** Oberboden (Mutterboden)\n- **2** fließende Bodenarten\n- **3** leicht lösbare Bodenarten (Sand, Kies, ≤ 15 % Feinkorn)\n- **4** mittelschwer lösbare Bodenarten (> 15 % Feinkorn, leicht bis mittelplastisch)\n- **5** schwer lösbare Bodenarten (> 30 % Steine, ausgeprägt plastische Tone)\n- **6** leicht lösbarer Fels und vergleichbare Bodenarten\n- **7** schwer lösbarer Fels\n  → heute ersetzt durch **Homogenbereiche** (in der Fachwelt umstritten)\n\n💡 Je höher die Klasse, desto schwerer zu lösen."
+    },
+    {
+      "id": "4.11",
+      "nr": "4.11",
+      "title": "Bodenansprache",
+      "topic": "Kap. 4 – Benennung und Beschreibung von Bodenarten",
+      "front": "Was versteht man unter Bodenansprache, und wie schätzt man Korngrößen mit bloßem Auge ab?",
+      "back": "- erste Einteilung eines Bodens **vor Ort** durch einfache Handgriffe:\n  - **Sehen** → Korngröße\n  - **Fühlen** → Rauigkeit\n  - **Kneten** → Plastizität\n  - **Riechen** → organische Beimengungen\n- Korngrößen im Vergleich:\n  - **Grobkies**: Hühnerei bis Haselnuss\n  - **Mittelkies**: Haselnuss bis Erbse\n  - **Feinkies**: Erbse bis Streichholzkopf\n  - **Grobsand**: Streichholzkopf bis Grieß\n  - **Mittelsand**: etwa Grieß\n  - **Feinsand**: kleiner als Grieß, gerade noch sichtbar\n\n💡 Was man nicht mehr einzeln sieht, ist Schluff oder Ton."
+    },
+    {
       "id": "5.1",
       "nr": "5.1",
       "title": "Korngrößenverteilung: Verfahren",
@@ -397,7 +486,7 @@
       "title": "Körnungslinie und d₁₀, d₃₀, d₆₀",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie liest man die Körnungslinie, was bedeuten d_{10}, d_{30} und d_{60}, und was sagt die Form der Linie aus?",
-      "back": "- **Körnungslinie** = Summenkurve\n  → x-Achse: Korngröße (logarithmisch), y-Achse: Massenanteil der Körner **kleiner** als diese Korngröße\n- **d_{x}** = Korngröße, bei der die Körnungslinie **x % Massenanteil** erreicht\n  → bei x % auf der y-Achse waagerecht zur Linie, dann senkrecht runter und Korngröße ablesen\n  → Beispiel: d_{60} = 2 mm → **60 %** der Probe sind kleiner als 2 mm\n- damit berechnen (Kap. 4):\n  - **Ungleichförmigkeitszahl** CU = d_{60} / d_{10}\n    → Spannweite der Korngrößen: groß = viele verschiedene Korngrößen, klein = fast alle Körner gleich groß\n  - **Krümmungszahl** CC = d_{30}² / (d_{10} · d_{60})\n    → Verlauf der Linie zwischen d_{10} und d_{60}: außerhalb 1–3 fehlen mittlere Korngrößen oder ein Bereich überwiegt\n- Form der Linie:\n  - **steil** → wenige Korngrößen → **eng gestuft** (CU < 6)\n  - **flach** → viele Korngrößen → **weit gestuft** (CU ≥ 6, 1 ≤ CC ≤ 3)\n  - **mit Knick / Stufe** → Korngrößen fehlen → **intermittierend gestuft**\n\n💡 d_{10} = „wirksame Korngröße“: Die feinsten 10 % bestimmen, wie gut Wasser durchkommt."
+      "back": "- **Körnungslinie** = Summenkurve\n  → x-Achse: Korngröße (logarithmisch), y-Achse: Massenanteil der Körner **kleiner** als diese Korngröße\n- **d_{x}** = Korngröße, bei der die Körnungslinie **x % Massenanteil** erreicht\n  → bei x % auf der y-Achse waagerecht zur Linie, dann senkrecht runter und Korngröße ablesen\n  → Beispiel: d_{60} = 2 mm → **60 %** der Probe sind kleiner als 2 mm\n- damit berechnen (Kap. 4):\n  - **Ungleichförmigkeitszahl** C_{U} = d_{60} / d_{10}\n    → Spannweite der Korngrößen: groß = viele verschiedene Korngrößen, klein = fast alle Körner gleich groß\n  - **Krümmungszahl** C_{C} = d_{30}² / (d_{10} · d_{60})\n    → Verlauf der Linie zwischen d_{10} und d_{60}: außerhalb 1–3 fehlen mittlere Korngrößen oder ein Bereich überwiegt\n- Form der Linie:\n  - **steil** → wenige Korngrößen → **eng gestuft** (C_{U} < 6)\n  - **flach** → viele Korngrößen → **weit gestuft** (C_{U} ≥ 6, 1 ≤ C_{C} ≤ 3)\n  - **mit Knick / Stufe** → Korngrößen fehlen → **intermittierend gestuft**\n\n💡 d_{10} = „wirksame Korngröße“: Die feinsten 10 % bestimmen, wie gut Wasser durchkommt."
     },
     {
       "id": "5.6",
@@ -1401,13 +1490,13 @@
       "id": "kap05-10",
       "ref": "Karte 5.5",
       "type": "cloze",
-      "question": "CU = {{d_{60}}} / {{d_{10}}} und CC = {{d_{30}}}² / ({{d_{10}}} · {{d_{60}}})",
+      "question": "C_{U} = {{d_{60}}} / {{d_{10}}} und C_{C} = {{d_{30}}}² / ({{d_{10}}} · {{d_{60}}})",
       "topic": "Kap. 5 – Laborversuche"
     },
     {
       "id": "kap05-11",
       "ref": "Karte 5.5",
-      "question": "Was sagt eine große Ungleichförmigkeitszahl CU aus?",
+      "question": "Was sagt eine große Ungleichförmigkeitszahl C_{U} aus?",
       "options": [
         "Fast alle Körner sind gleich groß.",
         "Der Boden enthält viele verschiedene Korngrößen.",
@@ -1423,14 +1512,14 @@
       "id": "kap05-12",
       "ref": "Karte 5.5",
       "type": "calc",
-      "question": "Aus einer Körnungslinie liest du ab: Bei 0,08 mm erreicht die Linie 10 %, bei 0,2 mm 30 %, bei 0,5 mm 60 %.\n- a) Gib d_{10}, d_{30} und d_{60} an.\n- b) Berechne CU und CC.\n- c) Wie ist der Boden gestuft?",
+      "question": "Aus einer Körnungslinie liest du ab: Bei 0,08 mm erreicht die Linie 10 %, bei 0,2 mm 30 %, bei 0,5 mm 60 %.\n- a) Gib d_{10}, d_{30} und d_{60} an.\n- b) Berechne C_{U} und C_{C}.\n- c) Wie ist der Boden gestuft?",
       "fields": [
         {
-          "label": "b) CU =",
+          "label": "b) C_{U} =",
           "value": 6.25
         },
         {
-          "label": "b) CC =",
+          "label": "b) C_{C} =",
           "value": 1
         },
         {
@@ -1443,21 +1532,21 @@
           "answer": "weit gestuft"
         }
       ],
-      "explanation": "- a) d_{10} = 0,08 mm, d_{30} = 0,2 mm, d_{60} = 0,5 mm\n- b) CU = 0,5 / 0,08 = **6,25**; CC = 0,2² / (0,08 · 0,5) = 0,04 / 0,04 = **1,0**\n- c) CU ≥ 6 und 1 ≤ CC ≤ 3 → **weit gestuft**",
+      "explanation": "- a) d_{10} = 0,08 mm, d_{30} = 0,2 mm, d_{60} = 0,5 mm\n- b) C_{U} = 0,5 / 0,08 = **6,25**; C_{C} = 0,2² / (0,08 · 0,5) = 0,04 / 0,04 = **1,0**\n- c) C_{U} ≥ 6 und 1 ≤ C_{C} ≤ 3 → **weit gestuft**",
       "topic": "Kap. 5 – Laborversuche"
     },
     {
       "id": "kap05-13",
       "ref": "Karte 5.5",
       "type": "calc",
-      "question": "Ordne die drei Böden ein (eng / weit / intermittierend gestuft). Rechne CU und CC.\n\n| Boden | d_{10} [mm] | d_{30} [mm] | d_{60} [mm] |\n|---|---|---|---|\n| A | 0,1 | 0,3 | 0,8 |\n| B | 0,2 | 0,25 | 0,4 |\n| C | 0,1 | 0,8 | 2,0 |",
+      "question": "Ordne die drei Böden ein (eng / weit / intermittierend gestuft). Rechne C_{U} und C_{C}.\n\n| Boden | d_{10} [mm] | d_{30} [mm] | d_{60} [mm] |\n|---|---|---|---|\n| A | 0,1 | 0,3 | 0,8 |\n| B | 0,2 | 0,25 | 0,4 |\n| C | 0,1 | 0,8 | 2,0 |",
       "fields": [
         {
-          "label": "A: CU =",
+          "label": "A: C_{U} =",
           "value": 8
         },
         {
-          "label": "A: CC =",
+          "label": "A: C_{C} =",
           "value": 1.13
         },
         {
@@ -1470,7 +1559,7 @@
           "answer": "weit gestuft"
         },
         {
-          "label": "B: CU =",
+          "label": "B: C_{U} =",
           "value": 2
         },
         {
@@ -1483,11 +1572,11 @@
           "answer": "eng gestuft"
         },
         {
-          "label": "C: CU =",
+          "label": "C: C_{U} =",
           "value": 20
         },
         {
-          "label": "C: CC =",
+          "label": "C: C_{C} =",
           "value": 3.2
         },
         {
@@ -1500,15 +1589,15 @@
           "answer": "intermittierend gestuft"
         }
       ],
-      "explanation": "- **A:** CU = 0,8 / 0,1 = **8**; CC = 0,09 / 0,08 ≈ **1,13** → CU ≥ 6, CC zwischen 1 und 3 → **weit gestuft**\n- **B:** CU = 0,4 / 0,2 = **2** → CU < 6 → **eng gestuft** (CC ≈ 0,78 spielt dann keine Rolle)\n- **C:** CU = 2,0 / 0,1 = **20**; CC = 0,64 / 0,2 = **3,2** → CU ≥ 6, aber CC > 3 → **intermittierend gestuft**",
+      "explanation": "- **A:** C_{U} = 0,8 / 0,1 = **8**; C_{C} = 0,09 / 0,08 ≈ **1,13** → C_{U} ≥ 6, C_{C} zwischen 1 und 3 → **weit gestuft**\n- **B:** C_{U} = 0,4 / 0,2 = **2** → C_{U} < 6 → **eng gestuft** (C_{C} ≈ 0,78 spielt dann keine Rolle)\n- **C:** C_{U} = 2,0 / 0,1 = **20**; C_{C} = 0,64 / 0,2 = **3,2** → C_{U} ≥ 6, aber C_{C} > 3 → **intermittierend gestuft**",
       "topic": "Kap. 5 – Laborversuche"
     },
     {
       "id": "kap05-14",
       "ref": "Karte 5.5",
-      "question": "Ein Boden mit CU = 20 ist immer weit gestuft.",
+      "question": "Ein Boden mit C_{U} = 20 ist immer weit gestuft.",
       "correct": false,
-      "explanation": "Auch CC muss zwischen 1 und 3 liegen. Liegt CC außerhalb, ist der Boden **intermittierend gestuft** (siehe Boden C in Frage 13).",
+      "explanation": "Auch C_{C} muss zwischen 1 und 3 liegen. Liegt C_{C} außerhalb, ist der Boden **intermittierend gestuft** (siehe Boden C in Frage 13).",
       "topic": "Kap. 5 – Laborversuche"
     },
     {

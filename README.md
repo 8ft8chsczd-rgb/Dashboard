@@ -136,7 +136,7 @@ Zwei Möglichkeiten, beide funktionieren:
 - Zwischenüberschrift: Zeile nur aus `**Fett**` (z. B. `**Ablauf**`)
 - Merkhilfe: Zeile mit `💡` beginnen → farbig hinterlegt
 - Warnhinweis: Zeile mit `⚠️` oder `Achtung:` beginnen → orange hinterlegt
-- **Fett**: `**Text**`, *kursiv*: `*Text*`
+- **Fett**: `**Text**`, *kursiv*: `*Text*`, Sternchen ohne Formatierung: `\*` (z. B. `SU\*`)
 - Tiefgestellt: `f_{ck}` → f<sub>ck</sub>, hochgestellt: `m^2` oder `m^{-1}` → m<sup>2</sup>
 
 Passt ein langer Text nicht auf die Karte, wird die Schrift etwas kleiner; reicht das nicht, lässt sich die Karte scrollen (unten blendet der Text dann sanft aus).
