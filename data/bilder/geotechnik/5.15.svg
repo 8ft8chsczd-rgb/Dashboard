@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Dreiphasensystem Boden: Feststoff, Wasser und Luft mit Porenanteil, Porenzahl, Sättigungsgrad und Wassergehalt">
+<title>Dreiphasensystem Boden: Feststoff, Wasser und Luft mit Porenanteil, Porenzahl, Sättigungsgrad und Wassergehalt</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity=".8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity=".8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity=".7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="os" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ff9f0a"/></marker>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".38"/><circle cx="4" cy="4" r="2.4" fill="#d8bf98" fill-opacity=".55"/><circle cx="11" cy="10.5" r="2" fill="#d8bf98" fill-opacity=".55"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="8" stroke="#ebebf5" stroke-opacity=".35" stroke-width="1.5"/></pattern>
+</defs>
+<rect x="300.0" y="50.0" width="170.0" height="70.0" fill="#ebebf5" fill-opacity=".08" stroke="#ebebf5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="300.0" y="120.0" width="170.0" height="100.0" fill="#64d2ff" fill-opacity=".28" stroke="#ebebf5" stroke-opacity=".6" stroke-width="2"/>
+<rect x="300.0" y="220.0" width="170.0" height="160.0" fill="url(#grain)" stroke="#ebebf5" stroke-opacity=".6" stroke-width="2"/>
+<text class="lb" x="385.0" y="92.0" text-anchor="middle">Luft</text>
+<text class="lb" x="385.0" y="177.0" text-anchor="middle">Wasser</text>
+<text class="lb" x="385.0" y="307.0" text-anchor="middle">Feststoff</text>
+<text class="sm" x="300.0" y="30.0" text-anchor="end">Volumen</text>
+<text class="lb it" x="286.0" y="92.0" text-anchor="end">V<tspan dy="6" font-size="72%">L</tspan></text>
+<text class="lb it" x="286.0" y="177.0" text-anchor="end">V<tspan dy="6" font-size="72%">W</tspan></text>
+<text class="lb it" x="286.0" y="307.0" text-anchor="end">V<tspan dy="6" font-size="72%">k</tspan></text>
+<line class="dim" x1="220" y1="50" x2="220" y2="220" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it or" x="208.0" y="142.0" text-anchor="end">V<tspan dy="6" font-size="72%">P</tspan></text>
+<text class="sm" x="208.0" y="165.0" text-anchor="end">Poren</text>
+<line class="dim" x1="130" y1="50" x2="130" y2="380" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="118.0" y="222.0" text-anchor="end">V</text>
+<text class="sm" x="118.0" y="245.0" text-anchor="end">gesamt</text>
+<text class="sm" x="470.0" y="30.0" text-anchor="start">Masse</text>
+<text class="lb it" x="484.0" y="92.0" text-anchor="start">m ≈ 0</text>
+<text class="lb it" x="484.0" y="177.0" text-anchor="start">m<tspan dy="6" font-size="72%">w</tspan></text>
+<text class="lb it" x="484.0" y="307.0" text-anchor="start">m<tspan dy="6" font-size="72%">d</tspan></text>
+<line class="dim" x1="560" y1="120" x2="560" y2="380" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="574.0" y="257.0" text-anchor="start">m</text>
+<text class="lb it or" x="640.0" y="92.0" text-anchor="start">n = V<tspan dy="6" font-size="72%">P</tspan><tspan dy="-6"> / V</tspan></text>
+<text class="sm" x="640.0" y="116.0" text-anchor="start">Poren / Gesamt</text>
+<text class="lb it or" x="640.0" y="174.0" text-anchor="start">e = V<tspan dy="6" font-size="72%">P</tspan><tspan dy="-6"> / V</tspan><tspan dy="6" font-size="72%">k</tspan></text>
+<text class="sm" x="640.0" y="198.0" text-anchor="start">Poren / Feststoff</text>
+<text class="lb it" x="640.0" y="256.0" text-anchor="start">S<tspan dy="6" font-size="72%">r</tspan><tspan dy="-6"> = V</tspan><tspan dy="6" font-size="72%">W</tspan><tspan dy="-6"> / V</tspan><tspan dy="6" font-size="72%">P</tspan></text>
+<text class="sm" x="640.0" y="280.0" text-anchor="start">Wasser / Poren</text>
+<text class="lb it" x="640.0" y="338.0" text-anchor="start">w = m<tspan dy="6" font-size="72%">w</tspan><tspan dy="-6"> / m</tspan><tspan dy="6" font-size="72%">d</tspan></text>
+<text class="sm" x="640.0" y="362.0" text-anchor="start">Wasser / Trockenmasse</text>
+</svg>

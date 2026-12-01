@@ -486,7 +486,8 @@
       "title": "Körnungslinie und d₁₀, d₃₀, d₆₀",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie liest man die Körnungslinie, was bedeuten d_{10}, d_{30} und d_{60}, und was sagt die Form der Linie aus?",
-      "back": "- **Körnungslinie** = Summenkurve\n  → x-Achse: Korngröße (logarithmisch), y-Achse: Massenanteil der Körner **kleiner** als diese Korngröße\n- **d_{x}** = Korngröße, bei der die Körnungslinie **x % Massenanteil** erreicht\n  → bei x % auf der y-Achse waagerecht zur Linie, dann senkrecht runter und Korngröße ablesen\n  → Beispiel: d_{60} = 2 mm → **60 %** der Probe sind kleiner als 2 mm\n- damit berechnen (Kap. 4):\n  - **Ungleichförmigkeitszahl** C_{U} = d_{60} / d_{10}\n    → Spannweite der Korngrößen: groß = viele verschiedene Korngrößen, klein = fast alle Körner gleich groß\n  - **Krümmungszahl** C_{C} = d_{30}² / (d_{10} · d_{60})\n    → Verlauf der Linie zwischen d_{10} und d_{60}: außerhalb 1–3 fehlen mittlere Korngrößen oder ein Bereich überwiegt\n- Form der Linie:\n  - **steil** → wenige Korngrößen → **eng gestuft** (C_{U} < 6)\n  - **flach** → viele Korngrößen → **weit gestuft** (C_{U} ≥ 6, 1 ≤ C_{C} ≤ 3)\n  - **mit Knick / Stufe** → Korngrößen fehlen → **intermittierend gestuft**\n\n💡 d_{10} = „wirksame Korngröße“: Die feinsten 10 % bestimmen, wie gut Wasser durchkommt."
+      "back": "- **Körnungslinie** = Summenkurve\n  → x-Achse: Korngröße (logarithmisch), y-Achse: Massenanteil der Körner **kleiner** als diese Korngröße\n- **d_{x}** = Korngröße, bei der die Körnungslinie **x % Massenanteil** erreicht\n  → bei x % auf der y-Achse waagerecht zur Linie, dann senkrecht runter und Korngröße ablesen\n  → Beispiel: d_{60} = 2 mm → **60 %** der Probe sind kleiner als 2 mm\n- damit berechnen (Kap. 4):\n  - **Ungleichförmigkeitszahl** C_{U} = d_{60} / d_{10}\n    → Spannweite der Korngrößen: groß = viele verschiedene Korngrößen, klein = fast alle Körner gleich groß\n  - **Krümmungszahl** C_{C} = d_{30}² / (d_{10} · d_{60})\n    → Verlauf der Linie zwischen d_{10} und d_{60}: außerhalb 1–3 fehlen mittlere Korngrößen oder ein Bereich überwiegt\n- Form der Linie:\n  - **steil** → wenige Korngrößen → **eng gestuft** (C_{U} < 6)\n  - **flach** → viele Korngrößen → **weit gestuft** (C_{U} ≥ 6, 1 ≤ C_{C} ≤ 3)\n  - **mit Knick / Stufe** → Korngrößen fehlen → **intermittierend gestuft**\n\n💡 d_{10} = „wirksame Korngröße“: Die feinsten 10 % bestimmen, wie gut Wasser durchkommt.",
+      "backImage": "bilder/geotechnik/5.5.svg"
     },
     {
       "id": "5.6",
@@ -510,7 +511,8 @@
       "title": "Konsistenz und Zustandsgrenzen",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Welche Zustandsformen kann ein bindiger Boden annehmen, und wo liegen die Zustandsgrenzen nach Atterberg?",
-      "back": "- mit steigendem Wassergehalt wird ein bindiger Boden immer weicher\n  → **Tragfähigkeit nimmt ab**\n- Zustandsformen: **fest – halbfest – steif – weich – breiig – flüssig**\n  → steif, weich, breiig = **bildsamer Bereich**\n- Zustandsgrenzen:\n  - **Schrumpfgrenze w_{S}**: fest ↔ halbfest\n  - **Ausrollgrenze w_{P}**: halbfest ↔ bildsam\n  - **Fließgrenze w_{L}**: bildsam ↔ flüssig\n\n💡 S – P – L: Schrumpfen, Plastisch, Liquid (flüssig), von trocken nach nass"
+      "back": "- mit steigendem Wassergehalt wird ein bindiger Boden immer weicher\n  → **Tragfähigkeit nimmt ab**\n- Zustandsformen: **fest – halbfest – steif – weich – breiig – flüssig**\n  → steif, weich, breiig = **bildsamer Bereich**\n- Zustandsgrenzen:\n  - **Schrumpfgrenze w_{S}**: fest ↔ halbfest\n  - **Ausrollgrenze w_{P}**: halbfest ↔ bildsam\n  - **Fließgrenze w_{L}**: bildsam ↔ flüssig\n\n💡 S – P – L: Schrumpfen, Plastisch, Liquid (flüssig), von trocken nach nass",
+      "backImage": "bilder/geotechnik/5.8.svg"
     },
     {
       "id": "5.9",
@@ -534,7 +536,8 @@
       "title": "Plastizitätszahl und Konsistenzzahl",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie berechnet man Plastizitätszahl und Konsistenzzahl, und wie ordnet man die Konsistenz ein?",
-      "back": "- **Plastizitätszahl** I_{P} = w_{L} − w_{P}\n  → Breite des bildsamen Bereichs\n- **Konsistenzzahl** I_{C} = (w_{L} − w) / (w_{L} − w_{P}) = (w_{L} − w) / I_{P}\n  → mit natürlichem Wassergehalt w\n- Einordnung (Konsistenzbalken, mit Skript-Abb. 5.3.3 abgleichen):\n  - I_{C} < 0 → flüssig\n  - 0–0,5 → breiig\n  - 0,5–0,75 → weich\n  - 0,75–1,0 → steif\n  - > 1,0 → halbfest (bis zur Schrumpfgrenze), darunter fest\n- Grenzen werden an **aufbereiteten** Proben bestimmt\n  → im ungestörten Zustand ist der Boden meist **günstiger**, als I_{C} vermuten lässt\n\n💡 I_{C} = 1 bedeutet w = w_{P}, I_{C} = 0 bedeutet w = w_{L}."
+      "back": "- **Plastizitätszahl** I_{P} = w_{L} − w_{P}\n  → Breite des bildsamen Bereichs\n- **Konsistenzzahl** I_{C} = (w_{L} − w) / (w_{L} − w_{P}) = (w_{L} − w) / I_{P}\n  → mit natürlichem Wassergehalt w\n- Einordnung (Konsistenzbalken, mit Skript-Abb. 5.3.3 abgleichen):\n  - I_{C} < 0 → flüssig\n  - 0–0,5 → breiig\n  - 0,5–0,75 → weich\n  - 0,75–1,0 → steif\n  - > 1,0 → halbfest (bis zur Schrumpfgrenze), darunter fest\n- Grenzen werden an **aufbereiteten** Proben bestimmt\n  → im ungestörten Zustand ist der Boden meist **günstiger**, als I_{C} vermuten lässt\n\n💡 I_{C} = 1 bedeutet w = w_{P}, I_{C} = 0 bedeutet w = w_{L}.",
+      "backImage": "bilder/geotechnik/5.11.svg"
     },
     {
       "id": "5.12",
@@ -542,7 +545,8 @@
       "title": "Plastizitätsdiagramm nach Casagrande",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie werden feinkörnige Böden mit dem Plastizitätsdiagramm klassifiziert?",
-      "back": "- Achsen: **w_{L}** (x) und **I_{P}** (y)\n  → Lage des Punkts ergibt die **Bodengruppe**\n- **A-Linie** trennt Ton (oberhalb) von Schluff (unterhalb)\n- Fließgrenze bestimmt die Plastizität (mit Skript-Abb. 5.3.5 abgleichen):\n  - w_{L} < 35 % → leicht plastisch (TL, UL)\n  - 35–50 % → mittelplastisch (TM, UM)\n  - > 50 % → ausgeprägt plastisch (TA, UA)\n\n💡 Hoch im Diagramm = Ton, weit rechts = stark plastisch."
+      "back": "- Achsen: **w_{L}** (x) und **I_{P}** (y)\n  → Lage des Punkts ergibt die **Bodengruppe**\n- **A-Linie** trennt Ton (oberhalb) von Schluff (unterhalb)\n- Fließgrenze bestimmt die Plastizität (mit Skript-Abb. 5.3.5 abgleichen):\n  - w_{L} < 35 % → leicht plastisch (TL, UL)\n  - 35–50 % → mittelplastisch (TM, UM)\n  - > 50 % → ausgeprägt plastisch (TA, UA)\n\n💡 Hoch im Diagramm = Ton, weit rechts = stark plastisch.",
+      "backImage": "bilder/geotechnik/5.12.svg"
     },
     {
       "id": "5.13",
@@ -566,7 +570,8 @@
       "title": "Porenanteil und Porenzahl",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Was sind Porenanteil n und Porenzahl e, und wie hängen sie zusammen?",
-      "back": "- Boden = **Dreiphasensystem**: Feststoff V_{k} + Wasser V_{W} + Luft V_{L}\n- **Porenanteil** n = Porenvolumen / **Gesamtvolumen**\n  → n = 1 − ρ_{d} / ρ_{s}\n- **Porenzahl** e = Porenvolumen / **Feststoffvolumen**\n  → e = ρ_{s} / ρ_{d} − 1\n- Umrechnung: **n = e / (1 + e)**, **e = n / (1 − n)**\n- beide **ohne Einheit**\n\n💡 n bezieht sich aufs Ganze, e auf die Körner. Deshalb ist e immer größer als n."
+      "back": "- Boden = **Dreiphasensystem**: Feststoff V_{k} + Wasser V_{W} + Luft V_{L}\n- **Porenanteil** n = Porenvolumen / **Gesamtvolumen**\n  → n = 1 − ρ_{d} / ρ_{s}\n- **Porenzahl** e = Porenvolumen / **Feststoffvolumen**\n  → e = ρ_{s} / ρ_{d} − 1\n- Umrechnung: **n = e / (1 + e)**, **e = n / (1 − n)**\n- beide **ohne Einheit**\n\n💡 n bezieht sich aufs Ganze, e auf die Körner. Deshalb ist e immer größer als n.",
+      "backImage": "bilder/geotechnik/5.15.svg"
     },
     {
       "id": "5.16",
@@ -574,7 +579,8 @@
       "title": "Sättigungsgrad",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie berechnet man den wasser- und luftgefüllten Porenanteil und den Sättigungsgrad?",
-      "back": "- wassergefüllter Porenanteil n_{W} = (ρ_{d} / ρ_{w}) · w\n- luftgefüllter Porenanteil n_{L} = n − n_{W}\n- **Sättigungsgrad** S_{r} = n_{W} / n = (ρ_{d} · w) / (ρ_{w} · n)\n  → S_{r} = 1 bedeutet: alle Poren mit Wasser gefüllt"
+      "back": "- wassergefüllter Porenanteil n_{W} = (ρ_{d} / ρ_{w}) · w\n- luftgefüllter Porenanteil n_{L} = n − n_{W}\n- **Sättigungsgrad** S_{r} = n_{W} / n = (ρ_{d} · w) / (ρ_{w} · n)\n  → S_{r} = 1 bedeutet: alle Poren mit Wasser gefüllt",
+      "backImage": "bilder/geotechnik/5.16.svg"
     },
     {
       "id": "5.17",
@@ -598,7 +604,8 @@
       "title": "Proctordichte",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Was sind Proctordichte und optimaler Wassergehalt?",
-      "back": "- **Proctordichte** ρ_{Pr} = größte Trockendichte, die ein Boden mit einer **festgelegten Verdichtungsenergie** erreicht\n- **optimaler Wassergehalt** w_{Pr} = Wassergehalt, bei dem diese Dichte erreicht wird\n- einfacher Proctorversuch: ca. **0,6 MNm/m³**\n  → entspricht üblichen Verdichtungsgeräten auf der Baustelle\n- modifizierter Versuch: ca. **2,7 MNm/m³**\n  → schwere Geräte, selten durchgeführt\n\n💡 Zu trocken: Körner reiben. Zu nass: Wasser nimmt Platz ein. Dazwischen liegt das Optimum."
+      "back": "- **Proctordichte** ρ_{Pr} = größte Trockendichte, die ein Boden mit einer **festgelegten Verdichtungsenergie** erreicht\n- **optimaler Wassergehalt** w_{Pr} = Wassergehalt, bei dem diese Dichte erreicht wird\n- einfacher Proctorversuch: ca. **0,6 MNm/m³**\n  → entspricht üblichen Verdichtungsgeräten auf der Baustelle\n- modifizierter Versuch: ca. **2,7 MNm/m³**\n  → schwere Geräte, selten durchgeführt\n\n💡 Zu trocken: Körner reiben. Zu nass: Wasser nimmt Platz ein. Dazwischen liegt das Optimum.",
+      "backImage": "bilder/geotechnik/5.19.svg"
     },
     {
       "id": "5.20",
@@ -606,7 +613,8 @@
       "title": "Proctorversuch: Durchführung",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Wie läuft der Proctorversuch ab, und wie wertet man ihn aus?",
-      "back": "1. Probe mit Wassergehalt **deutlich unter** dem erwarteten Optimum lagenweise in den Versuchszylinder einbauen\n   → mit genormtem **Stampfer** (definiertes Fallgewicht, Fallhöhe) verdichten\n2. Aufsatzring ab, abstreifen, wiegen → ρ = m / V\n3. Wassergehalt bestimmen → ρ_{d} = ρ / (1 + w)\n4. Wassergehalt um **Δw = 2–3 %** erhöhen, wiederholen\n   → mindestens **4-mal**, bis die Masse im Zylinder deutlich abnimmt\n5. ρ_{d} über w auftragen, **Ausgleichsparabel**\n   → **Scheitel** = Proctordichte ρ_{Pr} und optimaler Wassergehalt w_{Pr}"
+      "back": "1. Probe mit Wassergehalt **deutlich unter** dem erwarteten Optimum lagenweise in den Versuchszylinder einbauen\n   → mit genormtem **Stampfer** (definiertes Fallgewicht, Fallhöhe) verdichten\n2. Aufsatzring ab, abstreifen, wiegen → ρ = m / V\n3. Wassergehalt bestimmen → ρ_{d} = ρ / (1 + w)\n4. Wassergehalt um **Δw = 2–3 %** erhöhen, wiederholen\n   → mindestens **4-mal**, bis die Masse im Zylinder deutlich abnimmt\n5. ρ_{d} über w auftragen, **Ausgleichsparabel**\n   → **Scheitel** = Proctordichte ρ_{Pr} und optimaler Wassergehalt w_{Pr}",
+      "backImage": "bilder/geotechnik/5.20.svg"
     },
     {
       "id": "5.21",
@@ -614,7 +622,8 @@
       "title": "Verdichtungsgrad",
       "topic": "Kap. 5 – Laborversuche",
       "front": "Was ist der Verdichtungsgrad, welcher Wert wird meist gefordert, und was zeigt die Proctorkurve noch?",
-      "back": "- **Verdichtungsgrad** D_{Pr} = ρ_{d} / ρ_{Pr}\n  → Maß für die **Güte der Verdichtung** im Erdbau\n- üblich gefordert: **D_{Pr} ≥ 0,95** (95 %)\n  → sonst spätere **Sackungen** möglich\n- Form der Proctorkurve zeigt die **Empfindlichkeit gegenüber Wassergehaltsschwankungen**\n  → grobkörnig: flache Kurve, gut verdichtbar über weiten Wassergehaltsbereich\n  → feinkörnig: steile Kurve, schon ein Regenschauer erschwert die Verdichtung"
+      "back": "- **Verdichtungsgrad** D_{Pr} = ρ_{d} / ρ_{Pr}\n  → Maß für die **Güte der Verdichtung** im Erdbau\n- üblich gefordert: **D_{Pr} ≥ 0,95** (95 %)\n  → sonst spätere **Sackungen** möglich\n- Form der Proctorkurve zeigt die **Empfindlichkeit gegenüber Wassergehaltsschwankungen**\n  → grobkörnig: flache Kurve, gut verdichtbar über weiten Wassergehaltsbereich\n  → feinkörnig: steile Kurve, schon ein Regenschauer erschwert die Verdichtung",
+      "backImage": "bilder/geotechnik/5.21.svg"
     },
     {
       "id": "5.22",
