@@ -127,6 +127,13 @@ Zwei Möglichkeiten, beide funktionieren:
 - Formate: PNG, JPG, WebP oder SVG (SVG bitte mit `width`/`height`). Am besten auf ca. 1600 px Breite verkleinern, damit die App schnell bleibt.
 - Skizzen werden beim ersten Öffnen für die Offline-Nutzung gespeichert.
 
+**Selbst gezeichnete Skizzen (SVG):** Die Skizzen der Geotechnik-Karten werden per Skript erzeugt: `tools/skizzen/<fach>_kapNN.py` (ein Skript pro Kapitel) mit dem gemeinsamen Baukasten `tools/skizzen/svgkit.py`. Er legt Farben, Schriften, Pfeile, Schraffuren und Federn für den Dark Mode fest.
+
+```
+python3 tools/skizzen/geotechnik_kap06.py    # schreibt data/bilder/geotechnik/6.3.svg …
+node tools/import.mjs geotechnik             # hängt die Skizzen an die Karten
+```
+
 ### Formatierung in Texten
 
 - Zeilenumbruch: `\n`, Leerzeile: `\n\n`

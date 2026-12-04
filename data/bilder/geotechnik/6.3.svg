@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="530" viewBox="0 0 900 530" role="img" aria-label="Wirksame Spannung, Porenwasserdruck und totale Spannung über die Tiefe mit Grundwasserspiegel">
+<title>Wirksame Spannung, Porenwasserdruck und totale Spannung über die Tiefe mit Grundwasserspiegel</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+</defs>
+<rect x="40.0" y="100.0" width="150.0" height="370.0" fill="url(#sand)"/>
+<rect x="40.0" y="248.0" width="150.0" height="222.0" fill="#64d2ff" fill-opacity=".16"/>
+<line class="axis" x1="40.0" y1="100.0" x2="190.0" y2="100.0" style="stroke:#d8bf98;stroke-opacity:1;stroke-width:3"/>
+<text class="sm" x="115.0" y="72.0" text-anchor="middle">Boden</text>
+<text class="big it" x="115.0" y="176.0" text-anchor="middle">γ</text>
+<text class="sm" x="115.0" y="200.0" text-anchor="middle">feucht</text>
+<text class="big it" x="115.0" y="360.0" text-anchor="middle">γ'</text>
+<text class="sm" x="115.0" y="384.0" text-anchor="middle">unter Auftrieb</text>
+<line class="axis" x1="40.0" y1="248.0" x2="190.0" y2="248.0" style="stroke:#64d2ff;stroke-opacity:1;stroke-width:2.5"/>
+<line class="dash" x1="200.0" y1="248.0" x2="870.0" y2="248.0" style="stroke:#64d2ff;stroke-opacity:.55"/>
+<path d="M155.0,231.0 L175.0,231.0 L165.0,247.0 Z M157.0,254.0 L173.0,254.0 M161.0,260.0 L169.0,260.0" fill="none" stroke="#64d2ff" stroke-width="2"/>
+<line class="dim" x1="212.0" y1="100.0" x2="212.0" y2="248.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="220.0" y="181.0" text-anchor="start">z<tspan dy="6" font-size="72%">1</tspan></text>
+<line x1="22.0" y1="100.0" x2="22.0" y2="500.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="22.0" y="524.0" text-anchor="middle">z</text>
+<line class="dash" x1="22.0" y1="470.0" x2="190.0" y2="470.0"/>
+<line class="axis" x1="290.0" y1="100.0" x2="290.0" y2="478.0"/>
+<line x1="290.0" y1="100.0" x2="468.0" y2="100.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb" x="290.0" y="72.0" text-anchor="start">σ<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6">' (wirksam)</tspan></text>
+<polygon points="290.0,100.0 350.8,248.0 403.6,470.0 290.0,470.0" fill="#d8bf98" fill-opacity=".3" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round"/>
+<text class="sm" x="360.8" y="240.0" text-anchor="start">γ · z<tspan dy="6" font-size="72%">1</tspan></text>
+<text class="sm" x="290.0" y="502.0" text-anchor="start">γ · z<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> + γ' · (z − z</tspan><tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> )</tspan></text>
+<line class="axis" x1="505.0" y1="100.0" x2="505.0" y2="478.0"/>
+<line x1="505.0" y1="100.0" x2="683.0" y2="100.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb" x="505.0" y="72.0" text-anchor="start">u (Porenwasser)</text>
+<polygon points="505.0,248.0 553.0,470.0 505.0,470.0" fill="#64d2ff" fill-opacity=".3" stroke="#64d2ff" stroke-width="3" stroke-linejoin="round"/>
+<text class="sm" x="515.0" y="180.0" text-anchor="start">u = 0</text>
+<text class="sm" x="505.0" y="502.0" text-anchor="start">γ<tspan dy="6" font-size="72%">w</tspan><tspan dy="-6"> · (z − z</tspan><tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> )</tspan></text>
+<line class="axis" x1="690.0" y1="100.0" x2="690.0" y2="478.0"/>
+<line x1="690.0" y1="100.0" x2="868.0" y2="100.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb" x="690.0" y="72.0" text-anchor="start">σ<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6"> (total)</tspan></text>
+<polygon points="690.0,100.0 750.8,248.0 803.6,470.0 690.0,470.0" fill="#d8bf98" fill-opacity=".3"/>
+<polygon points="750.8,248.0 851.6,470.0 803.6,470.0" fill="#64d2ff" fill-opacity=".3"/>
+<path d="M690.0,100.0 L750.8,248.0 L851.6,470.0" fill="none" stroke="#ff9f0a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="sm" x="690.0" y="502.0" text-anchor="start">σ<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6">' + u</tspan></text>
+<text class="big" x="458.3" y="330.0" text-anchor="middle">+</text>
+<text class="big" x="625.5" y="330.0" text-anchor="middle">=</text>
+</svg>

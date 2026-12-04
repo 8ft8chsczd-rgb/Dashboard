@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-label="Druck-Setzungslinie mit Erst-, Ent- und Wiederbelastung und Steifemodul als Sekante">
+<title>Druck-Setzungslinie mit Erst-, Ent- und Wiederbelastung und Steifemodul als Sekante</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="110.0" y1="90.0" x2="800.0" y2="90.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="110.0" y1="90.0" x2="110.0" y2="470.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="ax" x="800.0" y="74.0" text-anchor="end">Auflastspannung σ</text>
+<text class="ax" x="78.0" y="280.0" text-anchor="middle" transform="rotate(-90 78.0 280.0)">bezogene Setzung s' = s / h<tspan dy="6" font-size="72%">a</tspan></text>
+<path d="M110.0,90.0 L117.2,99.3 L124.4,108.3 L131.7,117.1 L138.9,125.6 L146.1,133.9 L153.3,141.9 L160.6,149.7 L167.8,157.3 L175.0,164.6 L182.2,171.7 L189.4,178.7 L196.7,185.4 L203.9,191.9 L211.1,198.3 L218.3,204.4 L225.6,210.4 L232.8,216.2 L240.0,221.9 L247.2,227.3 L254.4,232.7 L261.7,237.8 L268.9,242.8 L276.1,247.7 L283.3,252.4 L290.6,257.0 L297.8,261.5 L305.0,265.8 L312.2,270.0 L319.4,274.1 L326.7,278.1 L333.9,281.9 L341.1,285.6 L348.3,289.3 L355.6,292.8 L362.8,296.2 L370.0,299.5 L377.2,302.8 L384.4,305.9 L391.7,308.9 L398.9,311.9 L406.1,314.8 L413.3,317.5 L420.6,320.2 L427.8,322.9 L435.0,325.4 L442.2,327.9 L449.4,330.3 L456.7,332.6 L463.9,334.9 L471.1,337.1 L478.3,339.2 L485.6,341.3 L492.8,343.3 L500.0,345.3 L507.2,347.2 L514.4,349.0 L521.7,350.8 L528.9,352.6 L536.1,354.2 L543.3,355.9 L550.6,357.5 L557.8,359.0 L565.0,360.5 L572.2,362.0 L579.4,363.4 L586.7,364.8 L593.9,366.1 L601.1,367.4 L608.3,368.7 L615.6,369.9 L622.8,371.1 L630.0,372.2 L637.2,373.3 L644.4,374.4 L651.7,375.5 L658.9,376.5 L666.1,377.5 L673.3,378.5 L680.6,379.4 L687.8,380.3 L695.0,381.2 L702.2,382.1 L709.4,382.9 L716.7,383.7 L723.9,384.5 L731.1,385.2 L738.3,386.0 L745.6,386.7 L752.8,387.4 L760.0,388.1" fill="none" stroke="#d8bf98" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615.6,369.9 L608.3,369.6 L601.1,369.3 L593.9,369.0 L586.7,368.7 L579.4,368.4 L572.2,368.0 L565.0,367.7 L557.8,367.4 L550.6,367.1 L543.3,366.8 L536.1,366.4 L528.9,366.1 L521.7,365.8 L514.4,365.4 L507.2,365.1 L500.0,364.8 L492.8,364.4 L485.6,364.1 L478.3,363.7 L471.1,363.4 L463.9,363.0 L456.7,362.7 L449.4,362.3 L442.2,361.9 L435.0,361.6 L427.8,361.2 L420.6,360.8 L413.3,360.4 L406.1,360.0 L398.9,359.6 L391.7,359.2 L384.4,358.8 L377.2,358.4 L370.0,358.0 L362.8,357.6 L355.6,357.1 L348.3,356.7 L341.1,356.3 L333.9,355.8 L326.7,355.4 L319.4,354.9 L312.2,354.4 L305.0,354.0 L297.8,353.5 L290.6,353.0 L283.3,352.5 L276.1,352.0 L268.9,351.4 L261.7,350.9 L254.4,350.3 L247.2,349.8 L240.0,349.2 L232.8,348.6 L225.6,348.0 L218.3,347.3 L211.1,346.7 L203.9,346.0 L196.7,345.3 L189.4,344.5 L182.2,343.8 L175.0,342.9 L167.8,342.1 L160.6,341.2 L153.3,340.2 L146.1,339.1 L138.9,337.9 L131.7,336.6 L124.4,335.0 L117.2,332.9 L110.0,327.9" fill="none" stroke="#64d2ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.0,327.9 L117.2,328.2 L124.4,328.6 L131.7,329.0 L138.9,329.4 L146.1,329.9 L153.3,330.4 L160.6,330.9 L167.8,331.3 L175.0,331.8 L182.2,332.4 L189.4,332.9 L196.7,333.4 L203.9,333.9 L211.1,334.5 L218.3,335.0 L225.6,335.6 L232.8,336.1 L240.0,336.7 L247.2,337.3 L254.4,337.8 L261.7,338.4 L268.9,339.0 L276.1,339.6 L283.3,340.1 L290.6,340.7 L297.8,341.3 L305.0,341.9 L312.2,342.5 L319.4,343.1 L326.7,343.7 L333.9,344.3 L341.1,345.0 L348.3,345.6 L355.6,346.2 L362.8,346.8 L370.0,347.4 L377.2,348.1 L384.4,348.7 L391.7,349.3 L398.9,349.9 L406.1,350.6 L413.3,351.2 L420.6,351.9 L427.8,352.5 L435.0,353.1 L442.2,353.8 L449.4,354.4 L456.7,355.1 L463.9,355.7 L471.1,356.4 L478.3,357.1 L485.6,357.7 L492.8,358.4 L500.0,359.0 L507.2,359.7 L514.4,360.4 L521.7,361.0 L528.9,361.7 L536.1,362.4 L543.3,363.1 L550.6,363.7 L557.8,364.4 L565.0,365.1 L572.2,365.8 L579.4,366.4 L586.7,367.1 L593.9,367.8 L601.1,368.5 L608.3,369.2 L615.6,369.9" fill="none" stroke="#bf5af2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="254.4" y1="90.0" x2="254.4" y2="232.7"/>
+<text class="lb it" x="254.4" y="114.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<line class="dash" x1="398.9" y1="90.0" x2="398.9" y2="311.9"/>
+<text class="lb it" x="398.9" y="114.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">2</tspan></text>
+<line class="axis" x1="203.9" y1="204.9" x2="449.4" y2="339.6" style="stroke:#ff9f0a;stroke-opacity:1;stroke-width:3"/>
+<path d="M254.4,232.7 L398.9,232.7 L398.9,311.9" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text class="lb or it" x="326.7" y="222.7" text-anchor="middle">Δσ</text>
+<text class="lb or it" x="408.9" y="280.3" text-anchor="start">Δs'</text>
+<circle cx="254.4" cy="232.7" r="6.0" fill="#ff9f0a"/>
+<circle cx="398.9" cy="311.9" r="6.0" fill="#ff9f0a"/>
+<text class="big or it" x="500.0" y="190.0" text-anchor="start">E<tspan dy="6" font-size="72%">s</tspan><tspan dy="-6"> = Δσ / Δs'</tspan></text>
+<text class="sm" x="500.0" y="218.0" text-anchor="start">Sekantenmodul zwischen σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> und σ</tspan><tspan dy="6" font-size="72%">2</tspan></text>
+<text class="sm" x="500.0" y="262.0" text-anchor="start">Linie wird flacher: Boden wird</text>
+<text class="sm" x="500.0" y="284.0" text-anchor="start">mit steigender Last steifer</text>
+<line class="axis" x1="140.0" y1="406.0" x2="176.0" y2="406.0" style="stroke:#d8bf98;stroke-opacity:1;stroke-width:4"/>
+<text class="sm" x="186.0" y="412.0" text-anchor="start">Erstbelastung</text>
+<line class="axis" x1="140.0" y1="434.0" x2="176.0" y2="434.0" style="stroke:#64d2ff;stroke-opacity:1;stroke-width:4"/>
+<text class="sm" x="186.0" y="440.0" text-anchor="start">Entlastung: nur kleiner Teil geht zurück</text>
+<line class="axis" x1="140.0" y1="462.0" x2="176.0" y2="462.0" style="stroke:#bf5af2;stroke-opacity:1;stroke-width:4"/>
+<text class="sm" x="186.0" y="468.0" text-anchor="start">Wiederbelastung</text>
+</svg>

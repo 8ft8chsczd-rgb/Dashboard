@@ -688,7 +688,8 @@
       "title": "Vertikalspannungen vor der Lastaufbringung",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wie berechnet man σ_{v}', u und σ_{v} in der Tiefe z vor der Lastaufbringung (über und unter dem Grundwasser)?",
-      "back": "- **über dem Grundwasser**: σ_{v}' = γ · z\n  → γ = Wichte des feuchten Bodens, u = 0\n- **unter dem Grundwasser** (z = Tiefe unter dem Wasserspiegel): σ_{v}' = γ' · z\n  → γ' = Wichte unter Auftrieb\n- **Porenwasserdruck** u = γ_{w} · z\n- **totale Spannung** σ_{v} = σ_{v}' + u = γ' · z + γ_{w} · z\n- Grundwasser in Tiefe z_{1}, Schichten übereinander: Anteile **Schicht für Schicht aufsummieren**\n  → σ_{v}' = γ · z_{1} + γ' · (z − z_{1})\n  → u = γ_{w} · (z − z_{1}), beginnt erst am Grundwasserspiegel\n\n💡 Über Wasser mit γ, unter Wasser mit γ' und dazu u."
+      "back": "- **über dem Grundwasser**: σ_{v}' = γ · z\n  → γ = Wichte des feuchten Bodens, u = 0\n- **unter dem Grundwasser** (z = Tiefe unter dem Wasserspiegel): σ_{v}' = γ' · z\n  → γ' = Wichte unter Auftrieb\n- **Porenwasserdruck** u = γ_{w} · z\n- **totale Spannung** σ_{v} = σ_{v}' + u = γ' · z + γ_{w} · z\n- Grundwasser in Tiefe z_{1}, Schichten übereinander: Anteile **Schicht für Schicht aufsummieren**\n  → σ_{v}' = γ · z_{1} + γ' · (z − z_{1})\n  → u = γ_{w} · (z − z_{1}), beginnt erst am Grundwasserspiegel\n\n💡 Über Wasser mit γ, unter Wasser mit γ' und dazu u.",
+      "backImage": "bilder/geotechnik/6.3.svg"
     },
     {
       "id": "6.4",
@@ -696,7 +697,8 @@
       "title": "Lastaufbringung bei nichtbindigen und bindigen Böden",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wie verteilt sich eine neue Auflast p auf wirksame Spannung und Porenwasserdruck, bei nichtbindigen und bei bindigen Böden?",
-      "back": "- Lastaufbringung → **totale Spannung steigt sofort** um p\n- im ersten Moment trägt das **inkompressible Porenwasser** die Last\n- **nichtbindig**: Wasser fließt **schneller ab**, als die Last aufgebracht wird\n  → Last geht **sofort** auf die wirksamen Korn-zu-Korn-Spannungen\n- **bindig**: geringe Durchlässigkeit, Wasser fließt **sehr langsam** ab\n  → im Moment der Lastaufbringung: Δu = p und Δσ' = 0\n  → Umlagerung auf σ' dauert Tage bis **Jahre** (Frankfurter Ton: bis ca. 2 Jahre)\n- **Porenwasserüberdruck Δu** = Porenwasserdruck infolge Auflast, zusätzlich zum hydrostatischen Druck\n\n💡 Sand: sofort. Ton: mit Verspätung."
+      "back": "- Lastaufbringung → **totale Spannung steigt sofort** um p\n- im ersten Moment trägt das **inkompressible Porenwasser** die Last\n- **nichtbindig**: Wasser fließt **schneller ab**, als die Last aufgebracht wird\n  → Last geht **sofort** auf die wirksamen Korn-zu-Korn-Spannungen\n- **bindig**: geringe Durchlässigkeit, Wasser fließt **sehr langsam** ab\n  → im Moment der Lastaufbringung: Δu = p und Δσ' = 0\n  → Umlagerung auf σ' dauert Tage bis **Jahre** (Frankfurter Ton: bis ca. 2 Jahre)\n- **Porenwasserüberdruck Δu** = Porenwasserdruck infolge Auflast, zusätzlich zum hydrostatischen Druck\n\n💡 Sand: sofort. Ton: mit Verspätung.",
+      "backImage": "bilder/geotechnik/6.4.svg"
     },
     {
       "id": "6.5",
@@ -704,7 +706,8 @@
       "title": "Konsolidierung",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Was ist Konsolidierung, und wie erklärt man sie mit dem Kolben-Feder-Modell?",
-      "back": "- **Konsolidierung** = Abbau des **Porenwasserüberdrucks** Δu bis zum hydrostatischen Porenwasserdruck\n  → die Last wandert vom Wasser auf das Korngerüst\n- **Kolben-Feder-Modell**: wassergefüllter Kolben mit Federn (Federn = **Korngerüst**)\n  1. Kopfplatte ohne Bohrungen → Wasser kann nicht entweichen, **Federn unbelastet**\n  2. Kopfplatte mit Bohrungen → Wasser entweicht allmählich, **Federn werden belastet**\n  3. Endzustand → **Federn tragen die gesamte Last**\n- Größe und Anzahl der Bohrungen = **Wasserdurchlässigkeit** des Bodens\n  → bestimmt, wie schnell die Konsolidierung abläuft\n- in Geotechnik 1 wird nur der **Endzustand** (Endsetzung) betrachtet"
+      "back": "- **Konsolidierung** = Abbau des **Porenwasserüberdrucks** Δu bis zum hydrostatischen Porenwasserdruck\n  → die Last wandert vom Wasser auf das Korngerüst\n- **Kolben-Feder-Modell**: wassergefüllter Kolben mit Federn (Federn = **Korngerüst**)\n  1. Kopfplatte ohne Bohrungen → Wasser kann nicht entweichen, **Federn unbelastet**\n  2. Kopfplatte mit Bohrungen → Wasser entweicht allmählich, **Federn werden belastet**\n  3. Endzustand → **Federn tragen die gesamte Last**\n- Größe und Anzahl der Bohrungen = **Wasserdurchlässigkeit** des Bodens\n  → bestimmt, wie schnell die Konsolidierung abläuft\n- in Geotechnik 1 wird nur der **Endzustand** (Endsetzung) betrachtet",
+      "backImage": "bilder/geotechnik/6.5.svg"
     },
     {
       "id": "6.6",
@@ -712,7 +715,8 @@
       "title": "Grundgleichungen der Elastizitätstheorie",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Was besagen das Hookesche Gesetz und die Querdehnzahl, und warum wendet man sie bei Böden trotzdem an?",
-      "back": "- **elastisch**: Verformung bildet sich bei Entlastung **vollständig zurück**, **linear-elastisch**: Verformung steigt linear mit der Last\n  → trifft auf Böden im Allgemeinen **nicht** zu\n  → wird trotzdem näherungsweise verwendet, weil die Bodenkennwerte ohnehin stark streuen\n- **Hookesches Gesetz**: ε = σ / E\n- einaxial: Stauchung ε_{x} = σ_{x} / E, Querdehnung ε_{y} = ε_{z} = −ν · σ_{x} / E\n- **Querdehnzahl ν** (Poissonzahl): 0 ≤ ν ≤ 0,5\n  → ν = 0: Verformung nur in Lastrichtung, keine Querdehnung\n  → ν = 0,5: **Volumenkonstanz** (inkompressibel, z. B. Wasser)\n  → ν < 0,5: Volumen nimmt ab\n  → Lockerböden meist **0,2 < ν < 0,3**"
+      "back": "- **elastisch**: Verformung bildet sich bei Entlastung **vollständig zurück**, **linear-elastisch**: Verformung steigt linear mit der Last\n  → trifft auf Böden im Allgemeinen **nicht** zu\n  → wird trotzdem näherungsweise verwendet, weil die Bodenkennwerte ohnehin stark streuen\n- **Hookesches Gesetz**: ε = σ / E\n- einaxial: Stauchung ε_{x} = σ_{x} / E, Querdehnung ε_{y} = ε_{z} = −ν · σ_{x} / E\n- **Querdehnzahl ν** (Poissonzahl): 0 ≤ ν ≤ 0,5\n  → ν = 0: Verformung nur in Lastrichtung, keine Querdehnung\n  → ν = 0,5: **Volumenkonstanz** (inkompressibel, z. B. Wasser)\n  → ν < 0,5: Volumen nimmt ab\n  → Lockerböden meist **0,2 < ν < 0,3**",
+      "backImage": "bilder/geotechnik/6.6.svg"
     },
     {
       "id": "6.7",
@@ -720,7 +724,8 @@
       "title": "Kompressionsversuch: Prinzip",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Was wird im Kompressionsversuch (Oedometerversuch) gemacht, und welche Anforderungen gelten für die Probe?",
-      "back": "- üblicher **Laborversuch** für die Zusammendrückbarkeit\n- Probe in **starrem Ring**, stufenweise **vertikal belastet**\n  → kann seitlich nicht ausweichen: **behinderte Seitendehnung**\n- Probe mind. **Güteklasse 2** (besser 1)\n  → nichtbindig ggf. Güteklasse 4, wenn mit der Felddichte eingebaut\n- Abmessungen: Durchmesser ≥ **35 mm**, Höhe ≥ **12 mm**, Durchmesser / Höhe ≥ **2,5**\n- **Filtersteine** oben und unten → Porenwasser kann entweichen\n- **Wasserbehälter** → Probe trocknet nicht aus\n\n💡 Oedometer = Boden im Ring: Er kann nur nach unten, nicht zur Seite."
+      "back": "- üblicher **Laborversuch** für die Zusammendrückbarkeit\n- Probe in **starrem Ring**, stufenweise **vertikal belastet**\n  → kann seitlich nicht ausweichen: **behinderte Seitendehnung**\n- Probe mind. **Güteklasse 2** (besser 1)\n  → nichtbindig ggf. Güteklasse 4, wenn mit der Felddichte eingebaut\n- Abmessungen: Durchmesser ≥ **35 mm**, Höhe ≥ **12 mm**, Durchmesser / Höhe ≥ **2,5**\n- **Filtersteine** oben und unten → Porenwasser kann entweichen\n- **Wasserbehälter** → Probe trocknet nicht aus\n\n💡 Oedometer = Boden im Ring: Er kann nur nach unten, nicht zur Seite.",
+      "backImage": "bilder/geotechnik/6.7.svg"
     },
     {
       "id": "6.8",
@@ -736,7 +741,8 @@
       "title": "Druck-Setzungslinie und Steifemodul",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Was zeigt die Druck-Setzungslinie, und wie bestimmt man den Steifemodul E_{s}?",
-      "back": "- **bezogene Setzung** s' = s / h_{a} (Setzung / Ausgangshöhe der Probe) = Stauchung ε\n- s' über der Auflastspannung σ aufgetragen = **Druck-Setzungslinie**\n  → wird mit steigender Last **flacher**: Die Poren werden kleiner, bis das Korngefüge sehr dicht ist\n  → bei Entlastung geht nur ein **kleiner Teil** der Verformung zurück, also kein elastisches Verhalten\n- **Steifemodul E_{s}** = Neigung der Druck-Setzungslinie (spannungsabhängig)\n- üblich als **Sekantenmodul** zwischen zwei Spannungen aus der Aufgabe (z. B. vor und nach der Lastaufbringung)\n  → **E_{s} = Δσ / Δs' = (σ_{2} − σ_{1}) / (s'_{2} − s'_{1})**\n- alternativ **Tangentenmodul** bei der mittleren Spannung\n- Erst-, Ent- und Wiederbelastung ergeben **unterschiedliche** E_{s}\n\n💡 Großes E_{s} = steifer Boden = wenig Setzung."
+      "back": "- **bezogene Setzung** s' = s / h_{a} (Setzung / Ausgangshöhe der Probe) = Stauchung ε\n- s' über der Auflastspannung σ aufgetragen = **Druck-Setzungslinie**\n  → wird mit steigender Last **flacher**: Die Poren werden kleiner, bis das Korngefüge sehr dicht ist\n  → bei Entlastung geht nur ein **kleiner Teil** der Verformung zurück, also kein elastisches Verhalten\n- **Steifemodul E_{s}** = Neigung der Druck-Setzungslinie (spannungsabhängig)\n- üblich als **Sekantenmodul** zwischen zwei Spannungen aus der Aufgabe (z. B. vor und nach der Lastaufbringung)\n  → **E_{s} = Δσ / Δs' = (σ_{2} − σ_{1}) / (s'_{2} − s'_{1})**\n- alternativ **Tangentenmodul** bei der mittleren Spannung\n- Erst-, Ent- und Wiederbelastung ergeben **unterschiedliche** E_{s}\n\n💡 Großes E_{s} = steifer Boden = wenig Setzung.",
+      "backImage": "bilder/geotechnik/6.9.svg"
     },
     {
       "id": "6.10",
@@ -744,7 +750,8 @@
       "title": "Zeit-Setzungslinie: Sofort-, Primär- und Sekundärsetzung",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Welche Setzungsanteile zeigt die Zeit-Setzungslinie, und was ist jeweils die Ursache?",
-      "back": "- **Sofortsetzung**: unmittelbar nach der Lastaufbringung\n  → Ursache: Einbaustörungen der Probe (Randstörungen, unebene Oberfläche), Zusammendrückung der **Porenluft**\n  → bei **nichtbindigen** Böden der **Hauptanteil**\n- **Primärsetzung** (Konsolidationssetzung)\n  → Ursache: langsames **Entweichen des Porenwassers**, Umlagerung von Δu auf σ'\n  → bei **bindigen** Böden der **Hauptanteil**\n- **Sekundärsetzung**: nach Abschluss der Primärsetzung\n  → Ursache: **Kriechen**, viskose Verformung der Kornmatrix (Körner gleiten auf ihrem Wasserfilm)\n  → besonders bei **Tonen**\n\n💡 Sofort = Luft, Primär = Wasser, Sekundär = Kriechen."
+      "back": "- **Sofortsetzung**: unmittelbar nach der Lastaufbringung\n  → Ursache: Einbaustörungen der Probe (Randstörungen, unebene Oberfläche), Zusammendrückung der **Porenluft**\n  → bei **nichtbindigen** Böden der **Hauptanteil**\n- **Primärsetzung** (Konsolidationssetzung)\n  → Ursache: langsames **Entweichen des Porenwassers**, Umlagerung von Δu auf σ'\n  → bei **bindigen** Böden der **Hauptanteil**\n- **Sekundärsetzung**: nach Abschluss der Primärsetzung\n  → Ursache: **Kriechen**, viskose Verformung der Kornmatrix (Körner gleiten auf ihrem Wasserfilm)\n  → besonders bei **Tonen**\n\n💡 Sofort = Luft, Primär = Wasser, Sekundär = Kriechen.",
+      "backImage": "bilder/geotechnik/6.10.svg"
     },
     {
       "id": "6.11",
@@ -752,7 +759,8 @@
       "title": "Plattendruckversuch: Zweck und Grenzen",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wofür wird der statische Plattendruckversuch eingesetzt, und wo liegen seine Grenzen?",
-      "back": "- **Feldversuch** zur Ermittlung von **Zusammendrückbarkeit und Tragfähigkeit**\n  → hauptsächlich **Gütekontrolle** bei Straßenunterbau und Flächenbefestigungen\n- Boden kann seitlich teilweise ausweichen: **teilweise behinderte Seitendehnung**\n- erfasst den Boden nur bis ca. **1,5 × Plattendurchmesser** Tiefe\n  → für tiefere Schichten ungeeignet\n- einwandfrei nur auf grob- und gemischtkörnigen Böden und auf feinkörnigen ab **steifer** Konsistenz\n  → nur wenige Körner größer als **¼ Plattendurchmesser**"
+      "back": "- **Feldversuch** zur Ermittlung von **Zusammendrückbarkeit und Tragfähigkeit**\n  → hauptsächlich **Gütekontrolle** bei Straßenunterbau und Flächenbefestigungen\n- Boden kann seitlich teilweise ausweichen: **teilweise behinderte Seitendehnung**\n- erfasst den Boden nur bis ca. **1,5 × Plattendurchmesser** Tiefe\n  → für tiefere Schichten ungeeignet\n- einwandfrei nur auf grob- und gemischtkörnigen Böden und auf feinkörnigen ab **steifer** Konsistenz\n  → nur wenige Körner größer als **¼ Plattendurchmesser**",
+      "backImage": "bilder/geotechnik/6.11.svg"
     },
     {
       "id": "6.12",
@@ -760,7 +768,8 @@
       "title": "Plattendruckversuch: Aufbau und Durchführung",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wie ist der Plattendruckversuch aufgebaut, und wie läuft er ab?",
-      "back": "- runde **Lastplatte** Ø 300, 600 oder 762 mm (meist **300 mm**)\n- Belastung mit **Hydraulikzylinder**, Widerlager = beladener **Lkw oder Bagger**\n- Setzung mit **Messuhr** in Plattenmitte, befestigt an einer **Messbrücke**\n  → Auflager der Messbrücke **außerhalb der Einsenkmulde** (ca. 2–3 × Plattendurchmesser über den Plattenrand hinaus)\n- Ablauf bei Ø 300 mm:\n  1. **Erstbelastung** in 4–6 gleichen Stufen bis **σ_{max} = 0,5 MN/m²** oder **5 mm** Setzung\n     → vor jeder Stufe die Setzung abklingen lassen (oder Rate < 0,02 mm/min)\n  2. **Entlastung** in den Stufen 0,5 · σ_{max}, 0,25 · σ_{max} und 0\n  3. **Zweitbelastung** nur bis zur **vorletzten Stufe** der Erstbelastung\n     → im Spannungsbereich der Vorbelastung bleiben\n  4. wieder stufenweise entlasten, ggf. ein 3. Zyklus"
+      "back": "- runde **Lastplatte** Ø 300, 600 oder 762 mm (meist **300 mm**)\n- Belastung mit **Hydraulikzylinder**, Widerlager = beladener **Lkw oder Bagger**\n- Setzung mit **Messuhr** in Plattenmitte, befestigt an einer **Messbrücke**\n  → Auflager der Messbrücke **außerhalb der Einsenkmulde** (ca. 2–3 × Plattendurchmesser über den Plattenrand hinaus)\n- Ablauf bei Ø 300 mm:\n  1. **Erstbelastung** in 4–6 gleichen Stufen bis **σ_{max} = 0,5 MN/m²** oder **5 mm** Setzung\n     → vor jeder Stufe die Setzung abklingen lassen (oder Rate < 0,02 mm/min)\n  2. **Entlastung** in den Stufen 0,5 · σ_{max}, 0,25 · σ_{max} und 0\n  3. **Zweitbelastung** nur bis zur **vorletzten Stufe** der Erstbelastung\n     → im Spannungsbereich der Vorbelastung bleiben\n  4. wieder stufenweise entlasten, ggf. ein 3. Zyklus",
+      "backImage": "bilder/geotechnik/6.12.svg"
     },
     {
       "id": "6.13",
@@ -768,7 +777,8 @@
       "title": "Verformungsmodul E_{v1} und E_{v2}",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wie wertet man den Plattendruckversuch aus, und was sind E_{v1} und E_{v2}?",
-      "back": "- Setzung über der Last auftragen (**Druck-Setzungslinie**), Ausgleichskurve, Be- und Entlastung mit Richtungspfeilen\n- **Verformungsmodul E_{v}** statt E_{s}, weil die Seitendehnung nur **teilweise** behindert ist\n- Neigung im Bereich **0,3 · σ_{max} bis 0,7 · σ_{max}** ablesen\n  → **E_{v} = 1,5 · r · Δσ_{0} / Δs** (r = Plattenradius)\n- genauer: Ausgleichskurve als **Polynom 2. Grades** (Methode der kleinsten Fehlerquadrate)\n  → E_{v} = 1,5 · r / (a_{1} + a_{2} · σ_{0max})\n- **E_{v1}** = Erstbelastung, **E_{v2}** = Zweitbelastung\n\n💡 E_{v2} / E_{v1} klein = Zweitbelastung kaum steifer als Erstbelastung = Boden war schon gut verdichtet."
+      "back": "- Setzung über der Last auftragen (**Druck-Setzungslinie**), Ausgleichskurve, Be- und Entlastung mit Richtungspfeilen\n- **Verformungsmodul E_{v}** statt E_{s}, weil die Seitendehnung nur **teilweise** behindert ist\n- Neigung im Bereich **0,3 · σ_{max} bis 0,7 · σ_{max}** ablesen\n  → **E_{v} = 1,5 · r · Δσ_{0} / Δs** (r = Plattenradius)\n- genauer: Ausgleichskurve als **Polynom 2. Grades** (Methode der kleinsten Fehlerquadrate)\n  → E_{v} = 1,5 · r / (a_{1} + a_{2} · σ_{0max})\n- **E_{v1}** = Erstbelastung, **E_{v2}** = Zweitbelastung\n\n💡 E_{v2} / E_{v1} klein = Zweitbelastung kaum steifer als Erstbelastung = Boden war schon gut verdichtet.",
+      "backImage": "bilder/geotechnik/6.13.svg"
     },
     {
       "id": "6.14",
@@ -784,7 +794,8 @@
       "title": "Elastizitäts-, Verformungs- und Steifemodul",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Wie unterscheiden sich E, E_{v} und E_{s}, und wie genau sind Verformungsberechnungen?",
-      "back": "- **E** (Elastizitätsmodul): Seitendehnung **frei**\n- **E_{v}** (Verformungsmodul, Plattendruckversuch): Seitendehnung **teilweise behindert**\n- **E_{s}** (Steifemodul, Kompressionsversuch): Seitendehnung **vollständig behindert**\n  → Umrechnung über ν gilt nur für elastisches, **isotropes** Material, bei Böden oft unbefriedigend\n- **isotrop** = Eigenschaften in alle Richtungen gleich, **anisotrop** = richtungsabhängig\n- **nichtbindige** Böden haben i. d. R. einen **höheren** E_{s} als bindige (typische Werte: Skript-Tabelle 6.4.4)\n- Verformungsberechnungen ergeben nur **Anhaltswerte**\n  → Abweichungen um den **Faktor 2** sind keine Seltenheit\n\n💡 E_{s} = im Ring (Labor), E_{v} = unter der Platte (Feld), E = Theorie."
+      "back": "- **E** (Elastizitätsmodul): Seitendehnung **frei**\n- **E_{v}** (Verformungsmodul, Plattendruckversuch): Seitendehnung **teilweise behindert**\n- **E_{s}** (Steifemodul, Kompressionsversuch): Seitendehnung **vollständig behindert**\n  → Umrechnung über ν gilt nur für elastisches, **isotropes** Material, bei Böden oft unbefriedigend\n- **isotrop** = Eigenschaften in alle Richtungen gleich, **anisotrop** = richtungsabhängig\n- **nichtbindige** Böden haben i. d. R. einen **höheren** E_{s} als bindige (typische Werte: Skript-Tabelle 6.4.4)\n- Verformungsberechnungen ergeben nur **Anhaltswerte**\n  → Abweichungen um den **Faktor 2** sind keine Seltenheit\n\n💡 E_{s} = im Ring (Labor), E_{v} = unter der Platte (Feld), E = Theorie.",
+      "backImage": "bilder/geotechnik/6.15.svg"
     },
     {
       "id": "6.16",

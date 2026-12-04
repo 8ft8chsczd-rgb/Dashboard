@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="475" viewBox="0 0 900 475" role="img" aria-label="Zeit-Setzungslinie mit Sofort-, Primär- und Sekundärsetzung">
+<title>Zeit-Setzungslinie mit Sofort-, Primär- und Sekundärsetzung</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="110.0" y1="100.0" x2="670.0" y2="100.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="110.0" y1="100.0" x2="110.0" y2="450.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="ax" x="670.0" y="60.0" text-anchor="end">Zeit t [min], logarithmisch</text>
+<line class="axis" x1="110.0" y1="95.0" x2="110.0" y2="105.0"/>
+<text class="tk" x="110.0" y="88.0" text-anchor="middle">0,1</text>
+<line class="axis" x1="216.0" y1="95.0" x2="216.0" y2="105.0"/>
+<text class="tk" x="216.0" y="88.0" text-anchor="middle">1</text>
+<line class="axis" x1="322.0" y1="95.0" x2="322.0" y2="105.0"/>
+<text class="tk" x="322.0" y="88.0" text-anchor="middle">10</text>
+<line class="axis" x1="428.0" y1="95.0" x2="428.0" y2="105.0"/>
+<text class="tk" x="428.0" y="88.0" text-anchor="middle">100</text>
+<line class="axis" x1="534.0" y1="95.0" x2="534.0" y2="105.0"/>
+<text class="tk" x="534.0" y="88.0" text-anchor="middle">1000</text>
+<line class="axis" x1="640.0" y1="95.0" x2="640.0" y2="105.0"/>
+<text class="tk" x="640.0" y="88.0" text-anchor="middle">10 000</text>
+<text class="ax" x="78.0" y="270.0" text-anchor="middle" transform="rotate(-90 78.0 270.0)">Setzung s</text>
+<path d="M110.0,100.2 L112.1,106.1 L114.2,111.2 L116.4,115.7 L118.5,119.6 L120.6,123.0 L122.7,125.9 L124.8,128.5 L127.0,130.7 L129.1,132.7 L131.2,134.4 L133.3,135.9 L135.4,137.2 L137.6,138.3 L139.7,139.3 L141.8,140.1 L143.9,140.9 L146.0,141.6 L148.2,142.1 L150.3,142.7 L152.4,143.1 L154.5,143.5 L156.6,143.9 L158.8,144.2 L160.9,144.5 L163.0,144.8 L165.1,145.1 L167.2,145.3 L169.4,145.5 L171.5,145.7 L173.6,145.9 L175.7,146.1 L177.8,146.3 L180.0,146.5 L182.1,146.6 L184.2,146.8 L186.3,147.0 L188.4,147.2 L190.6,147.4 L192.7,147.6 L194.8,147.8 L196.9,148.0 L199.0,148.2 L201.2,148.5 L203.3,148.7 L205.4,149.0 L207.5,149.2 L209.6,149.5 L211.8,149.8 L213.9,150.2 L216.0,150.5 L218.1,150.9 L220.2,151.3 L222.4,151.7 L224.5,152.1 L226.6,152.6 L228.7,153.1 L230.8,153.7 L233.0,154.2 L235.1,154.8 L237.2,155.5 L239.3,156.1 L241.4,156.9 L243.6,157.6 L245.7,158.4 L247.8,159.3 L249.9,160.2 L252.0,161.2 L254.2,162.2 L256.3,163.3 L258.4,164.4 L260.5,165.6 L262.6,166.9 L264.8,168.2 L266.9,169.6 L269.0,171.1 L271.1,172.7 L273.2,174.3 L275.4,176.1 L277.5,177.9 L279.6,179.8 L281.7,181.8 L283.8,183.9 L286.0,186.0 L288.1,188.3 L290.2,190.6 L292.3,193.1 L294.4,195.6 L296.6,198.3 L298.7,201.0 L300.8,203.8 L302.9,206.7 L305.0,209.7 L307.2,212.8 L309.3,215.9 L311.4,219.2 L313.5,222.5 L315.6,225.8 L317.8,229.2 L319.9,232.7 L322.0,236.2 L324.1,239.8 L326.2,243.4 L328.4,247.0 L330.5,250.6 L332.6,254.3 L334.7,257.9 L336.8,261.5 L339.0,265.2 L341.1,268.7 L343.2,272.3 L345.3,275.8 L347.4,279.3 L349.6,282.7 L351.7,286.1 L353.8,289.4 L355.9,292.7 L358.0,295.8 L360.2,298.9 L362.3,301.9 L364.4,304.8 L366.5,307.7 L368.6,310.4 L370.8,313.1 L372.9,315.6 L375.0,318.1 L377.1,320.5 L379.2,322.8 L381.4,324.9 L383.5,327.1 L385.6,329.1 L387.7,331.0 L389.8,332.9 L392.0,334.6 L394.1,336.3 L396.2,337.9 L398.3,339.5 L400.4,340.9 L402.6,342.3 L404.7,343.6 L406.8,344.9 L408.9,346.1 L411.0,347.2 L413.2,348.3 L415.3,349.4 L417.4,350.4 L419.5,351.3 L421.6,352.2 L423.8,353.0 L425.9,353.8 L428.0,354.6 L430.1,355.4 L432.2,356.1 L434.4,356.8 L436.5,357.4 L438.6,358.0 L440.7,358.6 L442.8,359.2 L445.0,359.8 L447.1,360.3 L449.2,360.8 L451.3,361.3 L453.4,361.8 L455.6,362.3 L457.7,362.7 L459.8,363.2 L461.9,363.6 L464.0,364.1 L466.2,364.5 L468.3,364.9 L470.4,365.3 L472.5,365.7 L474.6,366.1 L476.8,366.5 L478.9,366.9 L481.0,367.3 L483.1,367.6 L485.2,368.0 L487.4,368.4 L489.5,368.8 L491.6,369.1 L493.7,369.5 L495.8,369.9 L498.0,370.3 L500.1,370.6 L502.2,371.0 L504.3,371.4 L506.4,371.7 L508.6,372.1 L510.7,372.5 L512.8,372.8 L514.9,373.2 L517.0,373.6 L519.2,373.9 L521.3,374.3 L523.4,374.7 L525.5,375.0 L527.6,375.4 L529.8,375.8 L531.9,376.1 L534.0,376.5 L536.1,376.9 L538.2,377.2 L540.4,377.6 L542.5,378.0 L544.6,378.3 L546.7,378.7 L548.8,379.1 L551.0,379.5 L553.1,379.8 L555.2,380.2 L557.3,380.6 L559.4,380.9 L561.6,381.3 L563.7,381.7 L565.8,382.1 L567.9,382.4 L570.0,382.8 L572.2,383.2 L574.3,383.5 L576.4,383.9 L578.5,384.3 L580.6,384.7 L582.8,385.0 L584.9,385.4 L587.0,385.8 L589.1,386.2 L591.2,386.5 L593.4,386.9 L595.5,387.3 L597.6,387.7 L599.7,388.0 L601.8,388.4 L604.0,388.8 L606.1,389.2 L608.2,389.5 L610.3,389.9 L612.4,390.3 L614.6,390.7 L616.7,391.0 L618.8,391.4 L620.9,391.8 L623.0,392.2 L625.2,392.5 L627.3,392.9 L629.4,393.3 L631.5,393.7 L633.6,394.0 L635.8,394.4 L637.9,394.8 L640.0,395.2" fill="none" stroke="#d8bf98" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="168.3" y1="100.0" x2="168.3" y2="430.0"/>
+<line class="dash" x1="168.3" y1="145.4" x2="666.0" y2="145.4" style="stroke-opacity:.3"/>
+<line class="dash" x1="459.8" y1="100.0" x2="459.8" y2="430.0"/>
+<line class="dash" x1="459.8" y1="363.2" x2="666.0" y2="363.2" style="stroke-opacity:.3"/>
+<line class="dash" x1="640.0" y1="395.2" x2="666.0" y2="395.2" style="stroke-opacity:.3"/>
+<path d="M672.0,102.0 L680.0,102.0 L680.0,143.4 L672.0,143.4" fill="none" stroke="#ff9f0a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb" x="692.0" y="118.7" text-anchor="start">Sofortsetzung</text>
+<text class="sm" x="692.0" y="140.7" text-anchor="start">Luft, Einbaustörungen</text>
+<path d="M672.0,147.4 L680.0,147.4 L680.0,361.2 L672.0,361.2" fill="none" stroke="#64d2ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb" x="692.0" y="250.3" text-anchor="start">Primärsetzung</text>
+<text class="sm" x="692.0" y="272.3" text-anchor="start">Porenwasser entweicht</text>
+<path d="M672.0,365.2 L680.0,365.2 L680.0,393.2 L672.0,393.2" fill="none" stroke="#bf5af2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb" x="692.0" y="375.2" text-anchor="start">Sekundärsetzung</text>
+<text class="sm" x="692.0" y="397.2" text-anchor="start">Kriechen</text>
+<text class="sm" x="124.0" y="460.0" text-anchor="start">Sand: v. a. Sofortsetzung · Ton: v. a. Primär- und Sekundärsetzung</text>
+</svg>

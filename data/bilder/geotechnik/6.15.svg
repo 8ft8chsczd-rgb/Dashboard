@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="405" viewBox="0 0 900 405" role="img" aria-label="Vergleich: Elastizitätsmodul mit freier, Verformungsmodul mit teilweise und Steifemodul mit vollständig behinderter Seitendehnung">
+<title>Vergleich: Elastizitätsmodul mit freier, Verformungsmodul mit teilweise und Steifemodul mit vollständig behinderter Seitendehnung</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".38"/><circle cx="4" cy="4" r="2.4" fill="#d8bf98" fill-opacity=".55"/><circle cx="11" cy="10.5" r="2" fill="#d8bf98" fill-opacity=".55"/></pattern>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+</defs>
+<text class="big it" x="150.0" y="56.0" text-anchor="middle">E</text>
+<rect x="110.0" y="120.0" width="80.0" height="170.0" fill="none" stroke="#ebebf5" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M110,140 C88,180 88,250 110,290 L190,290 C212,250 212,180 190,140 Z" fill="#d8bf98" fill-opacity=".3" stroke="#d8bf98" stroke-width="3"/>
+<rect x="92.0" y="128.0" width="116.0" height="12.0" class="steel"/>
+<rect x="92.0" y="290.0" width="116.0" height="12.0" class="steel"/>
+<line x1="150.0" y1="80.0" x2="150.0" y2="124.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<line x1="208.0" y1="215.0" x2="240.0" y2="215.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="92.0" y1="215.0" x2="60.0" y2="215.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<text class="lb" x="150.0" y="326.0" text-anchor="middle">Seitendehnung frei</text>
+<text class="sm" x="150.0" y="349.0" text-anchor="middle">Elastizitätsmodul, Theorie</text>
+<text class="big gr it" x="450.0" y="56.0" text-anchor="middle">E<tspan dy="6" font-size="72%">v</tspan></text>
+<rect x="320.0" y="214.0" width="260.0" height="88.0" fill="url(#sand)"/>
+<line class="axis" x1="320.0" y1="214.0" x2="580.0" y2="214.0" style="stroke:#d8bf98;stroke-opacity:1;stroke-width:3"/>
+<rect x="405.0" y="202.0" width="90.0" height="12.0" fill="#ff9f0a" fill-opacity=".55" stroke="#ff9f0a" stroke-width="2"/>
+<line x1="450.0" y1="80.0" x2="450.0" y2="196.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<line x1="420.0" y1="230.0" x2="388.0" y2="262.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="480.0" y1="230.0" x2="512.0" y2="262.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="450.0" y1="230.0" x2="450.0" y2="270.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<text class="lb" x="450.0" y="326.0" text-anchor="middle">teilweise behindert</text>
+<text class="sm" x="450.0" y="349.0" text-anchor="middle">Verformungsmodul, Feld</text>
+<text class="big or it" x="750.0" y="56.0" text-anchor="middle">E<tspan dy="6" font-size="72%">s</tspan></text>
+<line class="dash" x1="712.0" y1="140.0" x2="788.0" y2="140.0"/>
+<rect x="712.0" y="168.0" width="76.0" height="122.0" fill="url(#grain)"/>
+<rect x="712.0" y="156.0" width="76.0" height="12.0" class="steel"/>
+<rect x="696.0" y="130.0" width="16.0" height="166.0" class="steel"/>
+<rect x="788.0" y="130.0" width="16.0" height="166.0" class="steel"/>
+<rect x="696.0" y="290.0" width="108.0" height="12.0" class="steel"/>
+<line x1="750.0" y1="80.0" x2="750.0" y2="150.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<text class="lb" x="750.0" y="326.0" text-anchor="middle">vollständig behindert</text>
+<text class="sm" x="750.0" y="349.0" text-anchor="middle">Steifemodul, Labor</text>
+<line x1="70.0" y1="396.0" x2="830.0" y2="396.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="sm" x="450.0" y="386.0" text-anchor="middle">Seitendehnung immer stärker behindert</text>
+</svg>

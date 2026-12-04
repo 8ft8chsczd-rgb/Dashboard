@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-label="Einaxiale Belastung mit Stauchung und Querdehnung sowie Skala der Querdehnzahl">
+<title>Einaxiale Belastung mit Stauchung und Querdehnung sowie Skala der Querdehnzahl</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+</defs>
+<text class="t" x="40.0" y="44.0" text-anchor="start">Hookesches Gesetz: ε = σ / E</text>
+<rect x="145.0" y="115.0" width="170.0" height="170.0" fill="none" stroke="#ebebf5" stroke-opacity=".45" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="162.0" y="106.5" width="136.0" height="187.0" fill="#d8bf98" fill-opacity=".3" stroke="#d8bf98" stroke-width="3"/>
+<line x1="92.0" y1="155.0" x2="156.0" y2="155.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="368.0" y1="155.0" x2="304.0" y2="155.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="92.0" y1="200.0" x2="156.0" y2="200.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="368.0" y1="200.0" x2="304.0" y2="200.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="92.0" y1="245.0" x2="156.0" y2="245.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="368.0" y1="245.0" x2="304.0" y2="245.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<text class="lb or it" x="86.0" y="142.0" text-anchor="end">σ<tspan dy="6" font-size="72%">x</tspan></text>
+<text class="lb or it" x="374.0" y="142.0" text-anchor="start">σ<tspan dy="6" font-size="72%">x</tspan></text>
+<line x1="230.0" y1="102.5" x2="230.0" y2="80.5" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="230.0" y1="297.5" x2="230.0" y2="319.5" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<text class="lb or" x="230.0" y="336.0" text-anchor="middle">Stauchung ε<tspan dy="6" font-size="72%">x</tspan><tspan dy="-6"> = σ</tspan><tspan dy="6" font-size="72%">x</tspan><tspan dy="-6"> / E</tspan></text>
+<text class="lb bl" x="230.0" y="364.0" text-anchor="middle">Querdehnung ε<tspan dy="6" font-size="72%">y</tspan><tspan dy="-6"> = ε</tspan><tspan dy="6" font-size="72%">z</tspan><tspan dy="-6"> = −ν · σ</tspan><tspan dy="6" font-size="72%">x</tspan><tspan dy="-6"> / E</tspan></text>
+<line x1="44.0" y1="300.0" x2="84.0" y2="300.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="44.0" y1="300.0" x2="44.0" y2="260.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="sm it" x="90.0" y="306.0" text-anchor="start">x</text>
+<text class="sm it" x="44.0" y="252.0" text-anchor="middle">y</text>
+<text class="t" x="510.0" y="90.0" text-anchor="start">Querdehnzahl ν (Poissonzahl)</text>
+<rect x="650.0" y="196.0" width="70.0" height="28.0" fill="#30d158" fill-opacity=".3" stroke="#30d158" stroke-width="2"/>
+<line class="axis" x1="510.0" y1="210.0" x2="860.0" y2="210.0" style="stroke-width:3;stroke-opacity:.85"/>
+<line class="axis" x1="510.0" y1="202.0" x2="510.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="510.0" y="244.0" text-anchor="middle">0</text>
+<line class="axis" x1="580.0" y1="202.0" x2="580.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="580.0" y="244.0" text-anchor="middle">0,1</text>
+<line class="axis" x1="650.0" y1="202.0" x2="650.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="650.0" y="244.0" text-anchor="middle">0,2</text>
+<line class="axis" x1="720.0" y1="202.0" x2="720.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="720.0" y="244.0" text-anchor="middle">0,3</text>
+<line class="axis" x1="790.0" y1="202.0" x2="790.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="790.0" y="244.0" text-anchor="middle">0,4</text>
+<line class="axis" x1="860.0" y1="202.0" x2="860.0" y2="218.0" style="stroke-width:2.5"/>
+<text class="tk" x="860.0" y="244.0" text-anchor="middle">0,5</text>
+<text class="lb" x="510.0" y="146.0" text-anchor="start">ν = 0</text>
+<text class="sm" x="510.0" y="170.0" text-anchor="start">keine Querdehnung</text>
+<text class="lb" x="860.0" y="146.0" text-anchor="end">ν = 0,5</text>
+<text class="sm" x="860.0" y="170.0" text-anchor="end">Volumenkonstanz</text>
+<text class="lb gr" x="685.0" y="274.0" text-anchor="middle">Lockerböden: 0,2 bis 0,3</text>
+<text class="sm" x="510.0" y="316.0" text-anchor="start">ν &lt; 0,5: Volumen nimmt ab</text>
+<text class="sm" x="510.0" y="340.0" text-anchor="start">ν = 0,5: inkompressibel, z. B. Wasser</text>
+</svg>

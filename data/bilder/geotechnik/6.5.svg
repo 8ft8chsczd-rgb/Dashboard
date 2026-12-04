@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="530" viewBox="0 0 900 530" role="img" aria-label="Kolben-Feder-Modell der Konsolidierung in drei Zuständen">
+<title>Kolben-Feder-Modell der Konsolidierung in drei Zuständen</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+</defs>
+<text class="sm" x="450.0" y="34.0" text-anchor="middle">Federn = Korngerüst · Wasser = Porenwasser · Bohrungen = Durchlässigkeit</text>
+<rect x="56.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="255.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="56.0" y="420.0" width="208.0" height="10.0" class="steel"/>
+<rect x="65.0" y="184.0" width="190.0" height="236.0" fill="#64d2ff" fill-opacity=".22"/>
+<path d="M105.0,184.0 L105.0,198.0 L118.0,205.4 L92.0,220.3 L118.0,235.1 L92.0,250.0 L118.0,264.9 L92.0,279.7 L118.0,294.6 L92.0,309.4 L118.0,324.3 L92.0,339.1 L118.0,354.0 L92.0,368.9 L118.0,383.7 L92.0,398.6 L105.0,406.0 L105.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160.0,184.0 L160.0,198.0 L173.0,205.4 L147.0,220.3 L173.0,235.1 L147.0,250.0 L173.0,264.9 L147.0,279.7 L173.0,294.6 L147.0,309.4 L173.0,324.3 L147.0,339.1 L173.0,354.0 L147.0,368.9 L173.0,383.7 L147.0,398.6 L160.0,406.0 L160.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215.0,184.0 L215.0,198.0 L228.0,205.4 L202.0,220.3 L228.0,235.1 L202.0,250.0 L228.0,264.9 L202.0,279.7 L228.0,294.6 L202.0,309.4 L228.0,324.3 L202.0,339.1 L228.0,354.0 L202.0,368.9 L228.0,383.7 L202.0,398.6 L215.0,406.0 L215.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="65.0" y="170.0" width="190.0" height="14.0" class="steel"/>
+<line x1="160.0" y1="66.0" x2="160.0" y2="167.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<text class="lb or it" x="172.0" y="92.0" text-anchor="start">p</text>
+<text class="lb" x="160.0" y="466.0" text-anchor="middle">1  ohne Bohrungen</text>
+<text class="sm" x="160.0" y="490.0" text-anchor="middle">Wasser trägt: Δu = p</text>
+<text class="sm" x="160.0" y="512.0" text-anchor="middle">Federn unbelastet</text>
+<rect x="346.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="545.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="346.0" y="420.0" width="208.0" height="10.0" class="steel"/>
+<rect x="355.0" y="219.0" width="190.0" height="201.0" fill="#64d2ff" fill-opacity=".22"/>
+<path d="M395.0,219.0 L395.0,233.0 L408.0,239.2 L382.0,251.5 L408.0,263.9 L382.0,276.2 L408.0,288.6 L382.0,301.0 L408.0,313.3 L382.0,325.7 L408.0,338.0 L382.0,350.4 L408.0,362.8 L382.0,375.1 L408.0,387.5 L382.0,399.8 L395.0,406.0 L395.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450.0,219.0 L450.0,233.0 L463.0,239.2 L437.0,251.5 L463.0,263.9 L437.0,276.2 L463.0,288.6 L437.0,301.0 L463.0,313.3 L437.0,325.7 L463.0,338.0 L437.0,350.4 L463.0,362.8 L437.0,375.1 L463.0,387.5 L437.0,399.8 L450.0,406.0 L450.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M505.0,219.0 L505.0,233.0 L518.0,239.2 L492.0,251.5 L518.0,263.9 L492.0,276.2 L518.0,288.6 L492.0,301.0 L518.0,313.3 L492.0,325.7 L518.0,338.0 L492.0,350.4 L518.0,362.8 L492.0,375.1 L518.0,387.5 L492.0,399.8 L505.0,406.0 L505.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="355.0" y="205.0" width="59.0" height="14.0" class="steel"/>
+<rect x="426.0" y="205.0" width="48.0" height="14.0" class="steel"/>
+<rect x="486.0" y="205.0" width="59.0" height="14.0" class="steel"/>
+<line x1="420.0" y1="231.0" x2="420.0" y2="183.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="480.0" y1="231.0" x2="480.0" y2="183.0" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#be)"/>
+<line x1="450.0" y1="66.0" x2="450.0" y2="202.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<text class="lb or it" x="462.0" y="92.0" text-anchor="start">p</text>
+<text class="lb" x="450.0" y="466.0" text-anchor="middle">2  mit Bohrungen</text>
+<text class="sm" x="450.0" y="490.0" text-anchor="middle">Wasser entweicht langsam</text>
+<text class="sm" x="450.0" y="512.0" text-anchor="middle">Federn werden belastet</text>
+<rect x="636.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="835.0" y="130.0" width="9.0" height="300.0" class="steel"/>
+<rect x="636.0" y="420.0" width="208.0" height="10.0" class="steel"/>
+<rect x="645.0" y="259.0" width="190.0" height="161.0" fill="#64d2ff" fill-opacity=".22"/>
+<path d="M685.0,259.0 L685.0,271.9 L698.0,276.7 L672.0,286.4 L698.0,296.0 L672.0,305.7 L698.0,315.4 L672.0,325.0 L698.0,334.7 L672.0,344.3 L698.0,354.0 L672.0,363.6 L698.0,373.3 L672.0,383.0 L698.0,392.6 L672.0,402.3 L685.0,407.1 L685.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M740.0,259.0 L740.0,271.9 L753.0,276.7 L727.0,286.4 L753.0,296.0 L727.0,305.7 L753.0,315.4 L727.0,325.0 L753.0,334.7 L727.0,344.3 L753.0,354.0 L727.0,363.6 L753.0,373.3 L727.0,383.0 L753.0,392.6 L727.0,402.3 L740.0,407.1 L740.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M795.0,259.0 L795.0,271.9 L808.0,276.7 L782.0,286.4 L808.0,296.0 L782.0,305.7 L808.0,315.4 L782.0,325.0 L808.0,334.7 L782.0,344.3 L808.0,354.0 L782.0,363.6 L808.0,373.3 L782.0,383.0 L808.0,392.6 L782.0,402.3 L795.0,407.1 L795.0,420.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="645.0" y="245.0" width="59.0" height="14.0" class="steel"/>
+<rect x="716.0" y="245.0" width="48.0" height="14.0" class="steel"/>
+<rect x="776.0" y="245.0" width="59.0" height="14.0" class="steel"/>
+<line x1="740.0" y1="66.0" x2="740.0" y2="242.0" stroke="#ff9f0a" stroke-width="3.5" marker-end="url(#oe)"/>
+<text class="lb or it" x="752.0" y="92.0" text-anchor="start">p</text>
+<text class="lb" x="740.0" y="466.0" text-anchor="middle">3  Endzustand</text>
+<text class="sm" x="740.0" y="490.0" text-anchor="middle">Federn tragen alles: Δσ' = p</text>
+<text class="sm" x="740.0" y="512.0" text-anchor="middle">Δu = 0</text>
+<line x1="278.0" y1="290.0" x2="314.0" y2="290.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2.5" marker-end="url(#ae)"/>
+<text class="tk" x="296.0" y="276.0" text-anchor="middle">Zeit</text>
+<line x1="568.0" y1="290.0" x2="604.0" y2="290.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2.5" marker-end="url(#ae)"/>
+<text class="tk" x="586.0" y="276.0" text-anchor="middle">Zeit</text>
+</svg>
