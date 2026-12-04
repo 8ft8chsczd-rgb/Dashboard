@@ -177,12 +177,15 @@ function splitLetters(sol) {
   return { letters, explanation: rest.join('. ').trim() };
 }
 
-function parseNumber(s) { return Number(String(s).replace(/\s/g, '').replace(',', '.')); }
+function parseNumber(s) { return Number(String(s).replace(/\s/g, '').replace('−', '-').replace(',', '.')); }
+
+const flex = (t) => t.trim().split(/\s+/).filter(Boolean).map(escapeRe).join('\\s*');
+// letzte Wörter vor einer Lücke („σ = “ → „σ =“, „ist die “ → „die“)
+const tail = (t) => { const tok = t.trim().split(/\s+/); return tok.slice(/^[=≈<>≤≥]$/.test(tok[tok.length - 1]) ? -2 : -1).join(' '); };
 
 // Lückentext, dessen Lösung die ganze Formel wiederholt („CU = d₆₀ / d₁₀; CC = …“):
 // Lücken anhand der Zeichen davor/danach in der Lösung wiederfinden
 function alignCloze(parts, sol) {
-  const flex = (t) => t.trim().split(/\s+/).filter(Boolean).map(escapeRe).join('\\s*');
   // 1. Versuch: Die Lösung wiederholt den Satz wörtlich („Ton < 0,002 mm · Schluff 0,002–0,063 mm …“)
   const endSeg = parts[parts.length - 1];
   const exact = parts.slice(0, -1).map((seg) => `${seg.trim() ? `\\s*${flex(seg)}\\s*` : '\\s*'}(.+?)`).join('')
@@ -191,7 +194,6 @@ function alignCloze(parts, sol) {
   if (m1) return m1.slice(1).map((x) => x.trim());
   // 2. Versuch: nur die Zeichen direkt vor/nach den Lücken (Formeln wie „CU = d₆₀ / d₁₀; CC = …“)
   const words = (t) => /\p{L}{2,}/u.test(t);
-  const tail = (t) => { const tok = t.trim().split(/\s+/); return tok.slice(/^[=≈<>≤≥]$/.test(tok[tok.length - 1]) ? -2 : -1).join(' '); };
   const lead = (t) => (t.match(/^\s*([²³)\]·/×+−]+)/) || [null, ''])[1];
   const END = '(?=\\s*[;.,(]|\\s*$)';
   let re = '';
@@ -204,6 +206,37 @@ function alignCloze(parts, sol) {
   });
   const m = sol.match(new RegExp(re, 'u'));
   return m ? m.slice(1).map((x) => x.trim()) : null;
+}
+
+// 3. Versuch: Ein Lösungsteil füllt mehrere Lücken („σ = ___ + ___“ mit Lösung „σ = σ' + u; …“)
+function alignByParts(parts, answers) {
+  const gaps = parts.length - 1;
+  const out = [];
+  let k = 0;
+  for (let i = 0; i < answers.length; i++) {
+    const a = answers[i];
+    const left = answers.length - i - 1;
+    let n = gaps - k - left;
+    for (; n > 1; n--) {
+      const inner = parts.slice(k + 1, k + n);
+      if (inner.some((s) => !s.trim() || /\p{L}{2,}/u.test(s))) continue;
+      const pre = parts[k].trim() ? `(?:${flex(tail(parts[k]))}\\s*)?` : '';
+      const m = a.match(new RegExp(`^\\s*${pre}${inner.map((s) => `(.+?)\\s*${flex(s)}\\s*`).join('')}(.+?)\\s*$`, 'u'));
+      if (m) { out.push(...m.slice(1).map((x) => x.trim())); break; }
+    }
+    if (n < 1) return null;
+    if (n === 1) out.push(a);
+    k += n;
+  }
+  return k === gaps ? out : null;
+}
+
+// „Mindestens Güteklasse ___“ mit Lösung „Güteklasse 2“ → „2“
+function stripContext(answer, before) {
+  const w = before.trim().split(/\s+/).pop() ?? '';
+  if (w.length < 3 || !/^\p{L}+$/u.test(w)) return answer;
+  const re = new RegExp(`^${escapeRe(w)}\\s+(?=\\S)`, 'iu');
+  return answer.replace(re, '');
 }
 
 // Einordnungen in Rechenaufgaben („→ weit gestuft“) werden zur Auswahl zum Antippen
@@ -225,42 +258,63 @@ function scaleOf(text) {
   return null;
 }
 
-const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|g\\/cm³|t\\/m³|m\\/s|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
+const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|MN\\/m²|MN\\/m³|g\\/cm³|t\\/m³|m\\/s|mm\\/min|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
+// Zahl mit Vorzeichen („−0,00125“) und Tausender-Leerzeichen („10 000“)
+const NUM = '((?<![\\d,.])[−-]?\\d{1,3}(?:[ \\u00A0\\u202F]\\d{3})+(?:,\\d+)?|(?<![\\d,.])[−-]?\\d+(?:,\\d+)?)';
+// Umrechenbare Einheiten: „10 000 kN/m² = 10 MN/m²“ → beides gilt
+const CONVERT = { 'kN/m²': ['p', 1], kPa: ['p', 1], 'MN/m²': ['p', 1000], MPa: ['p', 1000], mm: ['l', 0.001], cm: ['l', 0.01], m: ['l', 1] };
+const sameQuantity = (v1, u1, v2, u2) => CONVERT[u1] && CONVERT[u2] && u1 !== u2 && CONVERT[u1][0] === CONVERT[u2][0]
+  && Math.abs(v1 * CONVERT[u1][1] - v2 * CONVERT[u2][1]) <= 1e-9 * Math.max(1, Math.abs(v2 * CONVERT[u2][1]));
 
 // Ergebnisse einer Rechenaufgabe: fett gedruckte Werte der Lösung, beschriftet mit Teilaufgabe und Formelzeichen
 function calcFields(sol) {
   const fields = [];
   for (const line of sol.split('\n')) {
     let boldSub = '';
+    const lineFields = [];
+    const afterUnits = new Set();
     for (const m of line.matchAll(/\*\*(.+?)\*\*/g)) {
       const b = m[1].trim();
       const before = line.slice(0, m.index);
+      const unitAfter = (line.slice(m.index + m[0].length).match(new RegExp(`^\\s*${UNIT}(?![\\p{L}])`, 'u')) || [])[1];
       if (/^[A-Za-z][):]$/.test(b)) { boldSub = b; continue; } // „**A:**“ = Teilaufgabe A
       const marks = [...before.matchAll(/(?:^|[\s(-])([a-z])\)\s/g)];
       const sub = marks.length ? `${marks[marks.length - 1][1]})` : boldSub;
       const range = b.match(new RegExp(`^([\\d,]+)\\s*${UNIT}?\\s*<\\s*(.+?)\\s*<\\s*([\\d,]+)\\s*${UNIT}?$`));
       if (range) {
-        fields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} >`, value: parseNumber(range[1]), unit: range[2] || range[5] });
-        fields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} <`, value: parseNumber(range[4]), unit: range[5] || range[2] });
+        lineFields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} >`, value: parseNumber(range[1]), unit: range[2] || range[5] });
+        lineFields.push({ label: `${sub ? `${sub} ` : ''}${range[3]} <`, value: parseNumber(range[4]), unit: range[5] || range[2] });
         continue;
       }
       const scale = scaleOf(b);
       if (scale) {
         const ctx = [...before.matchAll(/(\p{L}{2,}[\p{L}-]*):/gu)].pop();
-        fields.push({ label: `${sub ? `${sub} ` : ''}${ctx ? `${ctx[1]}: ` : ''}${scale.name}`, options: scale.options, answer: scale.answer });
+        lineFields.push({ label: `${sub ? `${sub} ` : ''}${ctx ? `${ctx[1]}: ` : ''}${scale.name}`, options: scale.options, answer: scale.answer });
         continue;
       }
-      const nums = [...b.matchAll(new RegExp(`(\\d+(?:,\\d+)?)\\s*${UNIT}?`, 'g'))];
+      const nums = [...b.matchAll(new RegExp(`${NUM}\\s*${UNIT}?`, 'gu'))];
       if (!nums.length) continue;
       const lastNum = nums[nums.length - 1];
       const value = parseNumber(lastNum[1]);
-      const unit = lastNum[2];
-      // „0,25 = 25 %“ → beides gilt
-      const alt = unit === '%' ? nums.slice(0, -1).map((n) => parseNumber(n[1])).filter((v) => Math.abs(v * 100 - value) < 1e-6) : [];
+      const unit = lastNum[2] || unitAfter;
+      // „0,25 = 25 %“ bzw. „10 000 kN/m² = 10 MN/m²“ → beides gilt
+      const alt = nums.slice(0, -1).filter((n) => (unit === '%'
+        ? Math.abs(parseNumber(n[1]) * 100 - value) < 1e-6
+        : sameQuantity(parseNumber(n[1]), n[2], value, unit))).map((n) => parseNumber(n[1]));
       const seg = before.split(/[;→]/).pop().replace(/^[\s\-*]*(?:\*\*)?(?:[a-zA-Z][):])?(?:\*\*)?\s*/, '');
-      const lhs = (b.match(/^([^\s\d=≈≥≤<>,][^\s=≈≥≤<>]*)\s*[=≈≥≤]/) || seg.match(/^([^\s=≈≥≤<>]+)\s*[=≈]/) || [])[1];
-      fields.push({ label: `${sub ? `${sub} ` : ''}${lhs || 'Ergebnis'} =`, value, unit, alt: alt.length ? alt : undefined });
+      // Formelzeichen: im fetten Text selbst, direkt davor („Δσ = 50, Δu = **50**“) oder am Satzanfang
+      const near = seg.replace(/\*\*/g, '').match(/([^\s\d=≈≥≤<>,·/()+−-][^\s=≈≥≤<>,]*)\s*([=≈≥≤])\s*$/);
+      const lhs = b.match(/^([^\s\d=≈≥≤<>,][^\s=≈≥≤<>]*)\s*([=≈≥≤])/)
+        || (near && !new RegExp(`^${UNIT}$`).test(near[1]) ? near : null)
+        || seg.match(/^([^\s=≈≥≤<>]+)\s*([=≈])/) || [];
+      const op = lhs[2] === '≥' || lhs[2] === '≤' ? lhs[2] : '=';
+      if (!lastNum[2] && unitAfter) afterUnits.add(unitAfter);
+      // Grenzwerte („D_Pr ≥ 98 %“, „zₐ ≥ 10 m“) kommen aus Tabellen/Regeln → genau, ohne Rundungstoleranz
+      lineFields.push({ label: `${sub ? `${sub} ` : ''}${lhs[1] || 'Ergebnis'} ${op}`, value, unit, alt: alt.length ? alt : undefined, tol: op === '=' ? undefined : 0.001 });
     }
+    // „Δu = **50**, Δσ' = **0** kN/m²“ → Einheit hinter dem letzten Wert gilt für die ganze Zeile
+    if (afterUnits.size === 1) lineFields.forEach((f) => { if (f.value !== undefined && !f.unit) f.unit = [...afterUnits][0]; });
+    fields.push(...lineFields);
   }
   return fields;
 }
@@ -289,14 +343,17 @@ function quizItem(q, sol, warn, idPrefix) {
   if (kind === 'lücke' || kind === 'luecke') {
     const parts = full.split(/_{3,}/);
     let answers = sol.split(/\s*;\s*/).map((a) => a.trim()).filter(Boolean);
-    if (parts.length - 1 !== answers.length) answers = alignCloze(parts, sol) || answers;
+    if (parts.length - 1 !== answers.length) answers = alignCloze(parts, sol) || alignByParts(parts, answers) || answers;
     if (parts.length - 1 !== answers.length) return warn(`${parts.length - 1} Lücken, aber ${answers.length} Lösungen`);
     let text = parts[0];
     answers.forEach((a, k) => {
       const after = parts[k + 1];
       // „________ m“ mit Lösung „20–40 m“ → Einheit steht schon im Text
       const u = a.match(/^(.*\S)\s+(\S+)$/);
-      const ans = u && after.trimStart().startsWith(u[2]) && !/\p{L}/u.test(after.trimStart()[u[2].length] ?? '') ? u[1] : a;
+      let ans = stripContext(u && after.trimStart().startsWith(u[2]) && !/\p{L}/u.test(after.trimStart()[u[2].length] ?? '') ? u[1] : a, parts[k]);
+      // „Porenwasserüberdrucks Δu“ → auch ohne Formelzeichen richtig
+      const sym = ans.match(/^(.*\p{L}{3,}.*?)\s+[ΔδΣσγεντμφρ]\S*$/u);
+      if (sym && !ans.includes('|')) ans = `${ans}|${sym[1]}`;
       text += `{{${ans}}}${after}`;
     });
     return { ...base, type: 'cloze', question: text };
@@ -327,7 +384,12 @@ function quizItem(q, sol, warn, idPrefix) {
         }
       }
       const itemText = (it) => (/^\d+$/.test(it.text.trim()) ? `${head[0]} ${it.text.trim()}` : it.text);
-      return { ...base, type: 'match', question, items: items.map(itemText), columns };
+      // Text nach den Paaren („A–2, B–3 (Sofortsetzung → nichtbindig …)“) wird zur Erklärung
+      const rest = sol.replace(/^\s*(?:(?:[A-Z]|\d+)\s*[–-]\s*(?:[A-Z]|\d+)(?:\s*[–-]\s*(?:[A-Z]|\d+))?\s*[,;]?\s*)+/, '')
+        .replace(/^[\s.;,]+/, '').replace(/^\(([\s\S]*)\)\.?$/, '$1').trim();
+      // stehen die Erklärungen zwischen den Paaren („A–2 (steil), B–3 (flach)“), bleibt es bei den Paaren
+      const interleaved = /(?:^|[\s,;(])(?:[A-Z]|\d+)\s*[–-]\s*(?:[A-Z]|\d+)(?:\s*[–-]\s*(?:[A-Z]|\d+))?(?=[\s,;.)]|$)/.test(rest);
+      return { ...base, type: 'match', question, items: items.map(itemText), columns, explanation: (!interleaved && capitalize(rest)) || undefined };
     }
     // Liste a) … mit Kategorien: „a) GK 1, b) GK 2“ oder „direkt: a), c); indirekt: b)“
     const cats = [];
@@ -354,6 +416,17 @@ function quizItem(q, sol, warn, idPrefix) {
       const order = [...sol.matchAll(/\b([A-Z])\b/g)].map((m) => m[1]);
       if (order.length !== list.length) return warn('Reihenfolge unvollständig');
       return { ...base, type: 'order', question: withoutOptions, items: list.map((i) => i.text), labels: list.map((i) => i.label), answer: order };
+    }
+    // Aufzählung „- Schritt“ mit nummerierter Lösung „1. Schritt“
+    const BULLET = /^\s*[-*]\s+(\S.*)$/;
+    const bullets = q.lines.map((l) => l.match(BULLET)).filter(Boolean).map((m) => m[1].trim());
+    if (bullets.length >= 2) {
+      const norm = (t) => clean(t).replace(/\s+/g, ' ').replace(/[.;]$/, '').toLowerCase();
+      const steps = sol.split('\n').map((l) => l.match(/^\s*\d+[.)]\s+(.*)$/)).filter(Boolean).map((m) => m[1]);
+      const answer = steps.map((st) => bullets.find((b) => norm(b) === norm(st)));
+      if (steps.length !== bullets.length || !answer.every(Boolean) || new Set(answer).size !== bullets.length) return warn('Reihenfolge nicht erkannt');
+      const rest = sol.split('\n').filter((l) => !/^\s*\d+[.)]\s+/.test(l)).join('\n').trim();
+      return { ...base, type: 'order', question: trimBlock(q.lines.filter((l) => !BULLET.test(l))), items: bullets, answer, explanation: rest || undefined };
     }
     // Elemente in einer Zeile: „breiig – fest – flüssig …“
     const lines = q.lines.filter((l) => l.trim());

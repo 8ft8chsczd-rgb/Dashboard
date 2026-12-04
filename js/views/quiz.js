@@ -76,12 +76,18 @@ const plain = (s) => String(s).replace(/\*\*|_\{|\^\{|\}/g, '');
 
 // Tippfehler-tolerant vergleichen: Groß/klein, Umlaute, Bindestriche, Leerzeichen, Satzzeichen
 const SUBSCRIPT = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', 'ₐ': 'a', 'ₑ': 'e', 'ₒ': 'o', 'ᵤ': 'u', 'ᵥ': 'v' };
+// Griechische Buchstaben dürfen ausgeschrieben werden („sigma'“ statt „σ'“) – die iPad-Tastatur hat sie nicht
+const GREEK = {
+  α: 'alpha', β: 'beta', γ: 'gamma', δ: 'delta', ε: 'epsilon', η: 'eta', θ: 'theta', κ: 'kappa', λ: 'lambda',
+  μ: 'my', ν: 'ny', π: 'pi', ρ: 'rho', σ: 'sigma', ς: 'sigma', τ: 'tau', φ: 'phi', ϕ: 'phi', ψ: 'psi', ω: 'omega',
+};
 function normAnswer(s) {
   return plain(s).replace(/[₀-₉ₐₑₒᵤᵥ]/g, (c) => SUBSCRIPT[c]).replace(/_/g, '').toLowerCase().normalize('NFC')
+    .replace(/[α-ωϕ]/g, (c) => GREEK[c] ?? c).replace(/\b(mu|nu)\b/g, (w) => (w === 'mu' ? 'my' : 'ny'))
     .replace(/(\d)[.,](\d)/g, '$1,$2') // 0.002 = 0,002
     .replace(/[–—−]/g, '-').replace(/\s*-\s*/g, '-')
     .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
-    .replace(/[„“”"'.!?:;]/g, '')
+    .replace(/[„“”"'’‘´`.!?:;]/g, '')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -89,10 +95,13 @@ function normAnswer(s) {
 function clozeOk(input, alternatives) {
   const v = normAnswer(input);
   if (!v) return false;
-  return alternatives.some((a) => {
+  // Zusatz in Klammern ist freiwillig: „Porenwasserdruck (neutrale Spannung)“ → „Porenwasserdruck“ reicht
+  const variants = alternatives.flatMap((a) => [a, a.replace(/\s*\([^)]*\)/g, '')]).filter((a) => a.trim());
+  const compact = (t) => t.replace(/ /g, '');
+  return variants.some((a) => {
     const n = normAnswer(a);
     // Einheit zusätzlich eingetippt („20-40 m“) zählt auch
-    return v === n || (v.startsWith(n) && /^ ?(m|cm|mm|kn|%|°|grad)$/.test(v.slice(n.length)));
+    return v === n || compact(v) === compact(n) || (v.startsWith(n) && /^ ?(m|cm|mm|kn|%|°|grad)$/.test(v.slice(n.length)));
   });
 }
 
@@ -362,17 +371,21 @@ export async function renderQuiz(el, id) {
       </div>`
     : `<label class="calc-row">
         <span class="calc-label">${inline(f.label || 'Ergebnis')}</span>
-        <span class="calc-box"><input class="calc-in" data-field="${k}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${k + 1 < q.fields.length ? 'next' : 'done'}" aria-label="${esc(plain(f.label || 'Ergebnis'))}">
+        <span class="calc-box"><input class="calc-in" data-field="${k}" type="text" inputmode="${f.values.some((v) => v < 0) ? 'text' : 'decimal'}" autocomplete="off" enterkeyhint="${k + 1 < q.fields.length ? 'next' : 'done'}" aria-label="${esc(plain(f.label || 'Ergebnis'))}">
         ${f.unit ? `<span class="calc-unit">${esc(f.unit)}</span>` : ''}</span>
       </label>`)).join('')}
   </div>`;
   const refreshCalcChips = (q) => el.querySelectorAll('.calc-choice').forEach((box) => {
     box.innerHTML = calcChipsHtml(q, Number(box.dataset.field));
   });
-  const tolFor = (f, v) => f.tol ?? Math.max(0.011, Math.abs(v) * 0.015);
+  // Toleranz: 1,5 % bzw. Rundung auf 2 Nachkommastellen; bei sehr kleinen Werten (ε = −0,00125) höchstens 5 %
+  const tolFor = (f, v) => f.tol ?? Math.max(Math.min(0.011, Math.abs(v) * 0.05), Math.abs(v) * 0.015);
   const calcOk = (f, input) => {
     const x = parseNum(input);
-    return Number.isFinite(x) && f.values.some((v) => Math.abs(x - v) <= tolFor(f, v));
+    if (!Number.isFinite(x)) return false;
+    // „−0,125 %“ in ein Feld ohne Einheit getippt → −0,00125
+    const xs = f.unit !== '%' && /%\s*$/.test(input) ? [x, x / 100] : [x];
+    return xs.some((y) => f.values.some((v) => Math.abs(y - v) <= tolFor(f, v)));
   };
   const calcAnswerText = (f) => (f.kind === 'choice'
     ? inline(f.options[f.answer])

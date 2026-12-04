@@ -1317,9 +1317,10 @@
           "unit": "m"
         },
         {
-          "label": "b) z_{a} =",
+          "label": "b) z_{a} ≥",
           "value": 10,
-          "unit": "m"
+          "unit": "m",
+          "tol": 0.001
         }
       ],
       "explanation": "a) 1,0 · 4 = 4 m; t + 2 = 7 m → **z_{a} = 7 m** unter der Sohle. b) ohne Grundwasserstauer: **z_{a} ≥ t + 5 = 10 m**"
@@ -2812,6 +2813,563 @@
         }
       ],
       "topic": "Kap. 5 – Laborversuche"
+    },
+    {
+      "id": "kap06-1",
+      "ref": "Karte 6.1",
+      "question": "Wodurch wird ein Boden unter Druck hauptsächlich zusammengedrückt?",
+      "options": [
+        "durch Zusammendrückung der Körner",
+        "durch Verminderung des Porenvolumens und Kornumlagerungen",
+        "durch Zugspannungen im Korngerüst",
+        "durch Verdunsten des Porenwassers"
+      ],
+      "correct": [
+        "B"
+      ],
+      "explanation": "Die Körner selbst sind praktisch nicht zusammendrückbar.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-2",
+      "ref": "Karte 6.1",
+      "question": "Eine Verformung des Bodens bildet sich bei Entlastung in der Regel vollständig zurück.",
+      "correct": false,
+      "explanation": "Fast jede Belastung hinterlässt einen **bleibenden** (plastischen) Anteil.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-3",
+      "ref": "Karte 6.2",
+      "type": "cloze",
+      "question": "σ = {{σ'}} + {{u}}. Die wirksame Spannung σ' ist die {{Korn-zu-Korn}}-Spannung, u ist der {{Porenwasserdruck (neutrale Spannung)}}.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-4",
+      "ref": "Karte 6.2",
+      "question": "Welche Spannung ist für die Setzung maßgebend?",
+      "options": [
+        "totale Spannung σ",
+        "Porenwasserdruck u",
+        "wirksame Spannung σ'",
+        "Porenwasserüberdruck Δu"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-5",
+      "ref": "Karte 6.3",
+      "type": "calc",
+      "question": "Ein Sand hat die Wichte γ = 19 kN/m³ und liegt über dem Grundwasser. Wie groß ist σ_{v}' in 1,5 m Tiefe?",
+      "fields": [
+        {
+          "label": "σ_{v}' =",
+          "value": 28.5,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "σ_{v}' = 19 · 1,5 = **28,5 kN/m²** (u = 0)",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-6",
+      "ref": "Karte 6.3",
+      "type": "calc",
+      "question": "Der Grundwasserspiegel liegt 2,0 m unter Gelände. Bodenkennwerte: γ = 19 kN/m³ (über GW), γ' = 11 kN/m³ (unter GW), γ_{w} = 10 kN/m³. Berechne in 5,0 m Tiefe:\n- a) die wirksame Spannung σ_{v}'\n- b) den Porenwasserdruck u\n- c) die totale Spannung σ_{v}",
+      "fields": [
+        {
+          "label": "a) σ_{v}' =",
+          "value": 71,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) u =",
+          "value": 30,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "c) σ_{v} =",
+          "value": 101,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "- a) σ_{v}' = 19 · 2,0 + 11 · 3,0 = 38 + 33 = **71 kN/m²**\n- b) u = 10 · 3,0 = **30 kN/m²**\n- c) σ_{v} = 71 + 30 = **101 kN/m²**",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-7",
+      "ref": "Karten 6.4, 6.5",
+      "type": "calc",
+      "question": "Auf einen wassergesättigten Ton wird schlagartig eine Auflast p = 50 kN/m² aufgebracht. Wie groß sind Δσ', Δu und Δσ\n- a) im Moment der Lastaufbringung?\n- b) nach Abschluss der Konsolidierung?",
+      "fields": [
+        {
+          "label": "a) Δu =",
+          "value": 50,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "a) Δσ' =",
+          "value": 0,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) Δu =",
+          "value": 0,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) Δσ' =",
+          "value": 50,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "- a) Δσ = 50, Δu = **50**, Δσ' = **0** kN/m² (das Wasser trägt alles)\n- b) Δσ = 50, Δu = **0**, Δσ' = **50** kN/m² (das Korngerüst trägt alles)",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-8",
+      "ref": "Karte 6.4",
+      "question": "Bei nichtbindigen Böden entsteht ein lang anhaltender Porenwasserüberdruck.",
+      "correct": false,
+      "explanation": "Bei nichtbindigen Böden fließt das Wasser schneller ab, als die Last aufgebracht wird. Die Last geht sofort auf σ'.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-9",
+      "ref": "Karte 6.5",
+      "type": "open",
+      "question": "Erkläre das Kolben-Feder-Modell. Was stellen die Federn, das Wasser und die Bohrungen dar?",
+      "answer": "Federn = **Korngerüst**, Wasser = **Porenwasser**, Bohrungen = **Durchlässigkeit**\n→ ohne Bohrungen trägt das Wasser die Last, die Federn bleiben unbelastet\n→ mit Bohrungen entweicht das Wasser allmählich, die Federn werden belastet\n→ Endzustand: Federn tragen die gesamte Last",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-10",
+      "ref": "Karte 6.5",
+      "type": "cloze",
+      "question": "Konsolidierung ist der Abbau des {{Porenwasserüberdrucks Δu|Porenwasserüberdrucks}} bis zum {{hydrostatischen}} Porenwasserdruck.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-11",
+      "ref": "Karte 6.5",
+      "question": "Wovon hängt hauptsächlich ab, wie schnell die Konsolidierung abläuft?",
+      "options": [
+        "von der Korndichte",
+        "von der Wasserdurchlässigkeit",
+        "von der Querdehnzahl",
+        "von der Proctordichte"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-12",
+      "ref": "Karte 6.6",
+      "type": "calc",
+      "question": "Ein Element (E = 20 MN/m², ν = 0,25) wird einaxial mit σ_{x} = 100 kN/m² belastet. Berechne ε_{x} und ε_{y}.",
+      "fields": [
+        {
+          "label": "ε_{x} =",
+          "value": 0.5,
+          "unit": "%",
+          "alt": [
+            0.005
+          ]
+        },
+        {
+          "label": "ε_{y} =",
+          "value": -0.00125
+        }
+      ],
+      "explanation": "ε_{x} = 0,1 MN/m² / 20 MN/m² = **0,005 = 0,5 %**; ε_{y} = −0,25 · 0,005 = **−0,00125** (Dehnung quer zur Last)",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-13",
+      "ref": "Karte 6.6",
+      "type": "match",
+      "question": "Was bedeutet die Querdehnzahl?",
+      "items": [
+        "ν = 0",
+        "ν = 0,5",
+        "0,2–0,3"
+      ],
+      "columns": [
+        {
+          "title": "Bedeutung",
+          "choices": [
+            "Volumenkonstanz (inkompressibel)",
+            "typisch für Lockerböden",
+            "keine Querdehnung, Verformung nur in Lastrichtung"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "3",
+            "1",
+            "2"
+          ]
+        }
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-14",
+      "ref": "Karte 6.6",
+      "question": "Böden verhalten sich linear-elastisch, deshalb gilt das Hookesche Gesetz exakt.",
+      "correct": false,
+      "explanation": "Böden sind weder elastisch noch linear-elastisch. Man nutzt die Elastizitätstheorie nur **näherungsweise**, weil die Kennwerte ohnehin stark streuen.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-15",
+      "ref": "Karte 6.7",
+      "question": "Welche Seitendehnung liegt im Kompressionsversuch vor?",
+      "options": [
+        "freie Seitendehnung",
+        "teilweise behinderte Seitendehnung",
+        "vollständig behinderte Seitendehnung",
+        "je nach Laststufe unterschiedlich"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-16",
+      "ref": "Karte 6.7",
+      "type": "cloze",
+      "question": "Probe im Kompressionsversuch: Durchmesser ≥ {{35}} mm, Höhe ≥ {{12}} mm, Durchmesser / Höhe ≥ {{2,5}}. Mindestens Güteklasse {{2 (besser 1)}}.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-17",
+      "ref": "Karte 6.7",
+      "type": "open",
+      "question": "Wozu dienen die Filtersteine und der Wasserbehälter im Oedometer?",
+      "answer": "Filtersteine → Porenwasser kann entweichen. Wasserbehälter → Probe trocknet nicht aus.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-18",
+      "ref": "Karte 6.8",
+      "type": "open",
+      "question": "Mit welcher Spannung beginnen die Laststufen, und bis wohin wird belastet?",
+      "answer": "Beginn mit der Spannung, die **vor der Belastung** im Baugrund wirkt\n→ bis zur erwarteten **Höchstspannung + Aufschlag**, ggf. mit Ent- und Wiederbelastung",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-19",
+      "ref": "Karte 6.9",
+      "type": "calc",
+      "question": "Eine Probe mit h_{a} = 20 mm setzt sich bei σ_{1} = 100 kN/m² um 0,4 mm und bei σ_{2} = 200 kN/m² um 0,6 mm. Berechne den Steifemodul E_{s} als Sekantenmodul.",
+      "fields": [
+        {
+          "label": "E_{s} =",
+          "value": 10,
+          "unit": "MN/m²",
+          "alt": [
+            10000
+          ]
+        }
+      ],
+      "explanation": "s'_{1} = 0,4 / 20 = 0,02; s'_{2} = 0,6 / 20 = 0,03\n→ E_{s} = (200 − 100) / (0,03 − 0,02) = 100 / 0,01 = **10 000 kN/m² = 10 MN/m²**",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-20",
+      "ref": "Karte 6.9",
+      "question": "Warum wird die Druck-Setzungslinie mit steigender Last flacher?",
+      "options": [
+        "weil die Körner zerbrechen",
+        "weil die Poren immer kleiner werden und das Korngefüge immer dichter",
+        "weil das Porenwasser zurückfließt",
+        "weil der Ring nachgibt"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-21",
+      "ref": "Karte 6.9",
+      "question": "Für Erst-, Ent- und Wiederbelastung ergibt sich derselbe Steifemodul.",
+      "correct": false,
+      "explanation": "Erst-, Ent- und Wiederbelastung ergeben **unterschiedliche** E_{s}.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-22",
+      "ref": "Karte 6.10",
+      "type": "match",
+      "question": "Ordne Setzungsanteil, Ursache und typischen Boden zu:",
+      "items": [
+        "Sofortsetzung",
+        "Primärsetzung",
+        "Sekundärsetzung"
+      ],
+      "columns": [
+        {
+          "title": "Ursache",
+          "choices": [
+            "Kriechen, Körner gleiten auf ihrem Wasserfilm",
+            "Einbaustörungen, Zusammendrückung der Porenluft",
+            "langsames Entweichen des Porenwassers"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "explanation": "Sofortsetzung → nichtbindig, Primärsetzung → bindig, Sekundärsetzung → v. a. Ton",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-23",
+      "ref": "Karte 6.10",
+      "question": "Welcher Setzungsanteil ist bei bindigen Böden der Hauptanteil?",
+      "options": [
+        "Sofortsetzung",
+        "Primärsetzung",
+        "Sekundärsetzung",
+        "Hebung"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-24",
+      "ref": "Karten 6.11, 6.12",
+      "question": "Was trifft auf den statischen Plattendruckversuch zu?",
+      "options": [
+        "Feldversuch",
+        "vollständig behinderte Seitendehnung",
+        "erfasst den Boden bis ca. 1,5 × Plattendurchmesser Tiefe",
+        "hauptsächlich zur Gütekontrolle im Straßenbau",
+        "auch für breiige Tone gut geeignet",
+        "Widerlager meist ein beladener Lkw oder Bagger"
+      ],
+      "correct": [
+        "A",
+        "C",
+        "D",
+        "F"
+      ],
+      "multi": true,
+      "explanation": "Die Seitendehnung ist nur **teilweise** behindert; feinkörnige Böden erst ab **steifer** Konsistenz.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-25",
+      "ref": "Karte 6.12",
+      "type": "order",
+      "question": "Bring den Ablauf des Plattendruckversuchs (Ø 300 mm) in die richtige Reihenfolge:",
+      "items": [
+        "Zweitbelastung bis zur vorletzten Laststufe",
+        "Entlastung auf 0,5 · σ_{max}, 0,25 · σ_{max}, 0",
+        "Erstbelastung in 4–6 Stufen bis 0,5 MN/m² oder 5 mm Setzung",
+        "erneute stufenweise Entlastung"
+      ],
+      "answer": [
+        "Erstbelastung in 4–6 Stufen bis 0,5 MN/m² oder 5 mm Setzung",
+        "Entlastung auf 0,5 · σ_{max}, 0,25 · σ_{max}, 0",
+        "Zweitbelastung bis zur vorletzten Laststufe",
+        "erneute stufenweise Entlastung"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-26",
+      "ref": "Karte 6.12",
+      "type": "open",
+      "question": "Warum müssen die Auflager der Messbrücke weit von der Platte entfernt sein?",
+      "answer": "Um die Platte bildet sich eine **Einsenkmulde** (ca. 2–3 × Plattendurchmesser über den Rand hinaus). Lägen die Auflager darin, würden sie sich mitsenken und die Messung verfälschen.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-27",
+      "ref": "Karte 6.13",
+      "type": "cloze",
+      "question": "E_{v} wird aus der Neigung der Drucksetzungslinie zwischen {{0,3}} · σ_{max} und {{0,7}} · σ_{max} bestimmt: E_{v} = {{1,5}} · r · Δσ_{0} / Δs.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-28",
+      "ref": "Karte 6.13",
+      "type": "calc",
+      "question": "Plattendruckversuch mit Ø 300 mm, σ_{max} = 0,5 MN/m². Zwischen 0,3 · σ_{max} und 0,7 · σ_{max} nimmt die Setzung um 0,5 mm zu. Berechne E_{v}.",
+      "fields": [
+        {
+          "label": "E_{v} =",
+          "value": 90,
+          "unit": "MN/m²"
+        }
+      ],
+      "explanation": "r = 150 mm; Δσ_{0} = (0,7 − 0,3) · 0,5 = 0,2 MN/m²\n→ E_{v} = 1,5 · 150 · 0,2 / 0,5 = **90 MN/m²**",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-29",
+      "ref": "Karte 6.14",
+      "type": "calc",
+      "question": "Plattendruckversuch auf GW: E_{v1} = 70 MN/m², E_{v2} = 120 MN/m². Welche Proctordichte ist nachgewiesen?",
+      "fields": [
+        {
+          "label": "D_{Pr} ≥",
+          "value": 100,
+          "unit": "%",
+          "tol": 0.001
+        }
+      ],
+      "explanation": "E_{v2} = 120 ≥ 100 → D_{Pr} ≥ 100 %. E_{v2} / E_{v1} = 1,71 ≤ 2,3 → D_{Pr} ≥ 100 %. Beide erfüllt → **D_{Pr} ≥ 100 %**",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-30",
+      "ref": "Karte 6.14",
+      "type": "calc",
+      "question": "Plattendruckversuch auf GW: E_{v1} = 45 MN/m², E_{v2} = 110 MN/m². Welche Proctordichte ist nachgewiesen? Greift die Ausnahme mit 0,6 × Tabellenwert?",
+      "fields": [
+        {
+          "label": "D_{Pr} ≥",
+          "value": 98,
+          "unit": "%",
+          "tol": 0.001
+        }
+      ],
+      "explanation": "E_{v2} = 110 ≥ 100 → D_{Pr} ≥ 100 %. E_{v2} / E_{v1} = 2,44 > 2,3, aber ≤ 2,5 → D_{Pr} ≥ 98 %. Ausnahme: 0,6 · 100 = 60 > 45 → greift **nicht**. Nachgewiesen ist also nur **D_{Pr} ≥ 98 %**.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-31",
+      "ref": "Karte 6.14",
+      "type": "open",
+      "question": "Plattendruckversuch auf SE: E_{v1} = 52 MN/m², E_{v2} = 140 MN/m². Das Verhältnis E_{v2} / E_{v1} liegt über 2,6. Kann trotzdem D_{Pr} ≥ 100 % nachgewiesen werden?",
+      "answer": "Ja. E_{v2} = 140 ≥ 80 → D_{Pr} ≥ 100 %. E_{v1} = 52 ≥ 0,6 · 80 = 48 → Ausnahme greift, höhere Verhältnisse sind zulässig → **D_{Pr} ≥ 100 %**",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-32",
+      "ref": "Karte 6.15",
+      "type": "match",
+      "question": "Ordne Modul, Versuch und Seitendehnung zu:",
+      "items": [
+        "E",
+        "E_{v}",
+        "E_{s}"
+      ],
+      "columns": [
+        {
+          "title": "Seitendehnung",
+          "choices": [
+            "vollständig behindert (Kompressionsversuch)",
+            "frei",
+            "teilweise behindert (Plattendruckversuch)"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-33",
+      "ref": "Karte 6.15",
+      "question": "Bindige Böden haben in der Regel einen höheren Steifemodul als nichtbindige.",
+      "correct": false,
+      "explanation": "**Nichtbindige** Böden haben in der Regel einen höheren E_{s}.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-34",
+      "ref": "Karte 6.15",
+      "question": "Wie genau sind Setzungsberechnungen laut Skript?",
+      "options": [
+        "auf ±5 % genau",
+        "auf ±10 % genau",
+        "Abweichungen um den Faktor 2 sind keine Seltenheit",
+        "exakt, wenn E_{s} aus dem Labor stammt"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-35",
+      "ref": "Karte 6.16",
+      "type": "match",
+      "question": "Ordne Verformungsart und Merkmal zu:",
+      "items": [
+        "Senkung",
+        "Erdfall",
+        "Setzung infolge Erschütterungen",
+        "Setzung infolge Schrumpfen",
+        "Hebung"
+      ],
+      "columns": [
+        {
+          "title": "Merkmal",
+          "choices": [
+            "nicht vorausberechenbar",
+            "bei locker gelagerten Böden, Erdbeben",
+            "ausgeprägt plastische Tone, bis 10 % der Schichtdicke",
+            "meist berechenbar, z. B. Bergbau",
+            "Wurzeldruck"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answers": [
+            "4",
+            "1",
+            "2",
+            "3",
+            "5"
+          ]
+        }
+      ],
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap06-36",
+      "ref": "Karte 6.16",
+      "type": "open",
+      "question": "Wie kann man Setzungen infolge Schrumpfen entgegenwirken?",
+      "answer": "Mit einer **tieferen Gründung** (1,5–2,0 m), unterhalb der Zone, die jahreszeitlich austrocknet.",
+      "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
     }
   ]
 }
