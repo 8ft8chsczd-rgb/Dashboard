@@ -1,7 +1,7 @@
 // Inhalt einer Karteikarten-Seite: Kopfzeile, Text (passt sich an die Kartengröße an), Skizze.
 // Wird vom Karteikarten-Modus und von der Kartenansicht im Quiz verwendet.
 import {
-  esc, fmt, plainLength, isListy, figureHtml, zoomBtn, reducedMotion,
+  esc, inline, fmt, plainLength, isListy, figureHtml, zoomBtn, reducedMotion,
 } from './ui.js';
 
 const SIZES = ['xl', 'lg', 'md', 'sm', 'xs'];
@@ -10,7 +10,7 @@ const SMALLER = { xl: 'lg', lg: 'md', md: 'sm', sm: 'sm', xs: 'xs' };
 // Kopfzeile der Karte: „3.16 · Titel“ – sonst das Kapitel
 function headHtml(c) {
   if (!c.nr && !c.title) return esc(c.topic);
-  return `${c.nr ? `<span class="face-nr">${esc(c.nr)}</span>` : ''}${esc(c.title)}`;
+  return `${c.nr ? `<span class="face-nr">${esc(c.nr)}</span>` : ''}${inline(c.title)}`;
 }
 
 function setSize(body, size) {

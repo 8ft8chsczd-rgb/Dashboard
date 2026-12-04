@@ -133,7 +133,7 @@ function parseCards(lines, chapters) {
 
   const cards = [];
   for (const c of raw) {
-    const out = { id: c.nr || undefined, nr: c.nr || undefined, title: c.title, topic: c.topic || undefined };
+    const out = { id: c.nr || undefined, nr: c.nr || undefined, title: clean(c.title), topic: c.topic || undefined };
     const label = c.nr ? `Karte ${c.nr}` : `„${c.title}“`;
     for (const side of ['front', 'back']) {
       let text = trimBlock(c[side]);
