@@ -179,7 +179,7 @@ export async function renderQuiz(el, id) {
       return;
     }
 
-    const counts = [5, 10, 20].filter((n) => n < avail);
+    const counts = [5, 10, 20, 50].filter((n) => n < avail);
     const countVal = counts.includes(count) ? count : 'all';
     const sourceInfo = [
       qN && `${qN} Quizfragen`,
@@ -200,7 +200,7 @@ export async function renderQuiz(el, id) {
         ${qN && cN ? `<div class="group-row"><span class="row-label">Fragen</span>
           ${segmented('source', [['all', 'Alle'], ['quiz', 'Quiz'], ['cards', 'Karten']], src)}</div>` : ''}
         <div class="group-row"><span class="row-label">Anzahl</span>
-          ${segmented('count', [...counts.map((n) => [n, String(n)]), ['all', `Alle (${avail})`]], countVal)}</div>
+          ${segmented('count', [...counts.map((n) => [n, String(n)]), ['all', 'Alle']], countVal)}</div>
       </div>
       <p class="group-footer">${sourceInfo} verfügbar.${cN ? ' Bei Fragen aus Karteikarten ist die Rückseite die richtige Antwort.' : ''}</p>
 

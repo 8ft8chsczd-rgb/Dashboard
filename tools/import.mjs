@@ -68,8 +68,9 @@ function clean(text) {
   for (const [from, to] of abbreviations) {
     t = t.replace(new RegExp(`(?<![\\p{L}\\p{N}_])${escapeRe(from)}(?![\\p{L}\\p{N}_])`, 'gu'), to);
   }
-  // b_Ah → b_{Ah}, m_d,sed → m_{d,sed}
-  return t.replace(/(\p{L})_([\p{L}\p{N}]+(?:,[\p{L}\p{N}]+)*)/gu, '$1_{$2}');
+  // b_Ah → b_{Ah}, m_d,sed → m_{d,sed}; R^(2/3) → R^{2/3}
+  return t.replace(/(\p{L})_([\p{L}\p{Nd}]+(?:,[\p{L}\p{Nd}]+)*)/gu, '$1_{$2}')
+    .replace(/\^\(([^()]+)\)/g, '^{$1}');
 }
 
 function trimBlock(lines) {
@@ -494,6 +495,57 @@ function parseQuiz(lines, chapters, file) {
   return out;
 }
 
+// ---------- Fragenkatalog ----------
+// „### BST-001: Frage“, Antworten „- **A)** …“, darunter „> **Lösung: C** – …“ und „> Erklärung“
+const CATALOG_Q = /^###\s+(?:Frage\s+)?(\p{L}{0,6}-?\d+[a-z]?)\s*[:.)]\s+(.+?)\s*$/u;
+const CATALOG_OPT = /^\s*[-*]\s+(?:\*\*)?([A-Ja-j])\)(?:\*\*)?\s+(.*)$/;
+const CATALOG_SOL = /^>\s*\*\*Lösung:?\s*([A-Ja-j](?:\s*(?:,|und|&)\s*[A-Ja-j])*)\.?\*\*/;
+
+function parseCatalog(lines, chapters, file) {
+  const out = [];
+  let chapter = null;
+  let q = null;
+  const finish = () => {
+    if (!q) return;
+    const label = `${path.basename(file)} ${q.id}`;
+    const letters = q.correct ?? [];
+    if (q.options.length < 2) warnings.push(`${label}: keine Antworten erkannt – übersprungen`);
+    else if (!letters.length) warnings.push(`${label}: Lösung fehlt – übersprungen`);
+    else if (letters.some((l) => letterIdx(l) >= q.options.length)) warnings.push(`${label}: Lösung ${letters.join(', ')} passt nicht zu den Antworten – übersprungen`);
+    else {
+      const item = {
+        id: q.id,
+        topic: q.topic || undefined,
+        question: trimBlock(q.text),
+        options: q.options,
+        correct: letters.map((l) => l.toUpperCase()),
+        multi: letters.length > 1 || undefined,
+        explanation: trimBlock(q.expl) || undefined,
+      };
+      out.push(JSON.parse(JSON.stringify(item, (k, v) => (typeof v === 'string' ? clean(v) : v))));
+    }
+    q = null;
+  };
+  for (const line of lines) {
+    let m;
+    if (/^##\s/.test(line)) { finish(); chapter = chapterOf(line); continue; }
+    if ((m = line.match(CATALOG_Q))) {
+      finish();
+      if (chapter && !chapters.includes(chapter)) chapters.push(chapter);
+      q = { id: m[1], topic: chapter, text: [m[2]], options: [], correct: null, expl: [] };
+      continue;
+    }
+    if (!q) continue;
+    if (/^#/.test(line) || /^\s*-{3,}\s*$/.test(line)) { finish(); continue; }
+    if (!q.correct && (m = line.match(CATALOG_OPT))) { q.options.push(m[2].trim()); continue; }
+    if ((m = line.match(CATALOG_SOL))) { q.correct = m[1].split(/\s*(?:,|und|&)\s*/); continue; }
+    if (q.correct) { if (/^>/.test(line)) q.expl.push(line.replace(/^>\s?/, '').trimEnd()); continue; }
+    if (!q.options.length) q.text.push(line);
+  }
+  finish();
+  return out;
+}
+
 // ---------- Zusammenbauen ----------
 
 if (!fs.existsSync(srcDir)) { console.error(`Ordner fehlt: ${path.relative(root, srcDir)}`); process.exit(1); }
@@ -508,6 +560,7 @@ files.forEach((f, k) => {
   const lines = texts[k];
   if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
   else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));
+  else if (lines.some((l) => CATALOG_Q.test(l))) quiz.push(...parseCatalog(lines, chapters, f));
   else warnings.push(`${f}: weder Karteikarten noch Quizfragen erkannt`);
 });
 

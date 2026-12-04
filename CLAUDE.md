@@ -17,6 +17,7 @@ Der Nutzer lädt pro Kapitel Markdown-Dateien hoch (Karteikarten bzw. Quiz, Form
 ## Wichtige Dateien
 
 - `tools/import.mjs`: Markdown → `data/<fach>.json` (Karten, Quiz, Kapitel, Skizzen)
+- Fächer: `geotechnik` (Karten + Quiz pro Kapitel), `allgemeinwissen-bau` (nur Quiz, Fragenkatalog `### BST-001: …` mit `> **Lösung: C**`, keine Skizzen)
 - `tools/skizzen/`: SVG-Skizzen pro Kapitel, Baukasten `svgkit.py` (Kap. 3 hat noch einen eigenen, älteren Stil)
 - `js/views/quiz.js`: Quiz inkl. tolerantem Antwortvergleich (`normAnswer`, `clozeOk`, `calcOk`)
 - `js/cardface.js`, `js/cardsheet.js`: Kartendarstellung, Karte im Quiz anzeigen

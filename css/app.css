@@ -778,7 +778,7 @@ em { font-style: italic; color: var(--label2); }
   height: 0.5px;
   background: var(--sep);
 }
-.group-row .segmented { flex: 1 1 260px; max-width: 360px; }
+.group-row .segmented { flex: 1 1 260px; max-width: 400px; }
 .row-label { font-size: 17px; }
 .group-footer { margin: 8px 16px 0; font-size: 13px; color: var(--label2); }
 

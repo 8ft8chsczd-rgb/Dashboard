@@ -12,6 +12,7 @@ function tile(s) {
     <span class="tile-text">
       <span class="tile-name">${esc(s.name)}</span>
       ${empty ? '<span class="tile-meta">Noch keine Inhalte</span>' : ''}
+      ${!total && s.quiz.length ? `<span class="tile-meta">${s.quiz.length} Quizfragen</span>` : ''}
     </span>
     ${icons.chevronRight}
     ${total ? `<span class="tile-progress">

@@ -209,6 +209,28 @@ Fragen dürfen als `**F1 (MC)**` oder `**1. (MC)**` beginnen, Lösungen als `**F
 | `Anwenden` | Boden benennen / einordnen | Wie `Rechnen`: fette Einordnung (z. B. `**bindig**`, Kurzzeichen `**SW**`) wird zur Auswahl, sonst Selbstbewertung wie `Offen` |
 | `Offen` | Frage | Musterlösung |
 
+### Fragenkatalog (Multiple Choice mit Lösung direkt unter der Frage)
+
+Für große Fragensammlungen ohne Karteikarten, z. B. `inhalte/allgemeinwissen-bau/quiz-grundlagen.md`:
+
+```markdown
+## Baustoffkunde
+
+### BST-001: Welcher Klinkerbestandteil ist maßgeblich für die Frühfestigkeit verantwortlich?
+
+- **A)** Calciumaluminatferrit (C4AF)
+- **B)** Tricalciumaluminat (C3A)
+- **C)** Tricalciumsilikat (C3S, Alit)
+- **D)** Dicalciumsilikat (C2S, Belit)
+
+> **Lösung: C** – Tricalciumsilikat (C3S, Alit)
+> Alit (C3S) erhärtet schnell und liefert die Frühfestigkeit.
+```
+
+- Jede `##`-Überschrift mit Fragen wird ein Kapitel, ein Inhaltsverzeichnis ohne Fragen wird übersprungen.
+- Die Kennung (`BST-001`) bleibt fest, die Antworten werden beim Quiz gemischt. Mehrere richtige Antworten: `**Lösung: A, C**`.
+- Die `>`-Zeilen nach der Lösung sind die Erklärung. `f_yk`, `R^(2/3)` werden tief- bzw. hochgestellt.
+
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 
 Diesen Text in dein Claude-Projekt kopieren, damit die Fragen direkt im passenden Format kommen:

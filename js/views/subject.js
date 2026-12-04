@@ -39,14 +39,14 @@ export async function renderSubject(el, id) {
         ${s.description ? `<p class="subject-desc">${esc(s.description)}</p>` : ''}
 
         <div class="mode-grid">
-          <a class="mode-tile" href="${base}/karten" ${total ? '' : 'aria-disabled="true" tabindex="-1"'}>
+          ${s.cards.length ? `<a class="mode-tile" href="${base}/karten" ${total ? '' : 'aria-disabled="true" tabindex="-1"'}>
             <span class="mode-icon" style="--tint:var(--blue)">${icons.cards}</span>
             <span class="mode-title">Karteikarten</span>
             <span class="mode-sub">${total ? `${total - done} zu lernen · ${done} gekonnt` : 'Keine Karten'}</span>
             ${scope}
             ${total ? `<span class="meter"><span style="width:${pct}%"></span></span>` : ''}
             ${icons.chevronRight}
-          </a>
+          </a>` : ''}
 
           <a class="mode-tile" href="${base}/quiz" ${qN + cN ? '' : 'aria-disabled="true" tabindex="-1"'}>
             <span class="mode-icon" style="--tint:var(--purple)">${icons.quiz}</span>
@@ -61,7 +61,7 @@ export async function renderSubject(el, id) {
         ${hasChapters ? `
           <div class="group-header">Kapitel</div>
           <div class="group chapter-list">${chapterRowsHtml(s, sel)}</div>
-          <p class="group-footer">Tippe Kapitel an, um nur diese zu lernen. Gilt für Karteikarten und Quiz.</p>` : ''}
+          <p class="group-footer">Tippe Kapitel an, um nur diese zu lernen.${s.cards.length && s.quiz.length ? ' Gilt für Karteikarten und Quiz.' : ''}</p>` : ''}
       </main>`;
     stopObserver = observeLargeTitle(el);
   }
