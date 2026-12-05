@@ -15,7 +15,7 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - **Skizzen** auf Vorder- oder Rückseite; Lupe oben rechts öffnet sie im Vollbild (Zwei-Finger-Zoom, Doppeltippen)
 - **Quiz**
   - Fragetypen: Multiple Choice (auch mehrere richtige), Richtig/Falsch, Lückentext (eintippen), Zuordnung (antippen), Reihenfolge (der Reihe nach antippen), Rechenaufgabe (Ergebnis eintippen), offene Frage (Lösung aufdecken und selbst bewerten)
-  - Lückentext und Rechnen werden tolerant geprüft (Groß/klein, Umlaute, Bindestriche, Einheit, Komma/Punkt, Zusätze in Klammern, griechische Buchstaben ausgeschrieben wie „sigma“); Grenzwerte wie „D_Pr ≥ 98 %“ müssen genau stimmen; bei einem Tippfehler lässt sich die Antwort mit „Doch richtig?“ als richtig werten
+  - Lückentext und Rechnen werden tolerant geprüft (Groß/klein, Umlaute, Bindestriche, Einheit, Komma/Punkt, Zusätze in Klammern, griechische Buchstaben ausgeschrieben wie „sigma“, Beugungsendungen wie „Normalspannungen“ statt „Normalspannung“, „Schub-“ = „Scher-“, „0“ = „null“); Grenzwerte wie „D_Pr ≥ 98 %“ müssen genau stimmen; bei einem Tippfehler lässt sich die Antwort mit „Doch richtig?“ als richtig werten
   - Nach jeder Frage Erklärung bzw. Rechenweg und Knopf „Karte … ansehen“: öffnet die passende Karteikarte (zum Umdrehen, bei mehreren Karten zum Durchblättern), auch in der Auswertung
   - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten; nur Karten mit kurzer Rückseite, lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar)
   - Auswertung mit Liste der falschen Antworten und „Falsche wiederholen“
@@ -176,7 +176,7 @@ Name, Icon, Farbe und Beschreibung in der Fach-Datei bleiben erhalten, Karten un
 ```
 
 - Kapitel werden zu „Kap. 3 – Erkundung des Baugrunds“, die Kartennummer wird zur festen Kennung (Fortschritt bleibt bei Textänderungen erhalten).
-- Unicode-Indizes (zₐ, cᵤ, Eᵥ₁) werden zu echter Tiefstellung. Steht im Dateikopf „bF, DF stehen für b_F, D_F.“, werden auch diese Abkürzungen tiefgestellt.
+- Unicode-Indizes (zₐ, cᵤ, Eᵥ₁) werden zu echter Tiefstellung. Steht im Dateikopf „bF, DF stehen für b_F, D_F.“, werden auch diese Abkürzungen tiefgestellt – außer in einem Kapitel, in dem die Abkürzung fett als eigener Begriff vorkommt (z. B. **CU** = konsolidiert-undräniert in Kap. 7).
 - **Skizzen:** Liegt `data/bilder/<fach>/<Kartennummer>.svg` (oder `.png`, `.jpg`, `.webp`) vor, z. B. `3.16.svg`, kommt sie oben auf die Rückseite (`3.16-vorne.png` für die Vorderseite). Fehlt die Datei, bleibt der Platzhalter `*(oben Skizze: …)*` als Hinweis auf der Karte stehen und das Skript meldet die fehlende Skizze.
 
 ### Quizfragen
@@ -196,16 +196,16 @@ Teil A enthält die Fragen (nach Kapiteln), Teil B die Lösungen mit Verweis auf
 **F1:** b) Geotechnik · *Karte 1.1*
 ```
 
-Fragen dürfen als `**F1 (MC)**` oder `**1. (MC)**` beginnen, Lösungen als `**F1:**` oder `**1.**`. „Teil A/B“ darf eine Haupt- oder Unterüberschrift sein. Fehlt eine Kapitelüberschrift, wird das Kapitel aus dem Kartenverweis (`*Karte 5.3*`) übernommen. Tabellen in der Frage (z. B. Messwerte) werden mit angezeigt.
+Fragen dürfen als `**F1 (MC)**` oder `**1. (MC)**` beginnen, Lösungen als `**F1:**` oder `**1.**`. „Teil A/B“ darf eine Haupt- oder Unterüberschrift sein. Fehlt eine Kapitelüberschrift, wird das Kapitel aus dem Kartenverweis (`*Karte 5.3*`) übernommen. Tabellen in der Frage (z. B. Messwerte) werden mit angezeigt. Mischtypen wie `Rechnen/Zuordnung` werden wie der erste bekannte Typ behandelt.
 
 | Typ | Frage | Lösung in Teil B |
 |---|---|---|
 | `MC` / `MA` | Optionen `- a) …` | `b) …`, `a), c). Erklärung …` oder `a, b, d. Erklärung …` |
 | `R/F` | Aussage (auch in „…“) | `Richtig.` / `Falsch. Korrektur …` |
-| `Lücke` | Lücken als `______` | Lösungen mit `;` getrennt – oder die ganze Formel (`CU = d₆₀ / d₁₀; …`, `σ = σ' + u; …`), die Lücken werden dann zugeordnet |
+| `Lücke` | Lücken als `______` | Lösungen mit `;` getrennt – oder die ganze Formel (`CU = d₆₀ / d₁₀; …`, `σ = σ' + u; …`), die Lücken werden dann zugeordnet. `c' + σ' · tan φ' (bzw. cᵤ + σ · tan φᵤ)` → beide Varianten zählen |
 | `Zuordnung` | Tabelle (`1)`/`A)` links, `A)`/`1)`/`X)` in den Spalten) oder Liste `- a) …` | `1–B, 2–C`, `A–2, B–3`, `1–C–Y` oder `a) GK 1, b) GK 2` bzw. `direkt: a), c); indirekt: b)` |
 | `Reihenfolge` | Liste `- A) …`, Liste `- Schritt` oder eine Zeile `breiig – fest – flüssig` | `C → D → A → B`, nummerierte Liste `1. Schritt` bzw. `fest – halbfest – …` |
-| `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnisse **fett** (`**zₐ = 6 m**`, `**0,25 = 25 %**`, Bereich `**6,4 m < zₐ < 9,6 m**`). Eine fette Einordnung (`**weit gestuft**`, `**weich**`, `**erfüllt**`, `**ungeeignet**`, `**locker**`) wird zur Auswahl zum Antippen. |
+| `Rechnen` | Aufgabe, ggf. Teilaufgaben `- a) …` | Rechenweg, Ergebnisse **fett** (`**zₐ = 6 m**`, `**0,25 = 25 %**`, Bereich `**6,4 m < zₐ < 9,6 m**`, Werteliste `nichtbindig **10 mm/h**, bindig **2 mm/h**`). Eine fette Einordnung (`**weit gestuft**`, `**weich**`, `**erfüllt**`, `**ungeeignet**`, `**locker**`) wird zur Auswahl zum Antippen. |
 | `Anwenden` | Boden benennen / einordnen | Wie `Rechnen`: fette Einordnung (z. B. `**bindig**`, Kurzzeichen `**SW**`) wird zur Auswahl, sonst Selbstbewertung wie `Offen` |
 | `Offen` | Frage | Musterlösung |
 

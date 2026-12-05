@@ -10,7 +10,8 @@
     "Kap. 3 – Erkundung des Baugrunds",
     "Kap. 4 – Benennung und Beschreibung von Bodenarten",
     "Kap. 5 – Laborversuche",
-    "Kap. 6 – Formänderungseigenschaften von Böden"
+    "Kap. 6 – Formänderungseigenschaften von Böden",
+    "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
   ],
   "cards": [
     {
@@ -804,6 +805,147 @@
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden",
       "front": "Welche Verformungen des Baugrunds entstehen nicht direkt durch Lasten?",
       "back": "- **Senkung**: durch unterirdische Hohlräume\n  → Bergbau, ausgebrochene Hohlräume, natürliche Hohlräume, Abpumpen von Gas, Erdöl oder Wasser\n  → meist **berechenbar** (zumindest die Größenordnung)\n- **Erdfall** (Tagesbruch, Doline): Einsturz unterirdischer Hohlräume\n  → **nicht vorausberechenbar**, nur Erfahrungsregeln oder Verzicht auf Bebauung\n- **Setzung infolge Erschütterungen**: bei **locker** gelagerten Böden\n  → durch Erdbeben oder dynamische Einwirkungen aus dem Bauwerk\n- **Setzung infolge Schrumpfen**: v. a. **ausgeprägt plastische Tone**, bis **10 %** der Schichtdicke\n  → Gegenmaßnahme: **tiefere Gründung** (1,5–2,0 m)\n- **Hebung infolge Wurzeldruck**: v. a. kleine Bauwerke (Fertiggaragen, Stützmauern)\n\n💡 Eine Senkung kann man berechnen, einen Erdfall nicht."
+    },
+    {
+      "id": "7.1",
+      "nr": "7.1",
+      "title": "Bruch im Boden",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie versagt ein Boden, und wovon hängt ab, wie weit er vom Versagen entfernt ist?",
+      "back": "- Böden versagen **nicht auf Druck oder Zug**, sondern durch **Scherversagen**\n  → z. B. eine abrutschende Böschung\n- Versagen tritt **allmählich** ein, nicht schlagartig (anders als z. B. ein reißendes Spannglied)\n  → Laststeigerung führt zu immer größeren Verformungen, bis keine Laststeigerung mehr möglich ist\n- **Verformbarkeit** → vor allem **Gebrauchstauglichkeit**, **Festigkeit** → **Sicherheit gegen Versagen**\n- Abstand zum Versagen hängt ab von:\n  - den **wirksamen Spannungen**\n  - den **Festigkeitseigenschaften**: Bodenart, Lagerungsdichte bzw. Konsistenz, Konsolidierungszustand\n\n💡 Boden bricht immer durch Abscheren.",
+      "backImage": "bilder/geotechnik/7.1.svg"
+    },
+    {
+      "id": "7.2",
+      "nr": "7.2",
+      "title": "Hauptspannungen",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Was sind Hauptspannungen, und wie groß sind sie unter ebenem Gelände infolge Eigengewicht?",
+      "back": "- Spannungszustand im ebenen Fall durch **zwei Hauptspannungen σ_{1} und σ_{3}** beschrieben (räumlich: drei), Richtungen **senkrecht** zueinander\n- Hauptspannungen = **größte bzw. kleinste Normalspannungen** im Element\n  → in Hauptspannungsrichtung wirken **keine Schubspannungen**\n- unter ebenem Gelände, horizontal geschichtet, infolge Eigengewicht:\n  - vertikal = größere Hauptspannung: **σ_{1} = γ · z**\n  - horizontal = kleinere Hauptspannung: **σ_{3} = k_{0} · γ · z**\n  → k_{0} = **Erdruhedruckbeiwert** (kommt in Geotechnik 2)\n- meist reicht ein **ebener Schnitt** durch das räumliche System",
+      "backImage": "bilder/geotechnik/7.2.svg"
+    },
+    {
+      "id": "7.3",
+      "nr": "7.3",
+      "title": "Spannungen in einer geneigten Schnittebene",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie berechnet man Normal- und Schubspannung in einer um α geneigten Schnittebene?",
+      "back": "- in jeder Richtung außer den Hauptspannungsrichtungen wirken eine **Normalspannung σ** und eine **Schubspannung τ**\n  → beide hängen nur von **σ_{1}, σ_{3} und α** ab\n- **σ(α) = (σ_{1} + σ_{3}) / 2 + (σ_{1} − σ_{3}) / 2 · cos 2α**\n- **τ(α) = (σ_{1} − σ_{3}) / 2 · sin 2α**\n- α = 0° → σ = σ_{1}, α = 90° → σ = σ_{3} (jeweils τ = 0)\n\n💡 Mittelwert plus Halbdifferenz mal cos 2α, Schub ist Halbdifferenz mal sin 2α.",
+      "backImage": "bilder/geotechnik/7.3.svg"
+    },
+    {
+      "id": "7.4",
+      "nr": "7.4",
+      "title": "Mohrscher Spannungskreis",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Was zeigt der Mohrsche Spannungskreis, und wo liegt die größte Schubspannung?",
+      "back": "- grafische Darstellung von σ(α) und τ(α) im **τ-σ-Diagramm**\n  → für jede Schnittrichtung direkt ablesbar\n- **Mittelpunkt** bei (σ_{1} + σ_{3}) / 2, **Radius** = (σ_{1} − σ_{3}) / 2\n- Schnittpunkte mit der σ-Achse = **Hauptspannungen**\n  → α = 0° bzw. 180° → σ_{1}, α = 90° bzw. 270° → σ_{3}\n- **größte Schubspannung** max τ = (σ_{1} − σ_{3}) / 2 bei **α = 45°** bzw. 135°\n\n💡 max τ = Radius = oberster Punkt des Kreises.",
+      "backImage": "bilder/geotechnik/7.4.svg"
+    },
+    {
+      "id": "7.5",
+      "nr": "7.5",
+      "title": "Kohäsion und scheinbare Kohäsion",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Was ist Kohäsion, und was ist scheinbare Kohäsion? Erkläre beides am Beispiel eines Grabens.",
+      "back": "- Grabenaushub → an der freien Wand gilt **σ_{3} = 0**\n- **bindiger Boden**: Grabenwand bleibt bis zu einer bestimmten Tiefe stehen\n  → Ursache: **mineralische Bindungskräfte** zwischen den Tonmineralen\n- **Kohäsion c** [kN/m²] = maximal aufnehmbare Scherspannung bei **Normalspannung null**\n  → **max τ = c**, solange τ ≤ c, kein Versagen\n- **trockener nichtbindiger Boden**: Wand bricht **sofort** nach\n- **feuchter nichtbindiger Boden**: Wand bleibt ebenfalls eine Zeit lang stehen\n  → **scheinbare Kohäsion** = Haftkräfte durch Feuchtigkeit (Adhäsion)\n  → geht verloren, wenn der Boden **austrocknet** oder **unter Wasser** gesetzt wird\n\n💡 Sandburg: feucht hält sie, trocken oder unter Wasser fällt sie zusammen.",
+      "backImage": "bilder/geotechnik/7.5.svg"
+    },
+    {
+      "id": "7.6",
+      "nr": "7.6",
+      "title": "Reibung",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie wirkt Reibung im Boden, und was ist der Reibungswinkel?",
+      "back": "- in trockenen nichtbindigen Böden: **keine Kohäsion**, aber **Reibung** zwischen den Körnern\n- Reibung wirkt nur, wenn eine **Normalspannung** senkrecht zur Schnittebene wirkt\n  → Körner müssen gegeneinandergedrückt werden\n- **max T = N · tan φ** bzw. **max τ = σ · tan φ**\n  → φ = **Winkel der inneren Reibung** (Reibungswinkel)\n- in Wirklichkeit steigt max τ meist leicht **unterproportional** mit σ\n\n💡 Ohne Auflast keine Reibung.",
+      "backImage": "bilder/geotechnik/7.6.svg"
+    },
+    {
+      "id": "7.7",
+      "nr": "7.7",
+      "title": "Scherparameter c und φ",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie lautet die Scherfestigkeit bei Kohäsion und Reibung, und was bedeuten c', φ' und c_{u}, φ_{u}?",
+      "back": "- Böden mit bindigen und nichtbindigen Anteilen: **max τ = c + σ · tan φ**\n- **φ', c'** (wirksame Scherparameter, zu σ' passend)\n  → nichtbindige Böden und bindige Böden **nach** der Konsolidierung\n- **φ_{u}, c_{u}** (u = unkonsolidiert)\n  → bindige Böden, die unter der Last **noch nicht konsolidiert** sind\n- typische Werte (Skript-Tabelle 7.6):\n  → nichtbindige Böden: **keine Kohäsion**, dafür meist **höherer Reibungswinkel** als bindige Böden",
+      "backImage": "bilder/geotechnik/7.7.svg"
+    },
+    {
+      "id": "7.8",
+      "nr": "7.8",
+      "title": "Mohr-Coulombsches Bruchgesetz",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie lautet das Mohr-Coulombsche Bruchgesetz, wann tritt Bruch ein, und unter welchem Winkel?",
+      "back": "- **max τ = c' + σ' · tan φ'** bzw. **max τ = c_{u} + σ · tan φ_{u}**\n  → im τ-σ-Diagramm die **Bruchgerade**: Neigung φ, Achsenabschnitt c\n- **Grenzgleichgewicht**: Mohrscher Kreis **berührt** die Bruchgerade in einem Punkt\n- Kreis **unterhalb** der Bruchgeraden → kein Versagen\n- Kreis **über** die Bruchgerade hinaus → **nicht möglich**, der Boden versagt schon beim Berühren\n- **Bruchwinkel α = 45° + φ / 2** (gegenüber der Richtung von σ_{3})\n  → **unabhängig von der Kohäsion**\n\n💡 Kreis berührt Gerade = Bruch.",
+      "backImage": "bilder/geotechnik/7.8.svg"
+    },
+    {
+      "id": "7.9",
+      "nr": "7.9",
+      "title": "Versuche zur Bestimmung der Scherparameter",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Mit welchen Versuchen bestimmt man die Scherparameter, und wonach wählt man den Versuch aus?",
+      "back": "- **Feld**: Flügelsondierung\n- **Labor**:\n  - **direkter Scherversuch** (Rahmenscherversuch)\n  - einaxialer Druckversuch\n  - **dreiaxialer Druckversuch** (Triaxialversuch)\n  - Laborflügelsondierung\n- Auswahl nach **Bodenart, Genauigkeitsanforderungen und Kosten**\n  → Triaxialversuch wegen hohem Aufwand und Kosten in der Praxis eher **selten**"
+    },
+    {
+      "id": "7.10",
+      "nr": "7.10",
+      "title": "Rahmenscherversuch: Prinzip und Aufbau",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie funktioniert der Rahmenscherversuch, und wie ist das Gerät aufgebaut?",
+      "back": "- Versuch mit **kontrollierter Scherspannung** und **erzwungener Lage der Scherfläche**\n- Probe zwischen **zwei übereinanderliegenden Rahmen**\n  → unterer Rahmen wird mit **konstanter Geschwindigkeit** verschoben, am oberen Rahmen wird die Gegenkraft gemessen\n- Rahmengröße: **6 cm** (bindig), **10 cm** (nichtbindig), Großrahmen **≥ 30 cm** (z. B. Schotter, Geokunststoffe)\n- **sägezahnförmiger Filterstein** (oder Filterstein mit Zahnrost) oben und unten\n  → Scherkraft gleichmäßig einleiten und Wasser abfließen lassen (kein Porenwasserüberdruck)\n- **Wasserbassin** → Probe trocknet nicht aus\n- **Kopfplatte mit Zentrierkugel** → Vertikallast\n- Probe: bindig mind. **Güteklasse 2** (besser 1), nichtbindig Güteklasse 4, wenn mit Felddichte eingebaut",
+      "backImage": "bilder/geotechnik/7.10.svg"
+    },
+    {
+      "id": "7.11",
+      "nr": "7.11",
+      "title": "Rahmenscherversuch: Durchführung",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie läuft der Rahmenscherversuch ab, und was wird gemessen?",
+      "back": "- mind. **drei Versuche** mit unterschiedlichen Auflastspannungen\n  → üblich **100, 200 und 300 kN/m²**, angepasst an die erwarteten Spannungen\n- abscheren mit **konstanter Geschwindigkeit**, bis die Scherkraft **deutlich abnimmt** oder **nicht mehr zunimmt**\n- alle Teilversuche mit **gleicher Schergeschwindigkeit**\n  → Scherfestigkeit vieler Böden hängt von der Geschwindigkeit ab\n- laufend messen:\n  - **Scherkraft T**\n  - **Verschiebungsweg l**\n  - **Änderung der Probendicke Δh**"
+    },
+    {
+      "id": "7.12",
+      "nr": "7.12",
+      "title": "CD-, CU- und UU-Versuch",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Was bedeuten CD-, CU- und UU-Versuch, und welche Scherparameter liefern sie?",
+      "back": "- **CD** (consolidated drained, konsolidiert und entwässert) → **φ', c'**\n  → meist **zuverlässiger**, aber **langwierig**: Probe muss auch beim Abscheren konsolidiert bleiben\n  → sehr langsam abscheren: nichtbindig ca. **10 mm/h**, schwach bindig **6 mm/h**, bindig **2 mm/h**\n- **CU** (consolidated undrained, konsolidiert und wassergesättigt) → **φ', c'**\n  → **Porenwasserüberdruck** muss laufend gemessen werden, um σ' zu bestimmen (oft fehlerbehaftet)\n- **UU** (unconsolidated undrained, unkonsolidiert und wassergesättigt) → **φ_{u}, c_{u}**\n  → bei völliger Wassersättigung i. A. **φ_{u} = 0**\n\n💡 Erster Buchstabe: vorher konsolidiert? Zweiter Buchstabe: beim Abscheren entwässert?"
+    },
+    {
+      "id": "7.13",
+      "nr": "7.13",
+      "title": "Dichte und lockere Böden beim Abscheren",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie unterscheidet sich das Scherverhalten von dichten und lockeren Böden? Was sind Dilatanz und Kontraktanz?",
+      "back": "- **dicht gelagert nichtbindig / fest bindig**:\n  → **Bruchscherfestigkeit τ_{f}** schon nach **kleinem** Scherweg\n  → danach **Abfall** auf die **Gleit- oder Restscherfestigkeit τ_{r}** (Gefüge lockert auf bzw. Schwächezone)\n  → Probenhöhe nimmt zu: **Dilatanz** (Volumenzunahme)\n- **locker gelagert nichtbindig / weich bindig**:\n  → Scherspannung steigt **allmählich**, Maximum erst bei **großem** Scherweg\n  → **kein Abfall**: τ_{f} = τ_{r}\n  → Probenhöhe nimmt ab: **Kontraktanz** (Volumenabnahme)\n- Erklärung am nichtbindigen Boden:\n  → locker: Körner bewegen sich beim Scheren **nach unten** in eine dichtere Lagerung\n  → dicht: Körner müssen sich **übereinander hinweg nach oben** bewegen → höherer Scherwiderstand\n\n💡 Dicht dehnt sich (Dilatanz), locker zieht sich zusammen (Kontraktanz).",
+      "backImage": "bilder/geotechnik/7.13.svg"
+    },
+    {
+      "id": "7.14",
+      "nr": "7.14",
+      "title": "Auswertung: Schergerade",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie bestimmt man aus dem Rahmenscherversuch die Scherparameter?",
+      "back": "- maximale Schubspannungen **τ_{f}** (bzw. τ_{r}) über den zugehörigen Normalspannungen **σ'** (bzw. σ) auftragen\n- Punkte mit einer **Ausgleichsgeraden** verbinden = **Schergerade**\n  → Punkte liegen in der Praxis nicht genau auf einer Linie, Abweichungen minimieren\n- **Neigung** der Schergeraden = **Reibungswinkel** φ' bzw. φ_{u}\n- **Schnittpunkt mit der τ-Achse** = **Kohäsion** c' bzw. c_{u}",
+      "backImage": "bilder/geotechnik/7.14.svg"
+    },
+    {
+      "id": "7.15",
+      "nr": "7.15",
+      "title": "Triaxialversuch: Prinzip und Aufbau",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Was ist das Besondere am Triaxialversuch, und wie ist er aufgebaut?",
+      "back": "- **freie Ausbildung der Scherzone**\n  → bildet die Verhältnisse im Boden **am besten** ab\n- **zylindrische Probe**, axial belastet, Seitendehnung durch **Stützdruck** teilweise behindert\n  → nahezu beliebige Spannungszustände möglich\n- Probe: bindig mind. **Güteklasse 1** (auch aufbereitete Proben möglich)\n  → Durchmesser ≥ **10 × Größtkorn** (bindig 3,5 oder 5 cm, nichtbindig 10 cm), Höhe / Durchmesser = **2,5**\n- Aufbau: **Fußplatte, Plexiglaszylinder, Kopfplatte**\n  → Probe mit **Gummihülle** auf Filterstein, mit Gummiringen abgedichtet\n  → **Druckstempel** → Vertikallast, **Zellflüssigkeit** → Seitendruck",
+      "backImage": "bilder/geotechnik/7.15.svg"
+    },
+    {
+      "id": "7.16",
+      "nr": "7.16",
+      "title": "Triaxialversuch: Durchführung und Auswertung",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden",
+      "front": "Wie läuft der Triaxialversuch ab, und wie erhält man die Scherparameter?",
+      "back": "- Phasen: **Sättigung → Konsolidierung → Abscheren**\n  → CD-, CU- und UU-Versuche möglich\n- Abscheren: **Zelldruck σ_{3}** einstellen, dann **σ_{1}** über den Stempel steigern bis zum **Bruch**\n- mind. **drei Versuche** mit unterschiedlichen Zelldrücken σ_{3}\n  → jeder Versuch liefert ein Wertepaar σ_{1} / σ_{3} im Bruch = ein **Mohrscher Kreis**\n- **Tangente** an die drei Kreise = **Bruchgerade**\n  → daraus φ' und c'\n\n💡 Rahmenscherversuch: Punkte → Gerade durch die Punkte. Triaxialversuch: Kreise → Gerade an die Kreise.",
+      "backImage": "bilder/geotechnik/7.16.svg"
     }
   ],
   "quiz": [
@@ -3381,6 +3523,569 @@
       "question": "Wie kann man Setzungen infolge Schrumpfen entgegenwirken?",
       "answer": "Mit einer **tieferen Gründung** (1,5–2,0 m), unterhalb der Zone, die jahreszeitlich austrocknet.",
       "topic": "Kap. 6 – Formänderungseigenschaften von Böden"
+    },
+    {
+      "id": "kap07-1",
+      "ref": "Karte 7.1",
+      "question": "Wie versagen Böden?",
+      "options": [
+        "auf Druck",
+        "auf Zug",
+        "durch Abscheren",
+        "durch Kriechen"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-2",
+      "ref": "Karte 7.1",
+      "question": "Im Boden tritt das Versagen schlagartig ein, ähnlich wie beim Reißen eines Spannglieds.",
+      "correct": false,
+      "explanation": "Das Versagen tritt **allmählich** ein: Die Verformungen werden immer größer, bis keine Laststeigerung mehr möglich ist.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-3",
+      "ref": "Karte 7.1",
+      "question": "Wovon hängt ab, wie weit ein Bodenelement vom Versagen entfernt ist?",
+      "options": [
+        "wirksame Spannungen",
+        "Bodenart",
+        "Lagerungsdichte bzw. Konsistenz",
+        "Konsolidierungszustand",
+        "Farbe des Bodens"
+      ],
+      "correct": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "multi": true,
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-4",
+      "ref": "Karte 7.2",
+      "type": "cloze",
+      "question": "Hauptspannungen sind die größte und kleinste {{Normalspannung}} im Element. In Hauptspannungsrichtung wirken keine {{Schubspannungen}}.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-5",
+      "ref": "Karte 7.2",
+      "type": "calc",
+      "question": "Ein Boden mit γ = 20 kN/m³ und k_{0} = 0,5 liegt unter ebenem Gelände. Berechne σ_{1} und σ_{3} in 5 m Tiefe.",
+      "fields": [
+        {
+          "label": "σ_{1} =",
+          "value": 100,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "σ_{3} =",
+          "value": 50,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "σ_{1} = 20 · 5 = **100 kN/m²**; σ_{3} = 0,5 · 100 = **50 kN/m²**",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-6",
+      "ref": "Karten 7.3, 7.4",
+      "type": "calc",
+      "question": "Ein Element hat σ_{1} = 200 kN/m² und σ_{3} = 100 kN/m².\n- a) Wo liegt der Mittelpunkt des Mohrschen Kreises, wie groß ist der Radius?\n- b) Wie groß ist max τ, und unter welchem Winkel tritt sie auf?\n- c) Berechne σ und τ in einer Schnittebene mit α = 30°.",
+      "fields": [
+        {
+          "label": "a) Mittelpunkt =",
+          "value": 150,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "a) Radius =",
+          "value": 50,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) max τ =",
+          "value": 50,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) α =",
+          "value": 45,
+          "unit": "°"
+        },
+        {
+          "label": "c) σ =",
+          "value": 175,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "c) τ =",
+          "value": 43.3,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "- a) Mittelpunkt (200 + 100) / 2 = **150 kN/m²**, Radius (200 − 100) / 2 = **50 kN/m²**\n- b) max τ = **50 kN/m²** bei **α = 45°** (bzw. 135°)\n- c) σ = 150 + 50 · cos 60° = **175 kN/m²**; τ = 50 · sin 60° ≈ **43,3 kN/m²**",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-7",
+      "ref": "Karte 7.4",
+      "question": "Bei welchem Winkel α tritt die Hauptspannung σ_{3} auf?",
+      "options": [
+        "0°",
+        "45°",
+        "90°",
+        "135°"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-8",
+      "ref": "Karte 7.5",
+      "type": "open",
+      "question": "Ein Graben wird in bindigem Boden und in trockenem Sand ausgehoben. Was passiert jeweils mit der Grabenwand, und warum?",
+      "answer": "An der freien Wand ist σ_{3} = 0.\n→ bindiger Boden: Wand bleibt bis zu einer bestimmten Tiefe stehen, wegen der **Kohäsion** (mineralische Bindungskräfte)\n→ trockener Sand: Wand bricht **sofort** nach, keine Kohäsion",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-9",
+      "ref": "Karte 7.5",
+      "type": "cloze",
+      "question": "Die Kohäsion c ist die maximal aufnehmbare {{Scherspannung}} bei einer Normalspannung von {{null}}.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-10",
+      "ref": "Karte 7.5",
+      "question": "Die scheinbare Kohäsion eines feuchten Sandes bleibt auch erhalten, wenn er unter Wasser gesetzt wird.",
+      "correct": false,
+      "explanation": "Die scheinbare Kohäsion geht verloren, wenn der Sand **austrocknet** oder **unter Wasser** gesetzt wird.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-11",
+      "ref": "Karte 7.6",
+      "question": "Unter welcher Bedingung kann Reibung entlang einer Schnittebene aktiviert werden?",
+      "options": [
+        "nur bei bindigen Böden",
+        "nur wenn eine Normalspannung senkrecht zur Schnittebene wirkt",
+        "nur bei wassergesättigten Böden",
+        "immer, unabhängig von der Belastung"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-12",
+      "ref": "Karten 7.6, 7.7",
+      "type": "calc",
+      "question": "Berechne die maximal aufnehmbare Schubspannung:\n- a) trockener Sand, c = 0, φ = 30°, σ = 100 kN/m²\n- b) Ton, c' = 10 kN/m², φ' = 25°, σ' = 100 kN/m²",
+      "fields": [
+        {
+          "label": "a) max τ =",
+          "value": 57.7,
+          "unit": "kN/m²"
+        },
+        {
+          "label": "b) max τ =",
+          "value": 56.6,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "- a) max τ = 100 · tan 30° ≈ **57,7 kN/m²**\n- b) max τ = 10 + 100 · tan 25° ≈ 10 + 46,6 = **56,6 kN/m²**",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-13",
+      "ref": "Karte 7.7",
+      "type": "match",
+      "question": "Welche Scherparameter gelten wann?",
+      "items": [
+        "φ', c'",
+        "φ_{u}, c_{u}"
+      ],
+      "columns": [
+        {
+          "title": "Anwendung",
+          "choices": [
+            "bindiger Boden, unter der Last noch nicht konsolidiert",
+            "nichtbindige Böden und bindige Böden nach der Konsolidierung"
+          ],
+          "labels": [
+            "1",
+            "2"
+          ],
+          "answers": [
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-14",
+      "ref": "Karte 7.8",
+      "type": "cloze",
+      "question": "Mohr-Coulomb: max τ = {{c'|c_{u}}} + {{σ'|σ}} · tan {{φ'|φ_{u}}}",
+      "explanation": "Auch richtig: c_{u} + σ · tan φ_{u}",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-15",
+      "ref": "Karte 7.8",
+      "question": "Wann ist das Grenzgleichgewicht erreicht?",
+      "options": [
+        "wenn der Mohrsche Kreis die σ-Achse schneidet",
+        "wenn der Mohrsche Kreis die Bruchgerade in einem Punkt berührt",
+        "wenn σ_{1} = σ_{3} ist",
+        "wenn der Kreis vollständig über der Bruchgeraden liegt"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-16",
+      "ref": "Karte 7.8",
+      "question": "Ein Mohrscher Kreis, der über die Bruchgerade hinausragt, beschreibt einen stabilen Spannungszustand.",
+      "correct": false,
+      "explanation": "Solche Spannungszustände sind **nicht möglich**, der Boden versagt bereits beim Berühren der Bruchgeraden.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-17",
+      "ref": "Karte 7.8",
+      "type": "calc",
+      "question": "Ein Boden hat φ' = 30° und c' = 15 kN/m². Unter welchem Winkel (gegenüber σ_{3}) tritt der Bruch ein? Ändert sich der Winkel, wenn c' = 0 ist?",
+      "fields": [
+        {
+          "label": "α =",
+          "value": 60,
+          "unit": "°"
+        }
+      ],
+      "explanation": "α = 45° + 30° / 2 = **60°**. Der Winkel bleibt gleich, er ist **unabhängig von der Kohäsion**.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-18",
+      "ref": "Karte 7.7",
+      "question": "Nichtbindige Böden haben in der Regel einen kleineren Reibungswinkel als bindige.",
+      "correct": false,
+      "explanation": "Nichtbindige Böden haben meist einen **höheren** Reibungswinkel (aber keine Kohäsion).",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-19",
+      "ref": "Karte 7.9",
+      "question": "Mit welchen Laborversuchen kann man Scherparameter bestimmen?",
+      "options": [
+        "direkter Scherversuch",
+        "Proctorversuch",
+        "einaxialer Druckversuch",
+        "Triaxialversuch",
+        "Laborflügelsondierung",
+        "Siebanalyse"
+      ],
+      "correct": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "multi": true,
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-20",
+      "ref": "Karte 7.10",
+      "type": "cloze",
+      "question": "Der Rahmenscherversuch ist ein Versuch mit kontrollierter {{Scherspannung}} und {{erzwungener}} Lage der Scherfläche.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-21",
+      "ref": "Karte 7.10",
+      "type": "match",
+      "question": "Welche Rahmengröße passt?",
+      "items": [
+        "bindig",
+        "nichtbindig",
+        "Schotter, Geokunststoffe"
+      ],
+      "columns": [
+        {
+          "title": "Kantenlänge",
+          "choices": [
+            "≥ 30 cm",
+            "6 cm",
+            "10 cm"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-22",
+      "ref": "Karte 7.10",
+      "type": "open",
+      "question": "Wozu dient der sägezahnförmige Filterstein?",
+      "answer": "Er leitet die Scherkraft **gleichmäßig** in die Probe ein und lässt **Wasser abfließen**, damit kein Porenwasserüberdruck entsteht.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-23",
+      "ref": "Karte 7.11",
+      "question": "Mit welchen Auflastspannungen werden die drei Teilversuche üblich gefahren?",
+      "options": [
+        "10, 20, 30 kN/m²",
+        "50, 100, 150 kN/m²",
+        "100, 200, 300 kN/m²",
+        "500, 1000, 1500 kN/m²"
+      ],
+      "correct": [
+        "C"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-24",
+      "ref": "Karte 7.11",
+      "question": "Was wird beim Rahmenscherversuch laufend gemessen?",
+      "options": [
+        "Scherkraft T",
+        "Porenzahl e",
+        "Verschiebungsweg l",
+        "Änderung der Probendicke Δh",
+        "Korndichte"
+      ],
+      "correct": [
+        "A",
+        "C",
+        "D"
+      ],
+      "multi": true,
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-25",
+      "ref": "Karte 7.12",
+      "type": "match",
+      "question": "Ordne zu:",
+      "items": [
+        "CD",
+        "CU",
+        "UU"
+      ],
+      "columns": [
+        {
+          "title": "Ergebnis / Merkmal",
+          "choices": [
+            "φ_{u}, c_{u}; bei voller Sättigung meist φ_{u} = 0",
+            "φ', c'; Porenwasserüberdruck muss gemessen werden",
+            "φ', c'; zuverlässig, aber sehr langsam"
+          ],
+          "labels": [
+            "1",
+            "2",
+            "3"
+          ],
+          "answers": [
+            "3",
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-26",
+      "ref": "Karte 7.12",
+      "type": "calc",
+      "question": "Welche Schergeschwindigkeiten gelten beim CD-Versuch für nichtbindige, schwach bindige und bindige Böden?",
+      "fields": [
+        {
+          "label": "nichtbindig",
+          "value": 10,
+          "unit": "mm/h"
+        },
+        {
+          "label": "schwach bindig",
+          "value": 6,
+          "unit": "mm/h"
+        },
+        {
+          "label": "bindig",
+          "value": 2,
+          "unit": "mm/h"
+        }
+      ],
+      "explanation": "nichtbindig ca. **10 mm/h**, schwach bindig **6 mm/h**, bindig **2 mm/h**",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-27",
+      "ref": "Karte 7.11",
+      "question": "Die drei Teilversuche dürfen mit unterschiedlichen Schergeschwindigkeiten gefahren werden.",
+      "correct": false,
+      "explanation": "Alle Teilversuche mit **gleicher** Geschwindigkeit, weil die Scherfestigkeit vieler Böden von der Geschwindigkeit abhängt.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-28",
+      "ref": "Karte 7.13",
+      "type": "match",
+      "question": "Ordne zu:",
+      "items": [
+        "dicht gelagerter Sand",
+        "locker gelagerter Sand"
+      ],
+      "columns": [
+        {
+          "title": "Verhalten",
+          "choices": [
+            "allmählicher Anstieg, kein Abfall, τ_{f} = τ_{r}, Kontraktanz",
+            "Spitze τ_{f} nach kleinem Weg, dann Abfall auf τ_{r}, Dilatanz"
+          ],
+          "labels": [
+            "1",
+            "2"
+          ],
+          "answers": [
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-29",
+      "ref": "Karte 7.13",
+      "type": "open",
+      "question": "Erkläre am Kornmodell, warum ein dicht gelagerter Sand beim Abscheren sein Volumen vergrößert.",
+      "answer": "Im dichten Gefüge greifen die Körner ineinander. Beim Abscheren müssen sie sich **übereinander hinweg nach oben** bewegen\n→ Probe wird höher, Volumen nimmt zu (**Dilatanz**)\n→ dafür ist ein höherer Scherwiderstand nötig",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-30",
+      "ref": "Karte 7.14",
+      "type": "calc",
+      "question": "Ein Rahmenscherversuch ergibt:\n\n| σ' [kN/m²] | τ_{f} [kN/m²] |\n|---|---|\n| 100 | 70 |\n| 200 | 125 |\n| 300 | 180 |\n\nBestimme c' und φ'.",
+      "fields": [
+        {
+          "label": "φ' =",
+          "value": 28.8,
+          "unit": "°"
+        },
+        {
+          "label": "c' =",
+          "value": 15,
+          "unit": "kN/m²"
+        }
+      ],
+      "explanation": "Steigung = (180 − 70) / (300 − 100) = 110 / 200 = 0,55\n→ φ' = arctan 0,55 ≈ **28,8°**\n→ c' = 70 − 0,55 · 100 = **15 kN/m²** (Schnittpunkt mit der τ-Achse)",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-31",
+      "ref": "Karte 7.15",
+      "question": "Was ist der wichtigste Vorteil des Triaxialversuchs gegenüber dem Rahmenscherversuch?",
+      "options": [
+        "er ist billiger",
+        "die Scherzone kann sich frei ausbilden",
+        "er braucht nur eine Probe",
+        "er funktioniert ohne Wasser"
+      ],
+      "correct": [
+        "B"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-32",
+      "ref": "Karte 7.15",
+      "type": "cloze",
+      "question": "Probendurchmesser ≥ {{10}} × Größtkorn, Höhe / Durchmesser = {{2,5}}.",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-33",
+      "ref": "Karte 7.16",
+      "type": "order",
+      "question": "Bring die Phasen des Triaxialversuchs in die richtige Reihenfolge:",
+      "items": [
+        "Abscheren",
+        "Sättigung",
+        "Konsolidierung"
+      ],
+      "answer": [
+        "Sättigung",
+        "Konsolidierung",
+        "Abscheren"
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-34",
+      "ref": "Karte 7.15",
+      "type": "match",
+      "question": "Was erzeugt welche Spannung?",
+      "items": [
+        "Zellflüssigkeit",
+        "Druckstempel"
+      ],
+      "columns": [
+        {
+          "title": "Spannung",
+          "choices": [
+            "Vertikalspannung σ_{1}",
+            "Seitendruck σ_{3}"
+          ],
+          "labels": [
+            "1",
+            "2"
+          ],
+          "answers": [
+            "2",
+            "1"
+          ]
+        }
+      ],
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
+    },
+    {
+      "id": "kap07-35",
+      "ref": "Karten 7.14, 7.16",
+      "type": "open",
+      "question": "Wie erhältst du aus drei Triaxialversuchen die Scherparameter? Worin unterscheidet sich die Auswertung vom Rahmenscherversuch?",
+      "answer": "Drei Versuche mit unterschiedlichen Zelldrücken σ_{3}, jeweils σ_{1} bis zum Bruch steigern\n→ jedes Wertepaar σ_{1} / σ_{3} ergibt einen **Mohrschen Kreis**\n→ **Tangente** an die drei Kreise = Bruchgerade → φ' (Neigung) und c' (Achsenabschnitt)\n→ Rahmenscherversuch: Gerade **durch Punkte** (σ, τ_{f}), Triaxialversuch: Gerade **an Kreise**",
+      "topic": "Kap. 7 – Festigkeitseigenschaften von Lockerböden"
     }
   ]
 }

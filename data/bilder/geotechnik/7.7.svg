@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Schergeraden: nichtbindig ohne Kohäsion mit größerem Reibungswinkel, bindig mit Kohäsion c">
+<title>Schergeraden: nichtbindig ohne Kohäsion mit größerem Reibungswinkel, bindig mit Kohäsion c</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="90.0" y1="360.0" x2="760.0" y2="360.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="90.0" y1="370.0" x2="90.0" y2="50.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="760.0" y="390.0" text-anchor="end">σ</text>
+<text class="lb it" x="78.0" y="60.0" text-anchor="end">τ</text>
+<path d="M90.0,360.0 L475.6,90.0" fill="none" stroke="#ff9f0a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.0,290.0 L700.0,91.8" fill="none" stroke="#64d2ff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb or" x="463.6" y="84.0" text-anchor="end">nichtbindig: c = 0, φ größer</text>
+<text class="lb bl" x="696.0" y="71.8" text-anchor="end">bindig: c &gt; 0</text>
+<path d="M156.0,360.0 L156.0,359.0 L156.0,358.0 L155.9,357.0 L155.9,356.0 L155.8,355.0 L155.7,354.0 L155.6,353.0 L155.5,352.0 L155.4,351.0 L155.2,350.0 L155.1,349.0 L154.9,348.0 L154.7,347.0 L154.5,346.0 L154.3,345.0 L154.0,344.0 L153.8,343.1 L153.5,342.1 L153.2,341.1 L152.9,340.2 L152.6,339.2 L152.3,338.2 L152.0,337.3 L151.6,336.3 L151.2,335.4 L150.9,334.5 L150.5,333.6 L150.1,332.6 L149.6,331.7 L149.2,330.8 L148.7,329.9 L148.3,329.0 L147.8,328.1 L147.3,327.2 L146.8,326.4 L146.3,325.5 L145.7,324.7 L145.2,323.8 L144.6,323.0 L144.1,322.1" fill="none" stroke="#ff9f0a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb or it" x="170.4" y="343.7" text-anchor="middle">φ</text>
+<line class="dash" x1="90.0" y1="290.0" x2="178.0" y2="290.0"/>
+<path d="M160.0,290.0 L160.0,289.5 L160.0,288.9 L160.0,288.4 L160.0,287.8 L159.9,287.3 L159.9,286.7 L159.9,286.2 L159.9,285.6 L159.8,285.1 L159.8,284.5 L159.7,284.0 L159.7,283.4 L159.6,282.9 L159.6,282.3 L159.5,281.8 L159.4,281.2 L159.4,280.7 L159.3,280.1 L159.2,279.6 L159.1,279.0 L159.1,278.5 L159.0,278.0 L158.9,277.4 L158.8,276.9 L158.7,276.3 L158.5,275.8 L158.4,275.3 L158.3,274.7 L158.2,274.2 L158.1,273.7 L157.9,273.1 L157.8,272.6 L157.7,272.1 L157.5,271.5 L157.4,271.0 L157.2,270.5 L157.1,269.9 L156.9,269.4 L156.7,268.9 L156.6,268.4" fill="none" stroke="#64d2ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb bl it" x="181.3" y="278.8" text-anchor="middle">φ</text>
+<line class="dim" x1="72.0" y1="360.0" x2="72.0" y2="290.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb bl it" x="62.0" y="332.0" text-anchor="end">c</text>
+<text class="lb" x="420.0" y="400.0" text-anchor="middle">max τ = c + σ · tan φ</text>
+</svg>

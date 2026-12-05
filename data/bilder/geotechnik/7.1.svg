@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-label="Abrutschende Böschung: Scherversagen entlang einer Gleitfläche">
+<title>Abrutschende Böschung: Scherversagen entlang einer Gleitfläche</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+</defs>
+<polygon points="30.0,130.0 330.0,130.0 590.0,300.0 870.0,300.0 870.0,360.0 30.0,360.0" fill="url(#sand)"/>
+<path d="M30.0,130.0 L330.0,130.0 L590.0,300.0 L870.0,300.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="215.0,130.0 330.0,130.0 590.0,300.0 650.0,300.0 650.0,300.0 642.0,302.9 633.9,305.6 625.8,308.1 617.5,310.4 609.3,312.5 601.0,314.4 592.6,316.1 584.2,317.6 575.8,318.9 567.3,320.0 558.9,320.9 550.4,321.5 541.9,322.0 533.3,322.3 524.8,322.3 516.3,322.1 507.8,321.8 499.3,321.2 490.8,320.4 482.3,319.4 473.9,318.2 465.5,316.8 457.1,315.2 448.8,313.4 440.5,311.4 432.2,309.2 424.1,306.8 416.0,304.2 407.9,301.3 399.9,298.3 392.0,295.1 384.2,291.7 376.5,288.2 368.8,284.4 361.3,280.4 353.8,276.3 346.5,272.0 339.2,267.5 332.1,262.8 325.1,258.0 318.2,253.0 311.4,247.8 304.8,242.4 298.3,236.9 291.9,231.3 285.7,225.5 279.6,219.5 273.6,213.4 267.8,207.1 262.2,200.7 256.7,194.2 251.4,187.5 246.2,180.8 241.3,173.8 236.4,166.8 231.8,159.7 227.3,152.4 223.0,145.0 218.9,137.6 215.0,130.0" fill="#ff9f0a" fill-opacity=".16"/>
+<path d="M215.0,130.0 L218.9,137.6 L223.0,145.0 L227.3,152.4 L231.8,159.7 L236.4,166.8 L241.3,173.8 L246.2,180.8 L251.4,187.5 L256.7,194.2 L262.2,200.7 L267.8,207.1 L273.6,213.4 L279.6,219.5 L285.7,225.5 L291.9,231.3 L298.3,236.9 L304.8,242.4 L311.4,247.8 L318.2,253.0 L325.1,258.0 L332.1,262.8 L339.2,267.5 L346.5,272.0 L353.8,276.3 L361.3,280.4 L368.8,284.4 L376.5,288.2 L384.2,291.7 L392.0,295.1 L399.9,298.3 L407.9,301.3 L416.0,304.2 L424.1,306.8 L432.2,309.2 L440.5,311.4 L448.8,313.4 L457.1,315.2 L465.5,316.8 L473.9,318.2 L482.3,319.4 L490.8,320.4 L499.3,321.2 L507.8,321.8 L516.3,322.1 L524.8,322.3 L533.3,322.3 L541.9,322.0 L550.4,321.5 L558.9,320.9 L567.3,320.0 L575.8,318.9 L584.2,317.6 L592.6,316.1 L601.0,314.4 L609.3,312.5 L617.5,310.4 L625.8,308.1 L633.9,305.6 L642.0,302.9 L650.0,300.0" fill="none" stroke="#ff9f0a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 7"/>
+<line x1="322.6" y1="231.2" x2="368.2" y2="261.9" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="428.6" y1="287.3" x2="482.2" y2="299.6" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="547.6" y1="301.7" x2="602.0" y2="294.1" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<text class="lb" x="450.0" y="216.0" text-anchor="middle">Rutschkörper</text>
+<text class="sm" x="250.0" y="340.0" text-anchor="middle">Gleitfläche: Boden versagt durch Abscheren</text>
+<text class="t" x="450.0" y="56.0" text-anchor="middle">kein Druck- oder Zugversagen, sondern Scherversagen</text>
+<text class="sm" x="450.0" y="86.0" text-anchor="middle">Versagen allmählich: Verformungen wachsen, bis keine Laststeigerung mehr geht</text>
+</svg>

@@ -218,12 +218,19 @@ function alignByParts(parts, answers) {
     const a = answers[i];
     const left = answers.length - i - 1;
     let n = gaps - k - left;
+    // „c' + σ' · tan φ' (bzw. cᵤ + σ · tan φᵤ)“ → Alternative je Lücke
+    const alt = a.match(/^(.*?)\s*\((?:bzw\.|oder)\s+(.+)\)\s*$/);
     for (; n > 1; n--) {
       const inner = parts.slice(k + 1, k + n);
-      if (inner.some((s) => !s.trim() || /\p{L}{2,}/u.test(s))) continue;
+      if (inner.some((s) => !s.trim() || /\p{L}{2,}/u.test(s.replace(/\b(?:tan|sin|cos|cot|ln|log|exp)\b/g, '')))) continue;
       const pre = parts[k].trim() ? `(?:${flex(tail(parts[k]))}\\s*)?` : '';
-      const m = a.match(new RegExp(`^\\s*${pre}${inner.map((s) => `(.+?)\\s*${flex(s)}\\s*`).join('')}(.+?)\\s*$`, 'u'));
-      if (m) { out.push(...m.slice(1).map((x) => x.trim())); break; }
+      const re = new RegExp(`^\\s*${pre}${inner.map((s) => `(.+?)\\s*${flex(s)}\\s*`).join('')}(.+?)\\s*$`, 'u');
+      const m = (alt ? alt[1] : a).match(re);
+      if (m) {
+        const m2 = alt && alt[2].match(re);
+        out.push(...m.slice(1).map((x, j) => (m2 && m2[j + 1].trim() !== x.trim() ? `${x.trim()}|${m2[j + 1].trim()}` : x.trim())));
+        break;
+      }
     }
     if (n < 1) return null;
     if (n === 1) out.push(a);
@@ -259,7 +266,7 @@ function scaleOf(text) {
   return null;
 }
 
-const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|MN\\/m²|MN\\/m³|g\\/cm³|t\\/m³|m\\/s|mm\\/min|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
+const UNIT = '(kN\\/m³|kN\\/m²|kN\\/m|MN\\/m²|MN\\/m³|g\\/cm³|t\\/m³|m\\/s|mm\\/min|mm\\/h|mm|cm|m|kN|MN|kPa|MPa|%|°C|°)';
 // Zahl mit Vorzeichen („−0,00125“) und Tausender-Leerzeichen („10 000“)
 const NUM = '((?<![\\d,.])[−-]?\\d{1,3}(?:[ \\u00A0\\u202F]\\d{3})+(?:,\\d+)?|(?<![\\d,.])[−-]?\\d+(?:,\\d+)?)';
 // Umrechenbare Einheiten: „10 000 kN/m² = 10 MN/m²“ → beides gilt
@@ -304,10 +311,18 @@ function calcFields(sol) {
         : sameQuantity(parseNumber(n[1]), n[2], value, unit))).map((n) => parseNumber(n[1]));
       const seg = before.split(/[;→]/).pop().replace(/^[\s\-*]*(?:\*\*)?(?:[a-zA-Z][):])?(?:\*\*)?\s*/, '');
       // Formelzeichen: im fetten Text selbst, direkt davor („Δσ = 50, Δu = **50**“) oder am Satzanfang
-      const near = seg.replace(/\*\*/g, '').match(/([^\s\d=≈≥≤<>,·/()+−-][^\s=≈≥≤<>,]*)\s*([=≈≥≤])\s*$/);
+      const near = seg.replace(/\*\*/g, '').match(/((?:(?:max|min)\s+)?[^\s\d=≈≥≤<>,·/()+−-][^\s=≈≥≤<>,]*)\s*([=≈≥≤])\s*$/);
+      const head = before.replace(/\*\*/g, '').split(/,\s|[;→]/).pop().replace(/^[\s\-*]*(?:[a-zA-Z][):])?\s*/, '')
+        .match(/^((?:max|min)\s+)?([^\s\d=≈≥≤<>(),·/+−-][^\s=≈≥≤<>(),]*)(?=\s*(?:\(|=|≈))/);
       const lhs = b.match(/^([^\s\d=≈≥≤<>,][^\s=≈≥≤<>]*)\s*([=≈≥≤])/)
         || (near && !new RegExp(`^${UNIT}$`).test(near[1]) ? near : null)
-        || seg.match(/^([^\s=≈≥≤<>]+)\s*([=≈])/) || [];
+        || seg.match(/^([^\s=≈≥≤<>]+)\s*([=≈])/)
+        || (head ? [null, `${head[1] ?? ''}${head[2]}`, '='] : []);
+      const words = !lhs[1] && before.replace(/\*\*/g, '').split(/[,;:→]/).pop().replace(/\b(?:ca|etwa|rund|ungefähr)\.?\s*$/i, '').trim();
+      if (words && /^\p{L}[\p{L}\s-]{2,30}$/u.test(words) && words.split(/\s+/).length <= 3) {
+        lineFields.push({ label: `${sub ? `${sub} ` : ''}${words}`, value, unit });
+        continue;
+      }
       const op = lhs[2] === '≥' || lhs[2] === '≤' ? lhs[2] : '=';
       if (!lastNum[2] && unitAfter) afterUnits.add(unitAfter);
       // Grenzwerte („D_Pr ≥ 98 %“, „zₐ ≥ 10 m“) kommen aus Tabellen/Regeln → genau, ohne Rundungstoleranz
@@ -328,7 +343,9 @@ function quizItem(q, sol, warn, idPrefix) {
   const full = trimBlock(q.lines); // Frage mit Tabellen und Teilaufgaben
   const withoutOptions = trimBlock(q.lines.filter((l) => !isOptionLine(l)));
   const base = { id: `${idPrefix}${q.nr}`, topic: q.topic || undefined, ref };
-  const kind = q.kind.toLowerCase().replace(/\s/g, '');
+  let kind = q.kind.toLowerCase().replace(/\s/g, '');
+  const KINDS = ['mc', 'ma', 'r/f', 'rf', 'lücke', 'luecke', 'zuordnung', 'reihenfolge', 'rechnen', 'anwenden', 'offen'];
+  if (!KINDS.includes(kind) && kind.includes('/')) kind = kind.split('/').find((k) => KINDS.includes(k)) ?? kind;
 
   if (kind === 'mc' || kind === 'ma') {
     const { letters, explanation } = splitLetters(sol);
@@ -357,7 +374,9 @@ function quizItem(q, sol, warn, idPrefix) {
       if (sym && !ans.includes('|')) ans = `${ans}|${sym[1]}`;
       text += `{{${ans}}}${after}`;
     });
-    return { ...base, type: 'cloze', question: text };
+    // „c' + σ' · tan φ' (bzw. cᵤ + σ · tan φᵤ)“ → Alternative als Hinweis zeigen
+    const alt = answers.some((a) => a.includes('|')) && sol.match(/\((?:bzw\.|oder)\s+([^)]+)\)\s*$/);
+    return { ...base, type: 'cloze', question: text, explanation: alt ? `Auch richtig: ${alt[1]}` : undefined };
   }
   if (kind === 'zuordnung') {
     const question = trimBlock(q.lines.filter((l) => !isOptionLine(l) && !isTableLine(l)));
@@ -551,13 +570,24 @@ function parseCatalog(lines, chapters, file) {
 if (!fs.existsSync(srcDir)) { console.error(`Ordner fehlt: ${path.relative(root, srcDir)}`); process.exit(1); }
 const files = fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort();
 const texts = files.map((f) => fs.readFileSync(path.join(srcDir, f), 'utf8').replace(/\r\n?/g, '\n').split('\n'));
-abbreviations = texts.flatMap((lines) => parseAbbreviations(lines.slice(0, 15)));
+const allAbbreviations = texts.flatMap((lines) => parseAbbreviations(lines.slice(0, 15)));
+// Eine Abkürzung gilt nicht in einem Kapitel, in dem sie ein eigener Fachbegriff ist
+// („**CU** (consolidated undrained …)“ in Kap. 7 ≠ C_U, Ungleichförmigkeitszahl aus Kap. 4)
+const groupOf = (f) => f.replace(/\.md$/, '').replace(/^(?:karten|quiz)-?/i, '');
+const ownTerms = new Map();
+files.forEach((f, k) => {
+  for (const [from] of allAbbreviations) {
+    if (texts[k].some((l) => l.includes(`**${from}**`))) ownTerms.set(groupOf(f), new Set([...(ownTerms.get(groupOf(f)) ?? []), from]));
+  }
+});
 
 const chapters = [];
 const cards = [];
 const quiz = [];
 files.forEach((f, k) => {
   const lines = texts[k];
+  const own = ownTerms.get(groupOf(f));
+  abbreviations = own ? allAbbreviations.filter(([from]) => !own.has(from)) : allAbbreviations;
   if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
   else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));
   else if (lines.some((l) => CATALOG_Q.test(l))) quiz.push(...parseCatalog(lines, chapters, f));

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Graben in bindigem Boden, trockenem Sand und feuchtem Sand: Kohäsion und scheinbare Kohäsion">
+<title>Graben in bindigem Boden, trockenem Sand und feuchtem Sand: Kohäsion und scheinbare Kohäsion</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+<pattern id="clay" width="26" height="13" patternUnits="userSpaceOnUse">
+<rect width="26" height="13" fill="#8e8e93" fill-opacity=".1"/><line x1="3" y1="4" x2="15" y2="4" stroke="#aeaeb2" stroke-opacity=".45" stroke-width="2"/><line x1="16" y1="10.5" x2="25" y2="10.5" stroke="#aeaeb2" stroke-opacity=".45" stroke-width="2"/></pattern>
+</defs>
+<polygon points="20.0,120.0 115.0,120.0 115.0,280.0 195.0,280.0 195.0,120.0 290.0,120.0 290.0,330.0 20.0,330.0" fill="url(#clay)"/>
+<path d="M20.0,120.0 L115.0,120.0 L115.0,280.0 L195.0,280.0 L195.0,120.0 L290.0,120.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="t" x="155.0" y="52.0" text-anchor="middle">bindiger Boden</text>
+<text class="sm" x="155.0" y="82.0" text-anchor="middle">Wand bleibt stehen</text>
+<text class="sm" x="155.0" y="360.0" text-anchor="middle">Kohäsion c: mineralische</text>
+<text class="sm" x="155.0" y="382.0" text-anchor="middle">Bindungskräfte, max τ = c</text>
+<polygon points="315.0,120.0 355.0,120.0 428.0,240.0 472.0,240.0 545.0,120.0 585.0,120.0 585.0,330.0 315.0,330.0" fill="url(#sand)"/>
+<path d="M315.0,120.0 L355.0,120.0 L428.0,240.0 L472.0,240.0 L545.0,120.0 L585.0,120.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.0,120.0 L410.0,280.0 L490.0,280.0 L490.0,120.0" fill="none" stroke="#ebebf5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text class="t" x="450.0" y="52.0" text-anchor="middle">trockener Sand</text>
+<text class="sm" x="450.0" y="82.0" text-anchor="middle">Wand bricht sofort nach</text>
+<text class="sm" x="450.0" y="360.0" text-anchor="middle">keine Kohäsion</text>
+<polygon points="610.0,120.0 705.0,120.0 705.0,280.0 785.0,280.0 785.0,120.0 880.0,120.0 880.0,330.0 610.0,330.0" fill="url(#sand)"/>
+<path d="M610.0,120.0 L705.0,120.0 L705.0,280.0 L785.0,280.0 L785.0,120.0 L880.0,120.0" fill="none" stroke="#d8bf98" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="610.0,120.0 705.0,120.0 705.0,280.0 785.0,280.0 785.0,120.0 880.0,120.0 880.0,330.0 610.0,330.0" fill="#64d2ff" fill-opacity=".14"/>
+<text class="t" x="745.0" y="52.0" text-anchor="middle">feuchter Sand</text>
+<text class="sm" x="745.0" y="82.0" text-anchor="middle">steht eine Zeit lang</text>
+<text class="sm" x="745.0" y="360.0" text-anchor="middle">scheinbare Kohäsion (Feuchte)</text>
+<text class="sm" x="745.0" y="382.0" text-anchor="middle">weg, wenn trocken / unter Wasser</text>
+<text class="sm" x="155.0" y="206.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> = 0</tspan></text>
+</svg>

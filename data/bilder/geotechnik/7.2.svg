@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-label="Hauptspannungen unter ebenem Gelände: sigma 1 senkrecht, sigma 3 waagerecht, beide nehmen linear mit der Tiefe zu">
+<title>Hauptspannungen unter ebenem Gelände: sigma 1 senkrecht, sigma 3 waagerecht, beide nehmen linear mit der Tiefe zu</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+</defs>
+<rect x="30.0" y="80.0" width="465.0" height="360.0" fill="url(#sand)"/>
+<line class="axis" x1="30.0" y1="80.0" x2="495.0" y2="80.0" style="stroke:#d8bf98;stroke-opacity:1;stroke-width:3"/>
+<text class="sm" x="250.0" y="62.0" text-anchor="middle">ebenes Gelände, horizontal geschichtet</text>
+<rect x="205.0" y="245.0" width="90.0" height="90.0" fill="#d8bf98" fill-opacity=".22" stroke="#ebebf5" stroke-opacity=".8" stroke-width="2"/>
+<line x1="250.0" y1="171.0" x2="250.0" y2="241.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="250.0" y1="409.0" x2="250.0" y2="339.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="159.0" y1="290.0" x2="201.0" y2="290.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="341.0" y1="290.0" x2="299.0" y2="290.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line class="dim" x1="70.0" y1="80.0" x2="70.0" y2="290.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<line class="dash" x1="62.0" y1="290.0" x2="140.0" y2="290.0"/>
+<text class="lb it" x="80.0" y="192.0" text-anchor="start">z</text>
+<text class="lb or" x="262.0" y="186.0" text-anchor="start">σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> = γ · z</tspan></text>
+<text class="lb bl" x="352.0" y="278.0" text-anchor="start">σ<tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> = k</tspan><tspan dy="6" font-size="72%">0</tspan><tspan dy="-6"> · γ · z</tspan></text>
+<text class="sm" x="250.0" y="470.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> senkrecht (größte), σ</tspan><tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> waagerecht (kleinste Normalspannung)</tspan></text>
+<text class="sm" x="250.0" y="494.0" text-anchor="middle">in den Elementflächen wirken keine Schubspannungen</text>
+<line x1="585.0" y1="80.0" x2="870.0" y2="80.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="585.0" y1="80.0" x2="585.0" y2="450.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="870.0" y="68.0" text-anchor="end">σ</text>
+<text class="lb it" x="573.0" y="446.0" text-anchor="end">z</text>
+<path d="M585.0,80.0 L845.0,430.0" fill="none" stroke="#ff9f0a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585.0,80.0 L715.0,430.0" fill="none" stroke="#64d2ff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb or" x="835.0" y="404.0" text-anchor="end">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<text class="lb bl" x="723.0" y="404.0" text-anchor="start">σ<tspan dy="6" font-size="72%">3</tspan></text>
+<text class="sm" x="720.0" y="470.0" text-anchor="middle">k<tspan dy="6" font-size="72%">0</tspan><tspan dy="-6"> = Erdruhedruckbeiwert</tspan></text>
+</svg>

@@ -89,7 +89,9 @@ function normAnswer(s) {
     .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
     .replace(/[„“”"'’‘´`.!?:;]/g, '')
     .replace(/\s+/g, ' ')
-    .trim();
+    .trim()
+    // „Schubspannung“ = „Scherspannung“, „null“ = „0“
+    .replace(/schub(?=spannung|festigkeit)/g, 'scher').replace(/^null$/, '0');
 }
 
 function clozeOk(input, alternatives) {
@@ -98,10 +100,14 @@ function clozeOk(input, alternatives) {
   // Zusatz in Klammern ist freiwillig: „Porenwasserdruck (neutrale Spannung)“ → „Porenwasserdruck“ reicht
   const variants = alternatives.flatMap((a) => [a, a.replace(/\s*\([^)]*\)/g, '')]).filter((a) => a.trim());
   const compact = (t) => t.replace(/ /g, '');
+  // Beugungsendungen sind egal („Normalspannungen“ statt „Normalspannung“, „erzwungen“ statt „erzwungener“)
+  const word = (t) => /^\p{L}{5,}$/u.test(t);
+  const stem = (t) => t.replace(/(?:en|er|es|em|e|n|s)$/, '').replace(/(?:en|er|es|em|e|n|s)$/, '');
   return variants.some((a) => {
     const n = normAnswer(a);
     // Einheit zusätzlich eingetippt („20-40 m“) zählt auch
-    return v === n || compact(v) === compact(n) || (v.startsWith(n) && /^ ?(m|cm|mm|kn|%|°|grad)$/.test(v.slice(n.length)));
+    return v === n || compact(v) === compact(n) || (v.startsWith(n) && /^ ?(m|cm|mm|kn|%|°|grad)$/.test(v.slice(n.length)))
+      || (word(v) && word(n) && stem(v) === stem(n));
   });
 }
 

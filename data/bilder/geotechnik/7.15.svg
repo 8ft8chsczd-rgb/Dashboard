@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Triaxialzelle: Probe mit Gummihülle in Zellflüssigkeit, Druckstempel, Kopf- und Fußplatte">
+<title>Triaxialzelle: Probe mit Gummihülle in Zellflüssigkeit, Druckstempel, Kopf- und Fußplatte</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+<pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+<rect width="11" height="11" fill="#ac8e68" fill-opacity=".2"/><circle cx="3" cy="3" r="1.6" fill="#c9b28f" fill-opacity=".55"/><circle cx="8.5" cy="8.5" r="1.6" fill="#c9b28f" fill-opacity=".55"/></pattern>
+<pattern id="porous" width="9" height="9" patternUnits="userSpaceOnUse">
+<rect width="9" height="9" fill="#8e8e93" fill-opacity=".35"/><circle cx="2.5" cy="2.5" r="1.3" fill="#2a2a2e"/><circle cx="7" cy="6.5" r="1.3" fill="#2a2a2e"/></pattern>
+</defs>
+<rect x="206.0" y="150.0" width="248.0" height="280.0" fill="#64d2ff" fill-opacity=".16"/>
+<rect x="190.0" y="150.0" width="16.0" height="280.0" fill="#64d2ff" fill-opacity=".35" stroke="#64d2ff" stroke-width="1.5"/>
+<rect x="454.0" y="150.0" width="16.0" height="280.0" fill="#64d2ff" fill-opacity=".35" stroke="#64d2ff" stroke-width="1.5"/>
+<rect x="170.0" y="126.0" width="320.0" height="24.0" class="steel"/>
+<rect x="170.0" y="430.0" width="320.0" height="26.0" class="steel"/>
+<rect x="282.0" y="412.0" width="96.0" height="18.0" class="steel"/>
+<rect x="282.0" y="170.0" width="96.0" height="18.0" class="steel"/>
+<rect x="290.0" y="400.0" width="80.0" height="12.0" fill="url(#porous)"/>
+<rect x="290.0" y="188.0" width="80.0" height="12.0" fill="url(#porous)"/>
+<rect x="290.0" y="200.0" width="80.0" height="200.0" fill="url(#sand)"/>
+<rect x="280.0" y="176.0" width="100.0" height="248.0" fill="none" stroke="#1c1c1e" stroke-width="3"/>
+<rect x="278.0" y="174.0" width="104.0" height="252.0" fill="none" stroke="#8e8e93" stroke-width="1.2"/>
+<ellipse cx="279.0" cy="180.0" rx="5" ry="6" fill="#1c1c1e" stroke="#aeaeb2" stroke-width="1.5"/>
+<ellipse cx="381.0" cy="180.0" rx="5" ry="6" fill="#1c1c1e" stroke="#aeaeb2" stroke-width="1.5"/>
+<ellipse cx="279.0" cy="420.0" rx="5" ry="6" fill="#1c1c1e" stroke="#aeaeb2" stroke-width="1.5"/>
+<ellipse cx="381.0" cy="420.0" rx="5" ry="6" fill="#1c1c1e" stroke="#aeaeb2" stroke-width="1.5"/>
+<rect x="322.0" y="60.0" width="16.0" height="110.0" class="steel"/>
+<line x1="330.0" y1="8.0" x2="330.0" y2="54.0" stroke="#ff9f0a" stroke-width="4" marker-end="url(#oe)"/>
+<text class="lb or" x="344.0" y="36.0" text-anchor="start">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<line x1="240.0" y1="260.0" x2="274.0" y2="260.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="420.0" y1="260.0" x2="386.0" y2="260.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="240.0" y1="340.0" x2="274.0" y2="340.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="420.0" y1="340.0" x2="386.0" y2="340.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<text class="lb bl" x="232.0" y="306.0" text-anchor="start">σ<tspan dy="6" font-size="72%">3</tspan></text>
+<line class="dash" x1="276.0" y1="200.0" x2="110.0" y2="200.0"/>
+<line class="dash" x1="276.0" y1="400.0" x2="110.0" y2="400.0"/>
+<line class="dim" x1="122.0" y1="200.0" x2="122.0" y2="400.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="112.0" y="307.0" text-anchor="end">h</text>
+<line class="dash" x1="290.0" y1="426.0" x2="290.0" y2="476.0"/>
+<line class="dash" x1="370.0" y1="426.0" x2="370.0" y2="476.0"/>
+<line class="dim" x1="290.0" y1="470.0" x2="370.0" y2="470.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="330.0" y="498.0" text-anchor="middle">d</text>
+<text class="sm" x="60.0" y="520.0" text-anchor="start">h = 2,5 · d;  d ≥ 10 × Größtkorn</text>
+<path d="M526.0,86.0 L338.0,96.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="92.0" text-anchor="start">Druckstempel → Vertikallast</text>
+<path d="M526.0,134.0 L490.0,138.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="140.0" text-anchor="start">Kopfplatte</text>
+<path d="M526.0,184.0 L462.0,196.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="190.0" text-anchor="start">Plexiglaszylinder</text>
+<path d="M526.0,234.0 L381.0,236.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="240.0" text-anchor="start">Gummihülle</text>
+<path d="M526.0,284.0 L440.0,300.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="290.0" text-anchor="start">Zellflüssigkeit → Seitendruck</text>
+<path d="M526.0,334.0 L364.0,406.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="340.0" text-anchor="start">Filterstein</text>
+<path d="M526.0,384.0 L385.0,420.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="390.0" text-anchor="start">Gummiring</text>
+<path d="M526.0,434.0 L490.0,444.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="534.0" y="440.0" text-anchor="start">Fußplatte</text>
+</svg>

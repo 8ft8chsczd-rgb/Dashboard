@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Mohr-Coulomb: Mohrscher Kreis berührt die Bruchgerade, Bruchwinkel 45 Grad plus phi halbe">
+<title>Mohr-Coulomb: Mohrscher Kreis berührt die Bruchgerade, Bruchwinkel 45 Grad plus phi halbe</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+</defs>
+<line x1="39.9" y1="400.0" x2="610.0" y2="400.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="150.0" y1="410.0" x2="150.0" y2="60.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="610.0" y="430.0" text-anchor="end">σ</text>
+<text class="lb it" x="138.0" y="70.0" text-anchor="end">τ</text>
+<path d="M59.9,400.0 L579.0,100.3" fill="none" stroke="#ff453a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M306.0,400.0 A91.0,91.0 0 0 1 488.0,400.0" fill="none" stroke="#ebebf5" stroke-width="2.5" stroke-opacity=".6" stroke-dasharray="8 6"/>
+<text class="sm" x="411.0" y="299.0" text-anchor="middle">kein Versagen</text>
+<path d="M228.0,400.0 A168.1,168.1 0 0 1 564.1,400.0" fill="none" stroke="#bf5af2" stroke-width="3.5"/>
+<path d="M396.1,400.0 L312.0,254.5" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".8"/>
+<path d="M436.1,400.0 L436.0,397.9 L435.8,395.8 L435.6,393.7 L435.2,391.7 L434.7,389.6 L434.1,387.6 L433.4,385.7 L432.6,383.7 L431.7,381.8 L430.7,380.0 L429.6,378.2 L428.4,376.5 L427.2,374.8 L425.8,373.2 L424.4,371.7 L422.8,370.3 L421.2,368.9 L419.6,367.6 L417.9,366.5 L416.1,365.4 L414.2,364.4 L412.3,363.5 L410.4,362.7 L408.4,362.0 L406.4,361.4 L404.4,360.9 L402.3,360.5 L400.2,360.2 L398.2,360.1 L396.1,360.0 L394.0,360.1 L391.9,360.2 L389.8,360.5 L387.8,360.9 L385.7,361.4 L383.7,362.0 L381.7,362.7 L379.8,363.5 L377.9,364.4 L376.1,365.4" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="431.8" y="354.3" text-anchor="middle">2α</text>
+<circle cx="228.0" cy="400.0" r="5.0" fill="#ebebf5"/>
+<circle cx="564.1" cy="400.0" r="5.0" fill="#ebebf5"/>
+<circle cx="312.0" cy="254.5" r="5.0" fill="#ebebf5"/>
+<text class="lb" x="228.0" y="428.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3</tspan></text>
+<text class="lb" x="564.1" y="428.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<path d="M304.0,248.5 L250.0,232.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm" x="60.0" y="206.0" text-anchor="start">Kreis berührt Gerade:</text>
+<text class="sm" x="60.0" y="228.0" text-anchor="start">Bruch (Grenzgleichgewicht)</text>
+<line class="dim" x1="166.0" y1="400.0" x2="166.0" y2="348.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="176.0" y="381.0" text-anchor="start">c</text>
+<path d="M107.9,400.0 L107.9,399.4 L107.9,398.7 L107.9,398.1 L107.9,397.5 L107.8,396.9 L107.8,396.2 L107.7,395.6 L107.7,395.0 L107.6,394.4 L107.5,393.7 L107.4,393.1 L107.3,392.5 L107.2,391.9 L107.1,391.3 L107.0,390.6 L106.9,390.0 L106.7,389.4 L106.6,388.8 L106.5,388.2 L106.3,387.6 L106.1,387.0 L106.0,386.4 L105.8,385.8 L105.6,385.2 L105.4,384.6 L105.2,384.0 L105.0,383.4 L104.7,382.8 L104.5,382.2 L104.3,381.6 L104.0,381.1 L103.8,380.5 L103.5,379.9 L103.3,379.3 L103.0,378.8 L102.7,378.2 L102.4,377.7 L102.1,377.1 L101.8,376.5 L101.5,376.0" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="122.8" y="387.8" text-anchor="middle">φ</text>
+<text class="lb" x="516.5" y="116.1" text-anchor="middle" transform="rotate(-29.999999999999996 516.5 116.1)">Bruchgerade</text>
+<text class="lb" x="60.0" y="40.0" text-anchor="start">max τ = c' + σ' · tan φ'</text>
+<rect x="707.0" y="202.0" width="116.0" height="116.0" fill="#d8bf98" fill-opacity=".22" stroke="#ebebf5" stroke-opacity=".8" stroke-width="2"/>
+<line x1="765.0" y1="158.0" x2="765.0" y2="198.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="765.0" y1="362.0" x2="765.0" y2="322.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="673.0" y1="260.0" x2="703.0" y2="260.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="857.0" y1="260.0" x2="827.0" y2="260.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<path d="M731.5,318.0 L798.5,202.0" fill="none" stroke="#ff453a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="731.5" y1="318.0" x2="791.5" y2="318.0"/>
+<path d="M765.5,318.0 L765.5,317.1 L765.5,316.2 L765.4,315.3 L765.3,314.4 L765.2,313.6 L765.1,312.7 L764.9,311.8 L764.8,310.9 L764.6,310.1 L764.4,309.2 L764.1,308.3 L763.8,307.5 L763.6,306.7 L763.3,305.8 L762.9,305.0 L762.6,304.2 L762.2,303.4 L761.8,302.6 L761.4,301.8 L761.0,301.0 L760.5,300.2 L760.0,299.5 L759.5,298.7 L759.0,298.0 L758.5,297.3 L757.9,296.6 L757.4,295.9 L756.8,295.2 L756.2,294.6 L755.6,294.0 L754.9,293.3 L754.3,292.7 L753.6,292.1 L752.9,291.6 L752.2,291.0 L751.5,290.5 L750.8,290.0 L750.0,289.5 L749.3,289.0 L748.5,288.6" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="774.7" y="297.0" text-anchor="middle">α</text>
+<text class="lb or" x="779.0" y="172.0" text-anchor="start">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<text class="lb bl" x="859.0" y="248.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3</tspan></text>
+<text class="t" x="765.0" y="130.0" text-anchor="middle">Bruchfläche</text>
+<text class="lb" x="765.0" y="392.0" text-anchor="middle">α = 45° + φ / 2</text>
+<text class="sm" x="765.0" y="416.0" text-anchor="middle">unabhängig von c</text>
+</svg>

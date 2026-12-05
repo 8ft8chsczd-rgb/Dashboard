@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Mohrscher Spannungskreis mit Hauptspannungen, Mittelpunkt, Radius und Punkt für die Schnittrichtung alpha">
+<title>Mohrscher Spannungskreis mit Hauptspannungen, Mittelpunkt, Radius und Punkt für die Schnittrichtung alpha</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="80.0" y1="250.0" x2="640.0" y2="250.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="80.0" y1="260.0" x2="80.0" y2="50.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="640.0" y="280.0" text-anchor="end">σ</text>
+<text class="lb it" x="68.0" y="60.0" text-anchor="end">τ</text>
+<circle cx="340.0" cy="250.0" r="130.0" fill="#bf5af2" fill-opacity=".08" stroke="#bf5af2" stroke-width="3"/>
+<line class="read" x1="405.0" y1="137.4" x2="405.0" y2="250.0"/>
+<line class="read" x1="405.0" y1="137.4" x2="80.0" y2="137.4"/>
+<path d="M340.0,250.0 L405.0,137.4" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".8"/>
+<path d="M382.0,250.0 L382.0,248.9 L381.9,247.8 L381.9,246.7 L381.8,245.6 L381.6,244.5 L381.5,243.4 L381.3,242.3 L381.1,241.3 L380.8,240.2 L380.6,239.1 L380.3,238.1 L379.9,237.0 L379.6,236.0 L379.2,234.9 L378.8,233.9 L378.4,232.9 L377.9,231.9 L377.4,230.9 L376.9,230.0 L376.4,229.0 L375.8,228.1 L375.2,227.1 L374.6,226.2 L374.0,225.3 L373.3,224.4 L372.6,223.6 L371.9,222.7 L371.2,221.9 L370.5,221.1 L369.7,220.3 L368.9,219.5 L368.1,218.8 L367.3,218.1 L366.4,217.4 L365.6,216.7 L364.7,216.0 L363.8,215.4 L362.9,214.8 L361.9,214.2 L361.0,213.6" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="394.8" y="225.6" text-anchor="middle">2α</text>
+<path d="M340.0,250.0 L340.0,120.0" fill="none" stroke="#ebebf5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".5" stroke-dasharray="5 5"/>
+<circle cx="210.0" cy="250.0" r="5.0" fill="#ebebf5"/>
+<circle cx="470.0" cy="250.0" r="5.0" fill="#ebebf5"/>
+<circle cx="340.0" cy="250.0" r="5.0" fill="#ebebf5"/>
+<circle cx="405.0" cy="137.4" r="5.0" fill="#ebebf5"/>
+<circle cx="340.0" cy="120.0" r="5.0" fill="#ebebf5"/>
+<text class="lb" x="202.0" y="240.0" text-anchor="end">σ<tspan dy="6" font-size="72%">3</tspan></text>
+<text class="sm" x="202.0" y="276.0" text-anchor="end">α = 90°</text>
+<text class="lb" x="478.0" y="240.0" text-anchor="start">σ<tspan dy="6" font-size="72%">1</tspan></text>
+<text class="sm" x="478.0" y="276.0" text-anchor="start">α = 0°</text>
+<text class="lb or" x="413.0" y="276.0" text-anchor="start">σ(α)</text>
+<text class="lb or" x="72.0" y="144.4" text-anchor="end">τ(α)</text>
+<text class="sm" x="340.0" y="306.0" text-anchor="middle">Mittelpunkt (σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> + σ</tspan><tspan dy="6" font-size="72%">3</tspan><tspan dy="-6">) / 2</tspan></text>
+<text class="sm" x="340.0" y="104.0" text-anchor="middle">max τ = Radius = (σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> − σ</tspan><tspan dy="6" font-size="72%">3</tspan><tspan dy="-6">) / 2 bei α = 45°</tspan></text>
+<text class="sm" x="668.0" y="150.0" text-anchor="start">jeder Punkt auf dem Kreis</text>
+<text class="sm" x="668.0" y="174.0" text-anchor="start">= eine Schnittrichtung α</text>
+<text class="sm" x="668.0" y="222.0" text-anchor="start">Winkel am Kreis: 2α</text>
+</svg>
