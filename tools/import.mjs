@@ -16,6 +16,13 @@
 //   **F1 (MC)** Frage            - a) … - d)      Lösung: **F1:** b) … · *Karte 1.1*
 //   Typen: MC, MA, R/F, Lücke (________), Zuordnung (Tabelle oder Liste), Reihenfolge, Offen, Rechnen
 //
+// Klausur-Dateien (Dateiname klausur*.md oder „### Aufgabe 1 …“): Aufgabe + Musterlösung zum Aufdecken
+//   ## Klausur WS 2023/24                       (optional: Gruppe; „## Kapitel 7 – …“ ordnet einem Kapitel zu)
+//   ### Aufgabe 1 – Titel (8 Punkte)
+//   Aufgabentext, Teilaufgaben a) b) …
+//   **Lösung:** …                               (auch „**Musterlösung:**“, „**Lösungsweg:**“)
+//   *Karte 7.4*                                 (optional: Verweis auf Karteikarten)
+//
 // Skizzen: data/bilder/<fach>/<Kartennummer>.svg|png|jpg|webp (z. B. 3.16.svg) kommt oben auf die Rückseite,
 // <Nummer>-vorne.* auf die Vorderseite. Ohne Datei bleibt ein Platzhalter „*(oben Skizze: …)*“ als Hinweis stehen.
 //
@@ -565,6 +572,84 @@ function parseCatalog(lines, chapters, file) {
   return out;
 }
 
+// ---------- Klausuraufgaben ----------
+
+const EXAM_HEAD = /^#{2,4}\s+(?:Klausur)?(?:Aufgabe|Frage)\s*(\d+[a-z]?(?:\.\d+)*[a-z]?)\s*(?:[–—:.)-]\s*)?(.*?)\s*$/i;
+const EXAM_SOL = /^(?:>\s*)?\*\*(?:Muster)?(?:lösung|lösungsweg|lösungsskizze|antwort)\s*(?:\([^)]*\))?\s*:?\*\*:?\s*(.*)$/i;
+const EXAM_POINTS = /\s*[([]\s*(\d+(?:[.,]\d+)?)\s*(?:Punkte|Pkt\.?|P\.?)\s*[)\]]\s*/i;
+const EXAM_REF = /^\s*(?:[·•]\s*)?\*?\(?(?:→\s*)?(?:siehe\s+)?(Karten?\s+\d+(?:\.\d+)+[a-z]?(?:\s*(?:[,–—-]|und)\s*\d+(?:\.\d+)+[a-z]?)*)\)?\*?\s*$/i;
+const EXAM_REF_TAIL = /\s*[·•]\s*\*\(?(Karten?\s+\d+(?:\.\d+)+[a-z]?(?:\s*(?:[,–—-]|und)\s*\d+(?:\.\d+)+[a-z]?)*)\)?\*\s*$/i;
+const slug = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function parseExam(lines, chapters, file) {
+  const raw = [];
+  let topic = null;
+  let source = null;
+  let item = null;
+  let field = null;
+  let quoted = false;
+  for (const line of lines) {
+    let m;
+    if ((m = line.match(EXAM_HEAD))) {
+      let rest = m[2];
+      const pts = rest.match(EXAM_POINTS);
+      if (pts) rest = rest.replace(EXAM_POINTS, ' ').trim();
+      item = { nr: m[1], title: rest.replace(/^[–—:.-]\s*/, ''), points: pts ? parseNumber(pts[1]) : undefined, topic, source, question: [], answer: [], ref: '' };
+      raw.push(item);
+      field = 'question';
+    } else if (/^##\s/.test(line)) {
+      const ch = line.match(/^##\s+(?:Kapitel|Kap\.?)\s*\d+/i) ? chapterOf(line) : null;
+      // „## Kapitel 7 – …“ ordnet einem Kapitel zu, jede andere Überschrift ist eine Gruppe (z. B. eine Klausur)
+      if (ch) { topic = ch; source = null; if (!chapters.includes(ch)) chapters.push(ch); } else { source = clean(line.replace(/^##\s+/, '').trim()); topic = null; }
+      item = null;
+    } else if (/^#\s/.test(line) || /^\s*-{3,}\s*$/.test(line) || /^\s*<\/?details>\s*$/i.test(line)) {
+      // Trennlinien und Aufklapp-Rahmen gehören nicht zum Text
+    } else if (item && (m = line.match(/^\s*<summary>.*?(lösung|antwort).*?<\/summary>\s*$/i))) {
+      field = 'answer';
+      quoted = false;
+    } else if (item && (m = line.match(EXAM_SOL))) {
+      field = 'answer';
+      quoted = /^>/.test(line);
+      if (m[1].trim()) item.answer.push(m[1]);
+    } else if (item && (m = line.match(/^\*\*Punkte:?\*\*:?\s*(\d+(?:[.,]\d+)?)/i))) {
+      item.points = parseNumber(m[1]);
+    } else if (item && (m = line.match(EXAM_REF))) {
+      item.ref = m[1];
+    } else if (item && field) {
+      let l = quoted ? line.replace(/^>\s?/, '') : line;
+      if ((m = l.match(EXAM_REF_TAIL))) { item.ref = m[1]; l = l.replace(EXAM_REF_TAIL, ''); }
+      item[field].push(l);
+    }
+  }
+
+  const out = [];
+  for (const a of raw) {
+    const kap = (String(a.topic || '').match(/^Kap\. (\d+)/) || [])[1];
+    const id = [a.source ? slug(a.source).replace(/^klausur-/, '') : kap ? `kap${kap}` : '', a.nr].filter(Boolean).join('-');
+    const label = `${file}: Aufgabe ${a.nr}${a.source ? ` (${a.source})` : ''}`;
+    const res = { id: `klausur-${id}`, nr: a.nr, title: clean(a.title) || undefined, points: a.points, topic: a.topic || undefined, source: a.source || undefined, ref: a.ref || undefined };
+    for (const [side, key, imgKey, base] of [['question', 'question', 'image', `klausur-${id}`], ['answer', 'answer', 'answerImage', `klausur-${id}-loesung`]]) {
+      let text = trimBlock(a[side]);
+      let image = null;
+      const md = text.match(MD_IMAGE);
+      if (md) { image = md[1]; text = text.replace(MD_IMAGE, ''); }
+      image = image || findImage(base);
+      const sketch = text.match(SKETCH);
+      if (sketch) {
+        if (image) text = text.replace(SKETCH, '');
+        else warnings.push(`${label}: Skizze fehlt (${sketch[1].trim()}) → data/bilder/${subjectId}/${base}.svg`);
+      }
+      res[key] = clean(trimBlock(text.split('\n')));
+      if (image) res[imgKey] = image;
+    }
+    if (!res.question && !res.image) warnings.push(`${label}: Aufgabentext fehlt – übersprungen`);
+    else if (!res.answer && !res.answerImage) warnings.push(`${label}: Lösung fehlt (erwartet „**Lösung:**“) – übersprungen`);
+    else out.push(JSON.parse(JSON.stringify(res)));
+  }
+  if (!raw.length) warnings.push(`${file}: keine Aufgaben erkannt (erwartet „### Aufgabe 1 – Titel“)`);
+  return out;
+}
+
 // ---------- Zusammenbauen ----------
 
 if (!fs.existsSync(srcDir)) { console.error(`Ordner fehlt: ${path.relative(root, srcDir)}`); process.exit(1); }
@@ -573,7 +658,7 @@ const texts = files.map((f) => fs.readFileSync(path.join(srcDir, f), 'utf8').rep
 const allAbbreviations = texts.flatMap((lines) => parseAbbreviations(lines.slice(0, 15)));
 // Eine Abkürzung gilt nicht in einem Kapitel, in dem sie ein eigener Fachbegriff ist
 // („**CU** (consolidated undrained …)“ in Kap. 7 ≠ C_U, Ungleichförmigkeitszahl aus Kap. 4)
-const groupOf = (f) => f.replace(/\.md$/, '').replace(/^(?:karten|quiz)-?/i, '');
+const groupOf = (f) => f.replace(/\.md$/, '').replace(/^(?:karten|quiz|klausur)-?/i, '');
 const ownTerms = new Map();
 files.forEach((f, k) => {
   for (const [from] of allAbbreviations) {
@@ -584,11 +669,14 @@ files.forEach((f, k) => {
 const chapters = [];
 const cards = [];
 const quiz = [];
+const exam = [];
+const isExamFile = (f, lines) => /^klausur/i.test(f) || lines.some((l) => /^#{2,4}\s+(?:Klausur)?Aufgabe\s*\d/i.test(l));
 files.forEach((f, k) => {
   const lines = texts[k];
   const own = ownTerms.get(groupOf(f));
   abbreviations = own ? allAbbreviations.filter(([from]) => !own.has(from)) : allAbbreviations;
-  if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
+  if (isExamFile(f, lines)) exam.push(...parseExam(lines, chapters, f));
+  else if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
   else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));
   else if (lines.some((l) => CATALOG_Q.test(l))) quiz.push(...parseCatalog(lines, chapters, f));
   else warnings.push(`${f}: weder Karteikarten noch Quizfragen erkannt`);
@@ -612,15 +700,17 @@ quiz.sort((a, b) => rank(a.topic) - rank(b.topic));
 const dupes = (list) => { const ids = list.map((x) => x.id).filter(Boolean); return [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))]; };
 for (const d of dupes(cards)) warnings.push(`Kartennummer ${d} kommt mehrfach vor`);
 for (const d of dupes(quiz)) warnings.push(`Frage ${d} kommt mehrfach vor`);
+for (const d of dupes(exam)) warnings.push(`Klausuraufgabe ${d} kommt mehrfach vor`);
 
 const existing = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : {};
 const subject = {
   id: existing.id ?? subjectId,
   name: existing.name ?? subjectId.replace(/(^|-)(\p{L})/gu, (_, d, ch) => (d ? ' ' : '') + ch.toUpperCase()),
-  ...Object.fromEntries(Object.entries(existing).filter(([k]) => !['id', 'name', 'chapters', 'cards', 'quiz'].includes(k))),
+  ...Object.fromEntries(Object.entries(existing).filter(([k]) => !['id', 'name', 'chapters', 'cards', 'quiz', 'exam'].includes(k))),
   chapters,
   cards,
   quiz,
+  ...(exam.length ? { exam } : {}),
 };
 fs.writeFileSync(outFile, `${JSON.stringify(subject, null, 2)}\n`);
 
@@ -634,8 +724,12 @@ if (!list.includes(`${subjectId}.json`)) {
 }
 
 const types = quiz.reduce((m, x) => ({ ...m, [x.type ?? (typeof x.correct === 'boolean' ? 'r/f' : 'mc')]: (m[x.type ?? (typeof x.correct === 'boolean' ? 'r/f' : 'mc')] ?? 0) + 1 }), {});
-console.log(`data/${subjectId}.json: ${cards.length} Karten, ${quiz.length} Quizfragen (${Object.entries(types).map(([t, n]) => `${n} ${t}`).join(', ')})`);
-for (const ch of chapters) console.log(`  ${ch}: ${cards.filter((c) => c.topic === ch).length} Karten, ${quiz.filter((q) => q.topic === ch).length} Fragen`);
+console.log(`data/${subjectId}.json: ${cards.length} Karten, ${quiz.length} Quizfragen (${Object.entries(types).map(([t, n]) => `${n} ${t}`).join(', ')})${exam.length ? `, ${exam.length} Klausuraufgaben` : ''}`);
+for (const ch of chapters) console.log(`  ${ch}: ${cards.filter((c) => c.topic === ch).length} Karten, ${quiz.filter((q) => q.topic === ch).length} Fragen${exam.some((e) => e.topic === ch) ? `, ${exam.filter((e) => e.topic === ch).length} Klausuraufgaben` : ''}`);
+const examGroups = [...new Set(exam.map((e) => e.source).filter(Boolean))];
+for (const g of examGroups) console.log(`  ${g}: ${exam.filter((e) => e.source === g).length} Klausuraufgaben`);
+const examImg = exam.filter((e) => e.image || e.answerImage);
+if (examImg.length) console.log(`  Klausur-Skizzen: ${examImg.map((e) => e.id).join(', ')}`);
 const withImg = cards.filter((c) => c.frontImage || c.backImage);
 if (withImg.length) console.log(`  Skizzen: ${withImg.map((c) => c.nr || c.title).join(', ')}`);
 for (const w of warnings) console.warn(`  ⚠ ${w}`);

@@ -5,7 +5,7 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
 ## Funktionen
 
 - **Fächer-Übersicht** mit Lernfortschritt pro Fach
-- **Kapitel**: Auf der Fach-Seite „Alle Kapitel“ oder einzelne Kapitel auswählen (mit Fortschritt pro Kapitel). Die Auswahl gilt für Karteikarten und Quiz und lässt sich dort über das Filter-Symbol ändern.
+- **Kapitel**: Auf der Fach-Seite „Alle Kapitel“ oder einzelne Kapitel auswählen (mit Fortschritt pro Kapitel). Die Auswahl gilt für Karteikarten, Quiz und Klausurfragen und lässt sich dort über das Filter-Symbol ändern.
 - **Karteikarten**
   - Karte **antippen** → umdrehen (Vorderseite = Frage, Rückseite = Antwort, liniert wie eine echte Karteikarte)
   - **„Kann ich“** (oder nach rechts wischen) → Karte wandert auf den Stapel **„Gekonnt“**
@@ -19,8 +19,13 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - Nach jeder Frage Erklärung bzw. Rechenweg und Knopf „Karte … ansehen“: öffnet die passende Karteikarte (zum Umdrehen, bei mehreren Karten zum Durchblättern), auch in der Auswertung
   - plus automatisch erzeugte Fragen aus den Karteikarten (falsche Antworten = Rückseiten anderer Karten; nur Karten mit kurzer Rückseite, lange Stichpunkt-Antworten wären als Antwortmöglichkeiten unlesbar)
   - Auswertung mit Liste der falschen Antworten und „Falsche wiederholen“
+- **Klausurfragen** (eigene Kachel, sobald ein Fach Klausuraufgaben hat)
+  - Aufgabe lesen und auf Papier lösen, dann **„Lösung aufdecken“** und selbst einstufen: **Nicht gewusst**, **Teilweise** oder **Gewusst**
+  - „Nicht gewusst“ kommt in derselben Runde nach drei anderen Aufgaben noch einmal dran; die nächste Runde beginnt mit den nicht gewussten, dann neue, dann teilweise gewusste Aufgaben. Gewusste fallen heraus („Alle wiederholen“ holt sie zurück).
+  - Fortschrittsbalken (gewusst / teilweise / nicht gewusst / neu), Rückgängig, Mischen, Zurücksetzen, Übersicht aller Aufgaben zum gezielten Anspringen
+  - Skizzen in Aufgabe und Lösung, Knopf „Karte … ansehen“ bei Verweisen
 
-**Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter.
+**Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter. Klausurfragen: Leertaste = Lösung aufdecken, 1/2/3 = nicht gewusst/teilweise/gewusst.
 
 ## Auf iPad / iPhone installieren
 
@@ -230,6 +235,29 @@ Für große Fragensammlungen ohne Karteikarten, z. B. `inhalte/allgemeinwissen-b
 - Jede `##`-Überschrift mit Fragen wird ein Kapitel, ein Inhaltsverzeichnis ohne Fragen wird übersprungen.
 - Die Kennung (`BST-001`) bleibt fest, die Antworten werden beim Quiz gemischt. Mehrere richtige Antworten: `**Lösung: A, C**`.
 - Die `>`-Zeilen nach der Lösung sind die Erklärung. `f_yk`, `R^(2/3)` werden tief- bzw. hochgestellt.
+
+### Klausurfragen
+
+Dateiname `klausur.md` oder `klausur-<name>.md` (z. B. `inhalte/geotechnik/klausur-ws2324.md`); erkannt wird auch eine Datei mit `### Aufgabe 1 …`-Überschriften:
+
+```markdown
+## Klausur WS 2023/24
+
+### Aufgabe 1 – Bodenklassifikation (6 Punkte)
+Ein Boden hat w_L = 45 %, w_P = 20 %, w = 30 %.
+a) Berechnen Sie I_P.
+b) Berechnen Sie I_C und benennen Sie die Zustandsform.
+
+**Lösung:**
+a) I_P = 45 % − 20 % = **25 %**
+b) I_C = (45 − 30) / 25 = **0,60** → steif
+*Karte 4.6*
+```
+
+- `##`-Überschriften gruppieren die Aufgaben (z. B. nach Klausur). `## Kapitel 7 – …` ordnet die folgenden Aufgaben stattdessen einem Kapitel zu, dann gilt die Kapitel-Auswahl auch für sie; Aufgaben ohne Kapitel sind immer dabei.
+- Punkte in Klammern (`(6 Punkte)`, `(4 P.)`) oder als Zeile `**Punkte:** 6`. Statt `**Lösung:**` geht auch `**Musterlösung:**`, `**Lösungsweg:**`, eine `>`-Zitatzeile oder ein `<details><summary>Lösung</summary>`-Block.
+- Skizzen: `data/bilder/<fach>/klausur-<gruppe>-<nr>.svg` kommt zur Aufgabe, `…-loesung.svg` zur Lösung (der Import nennt den genauen Dateinamen, wenn ein Platzhalter `*(Skizze: …)*` ohne Datei steht).
+- Der Fortschritt wird pro Aufgabe gespeichert (Kennung aus Gruppe und Nummer, z. B. `klausur-ws-2023-24-1`); Nummern daher nachträglich nicht ändern.
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 

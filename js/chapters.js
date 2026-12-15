@@ -43,6 +43,12 @@ export function toggleChapter(subject, sel, key) {
   return subject.chapters.map((c) => c.id).filter((id) => next.includes(id));
 }
 
+// „Karteikarten, Quiz und Klausurfragen“ – je nachdem, was das Fach enthält
+export function modesText(subject) {
+  const m = [subject.cards.length && 'Karteikarten', subject.quiz.length && 'Quiz', subject.exam?.some((e) => e.topic) && 'Klausurfragen'].filter(Boolean);
+  return m.length > 1 ? `${m.slice(0, -1).join(', ')} und ${m[m.length - 1]}` : m.join('');
+}
+
 export function openChapterSheet(subject, sel, onChange) {
   let current = sel;
   const ov = document.createElement('div');
@@ -55,7 +61,7 @@ export function openChapterSheet(subject, sel, onChange) {
       </div>
       <div class="sheet-body">
         <div class="group chapter-list"></div>
-        <p class="group-footer">Gilt für Karteikarten und Quiz in ${esc(subject.name)}.</p>
+        <p class="group-footer">Gilt für ${esc(modesText(subject))} in ${esc(subject.name)}.</p>
       </div>
     </div>`;
   const list = ov.querySelector('.chapter-list');

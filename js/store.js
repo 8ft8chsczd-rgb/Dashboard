@@ -245,14 +245,42 @@ function normQuiz(raw) {
   };
 }
 
+// Klausuraufgabe: Aufgabentext + Musterlösung, zum Aufdecken und Selbst-Einstufen
+function normExam(raw) {
+  const e = lowerKeys(raw);
+  const question = pick(e, 'question', 'aufgabe', 'aufgabenstellung', 'frage', 'text');
+  const answer = pick(e, 'answer', 'lösung', 'loesung', 'musterlösung', 'musterloesung', 'antwort');
+  const image = imgPath(pick(e, 'image', 'bild', 'skizze'));
+  const answerImage = imgPath(pick(e, 'answerimage', 'lösungsbild', 'loesungsbild', 'bildlösung', 'bildloesung'));
+  if ((question === undefined && !image) || (answer === undefined && !answerImage)) return null;
+  const questionText = question === undefined ? '' : toText(question);
+  const points = num(pick(e, 'points', 'punkte'));
+  return {
+    id: String(e.id ?? `a${hash(questionText || image)}`),
+    nr: String(pick(e, 'nr', 'nummer', 'number') ?? '').trim(),
+    title: String(pick(e, 'title', 'titel') ?? '').trim(),
+    question: questionText,
+    answer: answer === undefined ? '' : toText(answer),
+    image,
+    answerImage,
+    invert: bool(pick(e, 'invert', 'invertieren')),
+    points: Number.isFinite(points) ? points : null,
+    topic: String(pick(e, 'topic', 'kapitel', 'thema') ?? '').trim(),
+    source: String(pick(e, 'source', 'quelle', 'klausur', 'gruppe') ?? '').trim(),
+    ref: String(pick(e, 'ref', 'karte', 'karten') ?? '').trim(),
+  };
+}
+
 const CARD_KEYS = ['cards', 'karteikarten', 'karten', 'flashcards'];
 const QUIZ_KEYS = ['quiz', 'quizfragen', 'fragen', 'questions'];
+const EXAM_KEYS = ['exam', 'klausur', 'klausurfragen', 'klausuraufgaben', 'aufgaben'];
 
 function normSubject(raw, file, i) {
   const d = lowerKeys(raw);
   const id = String(d.id ?? file.replace(/\.json$/i, '')).trim();
   let rawCards = [...(pick(d, ...CARD_KEYS) || [])];
   let rawQuiz = [...(pick(d, ...QUIZ_KEYS) || [])];
+  let rawExam = [...(pick(d, ...EXAM_KEYS) || [])];
 
   // Kapitel: entweder Liste von Namen (nur Reihenfolge) oder Kapitel-Objekte mit eigenen Karten/Fragen.
   const order = [];
@@ -266,16 +294,19 @@ function normSubject(raw, file, i) {
       order.push(name);
       rawCards = rawCards.concat((pick(c, ...CARD_KEYS) || []).map((x) => ({ ...x, topic: name })));
       rawQuiz = rawQuiz.concat((pick(c, ...QUIZ_KEYS) || []).map((x) => ({ ...x, topic: name })));
+      rawExam = rawExam.concat((pick(c, ...EXAM_KEYS) || []).map((x) => ({ ...x, topic: name })));
     }
   }
 
   const invertImages = bool(pick(d, 'invertimages', 'bilderinvertieren', 'invert')) ?? false;
   const cards = uniqueIds(rawCards.map(normCard).filter(Boolean));
   const quiz = uniqueIds(rawQuiz.map(normQuiz).filter(Boolean));
-  for (const it of [...cards, ...quiz]) it.invert = it.invert ?? invertImages;
+  const exam = uniqueIds(rawExam.map(normExam).filter(Boolean));
+  for (const it of [...cards, ...quiz, ...exam]) it.invert = it.invert ?? invertImages;
 
+  // Klausuraufgaben ohne Kapitel gelten für jede Kapitel-Auswahl (kein Eintrag „Ohne Kapitel“)
   const names = order.filter(Boolean);
-  for (const it of [...cards, ...quiz]) if (it.topic && !names.includes(it.topic)) names.push(it.topic);
+  for (const it of [...cards, ...quiz, ...exam]) if (it.topic && !names.includes(it.topic)) names.push(it.topic);
   const chapters = names.map((n) => ({ id: n, name: n }));
   if (chapters.length && [...cards, ...quiz].some((it) => !it.topic)) chapters.push({ id: '', name: 'Ohne Kapitel' });
   // Karten nach Kapitel-Reihenfolge sortieren (stabil, innerhalb eines Kapitels Original-Reihenfolge)
@@ -285,8 +316,9 @@ function normSubject(raw, file, i) {
   }
   const skippedCards = rawCards.length - cards.length;
   const skippedQuiz = rawQuiz.length - quiz.length;
-  if (skippedCards || skippedQuiz) {
-    loadErrors.push(`${file}: ${[skippedCards && `${skippedCards} Karte(n)`, skippedQuiz && `${skippedQuiz} Quizfrage(n)`].filter(Boolean).join(' und ')} unvollständig – übersprungen.`);
+  const skippedExam = rawExam.length - exam.length;
+  if (skippedCards || skippedQuiz || skippedExam) {
+    loadErrors.push(`${file}: ${[skippedCards && `${skippedCards} Karte(n)`, skippedQuiz && `${skippedQuiz} Quizfrage(n)`, skippedExam && `${skippedExam} Klausuraufgabe(n)`].filter(Boolean).join(' und ')} unvollständig – übersprungen.`);
   }
   return {
     id,
@@ -297,6 +329,7 @@ function normSubject(raw, file, i) {
     chapters,
     cards,
     quiz,
+    exam,
   };
 }
 
@@ -381,6 +414,8 @@ export function setChapterSelection(subject, ids) {
 }
 
 export const inSelection = (item, sel) => !sel || sel.includes(item.topic);
+// Klausuraufgaben ohne Kapitel sind immer dabei
+export const examInSelection = (item, sel) => !item.topic || inSelection(item, sel);
 
 export function chapterSummary(subject, sel) {
   if (!sel) return 'Alle Kapitel';
@@ -399,4 +434,20 @@ export function saveQuizResult(subjectId, correct, total) {
     best: Math.max(stats.best ?? 0, pct),
     runs: (stats.runs ?? 0) + 1,
   });
+}
+
+// ---------- Klausurfragen ----------
+// Selbst-Einstufung pro Aufgabe: 0 = nicht gewusst, 1 = teilweise, 2 = gewusst (fehlt = neu)
+
+export const EXAM_LEVELS = ['Nicht gewusst', 'Teilweise', 'Gewusst'];
+export const getExamStatus = (subjectId) => new Map(Object.entries(read(`exam:${subjectId}`, {})));
+export const setExamStatus = (subjectId, map) => write(`exam:${subjectId}`, Object.fromEntries(map));
+
+export function examCounts(items, status) {
+  const n = { 0: 0, 1: 0, 2: 0, neu: 0, total: items.length };
+  for (const it of items) {
+    const v = status.get(it.id);
+    if (v === 0 || v === 1 || v === 2) n[v] += 1; else n.neu += 1;
+  }
+  return n;
 }

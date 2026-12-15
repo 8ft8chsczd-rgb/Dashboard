@@ -1,8 +1,9 @@
 import {
   getSubject, getKnown, getQuizStats, getChapterSelection, setChapterSelection, inSelection, chapterSummary,
+  examInSelection, getExamStatus, examCounts,
 } from '../store.js';
 import { esc, icons, navbar, observeLargeTitle, notFound } from '../ui.js';
-import { chapterRowsHtml, toggleChapter } from '../chapters.js';
+import { chapterRowsHtml, toggleChapter, modesText } from '../chapters.js';
 import { cardQuestionCount } from './quiz.js';
 
 export async function renderSubject(el, id) {
@@ -24,6 +25,11 @@ export async function renderSubject(el, id) {
     const cN = cardQuestionCount(s, sel);
     const stats = getQuizStats(s.id);
     const scope = sel ? `<span class="mode-scope">${esc(chapterSummary(s, sel))}</span>` : '';
+
+    const exam = s.exam.filter((e) => examInSelection(e, sel));
+    const ex = examCounts(exam, getExamStatus(s.id));
+    const exPct = exam.length ? Math.round((ex[2] / exam.length) * 100) : 0;
+    const exScope = s.exam.some((e) => e.topic) ? scope : '';
 
     const quizParts = [];
     if (qN) quizParts.push(`${qN} Quizfragen`);
@@ -56,12 +62,22 @@ export async function renderSubject(el, id) {
             ${stats.last ? `<span class="mode-foot">Zuletzt ${stats.last.correct}/${stats.last.total} richtig · Bestwert ${stats.best} %</span>` : ''}
             ${icons.chevronRight}
           </a>
+
+          ${s.exam.length ? `<a class="mode-tile" href="${base}/klausur" ${exam.length ? '' : 'aria-disabled="true" tabindex="-1"'}>
+            <span class="mode-icon" style="--tint:var(--orange)">${icons.exam}</span>
+            <span class="mode-title">Klausurfragen</span>
+            <span class="mode-sub">${exam.length ? `${exam.length - ex[2]} offen · ${ex[2]} gewusst` : 'Keine Aufgaben'}</span>
+            ${exScope}
+            ${exam.length && ex[0] + ex[1] ? `<span class="mode-foot">${[ex[0] && `${ex[0]} nicht gewusst`, ex[1] && `${ex[1]} teilweise`].filter(Boolean).join(' · ')}</span>` : ''}
+            ${exam.length ? `<span class="meter"><span style="width:${exPct}%"></span></span>` : ''}
+            ${icons.chevronRight}
+          </a>` : ''}
         </div>
 
         ${hasChapters ? `
           <div class="group-header">Kapitel</div>
           <div class="group chapter-list">${chapterRowsHtml(s, sel)}</div>
-          <p class="group-footer">Tippe Kapitel an, um nur diese zu lernen.${s.cards.length && s.quiz.length ? ' Gilt für Karteikarten und Quiz.' : ''}</p>` : ''}
+          <p class="group-footer">Tippe Kapitel an, um nur diese zu lernen.${modesText(s).includes(' und ') ? ` Gilt für ${modesText(s)}.` : ''}</p>` : ''}
       </main>`;
     stopObserver = observeLargeTitle(el);
   }

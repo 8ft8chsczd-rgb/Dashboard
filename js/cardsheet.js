@@ -144,3 +144,23 @@ export function openCardSheet(cards, { side = 'back' } = {}) {
   card.focus({ preventScroll: true });
   return close;
 }
+
+// „Karte 1.1“, „Karten 3.6–3.8“, „Karten 3.6, 3.8“ → Karten-IDs (wie im Quiz)
+export function refCardIds(cards, ref) {
+  const findCard = (token) => {
+    const exact = cards.findIndex((c) => c.id === token || c.nr === token);
+    if (exact >= 0) return [exact];
+    return cards.map((c, k) => (new RegExp(`^${token.replace(/\./g, '\\.')}[a-z]$`).test(c.nr || c.id) ? k : -1)).filter((k) => k >= 0);
+  };
+  const ids = [];
+  for (const m of String(ref || '').matchAll(/(\d+(?:\.\d+)+[a-z]?)(?:\s*[–—-]\s*(\d+(?:\.\d+)+[a-z]?))?/g)) {
+    const a = findCard(m[1]);
+    const b = m[2] ? findCard(m[2]) : [];
+    if (a.length && b.length) {
+      for (let k = Math.min(a[0], b[0]); k <= Math.max(a[a.length - 1], b[b.length - 1]); k++) ids.push(cards[k].id);
+    } else {
+      a.forEach((k) => ids.push(cards[k].id));
+    }
+  }
+  return [...new Set(ids)];
+}

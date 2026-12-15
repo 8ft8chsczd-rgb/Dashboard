@@ -1412,6 +1412,74 @@ body.no-scroll { overflow: hidden; }
   .face { --head: 34px; }
 }
 
+/* ---------- Klausurfragen ---------- */
+
+.ex-progress { margin-bottom: 14px; }
+.ex-bar { display: flex; height: 6px; border-radius: 3px; background: var(--fill); overflow: hidden; }
+.ex-bar > span { height: 100%; transition: width 0.35s var(--ease); }
+.ex-bar .good { background: var(--green); }
+.ex-bar .mid { background: var(--orange); }
+.ex-bar .bad { background: var(--red); }
+.ex-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 13px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.ex-legend > span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.dot { flex: none; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--label3); }
+.dot.good { background: var(--green); }
+.dot.mid { background: var(--orange); }
+.dot.bad { background: var(--red); }
+
+.ex-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; margin: 0 4px 8px; font-size: 15px; color: var(--label2); }
+.ex-undo { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; border: 0; background: none; color: var(--blue); font-size: 15px; font-weight: 600; }
+.ex-undo .icon { width: 18px; height: 18px; }
+.ex-undo:active { opacity: 0.6; }
+
+.ex-card { animation: view-fade 0.25s ease; }
+.ex-last { margin-left: 4px; padding: 2px 7px; border-radius: 6px; font-size: 11px; letter-spacing: 0.03em; white-space: nowrap; }
+.ex-last.good { background: rgba(48, 209, 88, 0.16); color: var(--green); }
+.ex-last.mid { background: rgba(255, 159, 10, 0.16); color: var(--orange); }
+.ex-last.bad { background: rgba(255, 69, 58, 0.16); color: var(--red); }
+.ex-title { margin: 0 0 12px; font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
+.ex-text { font-size: 18px; line-height: 1.5; }
+.ex-text p { margin: 0; }
+.ex-text .gap { height: 0.6em; }
+.ex-text ul, .ex-text ol { margin: 0.2em 0; padding-left: 1.3em; }
+.ex-solution { scroll-margin-top: calc(60px + var(--safe-t)); }
+.ex-solution .card-fig { margin: 4px 0 12px; }
+.ex-solution .card-img { max-height: 46vh; cursor: zoom-in; }
+.ex-solution .fb-ref-btn { margin-top: 12px; }
+.ex-end { padding-top: 0; }
+
+.self-rate.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rate-btn.mid { background: rgba(255, 159, 10, 0.16); color: var(--orange); }
+@media (max-width: 560px) {
+  .self-rate.three .rate-btn { flex-direction: column; gap: 3px; min-height: 62px; padding: 6px 4px; font-size: 15px; line-height: 1.15; text-align: center; }
+  .ex-text { font-size: 17px; }
+  .ex-title { font-size: 20px; }
+}
+
+/* Übersicht aller Aufgaben */
+.ex-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 16px;
+  border: 0;
+  background: none;
+  color: var(--label);
+  font: inherit;
+  text-align: left;
+  transition: background-color 0.15s;
+}
+.ex-row:active { background: var(--bg-pressed); }
+.ex-row + .ex-row::before { content: ""; position: absolute; top: 0; left: 36px; right: 0; height: 0.5px; background: var(--sep); }
+.ex-row-nr { flex: none; min-width: 2.2em; color: var(--label2); font-variant-numeric: tabular-nums; }
+.ex-row-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ex-row-pts { flex: none; font-size: 15px; color: var(--label2); font-variant-numeric: tabular-nums; }
+.ex-row.current .ex-row-title, .ex-row.current .ex-row-nr { color: var(--blue); font-weight: 600; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

@@ -1,7 +1,7 @@
 // Service Worker: macht die App offline nutzbar.
 // Strategie "Netz zuerst": Online gibt es immer die neuesten Inhalte, offline den Cache.
 // Bei Änderungen an der App die Versionsnummer erhöhen.
-const CACHE = 'lernen-v20';
+const CACHE = 'lernen-v21';
 
 const SHELL = [
   './',
@@ -19,6 +19,7 @@ const SHELL = [
   './js/views/subject.js',
   './js/views/flashcards.js',
   './js/views/quiz.js',
+  './js/views/exam.js',
   './icons/icon.svg',
   './icons/icon-180.png',
   './icons/icon-192.png',
