@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-label="Auswertung des Rahmenscherversuchs: Messpunkte, Ausgleichsgerade, Kohäsion und Reibungswinkel">
+<title>Auswertung des Rahmenscherversuchs: Messpunkte, Ausgleichsgerade, Kohäsion und Reibungswinkel</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="100.0" y1="360.0" x2="760.0" y2="360.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="100.0" y1="370.0" x2="100.0" y2="50.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="760.0" y="390.0" text-anchor="end">σ'</text>
+<text class="lb it" x="88.0" y="60.0" text-anchor="end">τ<tspan dy="6" font-size="72%">f</tspan></text>
+<path d="M100.0,293.3 L700.0,53.3" fill="none" stroke="#ff9f0a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="260.0" y1="226.0" x2="260.0" y2="360.0"/>
+<circle cx="260.0" cy="226.0" r="7.0" fill="#64d2ff" stroke="#2a2a2e" stroke-width="2"/>
+<text class="sm bl" x="246.0" y="214.0" text-anchor="end">Versuch 1</text>
+<line class="dash" x1="420.0" y1="172.0" x2="420.0" y2="360.0"/>
+<circle cx="420.0" cy="172.0" r="7.0" fill="#64d2ff" stroke="#2a2a2e" stroke-width="2"/>
+<text class="sm bl" x="434.0" y="198.0" text-anchor="start">Versuch 2</text>
+<line class="dash" x1="580.0" y1="98.0" x2="580.0" y2="360.0"/>
+<circle cx="580.0" cy="98.0" r="7.0" fill="#64d2ff" stroke="#2a2a2e" stroke-width="2"/>
+<text class="sm bl" x="566.0" y="86.0" text-anchor="end">Versuch 3</text>
+<line class="dim" x1="82.0" y1="360.0" x2="82.0" y2="293.3" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="72.0" y="333.7" text-anchor="end">c'</text>
+<line class="dash" x1="100.0" y1="293.3" x2="270.0" y2="293.3"/>
+<path d="M240.0,293.3 L240.0,292.0 L240.0,290.7 L239.9,289.3 L239.9,288.0 L239.8,286.7 L239.8,285.3 L239.7,284.0 L239.6,282.7 L239.5,281.4 L239.4,280.0 L239.2,278.7 L239.1,277.4 L238.9,276.1 L238.8,274.7 L238.6,273.4 L238.4,272.1 L238.2,270.8 L238.0,269.5 L237.7,268.2 L237.5,266.9 L237.2,265.6 L236.9,264.2 L236.7,262.9 L236.4,261.6 L236.1,260.4 L235.7,259.1 L235.4,257.8 L235.1,256.5 L234.7,255.2 L234.3,253.9 L234.0,252.6 L233.6,251.4 L233.2,250.1 L232.7,248.8 L232.3,247.6 L231.9,246.3 L231.4,245.1 L231.0,243.8 L230.5,242.6 L230.0,241.3" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="254.1" y="269.2" text-anchor="middle">φ'</text>
+<text class="lb or" x="690.0" y="39.3" text-anchor="end" transform="rotate(-21.80140948635181 690.0 39.3)">Schergerade</text>
+<text class="sm" x="430.0" y="400.0" text-anchor="middle">Neigung = φ', Schnitt mit der τ-Achse = c'</text>
+</svg>

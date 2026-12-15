@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Kennzeichnender Punkt bei 0,37 a und 0,37 b, Rechteck in vier Teilflächen mit Ecke im kennzeichnenden Punkt zerlegt">
+<title>Kennzeichnender Punkt bei 0,37 a und 0,37 b, Rechteck in vier Teilflächen mit Ecke im kennzeichnenden Punkt zerlegt</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+</defs>
+<rect x="130.0" y="109.0" width="408.9" height="261.0" fill="#64d2ff" fill-opacity=".16" stroke="#64d2ff" stroke-width="2"/>
+<rect x="538.9" y="109.0" width="61.1" height="261.0" fill="#30d158" fill-opacity=".18" stroke="#30d158" stroke-width="2"/>
+<rect x="130.0" y="70.0" width="408.9" height="39.0" fill="#bf5af2" fill-opacity=".2" stroke="#bf5af2" stroke-width="2"/>
+<rect x="538.9" y="70.0" width="61.1" height="39.0" fill="#ff9f0a" fill-opacity=".28" stroke="#ff9f0a" stroke-width="2"/>
+<rect x="130.0" y="70.0" width="470.0" height="300.0" fill="none" stroke="#ebebf5" stroke-opacity=".85" stroke-width="2.5"/>
+<text class="lb bl" x="334.4" y="330.0" text-anchor="middle">0,87a × 0,87b</text>
+<path d="M356.0,220.0 L374.0,220.0" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M365.0,211.0 L365.0,229.0" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="sm" x="353.0" y="208.0" text-anchor="end">Mitte</text>
+<line class="dash" x1="365.0" y1="220.0" x2="538.9" y2="220.0"/>
+<line class="dash" x1="538.9" y1="220.0" x2="538.9" y2="109.0"/>
+<circle cx="538.9" cy="109.0" r="7.0" fill="#ff453a"/>
+<text class="lb" x="526.9" y="135.0" text-anchor="end">K</text>
+<line class="dim" x1="130.0" y1="46.0" x2="600.0" y2="46.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="365.0" y="36.0" text-anchor="middle">a</text>
+<line class="dim" x1="106.0" y1="70.0" x2="106.0" y2="370.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="96.0" y="227.0" text-anchor="end">b</text>
+<line class="dim" x1="365.0" y1="396.0" x2="538.9" y2="396.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb" x="451.9" y="422.0" text-anchor="middle">0,37 a</text>
+<line class="dim" x1="624.0" y1="220.0" x2="624.0" y2="109.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb" x="634.0" y="171.5" text-anchor="start">0,37 b</text>
+<path d="M569.5,89.5 L636.0,40.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm or" x="642.0" y="46.0" text-anchor="start">0,13a × 0,13b</text>
+<path d="M334.4,89.5 L294.4,14.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm pu" x="288.4" y="20.0" text-anchor="end">0,87a × 0,13b</text>
+<path d="M569.5,279.5 L636.0,354.0" fill="none" stroke="#ebebf5" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".45"/>
+<text class="sm gr" x="642.0" y="360.0" text-anchor="start">0,13a × 0,87b</text>
+<text class="sm" x="642.0" y="222.0" text-anchor="start">alle vier Teilflächen</text>
+<text class="sm" x="642.0" y="246.0" text-anchor="start">haben eine Ecke in K</text>
+<text class="sm" x="642.0" y="284.0" text-anchor="start">σ<tspan dy="6" font-size="72%">z</tspan><tspan dy="-6">(K) = Summe der</tspan></text>
+<text class="sm" x="642.0" y="308.0" text-anchor="start">4 Eckwerte (Steinbrenner)</text>
+</svg>

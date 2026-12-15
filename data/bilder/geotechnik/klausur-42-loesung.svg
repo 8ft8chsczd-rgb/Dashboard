@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Triaxialversuch: Mohrscher Kreis von 20 bis 80, Tangente mit phi 20 Grad, c 13,7">
+<title>Triaxialversuch: Mohrscher Kreis von 20 bis 80, Tangente mit phi 20 Grad, c 13,7</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+<marker id="oe" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ff9f0a"/></marker>
+<marker id="be" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64d2ff"/></marker>
+</defs>
+<line x1="52.9" y1="400.0" x2="756.0" y2="400.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="250.0" y1="410.0" x2="250.0" y2="60.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="756.0" y="430.0" text-anchor="end">σ'</text>
+<text class="lb it" x="238.0" y="70.0" text-anchor="end">τ</text>
+<path d="M76.9,400.0 L673.2,182.9" fill="none" stroke="#ff453a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M342.0,400.0 A138.0,138.0 0 0 1 618.0,400.0" fill="none" stroke="#bf5af2" stroke-width="3.5"/>
+<path d="M480.0,400.0 L432.8,270.3" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".8"/>
+<path d="M514.0,400.0 L514.0,398.4 L513.8,396.7 L513.6,395.1 L513.4,393.5 L513.0,391.9 L512.6,390.3 L512.1,388.8 L511.5,387.3 L510.9,385.8 L510.2,384.3 L509.4,382.9 L508.5,381.5 L507.6,380.1 L506.6,378.8 L505.6,377.6 L504.5,376.4 L503.3,375.2 L502.1,374.1 L500.8,373.1 L499.5,372.1 L498.1,371.2 L496.7,370.4 L495.3,369.6 L493.8,368.9 L492.3,368.3 L490.8,367.8 L489.2,367.3 L487.6,366.9 L486.1,366.5 L484.4,366.3 L482.8,366.1 L481.2,366.0 L479.6,366.0 L477.9,366.1 L476.3,366.2 L474.7,366.4 L473.1,366.7 L471.5,367.1 L469.9,367.5 L468.4,368.1" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="511.0" y="355.8" text-anchor="middle">2α</text>
+<circle cx="342.0" cy="400.0" r="5.0" fill="#ebebf5"/>
+<circle cx="618.0" cy="400.0" r="5.0" fill="#ebebf5"/>
+<circle cx="432.8" cy="270.3" r="5.0" fill="#ebebf5"/>
+<text class="sm" x="342.0" y="428.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> = 20</tspan></text>
+<text class="sm" x="618.0" y="428.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> = 80</tspan></text>
+<line class="dim" x1="236.0" y1="400.0" x2="236.0" y2="337.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="228.0" y="325.0" text-anchor="end">c' ≈ 13,7</text>
+<line class="dash" x1="526.0" y1="236.5" x2="606.0" y2="236.5"/>
+<path d="M578.0,236.5 L578.0,236.1 L578.0,235.6 L578.0,235.2 L578.0,234.7 L578.0,234.3 L577.9,233.8 L577.9,233.3 L577.9,232.9 L577.8,232.4 L577.8,232.0 L577.8,231.5 L577.7,231.1 L577.7,230.6 L577.6,230.2 L577.6,229.7 L577.5,229.3 L577.4,228.8 L577.4,228.4 L577.3,227.9 L577.2,227.5 L577.1,227.0 L577.0,226.6 L577.0,226.2 L576.9,225.7 L576.8,225.3 L576.7,224.8 L576.6,224.4 L576.5,223.9 L576.3,223.5 L576.2,223.1 L576.1,222.6 L576.0,222.2 L575.9,221.8 L575.7,221.3 L575.6,220.9 L575.5,220.5 L575.3,220.0 L575.2,219.6 L575.0,219.2 L574.9,218.7" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="589.6" y="229.8" text-anchor="start">φ' = 20°</text>
+<rect x="724.0" y="150.0" width="92.0" height="200.0" fill="#d8bf98" fill-opacity=".22" stroke="#ebebf5" stroke-opacity=".8" stroke-width="2"/>
+<path d="M724.0,315.7 L816.0,184.3" fill="none" stroke="#ff453a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="770.0" y1="250.0" x2="812.0" y2="250.0"/>
+<path d="M796.0,250.0 L796.0,249.4 L796.0,248.8 L795.9,248.1 L795.9,247.5 L795.8,246.9 L795.7,246.3 L795.6,245.7 L795.5,245.0 L795.4,244.4 L795.3,243.8 L795.1,243.2 L794.9,242.6 L794.7,242.0 L794.5,241.4 L794.3,240.8 L794.1,240.3 L793.9,239.7 L793.6,239.1 L793.3,238.6 L793.1,238.0 L792.8,237.4 L792.5,236.9 L792.1,236.4 L791.8,235.8 L791.5,235.3 L791.1,234.8 L790.7,234.3 L790.3,233.8 L790.0,233.3 L789.5,232.9 L789.1,232.4 L788.7,231.9 L788.3,231.5 L787.8,231.1 L787.4,230.6 L786.9,230.2 L786.4,229.8 L785.9,229.4 L785.4,229.1 L784.9,228.7" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="807.2" y="235.3" text-anchor="middle">α</text>
+<line x1="770.0" y1="98.0" x2="770.0" y2="144.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<line x1="770.0" y1="402.0" x2="770.0" y2="356.0" stroke="#ff9f0a" stroke-width="3" marker-end="url(#oe)"/>
+<text class="sm or" x="782.0" y="124.0" text-anchor="start">σ<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6"> = 80</tspan></text>
+<line x1="680.0" y1="250.0" x2="718.0" y2="250.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<line x1="860.0" y1="250.0" x2="822.0" y2="250.0" stroke="#64d2ff" stroke-width="3" marker-end="url(#be)"/>
+<text class="sm bl" x="824.0" y="280.0" text-anchor="start">σ<tspan dy="6" font-size="72%">h</tspan><tspan dy="-6"> = 20</tspan></text>
+<text class="lb" x="280.0" y="40.0" text-anchor="start">α = 55° → φ' = 2 · (55° − 45°) = 20°</text>
+<text class="lb" x="280.0" y="66.0" text-anchor="start">c' ≈ 13,7 kN/m² (Achsenabschnitt)</text>
+</svg>

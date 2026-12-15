@@ -257,6 +257,7 @@ function normExam(raw) {
   const points = num(pick(e, 'points', 'punkte'));
   return {
     id: String(e.id ?? `a${hash(questionText || image)}`),
+    label: String(pick(e, 'label', 'art') ?? 'Aufgabe').trim(),
     nr: String(pick(e, 'nr', 'nummer', 'number') ?? '').trim(),
     title: String(pick(e, 'title', 'titel') ?? '').trim(),
     question: questionText,
@@ -266,7 +267,9 @@ function normExam(raw) {
     invert: bool(pick(e, 'invert', 'invertieren')),
     points: Number.isFinite(points) ? points : null,
     topic: String(pick(e, 'topic', 'kapitel', 'thema') ?? '').trim(),
-    source: String(pick(e, 'source', 'quelle', 'klausur', 'gruppe') ?? '').trim(),
+    source: String(pick(e, 'source', 'gruppe', 'abschnitt', 'klausur') ?? '').trim(),
+    origin: toText(pick(e, 'origin', 'quelle') ?? ''),
+    note: toText(pick(e, 'note', 'herkunft', 'anmerkung') ?? ''),
     ref: String(pick(e, 'ref', 'karte', 'karten') ?? '').trim(),
   };
 }

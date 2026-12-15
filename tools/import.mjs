@@ -574,11 +574,15 @@ function parseCatalog(lines, chapters, file) {
 
 // ---------- Klausuraufgaben ----------
 
-const EXAM_HEAD = /^#{2,4}\s+(?:Klausur)?(?:Aufgabe|Frage)\s*(\d+[a-z]?(?:\.\d+)*[a-z]?)\s*(?:[–—:.)-]\s*)?(.*?)\s*$/i;
+const EXAM_HEAD = /^#{2,4}\s+(?:Klausur)?(Aufgabe|Frage)\s*(\d+[a-z]?(?:\.\d+)*[a-z]?)\s*(?:[–—:.)-]\s*)?(.*?)\s*$/i;
 const EXAM_SOL = /^(?:>\s*)?\*\*(?:Muster)?(?:lösung|lösungsweg|lösungsskizze|antwort)\s*(?:\([^)]*\))?\s*:?\*\*:?\s*(.*)$/i;
 const EXAM_POINTS = /\s*[([]\s*(\d+(?:[.,]\d+)?)\s*(?:Punkte|Pkt\.?|P\.?)\s*[)\]]\s*/i;
 const EXAM_REF = /^\s*(?:[·•]\s*)?\*?\(?(?:→\s*)?(?:siehe\s+)?(Karten?\s+\d+(?:\.\d+)+[a-z]?(?:\s*(?:[,–—-]|und)\s*\d+(?:\.\d+)+[a-z]?)*)\)?\*?\s*$/i;
 const EXAM_REF_TAIL = /\s*[·•]\s*\*\(?(Karten?\s+\d+(?:\.\d+)+[a-z]?(?:\s*(?:[,–—-]|und)\s*\d+(?:\.\d+)+[a-z]?)*)\)?\*\s*$/i;
+const EXAM_Q = /^\*\*(?:Frage|Aufgabe|Aufgabenstellung)\s*:?\*\*:?\s*(.*)$/i;
+const EXAM_NOTE = /^\*{1,2}Herkunft(?:\s+der\s+(?:Antwort|Lösung))?\s*:?\*{1,2}:?\s*(.*)$/i;
+const ITALIC_LINE = /^\*(?!\*)(.+?)\*\s*$/;
+const CARD_REFS = /Karten?\s+\d+(?:\.\d+)+[a-z]?(?:\s*(?:[,–—-]|und)\s*\d+(?:\.\d+)+[a-z]?)*/g;
 const slug = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function parseExam(lines, chapters, file) {
@@ -591,10 +595,10 @@ function parseExam(lines, chapters, file) {
   for (const line of lines) {
     let m;
     if ((m = line.match(EXAM_HEAD))) {
-      let rest = m[2];
+      let rest = m[3];
       const pts = rest.match(EXAM_POINTS);
       if (pts) rest = rest.replace(EXAM_POINTS, ' ').trim();
-      item = { nr: m[1], title: rest.replace(/^[–—:.-]\s*/, ''), points: pts ? parseNumber(pts[1]) : undefined, topic, source, question: [], answer: [], ref: '' };
+      item = { label: capitalize(m[1].toLowerCase()), nr: m[2], title: rest.replace(/^[–—:.-]\s*/, ''), points: pts ? parseNumber(pts[1]) : undefined, topic, source, question: [], answer: [], origin: [], note: '', ref: '' };
       raw.push(item);
       field = 'question';
     } else if (/^##\s/.test(line)) {
@@ -602,8 +606,24 @@ function parseExam(lines, chapters, file) {
       // „## Kapitel 7 – …“ ordnet einem Kapitel zu, jede andere Überschrift ist eine Gruppe (z. B. eine Klausur)
       if (ch) { topic = ch; source = null; if (!chapters.includes(ch)) chapters.push(ch); } else { source = clean(line.replace(/^##\s+/, '').trim()); topic = null; }
       item = null;
-    } else if (/^#\s/.test(line) || /^\s*-{3,}\s*$/.test(line) || /^\s*<\/?details>\s*$/i.test(line)) {
-      // Trennlinien und Aufklapp-Rahmen gehören nicht zum Text
+    } else if (/^#\s/.test(line) || /^\s*-{3,}\s*$/.test(line)) {
+      field = null; // Überschrift oder Trennlinie beendet den Text der Aufgabe
+    } else if (/^\s*<\/?details>\s*$/i.test(line)) {
+      // Aufklapp-Rahmen gehört nicht zum Text
+    } else if (item && (m = line.match(EXAM_NOTE))) {
+      // „*Herkunft:* 📘 Skript … · Karten 6.1, 6.15“ – Hinweis unter der Lösung, Kartenverweise werden Knöpfe
+      item.note = m[1].trim();
+      if (!item.ref) item.ref = (item.note.match(CARD_REFS) || []).join(', ');
+      field = null;
+    } else if (item && field === 'question' && (m = line.match(EXAM_Q))) {
+      // „**Frage:** …“ – Kopfzeilen davor (Quelle) bleiben Quelle
+      item.question = [];
+      item.asked = true;
+      if (m[1].trim()) item.question.push(m[1]);
+    } else if (item && field === 'question' && !item.asked && !item.question.some((l) => l.trim())
+      && (m = line.match(ITALIC_LINE)) && (/^Quelle\b/i.test(m[1]) || item.origin.length)) {
+      // „*Quelle: WS 2011/12 A1 e*“ und weitere kursive Zeilen direkt darunter
+      item.origin.push(m[1].replace(/\*\*$/, '**').trim());
     } else if (item && (m = line.match(/^\s*<summary>.*?(lösung|antwort).*?<\/summary>\s*$/i))) {
       field = 'answer';
       quoted = false;
@@ -623,11 +643,26 @@ function parseExam(lines, chapters, file) {
   }
 
   const out = [];
+  // Kennung: Nummern eindeutig in der Datei → „klausur-12“ (bzw. „klausur-<name>-12“), sonst mit Gruppe („klausur-ws-2023-24-1“)
+  const unique = new Set(raw.map((a) => a.nr)).size === raw.length;
+  const fileTag = slug(file.replace(/\.md$/i, '').replace(/^klausur-?/i, ''));
   for (const a of raw) {
     const kap = (String(a.topic || '').match(/^Kap\. (\d+)/) || [])[1];
-    const id = [a.source ? slug(a.source).replace(/^klausur-/, '') : kap ? `kap${kap}` : '', a.nr].filter(Boolean).join('-');
-    const label = `${file}: Aufgabe ${a.nr}${a.source ? ` (${a.source})` : ''}`;
-    const res = { id: `klausur-${id}`, nr: a.nr, title: clean(a.title) || undefined, points: a.points, topic: a.topic || undefined, source: a.source || undefined, ref: a.ref || undefined };
+    const group = unique ? fileTag : [fileTag, a.source ? slug(a.source).replace(/^klausur-/, '') : kap ? `kap${kap}` : ''].filter(Boolean).join('-');
+    const id = [group, a.nr].filter(Boolean).join('-');
+    const label = `${file}: ${a.label} ${a.nr}${a.source ? ` (${a.source})` : ''}`;
+    const res = {
+      id: `klausur-${id}`,
+      label: a.label === 'Aufgabe' ? undefined : a.label,
+      nr: a.nr,
+      title: clean(a.title) || undefined,
+      points: a.points,
+      topic: a.topic || undefined,
+      source: a.source || undefined,
+      origin: a.origin.length ? clean(a.origin.join('\n')) : undefined,
+      note: a.note ? clean(a.note) : undefined,
+      ref: a.ref || undefined,
+    };
     for (const [side, key, imgKey, base] of [['question', 'question', 'image', `klausur-${id}`], ['answer', 'answer', 'answerImage', `klausur-${id}-loesung`]]) {
       let text = trimBlock(a[side]);
       let image = null;
@@ -655,7 +690,9 @@ function parseExam(lines, chapters, file) {
 if (!fs.existsSync(srcDir)) { console.error(`Ordner fehlt: ${path.relative(root, srcDir)}`); process.exit(1); }
 const files = fs.readdirSync(srcDir).filter((f) => f.endsWith('.md')).sort();
 const texts = files.map((f) => fs.readFileSync(path.join(srcDir, f), 'utf8').replace(/\r\n?/g, '\n').split('\n'));
-const allAbbreviations = texts.flatMap((lines) => parseAbbreviations(lines.slice(0, 15)));
+// Abkürzungen aus den Kartendateien gelten für Karten und Quiz; Klausurdateien schreiben Indizes selbst aus (w_L, D_Pr)
+const isExamFile = (f, lines) => /^klausur/i.test(f) || lines.some((l) => /^#{2,4}\s+(?:Klausur)?Aufgabe\s*\d/i.test(l));
+const allAbbreviations = texts.flatMap((lines, k) => (isExamFile(files[k], lines) ? [] : parseAbbreviations(lines.slice(0, 15))));
 // Eine Abkürzung gilt nicht in einem Kapitel, in dem sie ein eigener Fachbegriff ist
 // („**CU** (consolidated undrained …)“ in Kap. 7 ≠ C_U, Ungleichförmigkeitszahl aus Kap. 4)
 const groupOf = (f) => f.replace(/\.md$/, '').replace(/^(?:karten|quiz|klausur)-?/i, '');
@@ -670,11 +707,11 @@ const chapters = [];
 const cards = [];
 const quiz = [];
 const exam = [];
-const isExamFile = (f, lines) => /^klausur/i.test(f) || lines.some((l) => /^#{2,4}\s+(?:Klausur)?Aufgabe\s*\d/i.test(l));
 files.forEach((f, k) => {
   const lines = texts[k];
   const own = ownTerms.get(groupOf(f));
-  abbreviations = own ? allAbbreviations.filter(([from]) => !own.has(from)) : allAbbreviations;
+  abbreviations = isExamFile(f, lines) ? parseAbbreviations(lines.slice(0, 15))
+    : own ? allAbbreviations.filter(([from]) => !own.has(from)) : allAbbreviations;
   if (isExamFile(f, lines)) exam.push(...parseExam(lines, chapters, f));
   else if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
   else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));

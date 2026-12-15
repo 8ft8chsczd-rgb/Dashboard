@@ -66,7 +66,7 @@ export async function renderSubject(el, id) {
           ${s.exam.length ? `<a class="mode-tile" href="${base}/klausur" ${exam.length ? '' : 'aria-disabled="true" tabindex="-1"'}>
             <span class="mode-icon" style="--tint:var(--orange)">${icons.exam}</span>
             <span class="mode-title">Klausurfragen</span>
-            <span class="mode-sub">${exam.length ? `${exam.length - ex[2]} offen · ${ex[2]} gewusst` : 'Keine Aufgaben'}</span>
+            <span class="mode-sub">${exam.length ? `${exam.length} ${s.exam.every((e) => e.label === 'Frage') ? 'Fragen' : 'Aufgaben'} · ${ex[2]} gewusst` : 'Keine Aufgaben'}</span>
             ${exScope}
             ${exam.length && ex[0] + ex[1] ? `<span class="mode-foot">${[ex[0] && `${ex[0]} nicht gewusst`, ex[1] && `${ex[1]} teilweise`].filter(Boolean).join(' · ')}</span>` : ''}
             ${exam.length ? `<span class="meter"><span style="width:${exPct}%"></span></span>` : ''}

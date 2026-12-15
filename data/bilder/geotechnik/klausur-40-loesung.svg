@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Triaxialversuch: drei Mohrsche Kreise im Bruchzustand und ihre gemeinsame Tangente als Bruchgerade">
+<title>Triaxialversuch: drei Mohrsche Kreise im Bruchzustand und ihre gemeinsame Tangente als Bruchgerade</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<line x1="110.0" y1="420.0" x2="760.0" y2="420.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<line x1="110.0" y1="430.0" x2="110.0" y2="40.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2" marker-end="url(#ae)"/>
+<text class="lb it" x="760.0" y="450.0" text-anchor="end">σ</text>
+<text class="lb it" x="98.0" y="50.0" text-anchor="end">τ</text>
+<path d="M147.5,420.0 A80.8,80.8 0 0 1 309.1,420.0" fill="none" stroke="#ff9f0a" stroke-width="3"/>
+<circle cx="187.9" cy="350.0" r="5.0" fill="#ebebf5"/>
+<circle cx="147.5" cy="420.0" r="4.0" fill="#ff9f0a"/>
+<circle cx="309.1" cy="420.0" r="4.0" fill="#ff9f0a"/>
+<text class="sm" x="309.1" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1,1</tspan></text>
+<text class="sm" x="147.5" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3,1</tspan></text>
+<path d="M210.0,420.0 A143.3,143.3 0 0 1 496.6,420.0" fill="none" stroke="#30d158" stroke-width="3"/>
+<circle cx="281.7" cy="295.9" r="5.0" fill="#ebebf5"/>
+<circle cx="210.0" cy="420.0" r="4.0" fill="#30d158"/>
+<circle cx="496.6" cy="420.0" r="4.0" fill="#30d158"/>
+<text class="sm" x="496.6" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1,2</tspan></text>
+<text class="sm" x="210.0" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3,2</tspan></text>
+<path d="M272.5,420.0 A205.8,205.8 0 0 1 684.1,420.0" fill="none" stroke="#bf5af2" stroke-width="3"/>
+<circle cx="375.4" cy="241.8" r="5.0" fill="#ebebf5"/>
+<circle cx="272.5" cy="420.0" r="4.0" fill="#bf5af2"/>
+<circle cx="684.1" cy="420.0" r="4.0" fill="#bf5af2"/>
+<text class="sm" x="684.1" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">1,3</tspan></text>
+<text class="sm" x="272.5" y="446.0" text-anchor="middle">σ<tspan dy="6" font-size="72%">3,3</tspan></text>
+<path d="M110.0,395.0 L697.5,55.8" fill="none" stroke="#ff453a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb" x="516.5" y="140.8" text-anchor="middle" transform="rotate(-30 516.5 140.8)">Tangente = Bruchgerade</text>
+<line class="dim" x1="94.0" y1="420.0" x2="94.0" y2="395.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="84.0" y="414.5" text-anchor="end">c'</text>
+<path d="M560.0,135.2 L660.0,135.2 L660.0,77.5" fill="none" stroke="#ebebf5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".5" stroke-dasharray="6 5"/>
+<path d="M622.0,135.2 L622.0,134.4 L622.0,133.6 L622.0,132.8 L621.9,131.9 L621.9,131.1 L621.8,130.3 L621.7,129.5 L621.7,128.7 L621.6,127.9 L621.5,127.1 L621.4,126.3 L621.2,125.5 L621.1,124.7 L621.0,123.9 L620.8,123.1 L620.6,122.3 L620.5,121.5 L620.3,120.7 L620.1,119.9 L619.9,119.1 L619.7,118.4 L619.4,117.6 L619.2,116.8 L619.0,116.0 L618.7,115.3 L618.4,114.5 L618.2,113.7 L617.9,113.0 L617.6,112.2 L617.3,111.5 L617.0,110.7 L616.6,110.0 L616.3,109.2 L616.0,108.5 L615.6,107.8 L615.2,107.0 L614.9,106.3 L614.5,105.6 L614.1,104.9 L613.7,104.2" fill="none" stroke="#ebebf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".7"/>
+<text class="lb it" x="638.5" y="119.9" text-anchor="middle">φ'</text>
+<text class="sm" x="130.0" y="70.0" text-anchor="start">je Versuch: Zelldruck σ<tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> → σ</tspan><tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> bis zum Bruch = ein Kreis</tspan></text>
+</svg>

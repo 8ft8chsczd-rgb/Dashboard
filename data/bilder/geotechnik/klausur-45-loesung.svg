@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Zweiachsige Ausmitte: Raute und Ellipse im Grundriss, Grenzwerte für die gesuchte Ausmitte">
+<title>Zweiachsige Ausmitte: Raute und Ellipse im Grundriss, Grenzwerte für die gesuchte Ausmitte</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+</defs>
+<rect x="110.0" y="66.7" width="460.0" height="306.7" fill="#ebebf5" fill-opacity=".05" stroke="#ebebf5" stroke-opacity=".85" stroke-width="2.5"/>
+<line class="dash" x1="110.0" y1="220.0" x2="570.0" y2="220.0"/>
+<line class="dash" x1="340.0" y1="66.7" x2="340.0" y2="373.3"/>
+<ellipse cx="340.0" cy="220.0" rx="153.3" ry="102.2" fill="#64d2ff" fill-opacity=".1" stroke="#64d2ff" stroke-width="2.5"/>
+<polygon points="263.3,220.0 340.0,168.9 416.7,220.0 340.0,271.1" fill="#30d158" fill-opacity=".18" stroke="#30d158" stroke-width="2.5"/>
+<line class="read" x1="393.7" y1="66.7" x2="393.7" y2="403.3"/>
+<line class="dim" x1="340.0" y1="395.3" x2="393.7" y2="395.3" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="sm or" x="366.8" y="421.3" text-anchor="middle">e<tspan dy="6" font-size="72%">a</tspan><tspan dy="-6"> = 0,35</tspan></text>
+<line class="lead" x1="393.7" y1="204.7" x2="598.0" y2="204.7"/>
+<line class="dim" x1="592.0" y1="220.0" x2="592.0" y2="204.7" marker-start="url(#ds)" marker-end="url(#de)"/>
+<circle cx="393.7" cy="204.7" r="6.0" fill="#30d158"/>
+<text class="sm gr" x="630.0" y="218.3" text-anchor="start">0,10</text>
+<line class="lead" x1="393.7" y1="124.2" x2="624.0" y2="124.2"/>
+<line class="dim" x1="618.0" y1="220.0" x2="618.0" y2="124.2" marker-start="url(#ds)" marker-end="url(#de)"/>
+<circle cx="393.7" cy="124.2" r="6.0" fill="#64d2ff"/>
+<text class="sm bl" x="630.0" y="178.1" text-anchor="start">0,62</text>
+<line class="lead" x1="570.0" y1="220.0" x2="624.0" y2="220.0"/>
+<text class="sm" x="340.0" y="54.7" text-anchor="middle">3,0 m</text>
+<text class="sm" x="100.0" y="226.0" text-anchor="end">2,0 m</text>
+<polygon points="676.0,92.0 688.0,80.0 700.0,92.0 688.0,104.0" fill="#30d158" fill-opacity=".3" stroke="#30d158" stroke-width="2"/>
+<text class="sm gr" x="710.0" y="98.0" text-anchor="start">ständige Last</text>
+<text class="sm" x="710.0" y="120.0" text-anchor="start">1. Kernweite (Raute)</text>
+<ellipse cx="688" cy="160" rx="14" ry="10" fill="#64d2ff" fill-opacity=".2" stroke="#64d2ff" stroke-width="2"/>
+<text class="sm bl" x="710.0" y="166.0" text-anchor="start">Gesamtlast</text>
+<text class="sm" x="710.0" y="188.0" text-anchor="start">2. Kernweite (Ellipse)</text>
+<text class="lb" x="670.0" y="250.0" text-anchor="start">gesucht e<tspan dy="6" font-size="72%">b</tspan><tspan dy="-6">:</tspan></text>
+<text class="lb gr" x="670.0" y="284.0" text-anchor="start">ständig: ≤ 0,10 m</text>
+<text class="lb bl" x="670.0" y="314.0" text-anchor="start">gesamt: ≤ 0,62 m</text>
+</svg>

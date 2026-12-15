@@ -14,9 +14,24 @@ const LEVEL_CLS = ['bad', 'mid', 'good'];
 const LEVEL_ICON = () => [icons.xmark, icons.partial, icons.check];
 const AGAIN_AFTER = 3; // „Nicht gewusst“ kommt nach so vielen anderen Aufgaben noch einmal
 
-// „Aufgabe 3“ bzw. „Aufgabe 3 · 10 Punkte“
+// Herkunft der Antwort: 📘 ✅ ✏️ ⚠️ als beschriftete Marken
+const FLAGS = {
+  '📘': ['Skript', 'skript', 'aus dem Skript ergänzt'],
+  '✅': ['geprüft', 'ok', 'Antwort übernommen und geprüft'],
+  '✏': ['überarbeitet', 'edit', 'Antwort korrigiert oder ergänzt'],
+  '⚠': ['nachfragen', 'warn', 'nicht im aktuellen Skript oder unsicher – beim Prof bzw. in der Übung nachfragen'],
+};
+function noteHtml(note) {
+  return fmt(note).replace(/(📘|✅|✏|⚠)️?/gu, (_, sym) => {
+    const [label, cls, title] = FLAGS[sym];
+    return `<span class="ex-flag ${cls}" title="${title}">${sym}️ ${label}</span>`;
+  });
+}
+const isUnsure = (e) => /⚠/.test(e.note);
+
+// „Frage 3“ bzw. „Aufgabe 3 · 10 Punkte“
 function headLabel(e) {
-  const nr = e.nr ? `Aufgabe ${e.nr}` : 'Aufgabe';
+  const nr = e.nr ? `${e.label} ${e.nr}` : e.label;
   const pts = e.points ? `${String(e.points).replace('.', ',')} ${e.points === 1 ? 'Punkt' : 'Punkte'}` : '';
   return [nr, pts].filter(Boolean).join(' · ');
 }
@@ -40,6 +55,8 @@ export async function renderExam(el, id) {
   let history = [];
   let sheetOpen = false;
 
+  const fragen = s.exam.length && s.exam.every((e) => e.label === 'Frage');
+  const word = (n) => (fragen ? (n === 1 ? 'Frage' : 'Fragen') : (n === 1 ? 'Aufgabe' : 'Aufgaben'));
   const persist = () => setExamStatus(s.id, status);
   const current = () => byId.get(queue[0]) || null;
   const openInPool = () => pool.filter((e) => status.get(e.id) !== 2).length;
@@ -86,7 +103,7 @@ export async function renderExam(el, id) {
 
   function refHtml(e) {
     const ids = refCardIds(s.cards, e.ref);
-    if (!ids.length) return e.ref ? `<div class="fb-ref">${esc(e.ref)}</div>` : '';
+    if (!ids.length) return e.ref && !e.note.includes(e.ref) ? `<div class="fb-ref">${esc(e.ref)}</div>` : '';
     return `<button type="button" class="fb-ref-btn" data-cards="${ids.map(encodeURIComponent).join(',')}">${icons.cards}<span>${esc(e.ref)} ansehen</span>${icons.chevronRight}</button>`;
   }
 
@@ -95,6 +112,7 @@ export async function renderExam(el, id) {
       <div class="sol-title">Musterlösung</div>
       ${figureHtml(e.answerImage, { invert: e.invert, cls: 'tap-zoom' })}
       ${e.answer ? `<div class="sol-text">${fmt(e.answer)}</div>` : ''}
+      ${e.note ? `<div class="ex-note"><span class="ex-note-lbl">Herkunft der Antwort</span> ${noteHtml(e.note)}</div>` : ''}
       ${refHtml(e)}
     </div>`;
   }
@@ -108,7 +126,7 @@ export async function renderExam(el, id) {
   function taskHtml(e) {
     const prev = status.get(e.id);
     const tag = [headLabel(e), e.source, hasChapters || !e.source ? e.topic : ''].filter(Boolean).map(esc).join(' · ');
-    const left = queue.length === 1 ? 'Letzte Aufgabe dieser Runde' : `Noch ${queue.length} Aufgaben in dieser Runde`;
+    const left = queue.length === 1 ? `Letzte ${word(1)} dieser Runde` : `Noch ${queue.length} ${word(2)} in dieser Runde`;
     return `${progressHtml()}
       <div class="ex-meta">
         <span>${left}</span>
@@ -119,6 +137,7 @@ export async function renderExam(el, id) {
         ${e.title ? `<h2 class="ex-title">${inline(e.title)}</h2>` : ''}
         ${figureHtml(e.image, { invert: e.invert, cls: 'tap-zoom' })}
         ${e.question ? `<div class="ex-text">${fmt(e.question)}</div>` : ''}
+        ${e.origin ? `<div class="ex-origin">${fmt(e.origin)}</div>` : ''}
       </section>
       <div class="ex-solution-slot">${shown ? solutionHtml(e) : ''}</div>
       <div class="quiz-footer">${footerHtml()}</div>`;
@@ -131,7 +150,7 @@ export async function renderExam(el, id) {
     const did = r.total - r.neu;
     const head = !open
       ? `<div class="empty-icon done">${icons.checkCircle}</div><h2>Alles gewusst!</h2>
-         <p>Du hast alle ${n.total} Aufgaben${sel ? ' der gewählten Kapitel' : ''} als „Gewusst“ eingestuft.</p>`
+         <p>Du hast alle ${n.total} ${word(2)}${sel ? ' der gewählten Kapitel' : ''} als „Gewusst“ eingestuft.</p>`
       : `<div class="empty-icon">${icons.exam}</div><h2>${did ? 'Runde geschafft' : 'Keine offenen Aufgaben'}</h2>
          <p>${did ? `In dieser Runde: ${r[2]} gewusst · ${r[1]} teilweise · ${r[0]} nicht gewusst.` : ''}
          Noch offen: ${open} von ${n.total}.</p>`;
@@ -139,8 +158,8 @@ export async function renderExam(el, id) {
       <div class="empty-state static ex-end">
         ${head}
         <div class="empty-actions">
-          ${open ? `<button class="btn tinted" data-act="next-round">Nächste Runde (${open} ${open === 1 ? 'Aufgabe' : 'Aufgaben'})</button>` : ''}
-          <button class="btn ${open ? 'plain' : 'tinted'}" data-act="all-round">Alle ${n.total} Aufgaben wiederholen</button>
+          ${open ? `<button class="btn tinted" data-act="next-round">Nächste Runde (${open} ${word(open)})</button>` : ''}
+          <button class="btn ${open ? 'plain' : 'tinted'}" data-act="all-round">Alle ${n.total} ${word(2)} wiederholen</button>
         </div>
       </div>`;
   }
@@ -248,21 +267,21 @@ export async function renderExam(el, id) {
         <i class="dot ${v === undefined ? 'neu' : LEVEL_CLS[v]}" aria-hidden="true"></i>
         <span class="ex-row-nr">${esc(e.nr || '–')}</span>
         <span class="ex-row-title">${e.title ? inline(e.title) : esc(e.question.replace(/[*_`#>]/g, '').slice(0, 80))}</span>
-        <span class="ex-row-pts">${pts}</span>
+        <span class="ex-row-pts">${isUnsure(e) ? '<span class="ex-row-warn" title="Antwort unsicher – nachfragen">⚠️</span>' : ''}${pts}</span>
         <span class="visually-hidden">${v === undefined ? 'neu' : EXAM_LEVELS[v]}</span>
       </button>`;
     };
     const ov = document.createElement('div');
     ov.className = 'sheet-backdrop';
-    ov.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="Alle Aufgaben">
+    ov.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="Alle ${word(2)}">
         <div class="sheet-grabber" aria-hidden="true"></div>
         <div class="sheet-head">
-          <span class="sheet-title">Alle Aufgaben</span>
+          <span class="sheet-title">Alle ${word(2)}</span>
           <button type="button" class="sheet-done">Fertig</button>
         </div>
         <div class="sheet-body">
           ${groups.map((g) => `${g.name ? `<div class="group-header">${esc(g.name)}</div>` : ''}<div class="group">${g.items.map(row).join('')}</div>`).join('')}
-          <p class="group-footer">Antippen, um diese Aufgabe als Nächstes zu üben.</p>
+          <p class="group-footer">Antippen, um ${fragen ? 'diese Frage' : 'diese Aufgabe'} als Nächstes zu üben.${pool.some(isUnsure) ? ' ⚠️ = Antwort unsicher, beim Prof bzw. in der Übung nachfragen.' : ''}</p>
         </div>
       </div>`;
     document.body.append(ov);

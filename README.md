@@ -24,6 +24,7 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - „Nicht gewusst“ kommt in derselben Runde nach drei anderen Aufgaben noch einmal dran; die nächste Runde beginnt mit den nicht gewussten, dann neue, dann teilweise gewusste Aufgaben. Gewusste fallen heraus („Alle wiederholen“ holt sie zurück).
   - Fortschrittsbalken (gewusst / teilweise / nicht gewusst / neu), Rückgängig, Mischen, Zurücksetzen, Übersicht aller Aufgaben zum gezielten Anspringen
   - Skizzen in Aufgabe und Lösung, Knopf „Karte … ansehen“ bei Verweisen
+  - Quelle (aus welcher Altklausur) unter der Frage, unter der Lösung die Herkunft der Antwort mit Markierung 📘 Skript, ✅ geprüft, ✏️ überarbeitet, ⚠️ nachfragen; Fragen mit ⚠️ sind auch in der Übersicht markiert
 
 **Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter. Klausurfragen: Leertaste = Lösung aufdecken, 1/2/3 = nicht gewusst/teilweise/gewusst.
 
@@ -256,8 +257,28 @@ b) I_C = (45 − 30) / 25 = **0,60** → steif
 
 - `##`-Überschriften gruppieren die Aufgaben (z. B. nach Klausur). `## Kapitel 7 – …` ordnet die folgenden Aufgaben stattdessen einem Kapitel zu, dann gilt die Kapitel-Auswahl auch für sie; Aufgaben ohne Kapitel sind immer dabei.
 - Punkte in Klammern (`(6 Punkte)`, `(4 P.)`) oder als Zeile `**Punkte:** 6`. Statt `**Lösung:**` geht auch `**Musterlösung:**`, `**Lösungsweg:**`, eine `>`-Zitatzeile oder ein `<details><summary>Lösung</summary>`-Block.
-- Skizzen: `data/bilder/<fach>/klausur-<gruppe>-<nr>.svg` kommt zur Aufgabe, `…-loesung.svg` zur Lösung (der Import nennt den genauen Dateinamen, wenn ein Platzhalter `*(Skizze: …)*` ohne Datei steht).
-- Der Fortschritt wird pro Aufgabe gespeichert (Kennung aus Gruppe und Nummer, z. B. `klausur-ws-2023-24-1`); Nummern daher nachträglich nicht ändern.
+Alternativ als Fragenkatalog (so ist `inhalte/geotechnik/klausur.md` aufgebaut):
+
+```markdown
+## B – Baugrunderkundung
+
+### Frage 5 – Tiefe und Anzahl der Kleinbohrungen
+
+*Quelle: SS 2010 A1 b; Geo1-Klausur A1 b*
+
+**Frage:** Wie tief sind die Kleinbohrungen zu führen …?
+
+**Antwort:**
+- **Tiefe**: zₐ ≥ 6 m ab Gründungssohle
+  → also bis ca. 9 m unter GOK
+
+*Herkunft:* 📘 Skript Teil 1 Kap. 3 · Karten Kap. 3 (Erkundungstiefen)
+```
+
+- `*Quelle: …*` (kursive Zeilen vor `**Frage:**`) erscheint unter der Frage, `*Herkunft:* …` unter der Lösung. 📘 ✅ ✏️ ⚠️ in der Herkunft werden als Markierung angezeigt; ⚠️ heißt „beim Prof bzw. in der Übung nachfragen“. Kartennummern in der Herkunft („Karten 7.4, 7.8“) werden zu Knöpfen.
+- Skizzen: `data/bilder/<fach>/klausur-<nr>.svg` kommt zur Frage, `klausur-<nr>-loesung.svg` zur Lösung. Kommt dieselbe Nummer in einer Datei mehrmals vor, gehört die Gruppe dazu (`klausur-<gruppe>-<nr>…`); der Import nennt den genauen Dateinamen, wenn ein Platzhalter `*(Skizze: …)*` ohne Datei steht. Die Skizzen für `klausur.md` zeichnet `tools/skizzen/geotechnik_klausur.py`.
+- Der Fortschritt wird pro Aufgabe gespeichert (Kennung `klausur-<nr>`, bei doppelten Nummern mit Gruppe, z. B. `klausur-ws-2023-24-1`); Nummern daher nachträglich nicht ändern.
+- Abkürzungen aus den Kapitel-Dateien (z. B. `C_U`) werden in Klausurdateien nicht ersetzt, damit Begriffe wie „CU-Versuch“ so bleiben, wie sie in der Datei stehen.
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 
