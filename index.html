@@ -3218,7 +3218,6 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
   const WD_SHORT = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
   let hbCols = null;
   let hbDocs = [];
-  const hbPending = new Map();
   state.habits = null; state.habitsErr = null; state.hbIdx = new Map(); state.hbWeek = 0;
   try { state.hbPick = localStorage.getItem("hbPick") || "all"; } catch (e) { state.hbPick = "all"; }
 
@@ -3278,32 +3277,52 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     return (state.habits || []).filter((h) => h.freq !== "weekly" || hbHas(h, tk) || hbWeekCount(h, m) < hbTarget(h));
   }
 
+  // Häkchen: ein Dokument je Gewohnheit und Monat ({habit, month:"YYYY-MM", days:[Tag, …]}),
+  // damit auch Jahre an Verlauf in eine Abfrage (max. 1000 Dokumente) passen.
+  const hbLocal = new Map();   // Dokument-ID -> gewünschte Tage, solange das Speichern läuft
+  const hbWriting = new Map(); // Dokument-ID -> {dirty}
   function rebuildHbIdx() {
-    const idx = new Map();
-    for (const d of hbDocs) {
-      if (!d.habit || !d.date) continue;
-      if (!idx.has(d.habit)) idx.set(d.habit, new Set());
-      idx.get(d.habit).add(d.date);
-    }
-    for (const [id, on] of hbPending) {
+    const months = new Map();
+    for (const d of hbDocs) if (d.habit && d.month && Array.isArray(d.days)) months.set(`${d.habit}_${d.month}`, d);
+    for (const [id, days] of hbLocal) {
       const i = id.lastIndexOf("_");
-      const hid = id.slice(0, i), k = id.slice(i + 1);
-      if (!idx.has(hid)) idx.set(hid, new Set());
-      if (on) idx.get(hid).add(k); else idx.get(hid).delete(k);
+      months.set(id, { habit: id.slice(0, i), month: id.slice(i + 1), days });
+    }
+    const idx = new Map();
+    for (const d of months.values()) {
+      if (!idx.has(d.habit)) idx.set(d.habit, new Set());
+      const set = idx.get(d.habit);
+      for (const n of d.days) if (n >= 1 && n <= 31) set.add(`${d.month}-${pad(n)}`);
     }
     state.hbIdx = idx;
   }
+  const monthDays = (hid, ym) => [...hbSet(hid)].filter((k) => k.startsWith(ym + "-")).map((k) => Number(k.slice(8))).sort((a, b) => a - b);
 
-  async function toggleHabitDay(hid, k) {
-    if (!hbCols || state.habitsReadOnly || !k || k > dayKey(new Date())) return;
-    const id = `${hid}_${k}`;
-    const had = hbSet(hid).has(k);
-    hbPending.set(id, !had);
-    rebuildHbIdx(); renderHabitsAll();
-    const err = await finWrite(() => (had ? hbCols.checks.doc(id).delete() : hbCols.checks.doc(id).set({ habit: hid, date: k, at: Date.now() })));
-    hbPending.delete(id);
+  async function saveHabitMonth(hid, ym) {
+    const id = `${hid}_${ym}`;
+    if (hbWriting.has(id)) { hbWriting.get(id).dirty = true; return; }
+    const st = { dirty: true };
+    hbWriting.set(id, st);
+    let err = null;
+    while (st.dirty && !err) {
+      st.dirty = false;
+      const days = hbLocal.get(id) || [];
+      err = await finWrite(() => (days.length ? hbCols.checks.doc(id).set({ habit: hid, month: ym, days, at: Date.now() }) : hbCols.checks.doc(id).delete()));
+    }
+    hbWriting.delete(id);
+    hbLocal.delete(id);
     if (err) { showToast(err); if (state.finReadOnly) state.habitsReadOnly = true; }
     rebuildHbIdx(); renderHabitsAll();
+  }
+
+  function toggleHabitDay(hid, k) {
+    if (!hbCols || state.habitsReadOnly || !k || k > dayKey(new Date())) return;
+    const set = hbSet(hid);
+    if (set.has(k)) set.delete(k); else set.add(k);
+    const ym = k.slice(0, 7);
+    hbLocal.set(`${hid}_${ym}`, monthDays(hid, ym));
+    rebuildHbIdx(); renderHabitsAll();
+    saveHabitMonth(hid, ym);
   }
 
   function openHabitSheet(h) {
@@ -3334,9 +3353,9 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
       done: h ? "Gesichert" : "Gewohnheit angelegt",
       onDelete: h ? async () => {
         await hbCols.habits.doc(h.id).delete();
-        const keys = [...hbSet(h.id)];
-        for (let i = 0; i < keys.length; i += 20) {
-          await Promise.all(keys.slice(i, i + 20).map((k) => hbCols.checks.doc(`${h.id}_${k}`).delete().catch(() => {})));
+        const months = [...new Set([...hbSet(h.id)].map((k) => k.slice(0, 7)))];
+        for (let i = 0; i < months.length; i += 20) {
+          await Promise.all(months.slice(i, i + 20).map((ym) => hbCols.checks.doc(`${h.id}_${ym}`).delete().catch(() => {})));
         }
       } : null,
       deleteLabel: "Gewohnheit löschen",
@@ -3557,7 +3576,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     try { uid = await user.id(); } catch (e) {}
     if (!uid) return fail("Melde dich in claude.ai an, um deine Gewohnheiten zu sehen.");
     const base = db.doc(`data/users/${uid}/dashboard`);
-    hbCols = { habits: base.collection("habits"), checks: base.collection("hchecks") };
+    hbCols = { habits: base.collection("habits"), checks: base.collection("hmonths") };
     const onErr = (e) => fail(e && e.code === "revoked" ? "Der Zugriff auf die Gewohnheiten wurde beendet." : "Die Gewohnheiten sind gerade nicht erreichbar. Lade die Seite neu.");
     let gotChecks = false, habits = null;
     const publish = () => {
@@ -3566,7 +3585,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
       state.habitsErr = null; renderHabitsAll();
     };
     hbCols.habits.onSnapshot((snap) => { habits = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())); publish(); }, onErr);
-    hbCols.checks.orderBy("date", "desc").limit(5000).onSnapshot((snap) => {
+    hbCols.checks.orderBy("month", "desc").limit(1000).onSnapshot((snap) => {
       hbDocs = snap.docs.map((d) => d.data());
       gotChecks = true; rebuildHbIdx(); publish();
     }, onErr);
