@@ -502,6 +502,65 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
 .skel span:nth-child(3n+1) { width: 70%; } .skel span:nth-child(3n+2) { width: 92%; } .skel span:nth-child(3n) { width: 55%; }
 @keyframes pulse { 50% { opacity: .45; } }
 @media (prefers-reduced-motion: reduce) { .skel span, .icon-btn.spin svg { animation: none; } * { transition: none !important; } }
+/* Gewohnheiten */
+.app-icon.habit { background: linear-gradient(180deg, #ff6482, #ff2d55); color: #fff; }
+.glance.ov { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.glance.ov #w-habits { grid-column: span 2; }
+@media (max-width: 1100px) { .glance.ov { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .glance.ov { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .glance.ov { grid-template-columns: minmax(0, 1fr); } .glance.ov #w-habits { grid-column: auto; } }
+button.widget-head { width: 100%; text-align: left; border-radius: 8px; }
+.hb-quick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; min-width: 0; }
+.hb-pill {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 100%; min-width: 0;
+  padding: 4px 11px 4px 5px; border-radius: 999px; background: var(--fill-2); font-size: 13px; font-weight: 500;
+}
+.hb-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hb-pill[aria-pressed="true"] span { color: var(--label-2); }
+.hb-ring { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--label-3); display: grid; place-items: center; flex-shrink: 0; transition: background .15s, border-color .15s; }
+.hb-ring svg { width: 12px; height: 12px; color: #fff; opacity: 0; }
+.hb-pill .hb-ring { width: 19px; height: 19px; }
+.hb-pill .hb-ring svg { width: 10px; height: 10px; }
+[aria-pressed="true"] > .hb-ring { background: var(--hb); border-color: var(--hb); }
+[aria-pressed="true"] > .hb-ring svg { opacity: 1; }
+button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
+.hb-list { list-style: none; margin: 0; padding: 0 0 6px; }
+.hb-row { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; padding: 10px 18px; }
+.hb-row + .hb-row::before { content: ""; position: absolute; top: 0; right: 0; left: 18px; border-top: 0.5px solid var(--sep); }
+.hb-info { flex: 1 1 170px; min-width: 0; display: flex; align-items: center; gap: 10px; text-align: left; border-radius: 8px; }
+.hb-info > span:last-child { min-width: 0; display: grid; }
+.hb-info .cat-dot { background: var(--hb); }
+.hb-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hb-sub { font-size: 13px; color: var(--label-2); overflow-wrap: anywhere; }
+.hb-sub .ok { color: var(--green); font-weight: 600; }
+.hb-days { display: grid; grid-template-columns: repeat(7, 34px); gap: 2px; margin-left: auto; }
+.hb-day { display: grid; justify-items: center; gap: 3px; padding: 2px 0; border-radius: 8px; }
+.hb-day small { font-size: 11px; font-weight: 600; color: var(--label-2); line-height: 1; }
+.hb-day.today small { color: var(--blue); }
+.hb-day.today > .hb-ring { border-width: 2px; }
+.hb-day:disabled { cursor: default; }
+.hb-day:disabled > .hb-ring { border-style: dashed; opacity: .45; }
+@media (max-width: 480px) { .hb-days { width: 100%; grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+.hb-week-label { font-variant-numeric: tabular-nums; }
+.hm { padding: 2px 18px 8px; }
+.hm-grid { display: grid; grid-template-columns: 22px repeat(var(--weeks), minmax(0, 1fr)); gap: 3px; }
+.hm-mon, .hm-wd { font-size: 10.5px; color: var(--label-2); line-height: 1.3; white-space: nowrap; overflow: visible; }
+.hm-wd { align-self: center; }
+.hm-c { aspect-ratio: 1; border-radius: 3px; background: var(--hm, var(--fill)); cursor: default; }
+.hm-c.fut { background: transparent; }
+.hm-c.pre { background: var(--fill-2); }
+.hm-c.sel { box-shadow: 0 0 0 1.5px var(--label); }
+.hm-foot { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 6px 18px 14px; font-size: 13px; color: var(--label-2); }
+.hm-foot .grow { flex: 1 1 160px; min-width: 0; font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) { .hm-foot .grow { flex-basis: 100%; min-height: 2.8em; } }
+.kw { white-space: nowrap; }
+.hm-scale { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; }
+.hm-scale i { width: 11px; height: 11px; border-radius: 3px; background: var(--hm); display: inline-block; }
+.hm-scale span { margin: 0 3px; }
+.card-head select {
+  font: inherit; font-size: 14px; color: var(--label); background: var(--fill); border: 0; border-radius: 8px; padding: 5px 8px; max-width: 48%;
+}
+@media (max-width: 480px) { .tabbar .seg-lg button { padding: 5px 6px; } }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 <script>try{var l=localStorage.getItem("look");if(l==="light"||l==="dark")document.documentElement.dataset.look=l}catch(e){}</script>
@@ -523,6 +582,7 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
   <div class="wrap tabbar">
     <div class="seg seg-lg" role="tablist" aria-label="Bereich">
       <button type="button" role="tab" data-view="uebersicht" aria-selected="true">Übersicht</button>
+      <button type="button" role="tab" data-view="gewohnheiten" aria-selected="false">Gewohnheiten</button>
       <button type="button" role="tab" data-view="finanzen" aria-selected="false">Finanzen</button>
     </div>
   </div>
@@ -530,11 +590,12 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
 
 <main class="wrap">
   <div class="view" id="view-uebersicht">
-  <section class="glance" aria-label="Auf einen Blick">
+  <section class="glance ov" aria-label="Auf einen Blick">
     <div class="widget" id="w-next"></div>
     <div class="widget" id="w-mail"></div>
     <div class="widget tap" id="w-tasks" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Alle Aufgaben anzeigen"></div>
     <div class="widget" id="w-weather"></div>
+    <div class="widget tap" id="w-habits"></div>
   </section>
 
   <section class="card cal-card" aria-labelledby="cal-title">
@@ -612,6 +673,45 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
       <div id="todo-body"></div>
     </article>
   </section>
+  </div>
+
+  <div class="view" id="view-gewohnheiten" hidden>
+    <section class="glance fin-glance" aria-label="Gewohnheiten auf einen Blick">
+      <div class="widget" id="hw-today"></div>
+      <div class="widget" id="hw-week"></div>
+      <div class="widget" id="hw-streak"></div>
+    </section>
+    <section class="cards">
+      <article class="card" aria-labelledby="hb-list-title">
+        <div class="card-head">
+          <div class="app-icon habit" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m8 12.3 2.8 2.8L16.3 9.4"/></svg></div>
+          <div class="grow">
+            <div class="card-title" id="hb-list-title">Gewohnheiten</div>
+            <div class="card-meta"><span class="hb-week-label" id="hb-week-label">Diese Woche</span><span class="kw" id="hb-week-kw"></span></div>
+          </div>
+          <div class="week-nav" role="group" aria-label="Woche wählen">
+            <button type="button" data-hbweek="-1" aria-label="Vorherige Woche" title="Vorherige Woche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+            <button type="button" data-hbweek="0">Heute</button>
+            <button type="button" data-hbweek="1" id="hb-next" aria-label="Nächste Woche" title="Nächste Woche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+          <button type="button" class="add-ev" data-hbadd="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Gewohnheit</button>
+        </div>
+        <div id="hb-list"></div>
+      </article>
+      <article class="card" aria-labelledby="hb-hist-title">
+        <div class="card-head">
+          <div class="app-icon habit" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="5" height="5" rx="1.2"/><rect x="9.5" y="3" width="5" height="5" rx="1.2" opacity=".55"/><rect x="16" y="3" width="5" height="5" rx="1.2"/><rect x="3" y="9.5" width="5" height="5" rx="1.2" opacity=".55"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.2"/><rect x="16" y="9.5" width="5" height="5" rx="1.2" opacity=".3"/><rect x="3" y="16" width="5" height="5" rx="1.2"/><rect x="9.5" y="16" width="5" height="5" rx="1.2" opacity=".3"/><rect x="16" y="16" width="5" height="5" rx="1.2" opacity=".55"/></svg></div>
+          <div class="grow">
+            <div class="card-title" id="hb-hist-title">Verlauf</div>
+            <div class="card-meta" id="hb-hist-meta">Letzte Wochen</div>
+          </div>
+          <label class="sr" for="hb-pick">Gewohnheit für den Verlauf</label>
+          <select id="hb-pick"><option value="all">Alle</option></select>
+        </div>
+        <div class="hm" id="hb-heat"></div>
+        <div class="hm-foot"><span class="grow" id="hb-cap"></span><span class="hm-scale" id="hb-scale"></span></div>
+      </article>
+    </section>
   </div>
 
   <div class="view" id="view-finanzen" hidden>
@@ -1623,15 +1723,17 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
   }
 
   // ---------- Reiter ----------
-  const VIEWS = ["uebersicht", "finanzen"];
+  const VIEWS = ["uebersicht", "gewohnheiten", "finanzen"];
   function showView(v) {
     if (!VIEWS.includes(v)) v = "uebersicht";
     state.view = v;
     $("#view-uebersicht").hidden = v !== "uebersicht";
     $("#view-finanzen").hidden = v !== "finanzen";
-    for (const b of document.querySelectorAll("[data-view]")) b.setAttribute("aria-selected", String(b.dataset.view === v));
+    $("#view-gewohnheiten").hidden = v !== "gewohnheiten";
+    for (const b of document.querySelectorAll(".tabbar [data-view]")) b.setAttribute("aria-selected", String(b.dataset.view === v));
     renderHeader();
     if (v === "finanzen") renderFinance();
+    if (v === "gewohnheiten") renderHabits();
   }
   window.addEventListener("hashchange", () => showView(location.hash.slice(1)));
   document.addEventListener("click", (e) => {
@@ -1721,7 +1823,7 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
     try { await fn(); return null; }
     catch (e) {
       const code = e && e.code;
-      if (code === "invalid_argument") { state.finReadOnly = true; return "Du kannst die Finanzen nur ansehen, nicht ändern."; }
+      if (code === "invalid_argument") { state.finReadOnly = true; return "Du kannst diese Daten nur ansehen, nicht ändern."; }
       if (code === "quota_exceeded") return "Der Speicher ist voll. Lösche alte Buchungen, um Platz zu schaffen.";
       if (code === "revoked") { state.finReadOnly = true; return "Der Zugriff auf die Finanzen wurde beendet."; }
       return "Speichern hat nicht geklappt. Versuch es gleich noch einmal.";
@@ -3111,18 +3213,377 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
     }
   });
 
+  // ---------- Gewohnheiten ----------
+  const HB_COLORS = ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)", "var(--c6)", "var(--c7)", "var(--c8)"];
+  const WD_SHORT = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+  let hbCols = null;
+  let hbDocs = [];
+  const hbPending = new Map();
+  state.habits = null; state.habitsErr = null; state.hbIdx = new Map(); state.hbWeek = 0;
+  try { state.hbPick = localStorage.getItem("hbPick") || "all"; } catch (e) { state.hbPick = "all"; }
+
+  const hbColor = (h) => HB_COLORS[(Number(h.color) || 0) % HB_COLORS.length];
+  const monday = (d) => { const x = startOfDay(d); return addDays(x, -((x.getDay() + 6) % 7)); };
+  const keyDate = (k) => new Date(k + "T00:00:00");
+  const hbSet = (hid) => { let s = state.hbIdx.get(hid); if (!s) { s = new Set(); state.hbIdx.set(hid, s); } return s; };
+  const hbHas = (h, k) => hbSet(h.id).has(k);
+  const hbTarget = (h) => (h.freq === "weekly" ? Math.min(7, Math.max(1, Number(h.target) || 1)) : 7);
+  function hbWeekCount(h, mon) {
+    let n = 0;
+    for (let i = 0; i < 7; i++) if (hbHas(h, dayKey(addDays(mon, i)))) n++;
+    return n;
+  }
+  function hbStart(h) {
+    let s = dayKey(new Date(h.createdAt > 1e12 ? h.createdAt : Date.now()));
+    for (const k of hbSet(h.id)) if (k < s) s = k;
+    return s;
+  }
+  function hbStreak(h) {
+    const today = startOfDay(new Date());
+    let n = 0;
+    if (h.freq === "weekly") {
+      const t = hbTarget(h);
+      let m = monday(today);
+      if (hbWeekCount(h, m) < t) m = addDays(m, -7);
+      while (hbWeekCount(h, m) >= t) { n++; m = addDays(m, -7); }
+    } else {
+      let d = hbHas(h, dayKey(today)) ? today : addDays(today, -1);
+      while (hbHas(h, dayKey(d))) { n++; d = addDays(d, -1); }
+    }
+    return n;
+  }
+  function hbBest(h) {
+    const keys = [...hbSet(h.id)].sort();
+    let best = 0, run = 0, prev = null;
+    if (h.freq === "weekly") {
+      const t = hbTarget(h), cnt = new Map();
+      for (const k of keys) { const m = dayKey(monday(keyDate(k))); cnt.set(m, (cnt.get(m) || 0) + 1); }
+      for (const m of [...cnt.keys()].sort()) {
+        if (cnt.get(m) < t) { run = 0; prev = null; continue; }
+        run = prev && dayDiff(keyDate(m), keyDate(prev)) === 7 ? run + 1 : 1;
+        prev = m; best = Math.max(best, run);
+      }
+    } else {
+      for (const k of keys) {
+        run = prev && dayDiff(keyDate(k), keyDate(prev)) === 1 ? run + 1 : 1;
+        prev = k; best = Math.max(best, run);
+      }
+    }
+    return best;
+  }
+  const hbUnit = (h, n) => (h.freq === "weekly" ? (n === 1 ? "Woche" : "Wochen") : (n === 1 ? "Tag" : "Tage"));
+  // Heute fällig: tägliche immer, wöchentliche nur solange das Wochenziel offen ist (oder heute schon abgehakt)
+  function hbDueToday() {
+    const now = new Date(), tk = dayKey(now), m = monday(now);
+    return (state.habits || []).filter((h) => h.freq !== "weekly" || hbHas(h, tk) || hbWeekCount(h, m) < hbTarget(h));
+  }
+
+  function rebuildHbIdx() {
+    const idx = new Map();
+    for (const d of hbDocs) {
+      if (!d.habit || !d.date) continue;
+      if (!idx.has(d.habit)) idx.set(d.habit, new Set());
+      idx.get(d.habit).add(d.date);
+    }
+    for (const [id, on] of hbPending) {
+      const i = id.lastIndexOf("_");
+      const hid = id.slice(0, i), k = id.slice(i + 1);
+      if (!idx.has(hid)) idx.set(hid, new Set());
+      if (on) idx.get(hid).add(k); else idx.get(hid).delete(k);
+    }
+    state.hbIdx = idx;
+  }
+
+  async function toggleHabitDay(hid, k) {
+    if (!hbCols || state.habitsReadOnly || !k || k > dayKey(new Date())) return;
+    const id = `${hid}_${k}`;
+    const had = hbSet(hid).has(k);
+    hbPending.set(id, !had);
+    rebuildHbIdx(); renderHabitsAll();
+    const err = await finWrite(() => (had ? hbCols.checks.doc(id).delete() : hbCols.checks.doc(id).set({ habit: hid, date: k, at: Date.now() })));
+    hbPending.delete(id);
+    if (err) { showToast(err); if (state.finReadOnly) state.habitsReadOnly = true; }
+    rebuildHbIdx(); renderHabitsAll();
+  }
+
+  function openHabitSheet(h) {
+    if (!hbCols) { showToast(state.habitsErr || "Gewohnheiten sind gerade nicht verfügbar."); return; }
+    const weekly = h ? h.freq === "weekly" : false;
+    openSheet({
+      title: h ? "Gewohnheit bearbeiten" : "Neue Gewohnheit",
+      submit: h ? "Sichern" : "Hinzufügen",
+      fields: [
+        { id: "freq", type: "seg", label: "Rhythmus", value: weekly ? "weekly" : "daily", options: [{ value: "daily", label: "Täglich" }, { value: "weekly", label: "Pro Woche" }] },
+        { id: "name", type: "text", label: "Name", placeholder: "z. B. Sport, Lesen", value: h ? h.name : "" },
+        { id: "target", type: "select", label: "Ziel", value: h ? hbTarget(h) : 3, options: [1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: `${n}× pro Woche` })) },
+      ],
+      after: `<div class="hint-txt" id="hb-hint">${weekly ? "Zählt als geschafft, sobald du das Ziel in einer Woche (Mo–So) erreichst." : "Jeden Tag einmal abhaken."}</div>`,
+      onSeg: (fid, val) => { if (fid === "freq") syncHabitSheet(val); },
+      check: (v) => {
+        const name = v.name.trim();
+        if (!name) return "Gib der Gewohnheit einen Namen.";
+        return { name: name.slice(0, 80), freq: v.freq === "weekly" ? "weekly" : "daily", target: v.freq === "weekly" ? Number(v.target) || 3 : 7 };
+      },
+      save: (d) => {
+        if (h) return hbCols.habits.doc(h.id).update(d);
+        const used = new Set((state.habits || []).map((x) => Number(x.color) || 0));
+        let color = HB_COLORS.findIndex((_, i) => !used.has(i));
+        if (color < 0) color = (state.habits || []).length % HB_COLORS.length;
+        return hbCols.habits.add(Object.assign(d, { color, createdAt: Date.now() }));
+      },
+      done: h ? "Gesichert" : "Gewohnheit angelegt",
+      onDelete: h ? async () => {
+        await hbCols.habits.doc(h.id).delete();
+        const keys = [...hbSet(h.id)];
+        for (let i = 0; i < keys.length; i += 20) {
+          await Promise.all(keys.slice(i, i + 20).map((k) => hbCols.checks.doc(`${h.id}_${k}`).delete().catch(() => {})));
+        }
+      } : null,
+      deleteLabel: "Gewohnheit löschen",
+    });
+    syncHabitSheet(weekly ? "weekly" : "daily");
+  }
+  function syncHabitSheet(freq) {
+    const t = $("#f-target");
+    if (t) t.closest(".grow-row").hidden = freq !== "weekly";
+    const hint = $("#hb-hint");
+    if (hint) hint.textContent = freq === "weekly" ? "Zählt als geschafft, sobald du das Ziel in einer Woche (Mo–So) erreichst." : "Jeden Tag einmal abhaken.";
+  }
+
+  function renderHabitWidget() {
+    const el = $("#w-habits");
+    const head = `<button type="button" class="widget-head" data-view="gewohnheiten" aria-label="Alle Gewohnheiten anzeigen"><span class="dot" style="background:var(--c5)"></span>Gewohnheiten<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>`;
+    if (!state.habits) { el.innerHTML = head + `<div class="widget-sub">${esc(state.habitsErr ? "Nicht verfügbar" : "Lädt …")}</div>`; return; }
+    if (!state.habits.length) {
+      el.innerHTML = head + `<div class="widget-sub">Noch keine Gewohnheiten</div><div class="hb-quick"><button type="button" class="mini" data-hbadd="1">Erste anlegen</button></div>`;
+      return;
+    }
+    const tk = dayKey(new Date());
+    const due = hbDueToday();
+    const done = due.filter((h) => hbHas(h, tk)).length;
+    const all = due.length && done === due.length;
+    el.innerHTML = head + `
+      <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap"><span class="widget-big">${done}/${due.length}</span><span class="widget-sub">${all ? "heute alles geschafft" : "heute erledigt"}</span></div>
+      <div class="hb-quick">${due.map((h) => {
+        const on = hbHas(h, tk);
+        return `<button type="button" class="hb-pill" style="--hb:${hbColor(h)}" data-htoggle="${esc(h.id)}" data-hk="${tk}" aria-pressed="${on}" aria-label="${esc(h.name)}: heute ${on ? "erledigt" : "offen"}"${state.habitsReadOnly ? " disabled" : ""}><span class="hb-ring">${ICON_CHECK}</span><span>${esc(h.name)}</span></button>`;
+      }).join("") || '<span class="widget-sub">Wochenziele schon erreicht</span>'}</div>`;
+  }
+
+  function hbWeekStart() { return addDays(monday(new Date()), state.hbWeek * 7); }
+
+  function renderHabitList() {
+    const box = $("#hb-list");
+    const mon = hbWeekStart(), sun = addDays(mon, 6);
+    const now = new Date(), tk = dayKey(now);
+    const fmt = (d, o) => d.toLocaleDateString("de-DE", o);
+    $("#hb-week-label").textContent = state.hbWeek === 0 ? "Diese Woche" : state.hbWeek === -1 ? "Letzte Woche"
+      : `${fmt(mon, { day: "numeric", month: mon.getMonth() === sun.getMonth() ? undefined : "short" })}–${fmt(sun, { day: "numeric", month: "short" })}`;
+    $("#hb-week-kw").textContent = `KW ${isoWeek(mon)}`;
+    $("#hb-next").disabled = state.hbWeek >= 0;
+    if (!state.habits) { box.innerHTML = state.habitsErr ? `<div class="notice soft">${esc(state.habitsErr)}</div>` : SKELETON; return; }
+    if (!state.habits.length) {
+      box.innerHTML = `<div class="empty"><strong>Noch keine Gewohnheiten</strong>Lege z. B. „Sport, 3× pro Woche“ oder „Lesen, täglich“ an.<div style="margin-top:8px"><button type="button" class="pill" data-hbadd="1">Gewohnheit anlegen</button></div></div>`;
+      return;
+    }
+    const ro = state.habitsReadOnly;
+    box.innerHTML = `<ul class="hb-list">${state.habits.map((h) => {
+      const t = hbTarget(h), cnt = hbWeekCount(h, mon), streak = hbStreak(h), best = hbBest(h);
+      const bits = [];
+      if (h.freq === "weekly") {
+        bits.push(`${t}× pro Woche · ${cnt}/${t}${cnt >= t ? ' <span class="ok">Ziel erreicht</span>' : ""}`);
+      } else bits.push(state.hbWeek === 0 ? "Täglich" : `Täglich · ${cnt}/7`);
+      bits.push(`Serie ${streak} ${hbUnit(h, streak)}`);
+      if (best > streak) bits.push(`Rekord ${best}`);
+      const days = WD_SHORT.map((w, i) => {
+        const d = addDays(mon, i), k = dayKey(d), on = hbHas(h, k), fut = k > tk;
+        return `<button type="button" class="hb-day${k === tk ? " today" : ""}" data-htoggle="${esc(h.id)}" data-hk="${k}" aria-pressed="${on}" aria-label="${esc(h.name)}, ${fmt(d, { weekday: "long", day: "numeric", month: "long" })}: ${on ? "erledigt" : "offen"}"${fut || ro ? " disabled" : ""}><small>${w}</small><span class="hb-ring">${ICON_CHECK}</span></button>`;
+      }).join("");
+      return `<li class="hb-row" style="--hb:${hbColor(h)}">
+        <button type="button" class="hb-info" data-hbedit="${esc(h.id)}" title="Bearbeiten"${ro ? " disabled" : ""}><span class="cat-dot"></span><span><span class="hb-name">${esc(h.name)}</span><span class="hb-sub">${bits.join(" · ")}</span></span></button>
+        <div class="hb-days" role="group" aria-label="${esc(h.name)} – Woche">${days}</div>
+      </li>`;
+    }).join("")}</ul>`;
+  }
+
+  function renderHabitGlance() {
+    const set = (id, dot, label, big, sub) => { $(id).innerHTML = widget(dot, label, big, sub); };
+    if (!state.habits) {
+      for (const id of ["#hw-today", "#hw-week", "#hw-streak"]) $(id).innerHTML = `<div class="widget-sub">${state.habitsErr ? "Nicht verfügbar" : "Lädt …"}</div>`;
+      return;
+    }
+    const now = new Date(), tk = dayKey(now), mon = monday(now);
+    const due = hbDueToday();
+    const done = due.filter((h) => hbHas(h, tk)).length;
+    set("#hw-today", "var(--c5)", "Heute", `${done}/${due.length}`, !state.habits.length ? "Noch keine Gewohnheiten" : due.length && done === due.length ? "Alles geschafft" : `${due.length - done} offen`);
+    let num = 0, den = 0;
+    const elapsed = dayDiff(now, mon) + 1;
+    for (const h of state.habits) {
+      if (h.freq === "weekly") { const t = hbTarget(h); num += Math.min(hbWeekCount(h, mon), t); den += t; }
+      else { let c = 0; for (let i = 0; i < elapsed; i++) if (hbHas(h, dayKey(addDays(mon, i)))) c++; num += c; den += elapsed; }
+    }
+    set("#hw-week", "var(--c3)", "Diese Woche", den ? `${Math.round((num / den) * 100)} %` : "—", den ? `${num} von ${den} Häkchen` : "Noch keine Daten");
+    let top = null, topN = 0;
+    let topScore = 0;
+    for (const h of state.habits) { const n = hbStreak(h), sc = h.freq === "weekly" ? n * 7 : n; if (sc > topScore) { topScore = sc; topN = n; top = h; } }
+    set("#hw-streak", "var(--orange)", "Längste Serie", top ? `${topN} ${hbUnit(top, topN)}` : "—", top ? esc(top.name) : "Hake heute etwas ab");
+  }
+
+  // Verlauf als Kalender-Raster: Spalten = Wochen, Zeilen = Mo–So
+  const HM_LEVELS = [30, 55, 80, 100];
+  const hmColor = (r) => (r <= 0 ? "var(--fill)" : `color-mix(in srgb, var(--c3) ${HM_LEVELS[r >= 1 ? 3 : r > 0.67 ? 2 : r > 0.34 ? 1 : 0]}%, var(--card))`);
+  let hmSel = null;
+  function hmDay(k) {
+    const hs = state.habits || [];
+    if (state.hbPick !== "all") {
+      const h = hs.find((x) => x.id === state.hbPick);
+      if (!h) return null;
+      return { h, pre: k < hbStart(h), on: hbHas(h, k) };
+    }
+    const live = hs.filter((h) => hbStart(h) <= k);
+    return { n: live.length, d: live.filter((h) => hbHas(h, k)).length };
+  }
+  function hmCaption(k) {
+    const cap = $("#hb-cap");
+    if (!k) { cap.textContent = hmSummary(); return; }
+    const v = hmDay(k);
+    const kd = keyDate(k);
+    const day = kd.toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "short", year: kd.getFullYear() === new Date().getFullYear() ? undefined : "numeric" });
+    if (!v) { cap.textContent = day; return; }
+    cap.textContent = v.h ? `${day} · ${v.pre ? "vor dem Start" : v.on ? "erledigt" : "nicht erledigt"}` : v.n ? `${day} · ${v.d} von ${v.n} erledigt` : `${day} · keine Gewohnheiten`;
+  }
+  let hmWeeksShown = 26;
+  function hmSummary() {
+    const hs = state.habits || [];
+    if (!hs.length) return "Noch keine Daten";
+    const today = startOfDay(new Date());
+    const from = dayKey(addDays(monday(today), -(hmWeeksShown - 1) * 7));
+    const tk = dayKey(today);
+    if (state.hbPick !== "all") {
+      const h = hs.find((x) => x.id === state.hbPick);
+      if (!h) return "";
+      const start = hbStart(h) > from ? hbStart(h) : from;
+      const days = Math.max(0, dayDiff(today, keyDate(start)) + 1);
+      const on = [...hbSet(h.id)].filter((k) => k >= start && k <= tk).length;
+      const best = hbBest(h);
+      return days ? `${on} von ${days} Tagen erledigt (${Math.round((on / days) * 100)} %) · Rekord ${best} ${hbUnit(h, best)}` : "Noch keine Daten";
+    }
+    let sum = 0, cnt = 0;
+    for (let d = keyDate(from); d <= today; d = addDays(d, 1)) {
+      const v = hmDay(dayKey(d));
+      if (v && v.n) { sum += v.d / v.n; cnt++; }
+    }
+    return cnt ? `Im Schnitt ${Math.round((sum / cnt) * 100)} % pro Tag erledigt` : "Noch keine Daten";
+  }
+  function renderHeatmap() {
+    const el = $("#hb-heat");
+    const pick = $("#hb-pick");
+    const hs = state.habits || [];
+    if (state.hbPick !== "all" && !hs.some((h) => h.id === state.hbPick)) state.hbPick = "all";
+    pick.innerHTML = optionsHTML([{ value: "all", label: "Alle" }].concat(hs.map((h) => ({ value: h.id, label: h.name }))), state.hbPick);
+    if (!state.habits) { el.innerHTML = SKELETON; $("#hb-cap").textContent = ""; $("#hb-scale").innerHTML = ""; return; }
+    const W = el.clientWidth && el.clientWidth < 400 ? 17 : 26;
+    hmWeeksShown = W;
+    $("#hb-hist-meta").textContent = `Letzte ${W} Wochen`;
+    const today = startOfDay(new Date()), tk = dayKey(today);
+    const start = addDays(monday(today), -(W - 1) * 7);
+    const habit = state.hbPick !== "all" ? hs.find((h) => h.id === state.hbPick) : null;
+    let html = `<div class="hm-grid" style="--weeks:${W}" role="img" aria-label="Verlauf der letzten ${W} Wochen"><span></span>`;
+    for (let w = 0; w < W; w++) {
+      const sun = addDays(start, w * 7 + 6);
+      html += `<span class="hm-mon">${sun.getDate() <= 7 && w < W - 2 ? esc(sun.toLocaleDateString("de-DE", { month: "short" })) : ""}</span>`;
+    }
+    for (let r = 0; r < 7; r++) {
+      html += `<span class="hm-wd">${r % 2 === 0 ? WD_SHORT[r] : ""}</span>`;
+      for (let w = 0; w < W; w++) {
+        const k = dayKey(addDays(start, w * 7 + r));
+        if (k > tk) { html += '<span class="hm-c fut"></span>'; continue; }
+        const v = hmDay(k);
+        let cls = "hm-c", col = "var(--fill)";
+        if (habit) { if (v.pre) cls += " pre"; else if (v.on) col = hbColor(habit); }
+        else if (v && v.n) col = hmColor(v.d / v.n);
+        else cls += " pre";
+        html += `<span class="${cls}${k === hmSel ? " sel" : ""}" data-hmk="${k}" style="--hm:${col}"></span>`;
+      }
+    }
+    el.innerHTML = html + "</div>";
+    $("#hb-scale").innerHTML = habit
+      ? `<i style="--hm:var(--fill)"></i><span>offen</span><i style="--hm:${hbColor(habit)}"></i><span>erledigt</span>`
+      : `<span>Weniger</span><i style="--hm:var(--fill)"></i>${[0.3, 0.6, 0.9, 1].map((r) => `<i style="--hm:${hmColor(r)}"></i>`).join("")}<span>Mehr</span>`;
+    hmCaption(hmSel);
+  }
+
+  function renderHabits() {
+    if (state.view !== "gewohnheiten") return;
+    renderHabitGlance(); renderHabitList(); renderHeatmap();
+  }
+  function renderHabitsAll() { renderHabitWidget(); renderHabits(); }
+
+  $("#hb-pick").addEventListener("change", (e) => {
+    state.hbPick = e.target.value; hmSel = null;
+    try { localStorage.setItem("hbPick", state.hbPick); } catch (err) {}
+    renderHeatmap();
+  });
+  $("#hb-heat").addEventListener("pointerover", (e) => { const c = e.target.closest && e.target.closest("[data-hmk]"); if (c) hmCaption(c.dataset.hmk); });
+  $("#hb-heat").addEventListener("pointerleave", () => hmCaption(hmSel));
+  $("#hb-heat").addEventListener("click", (e) => {
+    const c = e.target.closest("[data-hmk]");
+    hmSel = c && c.dataset.hmk !== hmSel ? c.dataset.hmk : null;
+    for (const x of $("#hb-heat").querySelectorAll(".sel")) x.classList.remove("sel");
+    if (hmSel && c) c.classList.add("sel");
+    hmCaption(hmSel);
+  });
+  let hmResize = null;
+  window.addEventListener("resize", () => { clearTimeout(hmResize); hmResize = setTimeout(() => { if (state.view === "gewohnheiten") renderHeatmap(); }, 150); });
+  $("#w-habits").addEventListener("click", (e) => {
+    if (e.target.closest("button")) return;
+    try { location.hash = "gewohnheiten"; } catch (err) {}
+    showView("gewohnheiten");
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-htoggle], [data-hbadd], [data-hbedit], [data-hbweek]");
+    if (!b || b.disabled) return;
+    const d = b.dataset;
+    if (d.htoggle) toggleHabitDay(d.htoggle, d.hk);
+    else if (d.hbadd) openHabitSheet(null);
+    else if (d.hbedit) { const h = (state.habits || []).find((x) => x.id === d.hbedit); if (h) openHabitSheet(h); }
+    else if (d.hbweek) { const s = Number(d.hbweek); state.hbWeek = s === 0 ? 0 : Math.min(0, state.hbWeek + s); renderHabitList(); }
+  });
+
+  async function initHabits(db, user) {
+    const fail = (msg) => { state.habitsErr = msg; renderHabitsAll(); };
+    if (!db || !user) return fail("Gewohnheiten lassen sich nur speichern, wenn du die Seite angemeldet in claude.ai öffnest.");
+    let uid = null;
+    try { uid = await user.id(); } catch (e) {}
+    if (!uid) return fail("Melde dich in claude.ai an, um deine Gewohnheiten zu sehen.");
+    const base = db.doc(`data/users/${uid}/dashboard`);
+    hbCols = { habits: base.collection("habits"), checks: base.collection("hchecks") };
+    const onErr = (e) => fail(e && e.code === "revoked" ? "Der Zugriff auf die Gewohnheiten wurde beendet." : "Die Gewohnheiten sind gerade nicht erreichbar. Lade die Seite neu.");
+    let gotChecks = false, habits = null;
+    const publish = () => {
+      if (!gotChecks || !habits) return;
+      state.habits = habits.slice().sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+      state.habitsErr = null; renderHabitsAll();
+    };
+    hbCols.habits.onSnapshot((snap) => { habits = snap.docs.map((d) => Object.assign({ id: d.id }, d.data())); publish(); }, onErr);
+    hbCols.checks.orderBy("date", "desc").limit(5000).onSnapshot((snap) => {
+      hbDocs = snap.docs.map((d) => d.data());
+      gotChecks = true; rebuildHbIdx(); publish();
+    }, onErr);
+  }
+
   // ---------- Kopfzeile ----------
   let lastDay = dayKey(new Date());
   function renderHeader() {
     const now = new Date();
     const h = now.getHours();
-    $("#greeting").textContent = state.view === "finanzen" ? "Finanzen"
+    $("#greeting").textContent = state.view === "finanzen" ? "Finanzen" : state.view === "gewohnheiten" ? "Gewohnheiten"
       : h < 5 ? "Gute Nacht" : h < 11 ? "Guten Morgen" : h < 18 ? "Guten Tag" : h < 23 ? "Guten Abend" : "Gute Nacht";
     $("#today-label").textContent = now.toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   }
 
   function renderAll() {
-    renderHeader(); renderCal(); renderNextWidget(); renderMail(); renderMailWidget(); renderTasks(); renderTaskWidget(); renderUpdated(); renderWeather();
+    renderHeader(); renderCal(); renderNextWidget(); renderMail(); renderMailWidget(); renderTasks(); renderTaskWidget(); renderUpdated(); renderWeather(); renderHabitsAll();
   }
 
   // ---------- Ereignisse ----------
@@ -3255,7 +3716,7 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
       setWeek(state.weekOffset);
     }
     renderCal(); renderNextWidget(); renderTasks(); renderTaskWidget();
-    renderWeather(); maybeFetchWeather();
+    renderWeather(); maybeFetchWeather(); renderHabitsAll();
   }, 60000);
 
   // ---------- Start ----------
@@ -3266,6 +3727,7 @@ dialog.sheet-dlg::backdrop { background: rgba(0, 0, 0, 0.32); }
     const [m, db, user, perms] = await Promise.all([use("mcp"), use("db"), use("user"), use("permissions")]);
     initTasks(db, user);
     initFinance(db, user);
+    initHabits(db, user);
     mcp = m;
     if (!mcp) {
       state.wxErr = "Das Wetter lässt sich nur laden, wenn du die Seite in claude.ai öffnest.";
