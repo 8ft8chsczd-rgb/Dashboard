@@ -524,6 +524,26 @@ button.widget-head { width: 100%; text-align: left; border-radius: 8px; }
 [aria-pressed="true"] > .hb-ring { background: var(--hb); border-color: var(--hb); }
 [aria-pressed="true"] > .hb-ring svg { opacity: 1; }
 button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
+.hb-ring.cnt b { font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--label); line-height: 1; }
+.hb-ring.part { border-color: var(--hb); background: conic-gradient(color-mix(in srgb, var(--hb) 45%, transparent) calc(var(--p) * 1%), transparent 0); }
+.hb-ring.on { background: var(--hb); border-color: var(--hb); }
+.hb-ring.on b { color: #fff; }
+.hb-pill .hb-ring.cnt b { font-size: 10px; }
+.hb-cnt { padding: 2px 3px; gap: 5px; }
+.hb-cnt small { font-size: 12px; color: var(--label-2); font-variant-numeric: tabular-nums; }
+.hb-st { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 17px; font-weight: 600; line-height: 1; color: var(--blue); background: var(--card); flex-shrink: 0; }
+.hb-st:disabled { color: var(--label-3); cursor: default; }
+.hb-pop {
+  position: fixed; z-index: 15; min-width: 190px; background: var(--group); border-radius: 14px; padding: 10px 12px 12px;
+  box-shadow: 0 0 0 0.5px var(--sep), 0 12px 36px rgba(0, 0, 0, 0.22); display: grid; gap: 8px;
+}
+.hb-pop-t { font-size: 13px; font-weight: 600; color: var(--label-2); text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 240px; }
+.hb-step { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.hb-step button { width: 40px; height: 40px; border-radius: 50%; background: color-mix(in srgb, var(--hb, var(--blue)) 16%, transparent); color: var(--hb, var(--blue)); font-size: 22px; font-weight: 600; line-height: 1; display: grid; place-items: center; }
+.hb-step button:disabled { opacity: .35; cursor: default; }
+.hb-step span { display: grid; justify-items: center; line-height: 1.1; }
+.hb-step b { font-family: var(--font-display); font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.hb-step small { font-size: 12px; color: var(--label-2); }
 .hb-list { list-style: none; margin: 0; padding: 0 0 6px; }
 .hb-row { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; padding: 10px 18px; }
 .hb-row + .hb-row::before { content: ""; position: absolute; top: 0; right: 0; left: 18px; border-top: 0.5px solid var(--sep); }
@@ -867,6 +887,14 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     <div id="task-detail"></div>
   </div>
 </dialog>
+<div class="hb-pop" id="hb-pop" role="dialog" aria-label="Anzahl eintragen" hidden>
+  <div class="hb-pop-t" id="hb-pop-t"></div>
+  <div class="hb-step">
+    <button type="button" data-hstep="-1" aria-label="Eins weniger">−</button>
+    <span><b id="hb-pop-n">0</b><small id="hb-pop-of"></small></span>
+    <button type="button" data-hstep="1" aria-label="Eins mehr">+</button>
+  </div>
+</div>
 <div class="toast" id="toast" role="status" hidden></div>
 
 <script>
@@ -3224,8 +3252,12 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
   const hbColor = (h) => HB_COLORS[(Number(h.color) || 0) % HB_COLORS.length];
   const monday = (d) => { const x = startOfDay(d); return addDays(x, -((x.getDay() + 6) % 7)); };
   const keyDate = (k) => new Date(k + "T00:00:00");
-  const hbSet = (hid) => { let s = state.hbIdx.get(hid); if (!s) { s = new Set(); state.hbIdx.set(hid, s); } return s; };
-  const hbHas = (h, k) => hbSet(h.id).has(k);
+  const hbSet = (hid) => { let s = state.hbIdx.get(hid); if (!s) { s = new Map(); state.hbIdx.set(hid, s); } return s; }; // Tag -> Anzahl
+  const hbPerDay = (h) => Math.min(99, Math.max(1, Number(h.perDay) || 1));
+  const hbCounting = (h) => !!h.count || hbPerDay(h) > 1;
+  const hbCount = (h, k) => hbSet(h.id).get(k) || 0;
+  const hbHas = (h, k) => hbCount(h, k) >= hbPerDay(h);
+  const hbDoneKeys = (h) => [...hbSet(h.id)].filter(([, c]) => c >= hbPerDay(h)).map(([k]) => k);
   const hbTarget = (h) => (h.freq === "weekly" ? Math.min(7, Math.max(1, Number(h.target) || 1)) : 7);
   function hbWeekCount(h, mon) {
     let n = 0;
@@ -3234,7 +3266,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
   }
   function hbStart(h) {
     let s = dayKey(new Date(h.createdAt > 1e12 ? h.createdAt : Date.now()));
-    for (const k of hbSet(h.id)) if (k < s) s = k;
+    for (const k of hbSet(h.id).keys()) if (k < s) s = k;
     return s;
   }
   function hbStreak(h) {
@@ -3252,7 +3284,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     return n;
   }
   function hbBest(h) {
-    const keys = [...hbSet(h.id)].sort();
+    const keys = hbDoneKeys(h).sort();
     let best = 0, run = 0, prev = null;
     if (h.freq === "weekly") {
       const t = hbTarget(h), cnt = new Map();
@@ -3277,26 +3309,38 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     return (state.habits || []).filter((h) => h.freq !== "weekly" || hbHas(h, tk) || hbWeekCount(h, m) < hbTarget(h));
   }
 
-  // Häkchen: ein Dokument je Gewohnheit und Monat ({habit, month:"YYYY-MM", days:[Tag, …]}),
-  // damit auch Jahre an Verlauf in eine Abfrage (max. 1000 Dokumente) passen.
-  const hbLocal = new Map();   // Dokument-ID -> gewünschte Tage, solange das Speichern läuft
+  // Häkchen: ein Dokument je Gewohnheit und Monat ({habit, month:"YYYY-MM", counts:{Tag: Anzahl}}),
+  // damit auch Jahre an Verlauf in eine Abfrage (max. 1000 Dokumente) passen. Ältere Dokumente mit days:[…] zählen je 1×.
+  const hbLocal = new Map();   // Dokument-ID -> gewünschte Zähler, solange das Speichern läuft
   const hbWriting = new Map(); // Dokument-ID -> {dirty}
   function rebuildHbIdx() {
     const months = new Map();
-    for (const d of hbDocs) if (d.habit && d.month && Array.isArray(d.days)) months.set(`${d.habit}_${d.month}`, d);
-    for (const [id, days] of hbLocal) {
+    for (const d of hbDocs) {
+      if (!d.habit || !d.month) continue;
+      let counts = d.counts && typeof d.counts === "object" ? d.counts : null;
+      if (!counts && Array.isArray(d.days)) { counts = {}; for (const n of d.days) counts[n] = 1; }
+      if (counts) months.set(`${d.habit}_${d.month}`, { habit: d.habit, month: d.month, counts });
+    }
+    for (const [id, counts] of hbLocal) {
       const i = id.lastIndexOf("_");
-      months.set(id, { habit: id.slice(0, i), month: id.slice(i + 1), days });
+      months.set(id, { habit: id.slice(0, i), month: id.slice(i + 1), counts });
     }
     const idx = new Map();
     for (const d of months.values()) {
-      if (!idx.has(d.habit)) idx.set(d.habit, new Set());
-      const set = idx.get(d.habit);
-      for (const n of d.days) if (n >= 1 && n <= 31) set.add(`${d.month}-${pad(n)}`);
+      if (!idx.has(d.habit)) idx.set(d.habit, new Map());
+      const map = idx.get(d.habit);
+      for (const [n, c] of Object.entries(d.counts)) {
+        const day = Number(n), cnt = Math.floor(Number(c));
+        if (day >= 1 && day <= 31 && cnt > 0) map.set(`${d.month}-${pad(day)}`, Math.min(cnt, 999));
+      }
     }
     state.hbIdx = idx;
   }
-  const monthDays = (hid, ym) => [...hbSet(hid)].filter((k) => k.startsWith(ym + "-")).map((k) => Number(k.slice(8))).sort((a, b) => a - b);
+  function monthCounts(hid, ym) {
+    const o = {};
+    for (const [k, c] of hbSet(hid)) if (k.startsWith(ym + "-")) o[Number(k.slice(8))] = c;
+    return o;
+  }
 
   async function saveHabitMonth(hid, ym) {
     const id = `${hid}_${ym}`;
@@ -3306,8 +3350,8 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     let err = null;
     while (st.dirty && !err) {
       st.dirty = false;
-      const days = hbLocal.get(id) || [];
-      err = await finWrite(() => (days.length ? hbCols.checks.doc(id).set({ habit: hid, month: ym, days, at: Date.now() }) : hbCols.checks.doc(id).delete()));
+      const counts = hbLocal.get(id) || {};
+      err = await finWrite(() => (Object.keys(counts).length ? hbCols.checks.doc(id).set({ habit: hid, month: ym, counts, at: Date.now() }) : hbCols.checks.doc(id).delete()));
     }
     hbWriting.delete(id);
     hbLocal.delete(id);
@@ -3315,14 +3359,63 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     rebuildHbIdx(); renderHabitsAll();
   }
 
-  function toggleHabitDay(hid, k) {
+  function setHabitCount(hid, k, n) {
     if (!hbCols || state.habitsReadOnly || !k || k > dayKey(new Date())) return;
-    const set = hbSet(hid);
-    if (set.has(k)) set.delete(k); else set.add(k);
+    n = Math.max(0, Math.min(99, Math.floor(n)));
+    const map = hbSet(hid);
+    if ((map.get(k) || 0) === n) return;
+    if (n) map.set(k, n); else map.delete(k);
     const ym = k.slice(0, 7);
-    hbLocal.set(`${hid}_${ym}`, monthDays(hid, ym));
+    hbLocal.set(`${hid}_${ym}`, monthCounts(hid, ym));
     rebuildHbIdx(); renderHabitsAll();
     saveHabitMonth(hid, ym);
+  }
+  function toggleHabitDay(hid, k) {
+    const h = (state.habits || []).find((x) => x.id === hid);
+    if (h) setHabitCount(hid, k, hbCount(h, k) > 0 ? 0 : 1);
+  }
+
+  // Zähler-Popover für zählende Gewohnheiten im Wochenraster
+  const hbPop = $("#hb-pop");
+  let hbPopAt = null; // {hid, k, anchor}
+  function openHbPop(btn, h, k) {
+    hbPopAt = { hid: h.id, k, y: scrollY, btn };
+    hbPop.hidden = false;
+    hbPop.style.setProperty("--hb", hbColor(h));
+    for (const b of hbPop.querySelectorAll("[data-hstep]")) { b.dataset.hid = h.id; b.dataset.hk = k; }
+    renderHbPop();
+    const r = btn.getBoundingClientRect(), pw = hbPop.offsetWidth, ph = hbPop.offsetHeight;
+    const left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2));
+    const top = r.bottom + 6 + ph > innerHeight - 8 ? r.top - ph - 6 : r.bottom + 6;
+    hbPop.style.left = left + "px"; hbPop.style.top = Math.max(8, top) + "px";
+    hbPop.querySelector('[data-hstep="1"]').focus({ preventScroll: true });
+  }
+  function closeHbPop() { hbPopAt = null; hbPop.hidden = true; }
+  function renderHbPop() {
+    if (!hbPopAt) return;
+    const h = (state.habits || []).find((x) => x.id === hbPopAt.hid);
+    if (!h) { closeHbPop(); return; }
+    const c = hbCount(h, hbPopAt.k), p = hbPerDay(h);
+    $("#hb-pop-t").textContent = `${h.name} · ${keyDate(hbPopAt.k).toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "short" })}`;
+    $("#hb-pop-n").textContent = String(c);
+    $("#hb-pop-of").textContent = p > 1 ? `von ${p}` : c === 1 ? "Mal" : "Mal";
+    hbPop.querySelector('[data-hstep="-1"]').disabled = c <= 0;
+  }
+  window.addEventListener("scroll", () => {
+    if (!hbPopAt) return;
+    if (Math.abs(scrollY - hbPopAt.y) > 60) { closeHbPop(); return; }
+    // kleine Verschiebungen (z. B. beim Antippen) mitgehen statt schließen
+    const r = hbPopAt.btn.isConnected ? hbPopAt.btn.getBoundingClientRect() : null;
+    if (r) hbPop.style.top = Math.max(8, (r.bottom + 6 + hbPop.offsetHeight > innerHeight - 8 ? r.top - hbPop.offsetHeight - 6 : r.bottom + 6)) + "px";
+  }, { passive: true });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && hbPopAt) closeHbPop(); });
+
+  // Ring: Häkchen beim Abhaken, Zahl beim Zählen (Teilfüllung bis zum Tagesziel)
+  function hbRing(h, k) {
+    const c = hbCount(h, k), done = hbHas(h, k);
+    if (!hbCounting(h)) return `<span class="hb-ring">${ICON_CHECK}</span>`;
+    const pct = Math.round(Math.min(1, c / hbPerDay(h)) * 100);
+    return `<span class="hb-ring cnt${done ? " on" : c ? " part" : ""}" style="--p:${pct}">${c ? `<b>${c}</b>` : ""}</span>`;
   }
 
   function openHabitSheet(h) {
@@ -3335,13 +3428,16 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
         { id: "freq", type: "seg", label: "Rhythmus", value: weekly ? "weekly" : "daily", options: [{ value: "daily", label: "Täglich" }, { value: "weekly", label: "Pro Woche" }] },
         { id: "name", type: "text", label: "Name", placeholder: "z. B. Sport, Lesen", value: h ? h.name : "" },
         { id: "target", type: "select", label: "Ziel", value: h ? hbTarget(h) : 3, options: [1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: `${n}× pro Woche` })) },
+        { id: "perday", type: "select", label: "Pro Tag", value: !h ? 0 : hbPerDay(h) > 1 ? hbPerDay(h) : h.count ? 1 : 0,
+          options: [{ value: 0, label: "Einmal abhaken" }, { value: 1, label: "Zählen, ohne Ziel" }].concat([2, 3, 4, 5, 6, 7, 8, 10, 12, 15, 20].map((n) => ({ value: n, label: `Zählen, Ziel ${n}×` }))) },
       ],
-      after: `<div class="hint-txt" id="hb-hint">${weekly ? "Zählt als geschafft, sobald du das Ziel in einer Woche (Mo–So) erreichst." : "Jeden Tag einmal abhaken."}</div>`,
+      after: `<div class="hint-txt" id="hb-hint"></div><div class="hint-txt">„Zählen“: Du trägst ein, wie oft du es am Tag gemacht hast (z. B. 8 Gläser Wasser). Mit Ziel ist der Tag erst ab dieser Anzahl erledigt.</div>`,
       onSeg: (fid, val) => { if (fid === "freq") syncHabitSheet(val); },
       check: (v) => {
         const name = v.name.trim();
         if (!name) return "Gib der Gewohnheit einen Namen.";
-        return { name: name.slice(0, 80), freq: v.freq === "weekly" ? "weekly" : "daily", target: v.freq === "weekly" ? Number(v.target) || 3 : 7 };
+        const pd = Math.max(0, Number(v.perday) || 0);
+        return { name: name.slice(0, 80), freq: v.freq === "weekly" ? "weekly" : "daily", target: v.freq === "weekly" ? Number(v.target) || 3 : 7, count: pd >= 1, perDay: Math.max(1, pd) };
       },
       save: (d) => {
         if (h) return hbCols.habits.doc(h.id).update(d);
@@ -3353,7 +3449,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
       done: h ? "Gesichert" : "Gewohnheit angelegt",
       onDelete: h ? async () => {
         await hbCols.habits.doc(h.id).delete();
-        const months = [...new Set([...hbSet(h.id)].map((k) => k.slice(0, 7)))];
+        const months = [...new Set([...hbSet(h.id).keys()].map((k) => k.slice(0, 7)))];
         for (let i = 0; i < months.length; i += 20) {
           await Promise.all(months.slice(i, i + 20).map((ym) => hbCols.checks.doc(`${h.id}_${ym}`).delete().catch(() => {})));
         }
@@ -3366,7 +3462,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     const t = $("#f-target");
     if (t) t.closest(".grow-row").hidden = freq !== "weekly";
     const hint = $("#hb-hint");
-    if (hint) hint.textContent = freq === "weekly" ? "Zählt als geschafft, sobald du das Ziel in einer Woche (Mo–So) erreichst." : "Jeden Tag einmal abhaken.";
+    if (hint) hint.textContent = freq === "weekly" ? "Pro Woche: geschafft, sobald du das Ziel an so vielen Tagen (Mo–So) erreichst." : "Täglich: jeden Tag erledigen.";
   }
 
   function renderHabitWidget() {
@@ -3384,7 +3480,11 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     el.innerHTML = head + `
       <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap"><span class="widget-big">${done}/${due.length}</span><span class="widget-sub">${all ? "heute alles geschafft" : "heute erledigt"}</span></div>
       <div class="hb-quick">${due.map((h) => {
-        const on = hbHas(h, tk);
+        const on = hbHas(h, tk), ro = state.habitsReadOnly ? " disabled" : "";
+        if (hbCounting(h)) {
+          const c = hbCount(h, tk), p = hbPerDay(h);
+          return `<span class="hb-pill hb-cnt" style="--hb:${hbColor(h)}"><button type="button" class="hb-st" data-hstep="-1" data-hid="${esc(h.id)}" data-hk="${tk}" aria-label="${esc(h.name)}: eins weniger"${c && !ro ? "" : " disabled"}>−</button>${hbRing(h, tk)}<span>${esc(h.name)}</span><small>${p > 1 ? `${c}/${p}` : `${c}×`}</small><button type="button" class="hb-st" data-hstep="1" data-hid="${esc(h.id)}" data-hk="${tk}" aria-label="${esc(h.name)}: eins mehr (jetzt ${c})"${ro}>+</button></span>`;
+        }
         return `<button type="button" class="hb-pill" style="--hb:${hbColor(h)}" data-htoggle="${esc(h.id)}" data-hk="${tk}" aria-pressed="${on}" aria-label="${esc(h.name)}: heute ${on ? "erledigt" : "offen"}"${state.habitsReadOnly ? " disabled" : ""}><span class="hb-ring">${ICON_CHECK}</span><span>${esc(h.name)}</span></button>`;
       }).join("") || '<span class="widget-sub">Wochenziele schon erreicht</span>'}</div>`;
   }
@@ -3409,14 +3509,16 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     box.innerHTML = `<ul class="hb-list">${state.habits.map((h) => {
       const t = hbTarget(h), cnt = hbWeekCount(h, mon), streak = hbStreak(h), best = hbBest(h);
       const bits = [];
+      const pd = hbPerDay(h), cntTxt = hbCounting(h) ? (pd > 1 ? `, Ziel ${pd}× am Tag` : ", mit Zähler") : "";
       if (h.freq === "weekly") {
-        bits.push(`${t}× pro Woche · ${cnt}/${t}${cnt >= t ? ' <span class="ok">Ziel erreicht</span>' : ""}`);
-      } else bits.push(state.hbWeek === 0 ? "Täglich" : `Täglich · ${cnt}/7`);
+        bits.push(`${t}× pro Woche${cntTxt} · ${cnt}/${t}${cnt >= t ? ' <span class="ok">Ziel erreicht</span>' : ""}`);
+      } else bits.push(state.hbWeek === 0 ? `Täglich${cntTxt}` : `Täglich${cntTxt} · ${cnt}/7`);
       bits.push(`Serie ${streak} ${hbUnit(h, streak)}`);
       if (best > streak) bits.push(`Rekord ${best}`);
       const days = WD_SHORT.map((w, i) => {
-        const d = addDays(mon, i), k = dayKey(d), on = hbHas(h, k), fut = k > tk;
-        return `<button type="button" class="hb-day${k === tk ? " today" : ""}" data-htoggle="${esc(h.id)}" data-hk="${k}" aria-pressed="${on}" aria-label="${esc(h.name)}, ${fmt(d, { weekday: "long", day: "numeric", month: "long" })}: ${on ? "erledigt" : "offen"}"${fut || ro ? " disabled" : ""}><small>${w}</small><span class="hb-ring">${ICON_CHECK}</span></button>`;
+        const d = addDays(mon, i), k = dayKey(d), on = hbHas(h, k), fut = k > tk, c = hbCount(h, k);
+        const st = hbCounting(h) ? `${c}${pd > 1 ? ` von ${pd}` : "×"}, tippen zum Zählen` : on ? "erledigt" : "offen";
+        return `<button type="button" class="hb-day${k === tk ? " today" : ""}" data-htoggle="${esc(h.id)}" data-hk="${k}" aria-pressed="${on}"${hbCounting(h) ? ' aria-haspopup="dialog"' : ""} aria-label="${esc(h.name)}, ${fmt(d, { weekday: "long", day: "numeric", month: "long" })}: ${st}"${fut || ro ? " disabled" : ""}><small>${w}</small>${hbRing(h, k)}</button>`;
       }).join("");
       return `<li class="hb-row" style="--hb:${hbColor(h)}">
         <button type="button" class="hb-info" data-hbedit="${esc(h.id)}" title="Bearbeiten"${ro ? " disabled" : ""}><span class="cat-dot"></span><span><span class="hb-name">${esc(h.name)}</span><span class="hb-sub">${bits.join(" · ")}</span></span></button>
@@ -3457,7 +3559,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     if (state.hbPick !== "all") {
       const h = hs.find((x) => x.id === state.hbPick);
       if (!h) return null;
-      return { h, pre: k < hbStart(h), on: hbHas(h, k) };
+      return { h, pre: k < hbStart(h), on: hbHas(h, k), c: hbCount(h, k) };
     }
     const live = hs.filter((h) => hbStart(h) <= k);
     return { n: live.length, d: live.filter((h) => hbHas(h, k)).length };
@@ -3469,7 +3571,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     const kd = keyDate(k);
     const day = kd.toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "short", year: kd.getFullYear() === new Date().getFullYear() ? undefined : "numeric" });
     if (!v) { cap.textContent = day; return; }
-    cap.textContent = v.h ? `${day} · ${v.pre ? "vor dem Start" : v.on ? "erledigt" : "nicht erledigt"}` : v.n ? `${day} · ${v.d} von ${v.n} erledigt` : `${day} · keine Gewohnheiten`;
+    cap.textContent = v.h ? `${day} · ${v.pre ? "vor dem Start" : hbCounting(v.h) ? `${v.c}${hbPerDay(v.h) > 1 ? ` von ${hbPerDay(v.h)}` : "×"}${v.on ? " · erledigt" : ""}` : v.on ? "erledigt" : "nicht erledigt"}` : v.n ? `${day} · ${v.d} von ${v.n} erledigt` : `${day} · keine Gewohnheiten`;
   }
   let hmWeeksShown = 26;
   function hmSummary() {
@@ -3483,7 +3585,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
       if (!h) return "";
       const start = hbStart(h) > from ? hbStart(h) : from;
       const days = Math.max(0, dayDiff(today, keyDate(start)) + 1);
-      const on = [...hbSet(h.id)].filter((k) => k >= start && k <= tk).length;
+      const on = hbDoneKeys(h).filter((k) => k >= start && k <= tk).length;
       const best = hbBest(h);
       return days ? `${on} von ${days} Tagen erledigt (${Math.round((on / days) * 100)} %) · Rekord ${best} ${hbUnit(h, best)}` : "Noch keine Daten";
     }
@@ -3519,7 +3621,11 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
         if (k > tk) { html += '<span class="hm-c fut"></span>'; continue; }
         const v = hmDay(k);
         let cls = "hm-c", col = "var(--fill)";
-        if (habit) { if (v.pre) cls += " pre"; else if (v.on) col = hbColor(habit); }
+        if (habit) {
+          if (v.pre) cls += " pre";
+          else if (v.on) col = hbColor(habit);
+          else if (v.c) col = `color-mix(in srgb, ${hbColor(habit)} ${Math.round(25 + 50 * (v.c / hbPerDay(habit)))}%, var(--card))`;
+        }
         else if (v && v.n) col = hmColor(v.d / v.n);
         else cls += " pre";
         html += `<span class="${cls}${k === hmSel ? " sel" : ""}" data-hmk="${k}" style="--hm:${col}"></span>`;
@@ -3527,7 +3633,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     }
     el.innerHTML = html + "</div>";
     $("#hb-scale").innerHTML = habit
-      ? `<i style="--hm:var(--fill)"></i><span>offen</span><i style="--hm:${hbColor(habit)}"></i><span>erledigt</span>`
+      ? `<i style="--hm:var(--fill)"></i><span>offen</span>${hbPerDay(habit) > 1 ? `<i style="--hm:color-mix(in srgb, ${hbColor(habit)} 45%, var(--card))"></i><span>teilweise</span>` : ""}<i style="--hm:${hbColor(habit)}"></i><span>erledigt</span>`
       : `<span>Weniger</span><i style="--hm:var(--fill)"></i>${[0.3, 0.6, 0.9, 1].map((r) => `<i style="--hm:${hmColor(r)}"></i>`).join("")}<span>Mehr</span>`;
     hmCaption(hmSel);
   }
@@ -3536,7 +3642,7 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     if (state.view !== "gewohnheiten") return;
     renderHabitGlance(); renderHabitList(); renderHeatmap();
   }
-  function renderHabitsAll() { renderHabitWidget(); renderHabits(); }
+  function renderHabitsAll() { renderHabitWidget(); renderHabits(); renderHbPop(); }
 
   $("#hb-pick").addEventListener("change", (e) => {
     state.hbPick = e.target.value; hmSel = null;
@@ -3560,10 +3666,18 @@ button:hover:not(:disabled) > .hb-ring { border-color: var(--hb); }
     showView("gewohnheiten");
   });
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-htoggle], [data-hbadd], [data-hbedit], [data-hbweek]");
+    const b = e.target.closest("[data-htoggle], [data-hstep], [data-hbadd], [data-hbedit], [data-hbweek]");
+    if (hbPopAt && !e.target.closest("#hb-pop")) closeHbPop();
     if (!b || b.disabled) return;
     const d = b.dataset;
-    if (d.htoggle) toggleHabitDay(d.htoggle, d.hk);
+    if (d.hstep) {
+      const h = (state.habits || []).find((x) => x.id === d.hid);
+      if (h) setHabitCount(h.id, d.hk, hbCount(h, d.hk) + Number(d.hstep));
+    } else if (d.htoggle) {
+      const h = (state.habits || []).find((x) => x.id === d.htoggle);
+      if (h && hbCounting(h) && b.classList.contains("hb-day")) openHbPop(b, h, d.hk);
+      else toggleHabitDay(d.htoggle, d.hk);
+    }
     else if (d.hbadd) openHabitSheet(null);
     else if (d.hbedit) { const h = (state.habits || []).find((x) => x.id === d.hbedit); if (h) openHabitSheet(h); }
     else if (d.hbweek) { const s = Number(d.hbweek); state.hbWeek = s === 0 ? 0 : Math.min(0, state.hbWeek + s); renderHabitList(); }
