@@ -1,0 +1,140 @@
+[
+{
+"nr": 2,
+"kapitel": "Wasserversorgung",
+"frage": "Was regelt die Trinkwasserverordnung?",
+"antworten": [
+"Festlegung der Fördermenge",
+"Den maximalen täglichen Verbrauch pro Person",
+"Bemessung der Pumpenleistung",
+"Gewährleistung der Genusstauglichkeit und der Reinheit von Wasser für den menschlichen Gebrauch",
+"Einschränkung industrieller Abwässer"
+],
+"loesung": 4,
+"erklaerung": "Die TrinkwV legt Anforderungen an die Qualität fest: Grenzwerte für Mikroorganismen und chemische Stoffe, Untersuchungspflichten, Pflichten der Wasserversorger und Hauseigentümer. Ziel ist genusstaugliches, reines Trinkwasser."
+},
+{
+"nr": 5,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Angabe gehört nicht in einen Lageplan für eine Kanalisation?",
+"antworten": [
+"Die Fließrichtung",
+"Die Kennzeichnung von Trenn- oder Mischsystem durch entsprechende Linienarten",
+"Die Rohrquerschnitte",
+"Der Schachtdurchmesser",
+"Die vorgesehenen Rohrwerkstoffe"
+],
+"loesung": 4,
+"erklaerung": "Der Kanal-Lageplan zeigt Leitungsverlauf, Fließrichtung, System (Linienart/Farbe), Schachtnummern und die Haltungsbeschriftung (Werkstoff, DN, Länge, Gefälle). Schachtdurchmesser und Schachtaufbau stehen im Längsschnitt bzw. in Schachtdetails."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aufgabe hat eine Armatur, die am Tiefpunkt der Hauptleitung eines Wasserversorgungsnetzes eingebaut ist?",
+"antworten": [
+"Entlüftung",
+"Druckerhöhung",
+"Durchflussmessung",
+"Dichtheitsmessung",
+"Entleerung und Entschlammung"
+],
+"loesung": 5,
+"erklaerung": "An Tiefpunkten sammeln sich Ablagerungen. Dort sitzen Entleerungs- bzw. Spülarmaturen (Entleerung und Entschlammung). Be- und Entlüftungsventile gehören an die Hochpunkte."
+},
+{
+"nr": 7,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welche Aussage zum Regenwasserabfluss bei der Bemessung von Rohrleitungen ist richtig?",
+"antworten": [
+"Der Regenwasserabfluss erreicht seinen Spitzenwert im Sommer.",
+"Der Regenwasserabfluss ist um ein Vielfaches niedriger als der Schmutzwasserabfluss.",
+"Es muss bei Regenvorkommen immer ein Regenüberlaufbecken angeordnet werden.",
+"Der Regenwasserabfluss ist für die Bemessung unerheblich.",
+"Der Regenwasserabfluss ist um ein Vielfaches höher als der Schmutzwasserabfluss."
+],
+"loesung": 5,
+"erklaerung": "Bei Starkregen fließen z. B. 100–150 L/(s · ha) von befestigten Flächen ab, viel mehr als das Schmutzwasser (wenige L/s je 1.000 Einwohner). Deshalb bestimmt beim Misch- und Regenwasserkanal der Regenabfluss den Querschnitt."
+},
+{
+"nr": 8,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Im Wasserversorgungsnetz werden duktile Gussrohre verwendet. Was bedeutet der Begriff duktil?",
+"antworten": [
+"Hohe Festigkeit bei ausreichender Zähigkeit/Verformbarkeit",
+"Große Härte bei hoher Sprödigkeit",
+"Elastizität bei guter Biegsamkeit",
+"Guter Korrosionsschutz bei wenig Rauigkeit",
+"Dichtigkeit bei hohen Drücken"
+],
+"loesung": 1,
+"erklaerung": "Duktil (lat. ductilis = dehnbar): Duktiles Gusseisen (GJS) enthält Kugelgraphit. Es ist fest und zugleich verformbar, bricht also nicht spröde wie altes Grauguss (GG)."
+},
+{
+"nr": 13,
+"kapitel": "Wasserversorgung",
+"frage": "Ein Wasserhochbehälter versorgt Haushalte in vier Ebenen (Druckstufen). Die Ebene 1 liegt 59,00 m unter dem Hochbehälter, jede weitere Ebene jeweils 13,00 m tiefer als die vorherige. Berechnen Sie den Leitungsdruck p (in bar) in der Ebene 3.",
+"antworten": [
+"p = 85,00 bar",
+"p = 9,80 bar",
+"p = 8,50 bar",
+"p = 0,98 bar",
+"p = 0,85 bar"
+],
+"loesung": 3,
+"erklaerung": "Höhenunterschied Ebene 3 = 59,00 + 2 · 13,00 = 85,00 m. 10 m Wassersäule ≈ 1 bar, also p = 85 m : 10 = 8,50 bar (statischer Druck, ohne Verluste)."
+},
+{
+"nr": 14,
+"kapitel": "Wasserversorgung",
+"frage": "Wie viel m³ Wasser schüttet die Quelle einer Wasserversorgung bei Kleinstschüttung am Tag, wenn die Größtschüttung der Quelle mit 32 L/s 4-mal so hoch wie die Kleinstschüttung ist?",
+"antworten": [
+"11,500 m³",
+"28,800 m³",
+"691,200 m³",
+"2.764,800 m³",
+"6.912,000 m³"
+],
+"loesung": 3,
+"erklaerung": "Kleinstschüttung = 32 L/s : 4 = 8 L/s. Pro Tag: 8 L/s · 86.400 s = 691.200 L = 691,2 m³."
+},
+{
+"nr": 15,
+"kapitel": "Wasserversorgung",
+"frage": "Berechnen Sie für eine Gemeinde mit 3.700 Einwohnern den täglichen Spitzenbedarf an Trinkwasser (in m³/d).",
+"antworten": [
+"Qd = 106 m³",
+"Qd = 265 m³",
+"Qd = 1.058 m³",
+"Qd = 2.646 m³",
+"Qd = 10.582 m³"
+],
+"loesung": 3,
+"erklaerung": "3.700 E → Spalte 1.000 bis 5.000 E: 130 L/(E · d), fd = 2,2. Qd,max = 3.700 · 0,130 m³ · 2,2 = 1.058 m³/d.",
+"tabelle": [
+[
+"Versorgungsgebiet",
+"1.000 bis 5.000 E",
+"Kleinstadt < 20.000",
+"Mittelstadt < 100.000"
+],
+[
+"Spez. durchschnittl. Verbrauch in L/(E · d)",
+"130",
+"150",
+"190"
+],
+[
+"Spitzenfaktor fd für max. Qd",
+"2,2",
+"1,9",
+"1,8"
+],
+[
+"Spitzenfaktor fh für max. Qh",
+"5,5",
+"4,0",
+"3,0"
+]
+]
+}
+]

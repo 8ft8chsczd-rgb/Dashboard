@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Antwort zeigt die richtige Reihenfolge der Planungsstufen für eine Landesstraße?",
+"antworten": [
+"Bedarfsplanung, Vorplanung, Entwurfsplanung",
+"Bedarfsplanung, Genehmigungsplanung, Vorplanung",
+"Entwurfsplanung, Genehmigungsplanung, Vorplanung",
+"Ausführungsplanung, Genehmigungsplanung, Entwurfsplanung",
+"Bedarfsplanung, Ausführungsplanung, Entwurfsplanung"
+],
+"loesung": 1,
+"erklaerung": "Ablauf: Bedarfsplanung → Vorplanung (Linienfindung) → Entwurfsplanung → Genehmigungsplanung (Planfeststellung) → Ausführungsplanung."
+},
+{
+"nr": 2,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Die RE 2012 verfolgt mehrere Ziele. Welches Ziel gehört dazu?",
+"antworten": [
+"Sie kann bei Gestaltungsmaßnahmen an den Zufahrten angewendet werden.",
+"Sie dient zur einheitlichen Gestaltung der Entwurfsunterlagen.",
+"Sie kann den mehrstufigen Planungs- und Genehmigungsprozess bei Straßenplanungen vermeiden.",
+"Sie ist für Straßenbaumaßnahmen anderer Baulastträger und Förderstellen ungeeignet.",
+"Sie kann nur im Bundesland der Baumaßnahme angewendet werden."
+],
+"loesung": 2,
+"erklaerung": "Die RE 2012 vereinheitlicht Inhalt, Form und Darstellung der Entwurfsunterlagen im Straßenbau, unabhängig vom Baulastträger."
+},
+{
+"nr": 4,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Welches Recyclingmaterial ist für Tragschichten im Straßenbau unzulässig?",
+"antworten": [
+"Beton",
+"Asphaltgranulat",
+"Hochofenschlacke",
+"Klinker",
+"Porenbeton"
+],
+"loesung": 5,
+"erklaerung": "Porenbeton ist zu weich, saugfähig und frostempfindlich. Betonbruch, Asphaltgranulat, Schlacken und Ziegel/Klinker sind als RC-Baustoffe nach TL Gestein-StB zulässig."
+},
+{
+"nr": 5,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Asphaltart wird ohne Verdichtung eingebaut?",
+"antworten": [
+"Asphaltbeton",
+"Splittmastixasphalt",
+"Offenporiger Asphalt",
+"Gussasphalt",
+"Walzasphalt"
+],
+"loesung": 4,
+"erklaerung": "Gussasphalt ist im heißen Zustand gieß- und streichfähig und hohlraumfrei; er wird nicht gewalzt."
+},
+{
+"nr": 6,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Wonach richtet sich die Planungsgeschwindigkeit einer Landesstraße?",
+"antworten": [
+"Entwurfsklasse",
+"Bemessungsfahrzeug",
+"Topografie",
+"Besitzverhältnisse",
+"Baulastträger"
+],
+"loesung": 1,
+"erklaerung": "Nach RAL ist jeder Entwurfsklasse eine Planungsgeschwindigkeit zugeordnet (EKL 1: 110, EKL 2: 100, EKL 3: 90, EKL 4: 70 km/h)."
+},
+{
+"nr": 7,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Fahrzeuggrundmaße liegen der RAL zur Bemessung der Querschnitte zugrunde?",
+"antworten": [
+"Breite = 2,52 m / Höhe = 3,80 m",
+"Breite = 2,53 m / Höhe = 3,85 m",
+"Breite = 2,55 m / Höhe = 4,00 m",
+"Breite = 2,55 m / Höhe = 4,10 m",
+"Breite = 2,53 m / Höhe = 4,00 m"
+],
+"loesung": 3,
+"erklaerung": "Das Bemessungsfahrzeug (Lkw) ist 2,55 m breit und 4,00 m hoch; daraus ergeben sich mit Bewegungsspielräumen Verkehrsraum und lichter Raum."
+},
+{
+"nr": 8,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Wo befindet sich laut RStO das Erdplanum?",
+"antworten": [
+"Zwischen 1. Tragschicht und Decke",
+"Zwischen Oberbau und Decke",
+"Zwischen Unterbau und Untergrund",
+"Zwischen Unterbau und 1. Tragschicht des Oberbaus",
+"Zwischen Unterbau und 2. Tragschicht des Oberbaus"
+],
+"loesung": 4,
+"erklaerung": "Das Planum ist die profilgerecht hergestellte Oberfläche des Untergrunds bzw. Unterbaus; darauf liegt die unterste Tragschicht (meist Frostschutzschicht) des Oberbaus."
+},
+{
+"nr": 9,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Wozu dient das Geogitter im Straßenoberbau?",
+"antworten": [
+"Zur Stabilisierung von Tragschichten",
+"Als Durchwurzelungsschutz",
+"Zur Bodenverbesserung",
+"Als Drainage",
+"Als Ersatz von Binderschichten"
+],
+"loesung": 1,
+"erklaerung": "Geogitter verzahnen sich mit der Gesteinskörnung (Bewehrung) und erhöhen so die Tragfähigkeit von Tragschichten auf weichem Untergrund."
+},
+{
+"nr": 10,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Neigung muss das Bankett einer Landesstraße am Fahrbahnrand haben?",
+"antworten": [
+"2,5 %",
+"4,0 %",
+"6,0 %",
+"8,0 %",
+"12,0 %"
+],
+"loesung": 5,
+"erklaerung": "Bankette erhalten nach RAL 12 % Querneigung nach außen, damit Wasser rasch von der Fahrbahn weggeführt wird."
+},
+{
+"nr": 15,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Für eine Teildammschüttung wird ein Lkw mit einer maximalen Zuladung von 18 t eingesetzt. Berechnen Sie die Anzahl n der Kipper-Fahrten, wenn Böden mit hohem Steinanteil (ρ = 2500 kg/m³) eingebaut werden und der Damm eine Länge von 38 m sowie eine Querschnittsfläche von 43,5 m² hat.",
+"antworten": [
+"n = 225",
+"n = 227",
+"n = 230",
+"n = 243",
+"n = 246"
+],
+"loesung": 3,
+"erklaerung": "V = 38 m · 43,5 m² = 1653 m³; m = 1653 · 2,5 t/m³ = 4132,5 t; n = 4132,5 / 18 = 229,6 → 230 Fahrten (aufrunden)."
+}
+]

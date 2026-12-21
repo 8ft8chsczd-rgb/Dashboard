@@ -1,0 +1,170 @@
+[
+{
+"nr": 1,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Die Einzeiler für die Gehwege werden aus Granit hergestellt. Welche Aussage über die Entstehung trifft auf Granit zu?",
+"antworten": [
+"Ablagerung und Verfestigung kantiger Gesteinstrümmer",
+"Erstarrung glutflüssiger Magma",
+"Ablagerung von Muscheln",
+"Umprägung von Gesteinen in der Erdrinde durch Druck und Hitze",
+"Ablagerung und Verfestigung von Kiesen und Sanden"
+],
+"loesung": 2,
+"erklaerung": "Granit ist ein Tiefengestein (Erstarrungs- oder magmatisches Gestein): Das Magma kühlte langsam in der Erdkruste ab, deshalb ist er grobkörnig. Ablagerungen ergeben Sedimentgesteine wie Sandstein, Brekzie oder Muschelkalk, Umprägung durch Druck und Hitze ergibt metamorphe Gesteine wie Gneis."
+},
+{
+"nr": 2,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Auf einem Grundstück wird eine Geländeaufnahme durchgeführt. Welche Aussage über die möglichen Verfahren ist richtig?",
+"antworten": [
+"Beim Orthogonalverfahren werden die zu messenden Punkte auf eine gerade Messlinie (Abszisse) abgelotet.",
+"Dreiecksverfahren und Koordinatenverfahren sind identische Verfahren.",
+"Beim Koordinatenverfahren sind die unterschiedlichen Winkel zwischen den Messlinien genau zu ermitteln.",
+"Beim Polarverfahren werden die rechten Winkel mit dem Winkelprisma abgesteckt.",
+"Das Polarverfahren kann aufgrund der relativ ungenauen Winkelmessung nur in sehr eingeschränkter Weise zur Geländeaufnahme verwendet werden."
+],
+"loesung": 1,
+"erklaerung": "Orthogonalverfahren (Rechtwinkelverfahren): Die Punkte werden mit dem Winkelprisma rechtwinklig auf eine Messlinie gelotet, gemessen werden Abszisse und Ordinate. Beim Polarverfahren misst man Richtungswinkel und Strecke vom Standpunkt aus (Tachymeter). Es ist heute das Standardverfahren."
+},
+{
+"nr": 3,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für eine Pergola wird konstruktiver Holzschutz angewandt. Welche Maßnahme gehört nicht dazu?",
+"antworten": [
+"Niederschlagswasser durch ausreichendes Gefälle schnell ableiten",
+"Hirnholz durch Abdecken oder Abschrägen schützen",
+"Spritzwasserschutz einbauen",
+"Keine sichtbaren Schrauben oder Nagelverbindungen einbauen",
+"Einlassen mit Holzschutzmitteln mit der erforderlichen Eindringtiefe"
+],
+"loesung": 5,
+"erklaerung": "Konstruktiver Holzschutz hält Holz baulich trocken: Gefälle, Abdeckungen, Hirnholzschutz, Abstand zum Boden (Spritzwasser), Pfostenschuhe. Das Behandeln mit Holzschutzmitteln ist chemischer Holzschutz."
+},
+{
+"nr": 4,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Beim Blick durch ein Nivelliergerät liegt der Mittelfaden des Fadenkreuzes 15 mm über der Dezimetermarke „15“ der Nivellierlatte (E-Teilung). Welche Ablesung (in m) ist richtig?",
+"antworten": [
+"0,155 m",
+"1,050 m",
+"1,505 m",
+"1,515 m",
+"1,685 m"
+],
+"loesung": 4,
+"erklaerung": "Die Zahl „15“ auf der Latte steht für 15 dm = 1,50 m. Dazu kommen 15 mm (1,5 cm), also 1,500 + 0,015 = 1,515 m. Beim Ablesen zählt man die Zentimeterfelder der E-Teilung ab dem Dezimeterstrich und schätzt die Millimeter."
+},
+{
+"nr": 5,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "In einer Außenanlage werden unter anderem Parkstände für Behinderte ausgewiesen. Wie unterscheiden sich diese von den allgemeinen Parkständen?",
+"antworten": [
+"Die Parkstände werden mit farbigen Pflastersteinen belegt.",
+"Die Parkstände sind breiter und tiefer als normale Parkstände.",
+"Die Parkstände sind gleich tief, aber breiter als normale Parkstände.",
+"Die Parkstände werden durch Rasenstreifen einzeln getrennt.",
+"Die Parkstände unterscheiden sich nicht von den normalen Parkständen, sie werden nur entsprechend ausgeschildert."
+],
+"loesung": 3,
+"erklaerung": "Behindertenparkstände sind nach DIN 18040 und EAR mindestens 3,50 m breit (normal 2,50 m), damit der Rollstuhl neben dem Auto Platz hat. Die Tiefe bleibt mit 5,00 m gleich."
+},
+{
+"nr": 6,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Aussage über das Planum ist richtig?",
+"antworten": [
+"Es ist waagerecht und planeben anzulegen.",
+"Es muss eine Querneigung kleiner 2,5 % besitzen.",
+"Das Planum ist die verdichtete Oberfläche der Frostschutzschicht.",
+"Es muss eine Querneigung von mindestens 2,5 % besitzen.",
+"Es muss aus nichtbindigem Material hergestellt sein."
+],
+"loesung": 4,
+"erklaerung": "Das Planum ist die profilgerecht hergestellte und verdichtete Oberfläche des Untergrunds bzw. Unterbaus unter dem Oberbau. Damit Wasser abläuft, braucht es mindestens 2,5 % Querneigung, bei wasserempfindlichen Böden 4 %. Es darf auch aus bindigem Boden bestehen."
+},
+{
+"nr": 8,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Was versteht man unter dem Begriff Klinker?",
+"antworten": [
+"Klinker ist ein (bis zur Sinterung) hartgebrannter Ziegel aus Ton mit Lehm und Sandanteilen.",
+"Klinker ist ein hartgebranntes Schlickgestein (700 °C).",
+"Klinker ist die Bezeichnung für einen Betonverbundstein aus Holland.",
+"Klinker ist ein Betonrecyclingprodukt.",
+"Klinker ist ein Baustoff, der viel Wasser aufnimmt und daher nicht frostbeständig ist."
+],
+"loesung": 1,
+"erklaerung": "Klinker wird bei rund 1100–1300 °C bis zur Sinterung gebrannt. Dabei schließen sich die Poren, er nimmt kaum Wasser auf und ist deshalb frostbeständig und sehr hart. Pflasterklinker ist in DIN EN 1344 geregelt."
+},
+{
+"nr": 9,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "In einer Außenanlage werden unter anderem Solitärbäume gepflanzt. Was versteht man darunter?",
+"antworten": [
+"Solitärbäume nennt man die Bäume einer Allee.",
+"Solitärbäume sind Bäume, die immer paarweise gepflanzt werden.",
+"Solitärbäume sind Bäume einer Rasterpflanzung.",
+"Solitärbäume sind einzeln stehende Bäume mit markanter Erscheinung.",
+"Solitärbäume bilden immer eine Reihe mit kurzem Pflanzabstand."
+],
+"loesung": 4,
+"erklaerung": "Solitär heißt „allein stehend“. Solitärbäume stehen frei und wirken durch ihre Form. In der Baumschule sind Solitäre besonders oft verpflanzte Gehölze mit großem Standraum und gleichmäßiger Krone."
+},
+{
+"nr": 10,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Wie viel Liter Wasser müssen von einer 1500 m² großen Fläche bei 3 mm Niederschlag und einem Abflussbeiwert von 0,7 abgeleitet werden?",
+"antworten": [
+"32 Liter",
+"215 Liter",
+"315 Liter",
+"500 Liter",
+"3150 Liter"
+],
+"loesung": 5,
+"erklaerung": "1 mm Niederschlag entspricht 1 l/m². Also: 1500 m² · 3 l/m² · 0,7 = 3150 Liter."
+},
+{
+"nr": 13,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Ein Betonfundament wird aus Beton C16/20, F1 hergestellt. Was bedeutet dabei die Bezeichnung F1?",
+"antworten": [
+"Frostwiderstandsklasse 1",
+"Konsistenzbereich steif",
+"Hohe Widerstandsfähigkeit gegen Tausalz",
+"Expositionsklasse F1",
+"Frühfester Beton"
+],
+"loesung": 2,
+"erklaerung": "F1 bis F6 sind Konsistenzklassen nach dem Ausbreitmaß. F1 = steif (≤ 340 mm), F3 = weich. Frost und Tausalz werden über die Expositionsklassen XF1 bis XF4 angegeben."
+},
+{
+"nr": 14,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Was versteht man unter dem Begriff Heister?",
+"antworten": [
+"Einen halbhohen Busch mit Stamm und Kronenausbildung",
+"Ein baumartig wachsendes, auf voller Stammlänge mit Ästen bewachsenes Gehölz",
+"Ein Gehölz, dessen Stamm in der unteren Hälfte frei von Ästen und Zweigen ist",
+"Ein Gehölz ohne Stammausbildung",
+"Ein Kriechgehölz"
+],
+"loesung": 2,
+"erklaerung": "Heister sind junge Bäume mit durchgehendem Leittrieb, die von unten bis oben seitlich beastet (garniert) sind. Hochstämme haben einen astfreien Stamm mit Krone, Sträucher keinen Stamm."
+},
+{
+"nr": 15,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Für die Begrünung einer Pergola können verschiedene Pflanzen verwendet werden. Welche der aufgeführten Pflanzen benötigt kein Rankgerüst?",
+"antworten": [
+"Geißblatt",
+"Knöterich",
+"Efeu",
+"Clematis (Waldrebe)",
+"Kletterrose"
+],
+"loesung": 3,
+"erklaerung": "Efeu ist ein Selbstklimmer und hält sich mit Haftwurzeln fest. Schlinger (Geißblatt, Knöterich), Ranker (Clematis) und Spreizklimmer (Kletterrose) brauchen Kletterhilfen."
+}
+]

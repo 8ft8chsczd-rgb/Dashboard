@@ -1,0 +1,86 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Aussage trifft auf die Genehmigungsplanung zu?",
+"antworten": [
+"Die Unterlagen für die Genehmigungsplanung werden im Maßstab 1:5000 erstellt.",
+"Die Planungsstufe der Genehmigungsplanung schließt mit den Unterlagen der Voruntersuchungen ab.",
+"Im Genehmigungsverfahren werden die Auflagen und Regelungen aus dem Planfeststellungsbeschluss eingearbeitet.",
+"In der Genehmigungsplanung wird der Vorentwurf weiterentwickelt und für das Planfeststellungsverfahren zum Feststellungsentwurf ergänzt.",
+"Die Planungsstufe der Genehmigungsplanung ist nur für Autobahnen nötig."
+],
+"loesung": 4,
+"erklaerung": "Planungsstufen: Vorplanung (Voruntersuchung, Linienbestimmung) → Entwurfs-/Genehmigungsplanung (Feststellungsentwurf, Planfeststellung) → Ausführungsplanung, in der die Auflagen des Beschlusses umgesetzt werden."
+},
+{
+"nr": 6,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Aussage trifft auf den seitlichen Bewegungsspielraum zu?",
+"antworten": [
+"Er beinhaltet den Randstreifen und das Bankett.",
+"Er ist nur bei Straßen mit Schwerlastverkehr nötig.",
+"Er setzt sich aus den oberen und seitlichen Sicherheitsräumen zusammen.",
+"Er dient als Arbeitsraum für den Straßenbetriebsdienst.",
+"Er wird zum Ausgleich von Fahr- und Lenkungenauigkeiten benötigt."
+],
+"loesung": 5,
+"erklaerung": "Bewegungsspielräume nehmen Fahrungenauigkeiten auf; zusammen mit dem Bemessungsfahrzeug bilden sie den Verkehrsraum. Sicherheitsräume liegen außerhalb davon."
+},
+{
+"nr": 8,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Von einem Standpunkt S aus werden die Punkte P1, P2 und P3 jeweils über einen Winkel (φ1, φ2, φ3) gegenüber einer Anschlussrichtung zum Festpunkt F und über die gemessene Strecke bestimmt. Wie wird diese Lagemessung bezeichnet?",
+"antworten": [
+"Polygonzug",
+"Längsnivellement",
+"Höhenmessung",
+"Punktaufnahme",
+"Polarverfahren"
+],
+"loesung": 5,
+"erklaerung": "Polarverfahren: Richtung (Winkel) und Strecke vom Standpunkt aus. Beim Orthogonalverfahren werden Abszisse und Ordinate zu einer Messlinie gemessen."
+},
+{
+"nr": 9,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Wie wird eine öffentliche Ausschreibung bekannt gemacht?",
+"antworten": [
+"Durch Anschreiben einzelner Betriebe",
+"Durch Aufnahme in den Betonkalender",
+"Durch Ausschreibung in der VOB",
+"Durch Ausschreibung in der Fachpresse oder Tageszeitung",
+"Durch Aushang bei der zuständigen Regierung"
+],
+"loesung": 4,
+"erklaerung": "Öffentliche Ausschreibungen werden für einen unbeschränkten Bieterkreis bekannt gemacht: Tageszeitungen, Fachblätter, Ausschreibungsportale. Das Anschreiben ausgewählter Firmen kennzeichnet die beschränkte Ausschreibung."
+},
+{
+"nr": 13,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Aussage über die Zusammensetzung von Splittmastixasphalt ist zutreffend?",
+"antworten": [
+"Mischgut mit niedrigem Splittgehalt",
+"Mischgut mit niedrigem Anteil der gröbsten Korngruppe",
+"Mischgut mit großem Anteil mittlerer Körnung",
+"Mischgut mit hohem Bitumengehalt und stabilisierenden Zusätzen",
+"Mischgut mit der Korngröße 16/32"
+],
+"loesung": 4,
+"erklaerung": "SMA besteht aus einem Splittgerüst (hoher Grobkornanteil, Ausfallkörnung), dessen Hohlräume mit bitumenreichem Mastix gefüllt sind; Faserstoffe verhindern das Ablaufen des Bindemittels."
+},
+{
+"nr": 14,
+"kapitel": "Erdbau & Boden",
+"frage": "Worüber gibt der Proctorversuch Aufschluss?",
+"antworten": [
+"Verdichtbarkeit von Untergrund bzw. Unterbau bezogen auf seinen Wassergehalt",
+"Verdichtungsmaß der hydraulisch gebundenen Tragschichten",
+"Erreichbarkeit des Ev2-Moduls bei hohem Wassergehalt",
+"Kornzusammensetzung bei nichtbindigen Böden",
+"Kornzusammensetzung bei bindigen Böden"
+],
+"loesung": 1,
+"erklaerung": "Der Proctorversuch ermittelt die größte erreichbare Trockendichte und den optimalen Wassergehalt eines Bodens."
+}
+]

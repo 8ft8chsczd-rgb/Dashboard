@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "Welche Aussage über die Ausbildungsvergütung ist richtig?",
+"antworten": [
+"Sie ist abhängig von der Leistung des Auszubildenden.",
+"Sie muss mit fortschreitender Dauer der Berufsausbildung erhöht werden.",
+"Sie muss nach der Probezeit erhöht werden.",
+"Sie ist für alle Ausbildungsberufe gleich hoch.",
+"Sie ist am ersten Arbeitstag des Monats im Voraus zu zahlen."
+],
+"loesung": 2,
+"erklaerung": "§ 17 BBiG: Die Vergütung muss angemessen sein und mindestens jährlich ansteigen; sie ist spätestens am letzten Arbeitstag des Monats zu zahlen."
+},
+{
+"nr": 2,
+"kapitel": "Berufsausbildung",
+"frage": "Welche Pflichten hat der Auszubildende während der Berufsausbildung?",
+"antworten": [
+"Er muss allen Weisungen der Kolleginnen und Kollegen folgen.",
+"Er muss bei Terminarbeiten Überstunden machen.",
+"Er muss Wechselschicht arbeiten, wenn es erforderlich ist.",
+"Er muss die übertragenen Arbeiten sorgfältig ausführen.",
+"Er muss die erforderlichen Werkzeuge selbst kaufen."
+],
+"loesung": 4,
+"erklaerung": "Pflichten nach § 13 BBiG: Lernpflicht, sorgfältige Ausführung übertragener Aufgaben, Teilnahme an Berufsschule, Weisungen von Weisungsberechtigten befolgen. Ausbildungsmittel stellt der Betrieb kostenlos."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsschutz",
+"frage": "Welche Pflicht hat der Arbeitgeber im Rahmen des Arbeitsverhältnisses gegenüber den Arbeitnehmern?",
+"antworten": [
+"Er muss allen Arbeitnehmern das gleiche Entgelt zahlen.",
+"Er muss allen Arbeitnehmern Fahrgeldzuschüsse zahlen.",
+"Er muss allen Arbeitnehmern an den Arbeitstagen eine warme Mahlzeit bieten.",
+"Er muss die Arbeitsschutz- und Unfallverhütungsvorschriften beachten.",
+"Er muss allen Arbeitnehmern die Möglichkeit zur Leistung von Überstunden bieten."
+],
+"loesung": 4,
+"erklaerung": "Aus der Fürsorgepflicht folgt, dass der Arbeitgeber Leben und Gesundheit der Beschäftigten schützen muss (ArbSchG, DGUV-Vorschriften)."
+},
+{
+"nr": 4,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Welche Aussage zur Probezeit eines Arbeitsverhältnisses ist richtig?",
+"antworten": [
+"Es wird kein Urlaubsanspruch erworben.",
+"Die Bezahlung kann bis zu 20 Prozent unter dem vereinbarten Lohn liegen.",
+"Das Arbeitszeitgesetz gilt nicht.",
+"Der Vertrag kann unter erleichterten Bedingungen gekündigt werden.",
+"Tarifverträge sind in dieser Zeit nicht anzuwenden."
+],
+"loesung": 4,
+"erklaerung": "In der Probezeit (max. 6 Monate) gilt eine verkürzte Kündigungsfrist von zwei Wochen; alle übrigen Arbeitnehmerrechte gelten voll."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche der aufgeführten Vereinbarungen entspricht dem Bundesurlaubsgesetz (BUrlG)?",
+"antworten": [
+"Im Kalenderjahr gibt es 24 Werktage Urlaub.",
+"Der Zeitpunkt des Urlaubs richtet sich allein nach den betrieblichen Erfordernissen.",
+"Im Kalenderjahr nicht genommener Urlaub ist bis zum 31. Januar des Folgejahres zu nehmen.",
+"Krankheitsbedingte Arbeitsunfähigkeit im Urlaub wird auf den Urlaub angerechnet.",
+"Für die Zeit des Urlaubs wird kein Entgelt gezahlt."
+],
+"loesung": 1,
+"erklaerung": "Mindesturlaub 24 Werktage (§ 3 BUrlG). Übertragener Urlaub muss bis 31. März genommen werden; Urlaubswünsche des Arbeitnehmers sind zu berücksichtigen."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Was wird in einem Entgelttarifvertrag (Lohntarifvertrag) geregelt?",
+"antworten": [
+"Zeitpunkt der Entgeltzahlung",
+"Mindesthöhe der Entgelte",
+"Beginn und Ende der Arbeitszeiten",
+"Urlaubsdauer",
+"Beiträge zur Krankenversicherung"
+],
+"loesung": 2,
+"erklaerung": "Entgelttarifverträge legen Löhne, Gehälter und Ausbildungsvergütungen fest (meist kurze Laufzeit). Arbeitszeit und Urlaub stehen im Manteltarifvertrag."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Der Arbeitgeber will Beginn und Ende der täglichen Arbeitszeit neu regeln. Welches Recht hat der Betriebsrat in diesem Fall?",
+"antworten": [
+"Der Betriebsrat hat in dieser Angelegenheit ein Mitbestimmungsrecht.",
+"Der Betriebsrat muss vom Arbeitgeber lediglich informiert werden.",
+"Der Betriebsrat muss vom Arbeitgeber gehört werden.",
+"Der Betriebsrat entscheidet allein.",
+"Der Betriebsrat hat kein Mitwirkungs- oder Mitbestimmungsrecht."
+],
+"loesung": 1,
+"erklaerung": "Lage der Arbeitszeit ist eine soziale Angelegenheit nach § 87 BetrVG; ohne Zustimmung des Betriebsrats (oder Spruch der Einigungsstelle) geht es nicht."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Ein Betrieb hat 280 Mitarbeiter. Die Geschäftsführung plant die Einführung von Bandarbeit (Betriebsänderung). Mit wem muss sich die Geschäftsführung beraten?",
+"antworten": [
+"Mit der Industrie- und Handelskammer",
+"Mit dem Arbeitgeberverband",
+"Mit den Gewerkschaften",
+"Mit dem gewählten Betriebsrat",
+"Mit dem Bundesministerium für Arbeit und Soziales"
+],
+"loesung": 4,
+"erklaerung": "Bei Betriebsänderungen in Betrieben mit mehr als 20 Arbeitnehmern muss der Arbeitgeber den Betriebsrat rechtzeitig unterrichten und mit ihm beraten (§ 111 BetrVG)."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Welche Aussage zur beruflichen Fortbildung ist richtig?",
+"antworten": [
+"Sie soll die berufliche Handlungsfähigkeit erhalten und erweitern.",
+"Sie wird nur in den Berufsschulen durchgeführt.",
+"Sie ist nur ab dem 25. Lebensjahr möglich und bis zum 45. Lebensjahr sinnvoll.",
+"Sie erfordert die allgemeine Hochschulreife.",
+"Sie endet stets mit einer Prüfung bei der Industrie- und Handelskammer (IHK)."
+],
+"loesung": 1,
+"erklaerung": "§ 1 BBiG: Fortbildung soll berufliche Handlungsfähigkeit erhalten, anpassen, erweitern oder einen Aufstieg ermöglichen (z. B. Techniker, Meister)."
+},
+{
+"nr": 10,
+"kapitel": "Sozialversicherung",
+"frage": "Ein Arbeitsloser bezieht Arbeitslosengeld I (ALG I). Welche Aussage über die gesetzliche Krankenversicherung ist richtig?",
+"antworten": [
+"Arbeitslose müssen sich selbst privat versichern.",
+"Der ehemalige Arbeitgeber muss den Beitrag drei Wochen lang weiterzahlen.",
+"Arbeitslose werden automatisch Mitglied einer Betriebskrankenkasse.",
+"Die Bundesagentur für Arbeit zahlt die Beiträge.",
+"Mit Beginn der Arbeitslosigkeit erlischt die Mitgliedschaft in der gesetzlichen Krankenversicherung."
+],
+"loesung": 4,
+"erklaerung": "Bezieher von ALG I bleiben in ihrer Krankenkasse pflichtversichert; die Beiträge trägt die Bundesagentur für Arbeit."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage zur gesetzlichen Pflegeversicherung ist richtig?",
+"antworten": [
+"Die Leistungen sind abhängig vom Pflegegrad.",
+"Der Arbeitgeber zahlt 100 Prozent der Beiträge.",
+"Der Arbeitnehmer zahlt 100 Prozent der Beiträge.",
+"Die Agentur für Arbeit ist Träger der Pflegeversicherung.",
+"Alle Arbeitnehmer sind freiwillig versichert."
+],
+"loesung": 1,
+"erklaerung": "Pflegebedürftige werden in Pflegegrade 1 bis 5 eingestuft; danach richten sich die Leistungen. Träger sind die Pflegekassen bei den Krankenkassen."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Wer überweist für Arbeitnehmer die Sozialversicherungsbeiträge an die gesetzliche Krankenversicherung?",
+"antworten": [
+"Der Arbeitnehmer selbst",
+"Die Agentur für Arbeit",
+"Der Arbeitgeber",
+"Das Finanzamt",
+"Der Arbeitgeber und der Arbeitnehmer"
+],
+"loesung": 3,
+"erklaerung": "Der Arbeitgeber behält den Arbeitnehmeranteil ein und überweist den Gesamtsozialversicherungsbeitrag an die Krankenkasse (Einzugsstelle)."
+},
+{
+"nr": 13,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Ein Auszubildender zahlt keine Lohnsteuer. Welcher Grund liegt vor?",
+"antworten": [
+"Er ist noch nicht volljährig.",
+"Er zahlt stattdessen Sozialabgaben.",
+"Die Ausbildungsvergütung ist niedriger als der Grundfreibetrag.",
+"Er befindet sich noch in der Probezeit.",
+"Der Arbeitgeber zahlt für Auszubildende die Lohnsteuer."
+],
+"loesung": 3,
+"erklaerung": "Lohnsteuer fällt erst an, wenn das zu versteuernde Einkommen den Grundfreibetrag übersteigt; Alter oder Probezeit spielen keine Rolle."
+},
+{
+"nr": 14,
+"kapitel": "Sozialversicherung",
+"frage": "Welches Ziel hat das Netz der sozialen Sicherung in der Bundesrepublik Deutschland?",
+"antworten": [
+"Ausgleich der unterschiedlichen Einkommen der Erwerbstätigen",
+"Schutz vor allen erdenklichen Lebensrisiken",
+"Sicherung einer menschenwürdigen Existenz bei persönlicher oder beruflicher Notlage",
+"Ersatz der individuellen Vorsorge durch staatliche Leistungen",
+"Humanisierung privatwirtschaftlicher Erwerbsverhältnisse"
+],
+"loesung": 3,
+"erklaerung": "Der Sozialstaat (Art. 20 GG) sichert in Notlagen wie Krankheit, Arbeitslosigkeit oder Alter das Existenzminimum; private Vorsorge bleibt nötig."
+},
+{
+"nr": 15,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Wodurch unterscheiden sich die Rechtsformen der Unternehmen?",
+"antworten": [
+"Durch die Pflicht, einen Betriebsrat einzurichten",
+"Durch die Fertigungsart der Produkte",
+"Durch die unterschiedlichen Haftungsregelungen",
+"Durch die Wahl des Standorts",
+"Durch die Anzahl der Beschäftigten"
+],
+"loesung": 3,
+"erklaerung": "Rechtsformen unterscheiden sich vor allem in Haftung, Kapitalaufbringung, Geschäftsführung und Gewinnverteilung."
+},
+{
+"nr": 16,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Fall wird der Produktionsfaktor Arbeit teilweise durch den Faktor Kapital ersetzt?",
+"antworten": [
+"Das Betriebskapital wird zur Schaffung neuer Arbeitsplätze erhöht.",
+"Die Bandgeschwindigkeit wird erhöht.",
+"Die Entgelte werden erhöht.",
+"Schichtarbeit wird eingeführt.",
+"Die Produktion wird automatisiert."
+],
+"loesung": 5,
+"erklaerung": "Bei der Automatisierung übernehmen Maschinen (Sachkapital) Tätigkeiten, die vorher Menschen ausgeführt haben (Substitution)."
+},
+{
+"nr": 17,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Ein Arbeitnehmer freut sich über eine Erhöhung seines Nettoarbeitsentgelts um 2,0 Prozent. Die Inflationsrate beträgt 3,0 Prozent. Welche Auswirkungen hat das auf seinen Reallohn?",
+"antworten": [
+"Der Reallohn steigt um 1,0 Prozent.",
+"Der Reallohn steigt um 2,0 Prozent.",
+"Der Reallohn sinkt um 1,0 Prozent.",
+"Der Reallohn sinkt um 2,0 Prozent.",
+"Der Reallohn bleibt gleich."
+],
+"loesung": 3,
+"erklaerung": "Reallohn ≈ Nominallohnänderung − Inflationsrate = 2 % − 3 % = −1 %: Die Kaufkraft sinkt."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Rechtsgeschäft kann eine 17-Jährige ohne Zustimmung ihrer gesetzlichen Vertreter rechtswirksam vornehmen?",
+"antworten": [
+"Ratenkauf einer Stereoanlage",
+"Abschluss eines Mietvertrags",
+"Abschluss eines Berufsausbildungsvertrags",
+"Annahme eines Laptops als Geschenk",
+"Aufnahme eines Darlehens"
+],
+"loesung": 4,
+"erklaerung": "Beschränkt Geschäftsfähige (7 bis 17 Jahre) können Geschäfte, die ihnen lediglich einen rechtlichen Vorteil bringen (Schenkung), allein abschließen (§ 107 BGB)."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Kunde holt eine bestellte Ware nicht rechtzeitig beim Lieferanten ab. Welche Vertragsstörung liegt hier vor?",
+"antworten": [
+"Schlechtleistung",
+"Zahlungsverzug",
+"Lieferungsverzug",
+"Annahmeverzug",
+"Schuldnerverzug"
+],
+"loesung": 4,
+"erklaerung": "Nimmt der Käufer die ordnungsgemäß angebotene Ware nicht ab, gerät er in Annahmeverzug (Gläubigerverzug)."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein 18-Jähriger schließt einen Handyvertrag mit zwei Jahren Laufzeit ab. Bei welcher Einrichtung kann der Händler Informationen über die Kreditwürdigkeit des Kunden erhalten?",
+"antworten": [
+"Agentur für Arbeit",
+"Industrie- und Handelskammer (IHK)",
+"Berufsgenossenschaft",
+"Wirtschaftsauskunftei (z. B. Schufa, Creditreform)",
+"Kreditinstitut"
+],
+"loesung": 4,
+"erklaerung": "Auskunfteien wie die Schufa speichern Daten zum Zahlungsverhalten; Banken dürfen wegen des Bankgeheimnisses keine Auskunft geben."
+},
+{
+"nr": 21,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen einen Pizza-Lieferservice gründen und müssen sich für eine Rechtsform entscheiden. Wonach richtet sich die Wahl der Rechtsform?",
+"antworten": [
+"Nach der Rechtsform der Konkurrenz",
+"Nach der Höhe des angestrebten Jahresgewinns",
+"Nach dem Umfang der Haftung",
+"Nach der Einwohnerzahl des Standorts",
+"Nach der Branche"
+],
+"loesung": 3,
+"erklaerung": "Wichtigstes Kriterium ist die Haftung (persönlich unbeschränkt oder auf das Gesellschaftsvermögen beschränkt), daneben Kapitalbedarf und Leitungsbefugnis."
+},
+{
+"nr": 22,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Warum fördert der Staat Existenzgründungen?",
+"antworten": [
+"Er möchte den Wettbewerb schwächen.",
+"Er möchte Arbeitsplätze schaffen.",
+"Er möchte den Krankenkassen mehr Mitglieder verschaffen.",
+"Er möchte die Konjunktur dämpfen.",
+"Er möchte das Kapital in Arbeitnehmerhänden vergrößern."
+],
+"loesung": 2,
+"erklaerung": "Neue Unternehmen schaffen Arbeitsplätze, Innovation und Wettbewerb."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Existenzgründer entscheiden sich häufig dafür, benötigte Anlagen zu leasen, statt zu kaufen. Welchen Vorteil haben sie davon?",
+"antworten": [
+"Sie müssen nicht sofort den gesamten Kaufpreis der Anlage aufbringen.",
+"Sie werden mit der ersten Leasingrate Eigentümer der Anlage.",
+"Der Leasinggeber trägt das gesamte Risiko, wenn mit der Anlage nicht produziert werden kann.",
+"Sie können die Anlage am Ende der Vertragslaufzeit zum Neuwert erwerben.",
+"Die Anlage wird auf das Mindestgründungskapital angerechnet."
+],
+"loesung": 1,
+"erklaerung": "Leasing schont die Liquidität: Statt des Kaufpreises werden laufende Raten gezahlt. Eigentümer bleibt der Leasinggeber."
+},
+{
+"nr": 24,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welcher Faktor ist bei der Wahl des Standorts für das Verteilzentrum eines Paketdienstleisters von großer Bedeutung?",
+"antworten": [
+"Angebot an hochqualifizierten Arbeitskräften",
+"Konkurrenz",
+"Kundenparkplätze",
+"Verkehrsanbindung",
+"Kaufkraft der Bevölkerung"
+],
+"loesung": 4,
+"erklaerung": "Ein Logistikzentrum braucht schnelle Anbindung an Autobahnen, Schiene oder Flughafen."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Zahlreiche Unternehmen der Textilindustrie lassen im Ausland produzieren. Welcher Standortfaktor war ein Hauptgrund für diese Entscheidung?",
+"antworten": [
+"Niedrige Löhne",
+"Gute Infrastruktur",
+"Modernes Verkehrssystem",
+"Besseres Gesundheitssystem",
+"Gutes Schulsystem"
+],
+"loesung": 1,
+"erklaerung": "Textilproduktion ist lohnintensiv; deshalb sind niedrige Lohnkosten der wichtigste Standortfaktor."
+}
+]

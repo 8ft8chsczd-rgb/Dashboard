@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Aussage zum Erdplanum befestigter Flächen ist richtig?",
+"antworten": [
+"Das Erdplanum muss eine Querneigung kleiner als 2,5 % haben.",
+"Das Erdplanum muss aus nichtbindigem Material hergestellt werden.",
+"Beim Erdplanum ist eine Sollabweichung von bis zu 10 cm zulässig.",
+"Das Erdplanum ist profilgerecht und eben herzustellen.",
+"Das Erdplanum ist die verdichtete Oberfläche der Frostschutzschicht."
+],
+"loesung": 4,
+"erklaerung": "Das Erdplanum ist die Oberfläche des Untergrunds bzw. Unterbaus. Es muss profilgerecht, eben und tragfähig verdichtet sein und mindestens 2,5 % Querneigung haben (wasserempfindliche Böden 4 %). Die zulässige Abweichung von der Sollhöhe liegt nur bei wenigen Zentimetern (etwa ± 3 cm)."
+},
+{
+"nr": 2,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Aufgabe erfüllt die kapillarbrechende Schicht im Oberbau einer Pflasterfläche?",
+"antworten": [
+"Sie verhindert das Versickern von Oberflächenwasser über die gesamte Breite des Planums.",
+"Sie korrigiert die Unebenheiten der Bettung.",
+"Sie verhindert das Aufsteigen von Bodenfeuchtigkeit.",
+"Sie nimmt horizontale Kräfte auf.",
+"Sie verhindert das Eindringen von Bettungsmaterial in die Tragschicht."
+],
+"loesung": 3,
+"erklaerung": "Grobkörniges, feinkornarmes Material unterbricht die Kapillaren, sodass Wasser nicht aus dem Untergrund in den Oberbau hochsteigt (Frostschutz)."
+},
+{
+"nr": 3,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "In Parkanlagen werden zur Überwindung der Höhenunterschiede Freitreppen verwendet. Welche Aussage zu diesen Treppen ist richtig?",
+"antworten": [
+"Zur Berechnung des Steigungsverhältnisses wird, bezogen auf die ältere Besuchergeneration im Park, ausschließlich die Bequemlichkeitsformel angewandt.",
+"Bei öffentlichen Freitreppen beträgt die Mindeststeigung 16 cm.",
+"Diese Freitreppen benötigen grundsätzlich keine eigenen Fundamente.",
+"Bei Freitreppen beträgt die Geländerhöhe wegen des geringen Höhenunterschieds von Stufe zu Stufe maximal 80 cm.",
+"Bei Freitreppen ist die Bauhöhe wegen der Auftrittslängsneigung größer als die Summe der Steigungshöhen."
+],
+"loesung": 5,
+"erklaerung": "Auftritte von Freitreppen erhalten ein Gefälle von etwa 1–2 % nach vorn, damit Wasser abläuft. Dieses Gefälle muss bei der Höhenberechnung zusätzlich berücksichtigt werden. Für das Steigungsverhältnis nutzt man vor allem die Schrittmaßregel 2s + a = 63–65 cm. Freitreppen brauchen ein frostsicheres Fundament, Geländer sind in der Regel 90–110 cm hoch."
+},
+{
+"nr": 4,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für Einzelfundamente an Spielgeräten wird Beton C16/20 eingebaut. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Die Korngröße der Gesteinskörnung liegt aufgrund der geringen Fundamentabmessung zwischen 16 mm und 20 mm.",
+"Der erhärtete Beton muss eine Dichte von 16 kg/dm³ bis 20 kg/dm³ erreichen.",
+"Die Mindestdruckfestigkeit am Würfel beträgt 20 N/mm².",
+"Das Ausbreitmaß liegt zwischen 16 cm und 20 cm.",
+"Der Abbindevorgang dauert 16 h, nach 20 h darf ausgeschalt werden."
+],
+"loesung": 3,
+"erklaerung": "C16/20 ist die Druckfestigkeitsklasse: 16 N/mm² charakteristische Festigkeit am Zylinder, 20 N/mm² am Würfel (150 mm Kantenlänge), jeweils nach 28 Tagen. Normalbeton hat eine Rohdichte von etwa 2,0–2,6 kg/dm³."
+},
+{
+"nr": 5,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Was versteht man unter einem Retentionsbecken?",
+"antworten": [
+"Bei Starkregen wird Oberflächenwasser von Dächern oder befestigten Flächen im Retentionsbecken gesammelt und langsam an das öffentliche Netz abgegeben.",
+"Das Retentionsbecken dient zur Anzucht von Mikroorganismen für Pflanzenkläranlagen.",
+"Das Retentionsbecken ist ein Regenklärbecken zur Nutzung in privaten Anlagen.",
+"Das Retentionsbecken ist ein Wasserrückhaltebecken in Form eines Teichs oder Biotops.",
+"Das Retentionsbecken ist ein Regenüberlaufbecken zur Aufbereitung des Niederschlagswassers für den häuslichen Gebrauch."
+],
+"loesung": 1,
+"erklaerung": "Retention bedeutet Rückhaltung. Das Retentionsbecken (z. B. eine Zisterne mit Drosselablauf oder ein Rückhalteraum) puffert Starkregen und gibt das Wasser gedrosselt ab. So wird das Kanalnetz entlastet. Es kann als Teich gestaltet sein, muss es aber nicht."
+},
+{
+"nr": 7,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Eine Natursteinmauer wird aus Kalkstein errichtet. Zu welcher Gesteinsart zählt das Material?",
+"antworten": [
+"Sedimentgestein",
+"Tiefengestein",
+"Erstarrungsgestein",
+"Metamorphes Gestein",
+"Umwandlungsgestein"
+],
+"loesung": 1,
+"erklaerung": "Kalkstein entsteht durch Ablagerung von Kalkschalen und -schlamm im Meer, er ist also ein Sediment- (Ablagerungs-)Gestein, genauso wie Sandstein. Granit ist ein Tiefengestein (Erstarrungsgestein), Marmor das metamorphe (Umwandlungs-)Gestein aus Kalkstein."
+},
+{
+"nr": 8,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Welche Aussage zur Kiestraufe am Gebäude ist richtig?",
+"antworten": [
+"Die Kiestraufe ist eine Auffüllung aus bindigem, stark verdichtetem Boden unmittelbar an der Hausfront, um die Wasserdurchlässigkeit zu reduzieren.",
+"Die Kiestraufe ist ein Kiesstreifen, der Oberflächenwasser rasch versickern lässt.",
+"Der Kies hat eine Körnung von 0/8 mm, womit die Wasserdurchlässigkeit erhöht wird.",
+"Bei einer Kiestraufe wird ein Rasenbordstein unmittelbar an die Hauswand gestellt, die Kiesschicht trennt dann Rasenbord und Pflasterfläche.",
+"Eine Kiestraufe ist notwendig, wenn Pflasterflächen unmittelbar an die Gebäudewand anschließen."
+],
+"loesung": 2,
+"erklaerung": "Die Kiestraufe ist ein etwa 30–50 cm breiter Streifen aus grobem Kies (z. B. 16/32) entlang der Fassade. Tropf- und Spritzwasser versickert schnell, die Fassade bleibt sauber und trocken. Feinkorn 0/8 wäre dafür zu dicht."
+},
+{
+"nr": 9,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Welche Aussage zu Verblendmauerwerk ist richtig?",
+"antworten": [
+"Verblendmauerwerk ist eine Mauerwerkskonstruktion aus einem Stützmauerwerk, z. B. Stahlbeton oder künstliche Steine, und einer Mauerstein-Außenschale, z. B. aus Naturstein.",
+"Zementmörtel der Mörtelgruppe III ist für das Vermauern von Verblendschalen zwingend erforderlich.",
+"Frostschutzmittel im Mörtel oder im Beton sind für Verblendmauerwerk zulässig, um ein schnelleres Abbinden zu erreichen.",
+"Die Vorsatzschale steht frei vor dem Stützmauerwerk und wird unten durch das Fundament bzw. oben durch die Abdeckung im Lot gehalten.",
+"Hinterlüftete Verblendmauerwerke durchfeuchten stark unter Witterungseinfluss, wodurch sich immer wieder Ausblühungen zeigen."
+],
+"loesung": 1,
+"erklaerung": "Beim Verblendmauerwerk übernimmt ein tragender Kern, z. B. Beton, die Last. Davor wird eine sichtbare Schale aus Naturstein oder Klinker gesetzt und mit Ankern am Kern befestigt. Frostschutzmittel sind unzulässig, und die Schale muss verankert werden, sie steht nicht frei."
+},
+{
+"nr": 10,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Welche Vorteile bietet ein Gründach gegenüber einem herkömmlichen Dach?",
+"antworten": [
+"Beim Gründach wird der Wasserabfluss des Niederschlagswassers erhöht.",
+"Beim Gründach wird die Kanalisation durch größere Abflussmengen belastet.",
+"Beim Gründach besteht durch die Verdunstung eine Gefahr der Überhitzung.",
+"Beim Gründach wird durch die Begrünung die Staubbindung unterbunden.",
+"Beim Gründach wird durch die Begrünung der CO₂-O₂-Austausch erhöht."
+],
+"loesung": 5,
+"erklaerung": "Die Pflanzen auf dem Gründach nehmen CO₂ auf und geben Sauerstoff ab. Außerdem binden sie Staub, kühlen durch Verdunstung und halten Regenwasser zurück, sodass weniger und verzögert abfließt."
+},
+{
+"nr": 11,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Zu welcher Entwässerungsart gehört eine Entwässerungsrinne, z. B. eine Kastenrinne mit Schlitzaufsatz zwischen Vorplatz und Gebäudezugang?",
+"antworten": [
+"Schlitzentwässerung",
+"Linienentwässerung",
+"Hofentwässerung",
+"Punktentwässerung",
+"Horizontalentwässerung"
+],
+"loesung": 2,
+"erklaerung": "Rinnen nehmen das Wasser auf ihrer ganzen Länge auf, das ist Linienentwässerung (z. B. Kasten-, Schlitz- oder Muldenrinnen). Bei der Punktentwässerung fließt das Wasser zu einzelnen Abläufen (Hofablauf, Gully), wofür die Fläche in Gefällekehlen geneigt sein muss."
+}
+]

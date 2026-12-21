@@ -1,0 +1,226 @@
+[
+{
+"nr": 1,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage über den Berechnungsregen ist richtig?",
+"antworten": [
+"Als Berechnungsregen bezeichnet man die der Querschnittsbemessung der Kanäle zugrunde gelegte Regenspende.",
+"Der Berechnungsregen gibt die Häufigkeit der Überstauungen in einem Kanalnetz an.",
+"Der Berechnungsregen gibt die Regendauer und die Regenhäufigkeit an.",
+"Als Berechnungsregen bezeichnet man den Teil des Regens, der in den Kanal abfließt.",
+"Der Berechnungsregen ist die Regenhöhe, die in der Zeiteinheit von einer Minute entsteht."
+],
+"loesung": 1,
+"erklaerung": "Der Berechnungsregen r(D,n) in l/(s·ha) ist die Bemessungsgröße für Regen- und Mischwasserkanäle. Der abfließende Anteil wird über den Abflussbeiwert erfasst."
+},
+{
+"nr": 2,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Was versteht man unter einer Kanalhaltung?",
+"antworten": [
+"Die Haltegriffe in den Einsteigschächten",
+"Alle Maßnahmen, die zur Unterhaltung eines Kanals nötig sind",
+"Den Kanalabschnitt zwischen zwei Schachtachsen",
+"Die Summe der Schächte",
+"Den lichten Abstand zwischen den Schächten"
+],
+"loesung": 3,
+"erklaerung": "Eine Haltung reicht von Schachtmitte zu Schachtmitte; ihre Länge wird zwischen den Schachtachsen gemessen."
+},
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Die Stahlbetonbauwerke in der Ortsentwässerung werden chemisch stark angegriffen. Welcher Expositionsklasse sind sie zugeordnet?",
+"antworten": [
+"XC2",
+"XD2",
+"XS2",
+"XF4",
+"XA3"
+],
+"loesung": 5,
+"erklaerung": "XA = chemischer Angriff (XA1 schwach, XA2 mäßig, XA3 stark). XC Carbonatisierung, XD Chloride (Taumittel), XS Meerwasser, XF Frost."
+},
+{
+"nr": 5,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Wie setzt sich der Trockenwetterabfluss in der Kanalisation zusammen?",
+"antworten": [
+"Häusliches Schmutzwasser",
+"Häusliches und gewerbliches Schmutzwasser",
+"Häusliches und gewerbliches Schmutzwasser und Fremdwasser",
+"Häusliches und gewerbliches Schmutzwasser, Fremdwasser und Regenwasser",
+"Gewerbliches Schmutzwasser"
+],
+"loesung": 3,
+"erklaerung": "Qt = Schmutzwasser aus Haushalten und Gewerbe/Industrie + Fremdwasser (eindringendes Grundwasser, Fehlanschlüsse). Regenwasser gehört zum Regenwetterabfluss."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über das Verästelungsnetz in der Wasserversorgung ist richtig?",
+"antworten": [
+"Die Anzahl der Hauptschieber ist beim Ringnetz geringer als beim Verästelungsnetz.",
+"Bei Leitungsschäden ist die Wasserversorgung im nachfolgenden Abschnitt gesichert.",
+"Das Wasser kann von zwei Seiten eingespeist werden.",
+"Das Verästelungsnetz enthält im Vergleich zum Ringnetz viele Endstränge.",
+"Das Verästelungsnetz ist im Gegensatz zum Ringnetz besonders betriebssicher."
+],
+"loesung": 4,
+"erklaerung": "Das Verästelungsnetz verzweigt sich baumartig; Endstränge können stagnieren, und bei Schäden fällt der ganze nachfolgende Abschnitt aus. Es ist aber günstiger."
+},
+{
+"nr": 7,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Aufgabe haben Hausanschlussschächte?",
+"antworten": [
+"Aufnahme des von der Straßenoberfläche ablaufenden Wassers",
+"Absetzen des Sands im Abwasser",
+"Reinigen des Abwassers von groben Schmutzstoffen",
+"Ermöglichen die Wartung, Kontrolle und Belüftung des Hausanschlusskanals",
+"Erhöhung der Belastbarkeit der Kanalrohre"
+],
+"loesung": 4,
+"erklaerung": "Kontrollschächte (Übergabeschächte) an der Grundstücksgrenze machen die Anschlussleitung zugänglich für Inspektion, Reinigung und Lüftung."
+},
+{
+"nr": 8,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zum Regenwasserabfluss bei der Bemessung von Rohrleitungen ist richtig?",
+"antworten": [
+"Der Regenwasserabfluss ist genau so hoch wie der Schmutzwasserabfluss.",
+"Der Regenwasserabfluss ist um ein Vielfaches niedriger als der Schmutzwasserabfluss.",
+"Bei Regenvorkommen muss immer ein Regenüberlaufbecken angeordnet werden.",
+"Der Regenwasserabfluss ist für die Bemessung unerheblich.",
+"Der Regenwasserabfluss ist um ein Vielfaches höher als der Schmutzwasserabfluss."
+],
+"loesung": 5,
+"erklaerung": "Regenabflüsse sind meist 50- bis 100-mal größer als der Schmutzwasserabfluss; deshalb bestimmen sie im Mischsystem die Kanalgröße."
+},
+{
+"nr": 9,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Berechnen Sie den Regenwasserabfluss Q (in l/s) für ein Einzugsgebiet.\n– Größe des Einzugsgebiets AE = 1,15 ha\n– Anteil der befestigten Fläche = 40 %\n– Mittlere Geländeneigung Ig = 2,5 %\n– Regenspende r15 = 130 l/(s · ha), Regenhäufigkeit n = 0,5\nSpitzenabflussbeiwerte ψs (Auszug):",
+"tabelle": [
+[
+"befestigt in %",
+"Gr. 1 (Ig<1 %) n=1/0,5",
+"Gr. 2 (1–4 %) n=1/0,5",
+"Gr. 3 (4–10 %) n=1/0,5",
+"Gr. 4 (>10 %) n=1/0,5"
+],
+[
+"30",
+"0,28 / 0,28",
+"0,35 / 0,39",
+"0,39 / 0,42",
+"0,42 / 0,50"
+],
+[
+"40",
+"0,37 / 0,37",
+"0,44 / 0,47",
+"0,47 / 0,50",
+"0,50 / 0,56"
+],
+[
+"50",
+"0,46 / 0,46",
+"0,52 / 0,55",
+"0,55 / 0,58",
+"0,58 / 0,63"
+]
+],
+"antworten": [
+"Q = 55,32 l/s",
+"Q = 65,78 l/s",
+"Q = 70,27 l/s",
+"Q = 74,75 l/s",
+"Q = 83,72 l/s"
+],
+"loesung": 3,
+"erklaerung": "Gruppe 2 (Ig = 2,5 %), n = 0,5, 40 % befestigt → ψs = 0,47; Q = 0,47 · 130 l/(s·ha) · 1,15 ha = 70,27 l/s."
+},
+{
+"nr": 12,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welche Zuordnung zu Regenwasserversickerungsanlagen ist richtig?",
+"antworten": [
+"Rigolenversickerung – besteht aus flachen, begrünten Vertiefungen.",
+"Muldenversickerung – wird aufgrund des fehlenden Schadstoffrückhalts kaum noch eingesetzt.",
+"Flächenversickerung – erfolgt großflächig auf Rasen- oder Schotterflächen.",
+"Wasserdurchlässige Verkehrsflächen – sind Flächen mit Gussasphaltdecken.",
+"Beckenversickerung – nimmt das Niederschlagswasser von kleineren Flächen auf."
+],
+"loesung": 3,
+"erklaerung": "Flächenversickerung über belebten Oberboden reinigt das Wasser am besten. Mulden sind flache begrünte Senken, Rigolen unterirdische Kies- oder Kunststoffspeicher; Gussasphalt ist dicht."
+},
+{
+"nr": 13,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welchem Zweck dient ein Regenrückhaltebecken in der Ortsentwässerung?",
+"antworten": [
+"Das Regenwasser wird mechanisch gereinigt und dem Kanalnetz zugeführt.",
+"Das Schmutzwasser wird mit Regenwasser verdünnt und dann der Kläranlage zugeführt.",
+"Das Regenwasser wird aufgestaut und versickert langsam.",
+"Der anfallende Schlamm wird in einer Vertiefung der Beckensohle gesammelt und entsorgt.",
+"Das Regenwasser wird bei starkem Regen zurückgehalten und dann gedrosselt und zeitversetzt dem Vorfluter zugeführt."
+],
+"loesung": 5,
+"erklaerung": "Das RRB puffert Abflussspitzen und gibt das Wasser über eine Drossel langsam an das Gewässer bzw. den weiterführenden Kanal ab (Hochwasserschutz)."
+},
+{
+"nr": 14,
+"kapitel": "Wasserversorgung",
+"frage": "Berechnen Sie aus der Tabelle den täglichen Wasserverlust wV im Rohrnetz (in m³/d) für eine Netzlänge von 12 km und mittleren Wasserverlusten im städtischen Bereich.",
+"tabelle": [
+[
+"Verluste in m³/(km·h)",
+"Großstädtisch",
+"Städtisch",
+"Ländlich"
+],
+[
+"Gering",
+"< 0,15",
+"< 0,11",
+"< 0,075"
+],
+[
+"Mittel",
+"0,15",
+"0,11",
+"0,075"
+],
+[
+"Hoch",
+"> 0,15",
+"> 0,11",
+"> 0,075"
+]
+],
+"antworten": [
+"wV = 1,32 m³/d",
+"wV = 3,17 m³/d",
+"wV = 31,68 m³/d",
+"wV = 43,20 m³/d",
+"wV = 316,80 m³/d"
+],
+"loesung": 3,
+"erklaerung": "wV = 0,11 m³/(km·h) · 12 km · 24 h/d = 31,68 m³/d."
+},
+{
+"nr": 15,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Zur Feststellung des Kanalzustands des Hauptsammlers findet eine Kanalinspektion statt. Welche Aussage ist richtig?",
+"antworten": [
+"Auf eine Videodokumentation kann verzichtet werden.",
+"Aufgrund der Kanalinspektion wird eine Zustandsklassifizierung angefertigt und daraus eine Prioritätenliste zur Sanierung erstellt.",
+"Abflussbehinderungen, die den Querschnitt weniger als 30 % verringern, werden bereits während der Inspektion beseitigt.",
+"Risse werden erst ab 5 mm Breite erfasst.",
+"Sichtbare Undichtigkeiten werden nicht in den Untersuchungsbericht aufgenommen."
+],
+"loesung": 2,
+"erklaerung": "Inspektionsergebnisse werden dokumentiert, codiert und in Zustandsklassen eingestuft; daraus ergibt sich die Sanierungsreihenfolge."
+}
+]

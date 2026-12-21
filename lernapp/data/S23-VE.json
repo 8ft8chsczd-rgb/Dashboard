@@ -1,0 +1,142 @@
+[
+{
+"nr": 2,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Rohreigenschaft ist für Regenwasserkanäle nicht erforderlich?",
+"antworten": [
+"Abriebfestigkeit",
+"Scheiteldruckfestigkeit",
+"Glasierte Rohrinnenwandung",
+"Dichtheit des Rohrschafts",
+"Dichtheit der Rohrverbindung"
+],
+"loesung": 3,
+"erklaerung": "Regenwasserkanäle müssen tragfähig, abriebfest und dicht sein. Eine Glasur (wie bei Steinzeug für aggressives Schmutzwasser) ist nicht erforderlich."
+},
+{
+"nr": 3,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zu Gefälle und Fließgeschwindigkeit in Abwasserleitungen ist richtig?",
+"antworten": [
+"Bei der Rohrbemessung werden die Fließgeschwindigkeit und die Abflussmenge unabhängig von der betrieblichen Rauigkeit (kb) bestimmt.",
+"Das Sohlgefälle hat keinen Einfluss auf die Fließgeschwindigkeit.",
+"Das Sohlgefälle hat keinen Einfluss auf die Schleppkraft des Wassers.",
+"Bei zu geringer Fließgeschwindigkeit reicht die Schleppkraft des Wassers nicht aus, um Schmutzfracht zu transportieren.",
+"Das Sohlgefälle hat keinen Einfluss auf den Abrieb einer Rohrleitung."
+],
+"loesung": 4,
+"erklaerung": "Gefälle und Rauigkeit bestimmen die Fließgeschwindigkeit; ist sie zu gering, lagern sich Feststoffe ab, ist sie zu hoch, steigt der Abrieb."
+},
+{
+"nr": 4,
+"kapitel": "Wasserversorgung",
+"frage": "Ein Wasserhochbehälter versorgt die Haushalte in fünf Ebenen (Druckstufen). Berechnen Sie den Leitungsdruck p (in bar) in der Ebene 3, wenn die Ebene 1 65,00 m unter dem Hochbehälter liegt und die folgenden Ebenen jeweils weitere 12,00 m tiefer liegen.",
+"antworten": [
+"p = 89,00 bar",
+"p = 10,10 bar",
+"p = 8,90 bar",
+"p = 1,01 bar",
+"p = 0,89 bar"
+],
+"loesung": 3,
+"erklaerung": "Ebene 3 liegt 65 + 2 · 12 = 89 m unter dem Hochbehälter; 10 m Wassersäule ≈ 1 bar → p ≈ 8,90 bar."
+},
+{
+"nr": 5,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Armaturen werden an Hochpunkten von Druckrohrleitungen eingebaut?",
+"antworten": [
+"Rückschlagklappen",
+"Wasserzähler",
+"Absperrschieber",
+"Be- und Entlüftungsventile",
+"Druckregler"
+],
+"loesung": 4,
+"erklaerung": "An Hochpunkten sammelt sich Luft; Be- und Entlüftungsventile führen sie ab bzw. lassen beim Entleeren Luft einströmen."
+},
+{
+"nr": 6,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "In einem Regenrückhaltebecken soll ein Dauerstau errichtet werden. Dazu müssen die Sohle und die Böschung abgedichtet werden. Welches Material ist dafür nicht geeignet?",
+"antworten": [
+"Auenlehm",
+"Ton",
+"Bentonit",
+"Kies",
+"Teichfolie"
+],
+"loesung": 4,
+"erklaerung": "Kies ist sehr wasserdurchlässig. Ton, Lehm und Bentonit dichten durch ihre feinen Poren, Teichfolie durch die geschlossene Bahn."
+},
+{
+"nr": 8,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Zur Feststellung des Kanalzustands einer Ortsentwässerung findet eine Kanalinspektion statt. Welche Aussage ist richtig?",
+"antworten": [
+"Auf eine Videodokumentation kann verzichtet werden.",
+"Aufgrund der Kanalinspektion wird eine Zustandsklassifizierung angefertigt und daraus eine Prioritätenliste zur Sanierung erstellt.",
+"Risse werden erst ab 5 mm Breite erfasst.",
+"Sichtbare Undichtigkeiten werden nicht in den Untersuchungsbericht aufgenommen.",
+"Abflussbehinderungen, die den Querschnitt mehr als 30 % verringern, werden bereits während der Inspektion beseitigt."
+],
+"loesung": 2,
+"erklaerung": "Die Inspektion wird per Video dokumentiert, Schäden werden klassifiziert; daraus folgt die Sanierungsplanung nach Dringlichkeit."
+},
+{
+"nr": 9,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Was versteht man unter dem Begriff Berechnungsregen?",
+"antworten": [
+"Die Regenspende, die pro Zeiteinheit einen Behälter von einem Liter Volumen füllt",
+"Den Regen, den man anhand von Wettervorhersagen täglich berechnet",
+"Die Regenhöhe, die pro Minute auf einen Quadratmeter fällt",
+"Den Anteil des Regens, der in den Kanal abfließt",
+"Die Regenspende, die der Bemessung von Kanälen zugrunde gelegt wird"
+],
+"loesung": 5,
+"erklaerung": "Berechnungsregen r(D,n) in l/(s·ha), z. B. r15(n=1), ist der Bemessungsregen für Regen- und Mischwasserkanäle. Der abfließende Anteil ist der Abflussbeiwert."
+},
+{
+"nr": 10,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welche der aufgeführten Festlegungen im Bebauungsplan liefert Angaben zum Spitzenabflussbeiwert?",
+"antworten": [
+"Grundflächenzahl",
+"Geschossflächenzahl",
+"Vorhandene öffentliche Grünflächen",
+"Dachneigungen und Dachflächen",
+"Summe der notwendigen Ausgleichsflächen"
+],
+"loesung": 1,
+"erklaerung": "Die GRZ gibt an, welcher Anteil des Grundstücks überbaut werden darf; daraus ergibt sich der Befestigungsgrad und damit der Abflussbeiwert."
+},
+{
+"nr": 13,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Eine Wasserleitung mit dem Innendurchmesser d1 = 12,5 cm und einer Fließgeschwindigkeit von v1 = 0,5 m/s wird im Querschnitt so verjüngt, dass im nachfolgenden Leitungsabschnitt eine Fließgeschwindigkeit von v2 = 0,8 m/s erreicht wird. Berechnen Sie den Innendurchmesser d2 (in cm) der nachfolgenden Leitung.",
+"antworten": [
+"d2 = 6,20 cm",
+"d2 = 6,38 cm",
+"d2 = 7,97 cm",
+"d2 = 9,88 cm",
+"d2 = 12,71 cm"
+],
+"loesung": 4,
+"erklaerung": "Kontinuität: d2 = d1 · √(v1/v2) = 12,5 · √(0,5/0,8) = 12,5 · 0,791 = 9,88 cm."
+},
+{
+"nr": 14,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage zur chemischen Reinigungsstufe in einer Kläranlage ist richtig?",
+"antworten": [
+"Es finden aerobe Prozesse statt.",
+"In dem Becken kann sich der Belebtschlamm am Boden gut absetzen.",
+"Mittels Fällungsmitteln werden organische Bestandteile eliminiert.",
+"Durch die Wasserberuhigung können sich Schwebestoffe absetzen.",
+"Gelöstes Phosphat kann aus dem Abwasser entfernt werden."
+],
+"loesung": 5,
+"erklaerung": "In der chemischen Stufe wird gelöstes Phosphat mit Eisen- oder Aluminiumsalzen ausgefällt. Organik wird biologisch abgebaut, Absetzvorgänge sind mechanisch."
+}
+]

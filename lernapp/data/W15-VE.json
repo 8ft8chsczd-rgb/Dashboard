@@ -1,0 +1,197 @@
+[
+{
+"nr": 2,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Kurzbezeichnung entspricht nicht dem angegebenen Rohrwerkstoff?",
+"antworten": [
+"Steinzeug – Stz",
+"Beton – Sb",
+"Duktiler Guss – GJS (alt GGG)",
+"Glasfaserkunststoff – GFK",
+"Stahl – St"
+],
+"loesung": 2,
+"erklaerung": "Beton wird mit B abgekürzt, Stahlbeton mit Stb. Steinzeug = Stz, duktiles Gusseisen = GJS (früher GGG), glasfaserverstärkter Kunststoff = GFK, Stahl = St."
+},
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Aussage über die Anordnung von Prüfschächten in Abwasserkanälen ist falsch?",
+"antworten": [
+"Sie sind in der Rollspur anzuordnen.",
+"Sie sind bei Querschnittsänderungen anzuordnen.",
+"Sie sind bei Gefälleänderungen anzuordnen.",
+"Sie sind bei Richtungsänderungen der Kanalleitungen anzuordnen.",
+"Sie sind bei Leitungszusammenführungen anzuordnen."
+],
+"loesung": 1,
+"erklaerung": "Schächte gehören an jede Richtungs-, Gefälle- und Querschnittsänderung sowie an Zusammenführungen, damit die Haltungen gerade bleiben und kontrolliert werden können. Schachtabdeckungen in der Rollspur sind laut, verschleißen schnell und werden möglichst vermieden. Kanäle liegen deshalb meist in Fahrbahnmitte."
+},
+{
+"nr": 5,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Bauwerk dient nicht der Trinkwasserspeicherung?",
+"antworten": [
+"Erdhochbehälter",
+"Durchlaufbehälter",
+"Wasserturm",
+"Gegenbehälter",
+"Düker"
+],
+"loesung": 5,
+"erklaerung": "Ein Düker unterquert Hindernisse (Fluss, Bahn) nach dem Prinzip der kommunizierenden Röhren und speichert nichts. Hoch- und Turmbehälter, Durchlauf- und Gegenbehälter sind Speicherbauwerke."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über das Verästelungsnetz ist richtig?",
+"antworten": [
+"Das Wasser bewegt sich nur in einer Fließrichtung.",
+"Die Leitungsstränge der Hauptleitung werden ringförmig durch das Versorgungsgebiet geführt.",
+"Bei Rohrschäden ist die Versorgung durch die Umlaufwirkung des Wassers gesichert.",
+"Die Umlaufwirkung sichert eine gleichbleibende Wasserqualität.",
+"Das Wasser wird von mehreren Seiten eingespeist."
+],
+"loesung": 1,
+"erklaerung": "Im Verästelungsnetz (Baumnetz) fließt das Wasser von der Hauptleitung nur in eine Richtung zu den Endsträngen. Es ist billig, aber bei Rohrbruch fallen alle nachfolgenden Abschnitte aus, und in Endsträngen stagniert das Wasser. Ringförmig, mehrseitig eingespeist und mit Umlaufwirkung = Ringnetz."
+},
+{
+"nr": 7,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Verfahren kann nicht der Wasseraufbereitung (Trinkwasser) zugeordnet werden?",
+"antworten": [
+"Filtration",
+"Belebung",
+"Belüftung",
+"Entsäuerung",
+"Enteisenung"
+],
+"loesung": 2,
+"erklaerung": "Die Belebung (Belebtschlammverfahren) ist die biologische Stufe der Abwasserreinigung. Zur Trinkwasseraufbereitung gehören Belüftung, Enteisenung und Entmanganung, Entsäuerung, Filtration und Desinfektion."
+},
+{
+"nr": 8,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage über das Belebungsverfahren in der Kläranlage ist falsch?",
+"antworten": [
+"An den Tropfkörpern werden Mikroorganismen angesiedelt.",
+"Die Mikroorganismen ernähren sich von den im Abwasser fäulnisfähigen Stoffen.",
+"Das Verfahren läuft aerob ab.",
+"Das Belebungsverfahren besteht aus abgetreppten rechteckigen Becken.",
+"Die Zufuhr des Sauerstoffs kann auch durch Oberflächenbelüfter erfolgen."
+],
+"loesung": 1,
+"erklaerung": "Tropfkörper sind ein eigenes biologisches Verfahren (Mikroorganismen sitzen fest als Rasen auf Füllmaterial). Beim Belebungsverfahren schweben die Mikroorganismen als Belebtschlamm frei im belüfteten Becken."
+},
+{
+"nr": 9,
+"kapitel": "Wasserversorgung",
+"frage": "Aus einem Brunnen (Wasserspiegel 350 m ü. NHN) ist Wasser in einen Hochbehälter, der 960 m Luftlinie entfernt liegt, auf 450 m ü. NHN zu fördern. Als Verluste können 8,9 m/km angenommen werden. Berechnen Sie die manometrische Förderhöhe h (in m).",
+"antworten": [
+"h = 1,42 m",
+"h = 8,54 m",
+"h = 89,00 m",
+"h = 108,54 m",
+"h = 120,00 m"
+],
+"loesung": 4,
+"erklaerung": "Geodätische Förderhöhe = 450 − 350 = 100,00 m. Reibungsverluste = 8,9 m/km · 0,96 km = 8,54 m. Manometrische Förderhöhe = 100,00 + 8,54 = 108,54 m."
+},
+{
+"nr": 10,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Mit welchem Gefälle J (in ‰) muss ein Kanal DN 400 ausgeführt werden, um Qv = 230 L/s abzuführen (lineare Interpolation nach Tabelle)?",
+"antworten": [
+"J = 14,19 ‰",
+"J = 13,78 ‰",
+"J = 11,07 ‰",
+"J = 10,77 ‰",
+"J = 10,14 ‰"
+],
+"loesung": 4,
+"erklaerung": "230 L/s liegt zwischen 222 L/s (10,00 ‰) und 248 L/s (12,50 ‰). J = 10,00 + (230 − 222) / (248 − 222) · (12,50 − 10,00) = 10,00 + 8/26 · 2,50 = 10,77 ‰."
+},
+{
+"nr": 11,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aussage zur Abkürzung PE-400-48,21-26,86 ‰ (Kanalbeschriftung im Lageplan) ist falsch?",
+"antworten": [
+"400 – Nenndurchmesser",
+"26,86 ‰ – Gefälle",
+"48,21 – Haltungslänge (in m)",
+"2,686 % – Gefälle",
+"PE – Polyethylenlegierung"
+],
+"loesung": 5,
+"erklaerung": "Die Haltungsbeschriftung lautet Werkstoff – DN – Länge – Gefälle. PE steht für Polyethylen, einen Kunststoff. Legierungen gibt es nur bei Metallen. 26,86 ‰ = 2,686 %."
+},
+{
+"nr": 12,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Wodurch wird die Tragfähigkeit verdichteter bindiger Böden maßgeblich bestimmt?",
+"antworten": [
+"Durch den Wassergehalt",
+"Durch den Luftporenanteil",
+"Durch das Maß der inneren Reibung",
+"Durch das Korngemisch",
+"Durch die Verdichtbarkeit"
+],
+"loesung": 1,
+"erklaerung": "Bindige Böden (Lehm, Ton, Schluff) ändern mit dem Wassergehalt ihre Konsistenz von fest über steif und weich bis breiig. Je mehr Wasser, desto geringer die Tragfähigkeit. Bei nichtbindigen Böden ist die innere Reibung maßgebend.",
+"tabelle": [
+[
+"Gefälle in ‰",
+"v bei Vollfüllung in m/s",
+"Q bei Vollfüllung in L/s"
+],
+[
+"10,00",
+"1,77",
+"222"
+],
+[
+"12,50",
+"1,98",
+"248"
+],
+[
+"14,29",
+"2,11",
+"266"
+],
+[
+"16,67",
+"2,28",
+"287"
+]
+]
+},
+{
+"nr": 13,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "In einem Siedlungsgebiet wurde ein Regen mit hN = 7 mm bei einer Regendauer von 0,23 Stunden gemessen. Berechnen Sie die Regenspende r (in L/(s · ha)). r = 167 · hN (mm) / t (min)",
+"antworten": [
+"r = 34,98 L/(s · ha)",
+"r = 84,71 L/(s · ha)",
+"r = 102,67 L/(s · ha)",
+"r = 280,45 L/(s · ha)",
+"r = 285,71 L/(s · ha)"
+],
+"loesung": 2,
+"erklaerung": "t = 0,23 h · 60 = 13,8 min. r = 167 · 7 / 13,8 = 84,71 L/(s · ha). Der Faktor 167 rechnet mm/min in L/(s · ha) um (1 mm = 10 m³/ha; 10.000 L / 60 s ≈ 166,7)."
+},
+{
+"nr": 14,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Bestimmen Sie den erforderlichen Mindestnenndurchmesser einer Rohrleitung mit folgenden Angaben: v = 0,55 m/s; Qm = 32,2 L/s",
+"antworten": [
+"DN 150",
+"DN 200",
+"DN 250",
+"DN 300",
+"DN 350"
+],
+"loesung": 4,
+"erklaerung": "A = Q / v = 0,0322 m³/s / 0,55 m/s = 0,0585 m². d = √(4 · A / π) = √(0,0745) = 0,273 m. Der nächstgrößere Nenndurchmesser ist DN 300."
+}
+]

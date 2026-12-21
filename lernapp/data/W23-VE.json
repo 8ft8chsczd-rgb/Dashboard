@@ -1,0 +1,210 @@
+[
+{
+"nr": 1,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welches Material eignet sich zur Abdichtung der Böschungen und der Sohle eines naturnah als Erdbecken angelegten Hochwasser- und Regenrückhaltebeckens?",
+"antworten": [
+"Splitt",
+"Asphalt",
+"Auenlehm",
+"Kies",
+"Beton"
+],
+"loesung": 3,
+"erklaerung": "Auenlehm ist ein bindiger, schwach durchlässiger Boden. Lagenweise eingebaut und verdichtet, dichtet er Erdbecken naturnah ab. Splitt und Kies sind durchlässig. Asphalt und Beton dichten zwar, passen aber nicht zu einem naturnahen Erdbecken."
+},
+{
+"nr": 2,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zu Gefälle und Fließgeschwindigkeit in Abwasserleitungen ist richtig?",
+"antworten": [
+"Bei der Rohrbemessung werden die Fließgeschwindigkeit und die Abflussmenge unabhängig von der betrieblichen Rauigkeit (kb) bestimmt.",
+"Das Sohlgefälle hat keinen Einfluss auf die Fließgeschwindigkeit.",
+"Das Sohlgefälle hat keinen Einfluss auf die Schleppkraft des Wassers.",
+"Bei zu geringer Fließgeschwindigkeit reicht die Schleppkraft des Wassers nicht aus, um Schmutzfracht zu transportieren.",
+"Das Sohlgefälle hat keinen Einfluss auf den Abrieb einer Rohrleitung."
+],
+"loesung": 4,
+"erklaerung": "Gefälle und Rauigkeit bestimmen die Fließgeschwindigkeit; ist sie zu gering, lagern sich Feststoffe ab, ist sie zu hoch, steigt der Abrieb."
+},
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Zur Untersuchung einer Rohrleitungstrasse werden Sondierungen durchgeführt. Welche Aussage trifft zu?",
+"antworten": [
+"Bei einer Drucksondierung werden Stangen in den Boden gerammt.",
+"Bei einer Rammsondierung wird ein Gestänge in den Boden hineingepresst.",
+"Sondierungsergebnisse werden zur Unterstützung von Bohrergebnissen verwendet.",
+"Sondierungen gestatten die Entnahme ungestörter Bodenproben.",
+"Aus der Anzahl der Schläge einer Drucksondierung kann auf die Tragfähigkeit des Baugrunds geschlossen werden."
+],
+"loesung": 3,
+"erklaerung": "Sondierungen liefern nur indirekte Werte zur Lagerungsdichte und Festigkeit, aber keine Bodenproben. Deshalb ergänzen sie Bohrungen. Bei der Rammsondierung wird gerammt und die Schläge je 10 cm werden gezählt, bei der Drucksondierung wird das Gestänge hineingedrückt."
+},
+{
+"nr": 4,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Größe ist bei der Berechnung der Regenspende maßgebend?",
+"antworten": [
+"Die Regendauer",
+"Die Geländeneigung",
+"Die Größe des Einzugsgebiets",
+"Der Abflussbeiwert",
+"Der Bodenkennwert"
+],
+"loesung": 1,
+"erklaerung": "Die Regenspende r(D,n) in l/(s·ha) hängt von Regendauer D und Häufigkeit n ab, z. B. nach KOSTRA-DWD. Einzugsgebiet, Abflussbeiwert und Gefälle gehen erst in den Regenabfluss Q = r · ψ · A ein."
+},
+{
+"nr": 5,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Was versteht man unter einer Kanalhaltung?",
+"antworten": [
+"Die Haltegriffe in den Einsteigschächten",
+"Alle Maßnahmen, die zur Unterhaltung eines Kanals nötig sind",
+"Den Kanalabschnitt zwischen zwei Schachtachsen",
+"Die Summe der Schächte",
+"Den lichten Abstand zwischen den Schächten"
+],
+"loesung": 3,
+"erklaerung": "Eine Haltung reicht von Schachtmitte zu Schachtmitte; ihre Länge wird zwischen den Schachtachsen gemessen."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Was regelt die Trinkwasserverordnung?",
+"antworten": [
+"Festlegung der Fördermenge",
+"Den maximalen täglichen Verbrauch pro Person",
+"Bemessung der Pumpenleistung",
+"Gewährleistung der Genusstauglichkeit und der Reinheit von Wasser für den menschlichen Gebrauch",
+"Einschränkung industrieller Abwässer"
+],
+"loesung": 4,
+"erklaerung": "Die TrinkwV legt Anforderungen an die Qualität fest: Grenzwerte für Mikroorganismen und chemische Stoffe, Untersuchungspflichten, Pflichten der Wasserversorger und Hauseigentümer. Ziel ist genusstaugliches, reines Trinkwasser."
+},
+{
+"nr": 7,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Verfahren wird bei der Wasseraufbereitung nicht verwendet?",
+"antworten": [
+"Rohwasseruntersuchung",
+"Vorreinigung",
+"Belüftung",
+"Filtration",
+"Schwefelung"
+],
+"loesung": 5,
+"erklaerung": "Übliche Schritte: Untersuchung, Vorreinigung, Belüftung (Enteisenung/Entmanganung), Flockung, Filtration, Desinfektion. Eine Schwefelung gibt es nicht."
+},
+{
+"nr": 8,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Was versteht man unter „grabenlosem Bau“ bei der Verlegung von Trinkwasserleitungen?",
+"antworten": [
+"Verlegung von Rohren in einem bestehenden Graben",
+"Oberflächige Verlegung von Rohren auf Betonsockeln",
+"Verlegen von Rohren in Rohrtunneln",
+"Rohrverlegung entlang von Flüssen",
+"Einbringen von Rohren mittels Horizontalspülbohrverfahren"
+],
+"loesung": 5,
+"erklaerung": "Grabenlose Verfahren arbeiten ohne offenen Graben, z. B. Horizontalspülbohrverfahren (HDD), Pressbohren, Rohrvortrieb und Berstlining. Es werden nur Start- und Zielgruben ausgehoben."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "Berechnen Sie für einen Ortsteil mit 1750 Einwohnern den täglichen Spitzenbedarf Qd,max (in m³) an Trinkwasser. Verwenden Sie die Tabelle.",
+"antworten": [
+"Qd,max = 12,031 m³",
+"Qd,max = 120,312 m³",
+"Qd,max = 481,250 m³",
+"Qd,max = 1203,125 m³",
+"Qd,max = 4812,500 m³"
+],
+"loesung": 3,
+"erklaerung": "1000 bis 5000 Einwohner: q = 125 l/(E·d) und fd = 2,2. Qd,max = 1750 E · 125 l/(E·d) · 2,2 = 481.250 l = 481,250 m³.",
+"tabelle": [
+[
+"Einwohnerzahl",
+"1000 bis 5000",
+"< 20.000",
+"< 100.000"
+],
+[
+"Durchschn. Verbrauch q in l/(E·d)",
+"125",
+"150",
+"190"
+],
+[
+"Spitzenfaktor fd für Qd,max",
+"2,2",
+"1,9",
+"1,8"
+],
+[
+"Spitzenfaktor fh für Qh,max",
+"5,5",
+"4,0",
+"3,0"
+]
+]
+},
+{
+"nr": 12,
+"kapitel": "Wasserversorgung",
+"frage": "Wie viel Meter muss ein Hochbehälter über der höchsten Entnahmestelle liegen, wenn unter dieser Entnahmestelle noch 2 Ebenen mit jeweils 11 m Abstand liegen? An der höchsten Entnahmestelle soll noch ein Leitungsdruck von 3,75 bar vorhanden sein.",
+"antworten": [
+"H = 5,95 m",
+"H = 37,50 m",
+"H = 48,50 m",
+"H = 59,50 m",
+"H = 375,00 m"
+],
+"loesung": 2,
+"erklaerung": "1 bar entspricht etwa 10 m Wassersäule, also 3,75 bar ≈ 37,50 m. Gefragt ist die Höhe über der höchsten Entnahmestelle. Die tieferen Ebenen spielen dafür keine Rolle, dort ist der Druck sogar höher."
+},
+{
+"nr": 13,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Fließgeschwindigkeit v (in m/s) sollte für Schmutzwasserleitungen mindestens eingehalten werden?",
+"antworten": [
+"v = 0,25 m/s",
+"v = 0,80 m/s",
+"v = 1,80 m/s",
+"v = 2,50 m/s",
+"v = 3,50 m/s"
+],
+"loesung": 2,
+"erklaerung": "Damit sich keine Feststoffe ablagern (Selbstreinigung), gilt als Faustwert eine Mindestgeschwindigkeit von etwa 0,5 bis 0,8 m/s. Bei sehr hohen Geschwindigkeiten (über ca. 6–8 m/s) steigt der Abrieb."
+},
+{
+"nr": 14,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Information zu einer Abwasserleitung wird im Lageplan nicht angegeben?",
+"antworten": [
+"Nennweite",
+"Haltungslänge",
+"Gefälle",
+"Abflussmenge",
+"Rohrleitungsmaterial"
+],
+"loesung": 4,
+"erklaerung": "Die Haltungsbeschriftung im Lageplan enthält Material, Nennweite, Länge und Gefälle, z. B. „PP DN 300 – 45,50 m – 8,0 ‰“. Abflussmengen stehen in der hydraulischen Berechnung, nicht im Lageplan."
+},
+{
+"nr": 15,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aussage zu Freispiegelleitungen ist zutreffend?",
+"antworten": [
+"Freispiegelleitungen werden maximal bis zu 50 % gefüllt.",
+"Das Schmutzwasser bzw. Regenwasser fließt durch ein natürliches Gefälle der Leitung ab.",
+"Der maximale Durchfluss wird erst bei Vollfüllung (100 %) erreicht.",
+"Freispiegelleitungen können nicht mit Hebeanlagen kombiniert werden.",
+"Aufgrund der Gefälleverhältnisse kann sich der Leitungsquerschnitt in Fließrichtung verjüngen."
+],
+"loesung": 2,
+"erklaerung": "In Freispiegelkanälen fließt das Wasser mit freier Oberfläche allein durch Schwerkraft (natürliches Gefälle). In Fließrichtung dürfen Querschnitte nicht kleiner werden. Gut zu wissen: Beim Kreisrohr liegt der größte Durchfluss bei ca. 94 % Füllhöhe und nicht bei Vollfüllung. Antwort 3 wurde deshalb gegenüber dem Original angepasst, das „größer 90 %“ lautete und damit ebenfalls zutraf."
+}
+]

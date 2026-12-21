@@ -1,0 +1,114 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Richtlinie bildet die Grundlage für den Entwurf von sicheren und funktionsgerechten Landstraßen?",
+"antworten": [
+"RAS-L",
+"RASt 06",
+"RAS-Q",
+"RAL",
+"RAA"
+],
+"loesung": 4,
+"erklaerung": "Die RAL (2012) haben die älteren RAS-L (Linienführung) und RAS-Q (Querschnitte) für Landstraßen abgelöst. RASt gilt innerorts, RAA für Autobahnen."
+},
+{
+"nr": 2,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Wonach richten sich die Radienbereiche, die Höchstlängsneigungen und die Kuppenhalbmesser einer Landstraße?",
+"antworten": [
+"Entwurfsgeschwindigkeit",
+"Entwurfsklasse",
+"Zulässige Höchstgeschwindigkeit",
+"Verbindungsfunktionsstufen",
+"Unfallrisiko"
+],
+"loesung": 2,
+"erklaerung": "Die RAL ordnen jeder Entwurfsklasse (EKL 1 bis 4) Grenz- und Richtwerte für Radien, Längsneigungen, Kuppen- und Wannenhalbmesser zu."
+},
+{
+"nr": 7,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Welche Aufgabe hat ein Deckenhöhenplan?",
+"antworten": [
+"Angabe der einzelnen Deckendicken",
+"Darstellung der einzelnen Schichten des Straßenaufbaus",
+"Erleichtert die Kontrolle der Gefälle und der Flächenentwässerung",
+"Gibt Auskunft über verwendete Materialien",
+"Auflistung der einzelnen Bauzeiten"
+],
+"loesung": 3,
+"erklaerung": "Der Deckenhöhenplan zeigt Höhen bzw. Höhenlinien der Fahrbahnoberfläche, vor allem in Verwindungs- und Knotenbereichen, um den Wasserabfluss zu prüfen."
+},
+{
+"nr": 8,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Wovon hängt die Einteilung der Straßen in die verschiedenen Belastungsklassen in der Regel ab?",
+"antworten": [
+"Von der Straßenbreite",
+"Von den Frosteinwirkungszonen",
+"Vom Untergrund",
+"Vom Anteil der Pkw, bezogen auf 20 Jahre",
+"Von den äquivalenten 10-t-Achsübergängen in Mio."
+],
+"loesung": 5,
+"erklaerung": "Die Belastungsklasse (Bk0,3 bis Bk100) ergibt sich aus der dimensionierungsrelevanten Beanspruchung B, also der Summe der äquivalenten 10-t-Achsübergänge im Nutzungszeitraum."
+},
+{
+"nr": 9,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Was versteht man unter dem Begriff „Kaltbitumen“?",
+"antworten": [
+"Bitumen, das verstärkt bei kalten Temperaturen zum Einsatz kommt",
+"Straßenbaubitumen, dessen Viskosität durch Lösemittel herabgesetzt wird",
+"Bitumen, das mithilfe von Emulgatoren im Wasser fein verteilt und kalt verarbeitbar ist",
+"Bitumen, das durch Zumischen von Elastomeren elastischer wird",
+"Bitumen, das vor dem Verarbeiten erhitzt werden muss"
+],
+"loesung": 2,
+"erklaerung": "Kaltbitumen (Fluxbitumen) ist mit flüchtigen Lösemitteln verflüssigt. In Wasser verteiltes Bitumen heißt Bitumenemulsion, mit Polymeren modifiziertes PmB."
+},
+{
+"nr": 10,
+"kapitel": "Erdbau & Boden",
+"frage": "Wodurch wird eine Bodenverbesserung bzw. eine Bodenverfestigung des Straßenuntergrunds erreicht?",
+"antworten": [
+"Durch Austrocknung der Böden",
+"Durch Einmischen von Kaltbitumen",
+"Durch eine Oberflächenbehandlung mit Baugipsen",
+"Durch Aufbringen eines Schutzfilms",
+"Durch Einmischen von Kalk und Zement"
+],
+"loesung": 5,
+"erklaerung": "Kalk entzieht bindigen Böden Wasser und verbessert ihre Verarbeitbarkeit, Zement verfestigt den Boden dauerhaft."
+},
+{
+"nr": 13,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Was versteht man unter dem Begriff „Erdplanum“ im Straßenbau?",
+"antworten": [
+"Unter dem Oberbau liegende Dammschüttung",
+"Unmittelbar unter dem Ober- oder dem Unterbau liegende Schicht",
+"Waagerechte Fläche unter dem Ober- bzw. unter dem Unterbau",
+"Unmittelbar unter dem Oberbau liegende und plangerecht bearbeitete Oberfläche des Untergrunds oder des Unterbaus",
+"Plangerecht bearbeitete Oberfläche der Frostschutzschicht"
+],
+"loesung": 4,
+"erklaerung": "Das Planum ist die profilgerecht hergestellte und verdichtete Oberfläche von Untergrund bzw. Unterbau; es hat Querneigung (nicht waagerecht)."
+},
+{
+"nr": 14,
+"kapitel": "Erdbau & Boden",
+"frage": "Mit welchem Versuch wird das Verformungsmodul, z. B. Ev2 = 120 MPa, ermittelt?",
+"antworten": [
+"Proctorversuch",
+"Nadelpenetration",
+"Druckversuch mittels Rüttelplatte",
+"Druckversuch mit dem Rückprallhammer",
+"Lastplattendruckversuch"
+],
+"loesung": 5,
+"erklaerung": "Beim statischen Lastplattendruckversuch wird eine Platte zweimal belastet; aus der zweiten Belastung ergibt sich Ev2 (z. B. ≥ 120 MPa auf der Frostschutzschicht)."
+}
+]

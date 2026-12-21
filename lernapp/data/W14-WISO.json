@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsschutz",
+"frage": "Für welche Personen gilt das Arbeitszeitgesetz (ArbZG)?",
+"antworten": [
+"Für alle Auszubildenden unter 18 Jahren",
+"Für alle Arbeitnehmer und Auszubildenden über 18 Jahren",
+"Für alle Auszubildenden, unabhängig vom Alter",
+"Für alle leitenden Angestellten in erwerbswirtschaftlich ausgerichteten Unternehmungen",
+"Für alle freiberuflich Tätigen wie Architekten, Ärzte und Rechtsanwälte"
+],
+"loesung": 2,
+"erklaerung": "Das ArbZG gilt für Arbeitnehmer und Auszubildende ab 18. Für Jugendliche unter 18 gilt stattdessen das Jugendarbeitsschutzgesetz (JArbSchG). Leitende Angestellte und Selbstständige/Freiberufler sind ausgenommen."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage über befristete Arbeitsverträge ist richtig?",
+"antworten": [
+"Befristete Arbeitsverträge dürfen nur im Anschluss an eine Ausbildung abgeschlossen werden.",
+"Befristete Arbeitsverträge enden automatisch mit Ablauf der Befristung.",
+"Befristete Arbeitsverträge dürfen nur mit arbeitslosen Bewerbern abgeschlossen werden.",
+"Befristete Arbeitsverträge können mit Bewerbern abgeschlossen werden, ohne dass der Betriebsrat beteiligt werden muss.",
+"Befristete Arbeitsverträge können ohne Urlaubs- und Lohnfortzahlungsansprüche abgeschlossen werden."
+],
+"loesung": 2,
+"erklaerung": "Ein befristeter Vertrag endet mit Ablauf der vereinbarten Zeit, ohne dass gekündigt werden muss (§ 15 TzBfG). Bei jeder Einstellung, auch befristet, hat der Betriebsrat ein Mitbestimmungsrecht (§ 99 BetrVG). Urlaub und Entgeltfortzahlung gelten auch hier."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Berufstätige Eltern können das Arbeitsverhältnis ruhen lassen, um mehr Zeit für ihre Kinder zu haben. Diesen Zweck verfolgt das Gesetz zum Elterngeld und zur Elternzeit (BEEG). Für wie lange kann ein Arbeitnehmer sein Arbeitsverhältnis insgesamt ruhen lassen (Elternzeit nehmen)?",
+"antworten": [
+"Nur so lange, bis für das Kind ein Platz in einer Kinderkrippe mit Ganztagesbetreuung frei ist",
+"Nur so lange, wie Anspruch auf Erziehungsgeld besteht",
+"Längstens bis zur Vollendung des zweiten Lebensjahrs des Kindes",
+"Längstens bis zur Einschulung des Kindes",
+"Für insgesamt drei Jahre"
+],
+"loesung": 5,
+"erklaerung": "Jeder Elternteil hat Anspruch auf bis zu drei Jahre Elternzeit pro Kind. Bis zu 24 Monate davon können zwischen dem 3. und 8. Geburtstag des Kindes genommen werden. Während der Elternzeit ruht das Arbeitsverhältnis und es gilt Kündigungsschutz."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche der genannten Fragen müssen Sie bei einem Einstellungsgespräch wahrheitsgemäß beantworten?",
+"antworten": [
+"Haben Sie in der Vergangenheit eine Kur durchgeführt?",
+"Liegt derzeit eine Lohn- oder Gehaltspfändung vor?",
+"Welche ansteckenden Krankheiten traten in Ihrer Familie auf?",
+"Gehören Sie einer Gewerkschaft an?",
+"Wie hoch war Ihr Verdienst bei Ihrem letzten Arbeitgeber?"
+],
+"loesung": 2,
+"erklaerung": "Eine laufende Lohnpfändung betrifft den Arbeitgeber direkt, weil er Teile des Lohns an den Gläubiger abführen muss. Nach Kuren, Krankheiten in der Familie, Gewerkschaftszugehörigkeit oder dem früheren Gehalt darf in der Regel nicht gefragt werden. Auf unzulässige Fragen muss man nicht wahrheitsgemäß antworten."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "In welchem Fall ist das Arbeitsgericht zuständig?",
+"antworten": [
+"Rechtsstreit zwischen einem Arbeitslosen und der Agentur für Arbeit über die festgesetzte Höhe des Arbeitslosengelds I (ALG I)",
+"Rechtsstreit zwischen einem Arbeitgeber und einem Arbeitnehmer über die Rechtmäßigkeit einer Kündigung",
+"Rechtsstreit zwischen einem Arbeitnehmer und der zuständigen Behörde über die Feststellung einer Schwerbehinderung",
+"Rechtsstreit zwischen einem Auszubildenden und der zuständigen Berufsschule wegen des Berufsschulzeugnisses",
+"Rechtsstreit zwischen einem Arbeitnehmer und der Berufsgenossenschaft wegen Leistungen nach einem Arbeitsunfall"
+],
+"loesung": 2,
+"erklaerung": "Das Arbeitsgericht entscheidet Streitigkeiten zwischen Arbeitgeber und Arbeitnehmer, z. B. Kündigungsschutzklagen. Für ALG, Schwerbehinderung und Berufsgenossenschaft ist das Sozialgericht zuständig, für Schulzeugnisse das Verwaltungsgericht."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welcher Sachverhalt ist im Betriebsverfassungsgesetz (BetrVG) geregelt?",
+"antworten": [
+"Bedingungen für einen Streik",
+"Bedingungen für den allgemeinen Kündigungsschutz",
+"Leistungen der Arbeitslosenversicherung",
+"Vorschriften zur Verhütung von Unfällen im Betrieb",
+"Interessenvertretung der Arbeitnehmer im Betrieb"
+],
+"loesung": 5,
+"erklaerung": "Das BetrVG regelt Betriebsrat und Jugend- und Auszubildendenvertretung sowie deren Mitbestimmungsrechte. Das Streikrecht ergibt sich aus Art. 9 GG und der Rechtsprechung, der Kündigungsschutz aus dem KSchG, die Arbeitslosenversicherung aus dem SGB III, die Unfallverhütung aus den DGUV-Vorschriften."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Bei Tarifauseinandersetzungen kann es zu einer Aussperrung kommen. Was versteht man darunter?",
+"antworten": [
+"Den Aufruf der Gewerkschaft, bei einem bestimmten Betrieb die Arbeit vorübergehend niederzulegen",
+"Die Kündigung der gesamten Belegschaft durch den Arbeitgeber",
+"Die Kündigung aller Arbeitnehmer eines Betriebs aus Solidarität",
+"Den Ausschluss der Arbeitnehmer von der Arbeit durch den Arbeitgeber",
+"Die Bemühung von Streikposten, Arbeitswillige am Betreten des Betriebsgeländes zu hindern"
+],
+"loesung": 4,
+"erklaerung": "Die Aussperrung ist das Kampfmittel der Arbeitgeber: Sie schließen Arbeitnehmer vorübergehend von der Arbeit aus und zahlen keinen Lohn. Die Arbeitsverhältnisse werden dabei nur ausgesetzt, nicht gekündigt."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über den DGB ist richtig?",
+"antworten": [
+"Der DGB ist der Dachverband der wichtigsten deutschen Gewerke (Handwerke).",
+"Im DGB sind die Industrie- und Handelskammern (IHKs) Pflichtmitglieder.",
+"Der DGB ist im Bundestag mit einer Fraktion vertreten.",
+"Der DGB ist ein Dachverband deutscher Gewerkschaften.",
+"Der DGB schließt bundesweite Tarifverträge für die deutschen Beamten ab."
+],
+"loesung": 4,
+"erklaerung": "Der Deutsche Gewerkschaftsbund (DGB) ist der Dachverband von acht Einzelgewerkschaften, z. B. IG BAU, IG Metall und ver.di. Tarifverträge schließen die Einzelgewerkschaften ab, nicht der DGB. Beamte haben keine Tarifverträge, ihre Besoldung wird per Gesetz festgelegt."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem der genannten Fälle zeigt der Arbeitnehmer Sozialkompetenz?",
+"antworten": [
+"Er zeigt Durchhaltevermögen bei der Suche nach Problemlösungen.",
+"Er nimmt größere Entfernungen zur Arbeit in Kauf.",
+"Er nimmt freiwillig an einem Schweißlehrgang teil.",
+"Er schlichtet einen Streit zwischen Kollegen.",
+"Er führt Präsentationen durch."
+],
+"loesung": 4,
+"erklaerung": "Sozialkompetenz meint den Umgang mit anderen Menschen, also Team- und Konfliktfähigkeit. Wer einen Streit schlichtet, zeigt Konfliktfähigkeit. Durchhaltevermögen und Mobilität zählen zur Selbstkompetenz, ein Schweißlehrgang zur Fachkompetenz, Präsentieren zur Methodenkompetenz."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Was ist die Europäische Sozialcharta?",
+"antworten": [
+"Ein vom Europarat beschlossenes Abkommen, das militärische Zusammenarbeit regelt",
+"Die Liste der Staaten, die der Europäischen Union (EU) angehören",
+"Ein vom Europarat beschlossenes Abkommen, das den Menschen in den EU-Staaten soziale Grundrechte garantiert",
+"Die Liste der EU-Beitrittskandidaten",
+"Ein Gesetz, das für die Überwachung und Kontrolle der Rechte und Pflichten der EU-Bürger sorgt"
+],
+"loesung": 3,
+"erklaerung": "Die Europäische Sozialcharta des Europarats sichert soziale Grundrechte wie Recht auf Arbeit, gerechte Arbeitsbedingungen, soziale Sicherheit und Schutz von Familien."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Wer legt die Höhe der Beiträge für die gesetzliche Rentenversicherung fest?",
+"antworten": [
+"Berufsgenossenschaften",
+"Arbeitgeber und Gewerkschaften",
+"Geschäftsführung der Deutschen Rentenversicherung",
+"Bundesagentur für Arbeit",
+"Bundestag"
+],
+"loesung": 5,
+"erklaerung": "Den Beitragssatz zur gesetzlichen Rentenversicherung legt der Staat fest: Grundlage ist das SGB VI, der Gesetzgeber ist der Bundestag. Den jährlichen Satz setzt die Bundesregierung per Verordnung fest (2025: 18,6 %). Tarifpartner und Rentenversicherungsträger haben darauf keinen Einfluss."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Ein erwerbsunfähiger Arbeitnehmer will die gesetzliche Unfallversicherung verklagen, weil sie ihm die Verletztenrente kürzte. Vor welchem Gericht muss die Klage erhoben werden?",
+"antworten": [
+"Arbeitsgericht",
+"Sozialgericht",
+"Amtsgericht",
+"Verwaltungsgericht",
+"Finanzgericht"
+],
+"loesung": 2,
+"erklaerung": "Streitigkeiten mit den Sozialversicherungsträgern (Kranken-, Renten-, Unfall-, Arbeitslosen- und Pflegeversicherung) gehören vor das Sozialgericht. Träger der Unfallversicherung ist die Berufsgenossenschaft, im Bau die BG BAU."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Ein Arbeitsloser hat Anspruch auf Arbeitslosengeld I (ALG I). Was ist die Berechnungsgrundlage für die Höhe des ALG I?",
+"antworten": [
+"Das Lebensalter",
+"Die gezahlten Beiträge",
+"Die Dauer der Betriebszugehörigkeit",
+"Das pauschalierte Nettoentgelt",
+"Die Einkommensteuertabelle"
+],
+"loesung": 4,
+"erklaerung": "Das ALG I beträgt 60 % des pauschalierten Nettoentgelts (Leistungsentgelts), mit mindestens einem Kind 67 %. Ausgangswert ist das durchschnittliche Brutto der letzten 12 Monate, von dem pauschale Abzüge abgezogen werden. Das Lebensalter beeinflusst nur die Bezugsdauer."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Was versteht man unter Steuerprogression?",
+"antworten": [
+"Unterhalb einer bestimmten Einkommensgrenze besteht Steuerfreiheit.",
+"Der Steuersatz sinkt mit wachsendem Einkommen.",
+"Der Steuersatz des zu versteuernden Einkommens ist immer gleich.",
+"Der Steuersatz steigt mit zunehmendem Einkommen.",
+"Der Steuersatz steigt von Jahr zu Jahr entsprechend der Inflationsrate."
+],
+"loesung": 4,
+"erklaerung": "Bei der Progression steigt der Steuersatz mit dem Einkommen, bei der Einkommensteuer von 14 % bis 42 % bzw. 45 % (Reichensteuer). Antwort 1 beschreibt den Grundfreibetrag, Antwort 3 einen proportionalen Tarif (Flat Tax)."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Sie wollen Ihren Wohlstand im Alter sichern. Welche der genannten Anlageformen hat das höchste Risiko?",
+"antworten": [
+"Aktien",
+"Haus für Eigenbedarf",
+"Sparbuch",
+"Riesterrente",
+"Betriebliche Altersvorsorge"
+],
+"loesung": 1,
+"erklaerung": "Aktienkurse schwanken stark und ein Totalverlust ist möglich. Dafür ist die Renditechance am höchsten. Sparbuch, Riester- und Betriebsrente sind über Einlagensicherung oder Garantien abgesichert, die eigene Immobilie ist ein Sachwert."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche Aussage über die erwerbswirtschaftlich betriebenen Unternehmungen ist richtig?",
+"antworten": [
+"Die meisten Unternehmungen sind Zuschussbetriebe.",
+"Hauptziel ist das Erwirtschaften eines Gewinns.",
+"Hauptaufgabe ist die Deckung des Gemeinbedarfs an lebensnotwendigen Gütern.",
+"Bei der Festsetzung der Preise müssen soziale Gesichtspunkte berücksichtigt werden.",
+"Die meisten Unternehmungen gehören Großaktionären."
+],
+"loesung": 2,
+"erklaerung": "Erwerbswirtschaftliche Unternehmen streben nach Gewinn (erwerbswirtschaftliches Prinzip); gemeinwirtschaftliche decken den Gemeinbedarf."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Bei welchem der genannten Betriebe sind die Lohnkosten bei der Wahl des Betriebsstandorts von großer Bedeutung?",
+"antworten": [
+"Unternehmen der Textilindustrie",
+"Kohlekraftwerk",
+"Erdölraffinerie",
+"Zementwerk",
+"Stahlwerk"
+],
+"loesung": 1,
+"erklaerung": "Die Textilindustrie ist lohnintensiv (arbeitsintensiv): viel Handarbeit bei wenig Maschineneinsatz. Deshalb wurde die Produktion oft in Niedriglohnländer verlagert. Kraftwerke, Raffinerien, Zement- und Stahlwerke sind kapital- und rohstoffintensiv, für sie zählen Rohstoffnähe und Transportwege."
+},
+{
+"nr": 18,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Handlungsweise ist „unlauterer Wettbewerb“?",
+"antworten": [
+"Mehr Geld für Werbung ausgeben als in der Branche üblich",
+"Preise senken infolge rationeller Fertigungsmethoden",
+"Geschäftstätigkeit auf neue Märkte ausweiten",
+"Einen nachgeahmten Artikel als Originalprodukt vertreiben",
+"Preis für einen Markenartikel festsetzen"
+],
+"loesung": 4,
+"erklaerung": "Das UWG verbietet irreführende Handlungen wie den Vertrieb von Plagiaten als Originalware."
+},
+{
+"nr": 19,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Ein Arbeitnehmer freut sich über eine Erhöhung seines Nettoarbeitsentgelts um 2,0 Prozent. Die Inflationsrate beträgt 3,0 Prozent. Welche Auswirkungen hat das auf seinen Reallohn?",
+"antworten": [
+"Der Reallohn steigt um 1,0 Prozent.",
+"Der Reallohn steigt um 2,0 Prozent.",
+"Der Reallohn sinkt um 1,0 Prozent.",
+"Der Reallohn sinkt um 2,0 Prozent.",
+"Der Reallohn bleibt gleich."
+],
+"loesung": 3,
+"erklaerung": "Reallohn ≈ Nominallohnänderung − Inflationsrate = 2 % − 3 % = −1 %: Die Kaufkraft sinkt."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Sie kaufen eine Ware bei einem Unternehmen im Internet. Welches Recht gilt?",
+"antworten": [
+"Die Lieferung muss innerhalb von 10 Tagen erfolgen.",
+"Sie können den Vertrag nicht widerrufen.",
+"Sie müssen bei mangelhafter Lieferung keine Reparatur akzeptieren.",
+"Sie können den Vertrag ohne Angabe von Gründen innerhalb von 14 Tagen widerrufen.",
+"Die Lieferung muss immer kostenlos (frei Haus) erfolgen."
+],
+"loesung": 4,
+"erklaerung": "Bei Fernabsatzverträgen (Internet, Telefon) haben Verbraucher ein 14-tägiges Widerrufsrecht ohne Begründung (§ 312g, § 355 BGB). Seit 2014 reicht jede eindeutige Erklärung, z. B. per E-Mail. Bei Mängeln darf der Verkäufer zuerst nachbessern (Reparatur oder Ersatz)."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Was besagt der Grundsatz der Vertragsfreiheit?",
+"antworten": [
+"Alle Menschen können rechtswirksam Verträge abschließen.",
+"Nur Vollgeschäftsfähige können Verträge abschließen.",
+"Vertragsinhalte können beliebig ausgestaltet werden, soweit die gesetzlichen Vorschriften beachtet werden.",
+"Alle Verträge müssen in Schriftform abgeschlossen werden.",
+"Nur Kaufleute dürfen Verträge abschließen."
+],
+"loesung": 3,
+"erklaerung": "Vertragsfreiheit heißt: Jeder kann selbst entscheiden, ob, mit wem und mit welchem Inhalt er einen Vertrag schließt (Abschluss-, Inhalts- und Formfreiheit). Die Grenzen setzen die Gesetze, z. B. Sittenwidrigkeit (§ 138 BGB) und gesetzliche Verbote (§ 134 BGB)."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen zusammen mit einem Partner ein Unternehmen gründen. Welche Unternehmensform kommt dabei nicht in Frage?",
+"antworten": [
+"Einzelunternehmen",
+"Offene Handelsgesellschaft (OHG)",
+"Kommanditgesellschaft (KG)",
+"Gesellschaft mit beschränkter Haftung (GmbH)",
+"Gesellschaft bürgerlichen Rechts (GbR)"
+],
+"loesung": 1,
+"erklaerung": "Ein Einzelunternehmen hat genau einen Inhaber. OHG, KG und GbR brauchen mindestens zwei Gesellschafter, eine GmbH kann ein oder mehrere Gesellschafter haben."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Ein Tischlermeister möchte sich selbstständig machen. Er entscheidet sich, eine bestehende Tischlerei zu übernehmen, die aus Altersgründen verkauft wird. Welchen Vorteil hat die Übernahme für ihn?",
+"antworten": [
+"Das Unternehmen hat in jedem Fall Anspruch auf öffentliche Fördermittel.",
+"Das Unternehmen muss nicht als Gewerbe gemeldet werden.",
+"Das Unternehmen muss für die Mitarbeiter keine Sozialversicherungsbeiträge abführen.",
+"Das Unternehmen hat bereits Lieferanten und Kunden.",
+"Das Unternehmen muss keine Gewerbesteuer zahlen."
+],
+"loesung": 4,
+"erklaerung": "Bei einer Übernahme sind Kundenstamm, Lieferantenbeziehungen, Personal und Ausstattung schon vorhanden."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welcher der genannten Aspekte ist für eine Existenzgründung nebensächlich?",
+"antworten": [
+"Finanzierung der Gründungsphase",
+"Originalität der Geschäftsidee",
+"Mietkosten bzw. Höhe der Pacht für Produktionsgelände",
+"Rechtsform der Hausbank",
+"Geschäftsfähigkeit des Existenzgründers"
+],
+"loesung": 4,
+"erklaerung": "Welche Rechtsform die Hausbank hat (AG, Genossenschaft, Sparkasse), spielt für die Gründung keine Rolle. Finanzierung, Geschäftsidee, Standortkosten und die Geschäftsfähigkeit des Gründers sind dagegen entscheidend, denn ohne volle Geschäftsfähigkeit kann man keine Verträge allein schließen."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welches Merkmal trifft für die soziale Marktwirtschaft zu?",
+"antworten": [
+"Es herrscht vollkommene Konkurrenz.",
+"Der Staat schränkt die Tarifautonomie ein.",
+"Alle Produktionsmittel befinden sich in privater Hand.",
+"Der Staat kann durch Gesetze regulierend in den Wirtschaftsprozess eingreifen.",
+"Der Markt ist immer oberste Lenkungsinstanz."
+],
+"loesung": 4,
+"erklaerung": "In der sozialen Marktwirtschaft regelt grundsätzlich der Markt, der Staat greift aber über Gesetze korrigierend ein: Kartellrecht, Mindestlohn, Sozialversicherung, Verbraucherschutz. Die Tarifautonomie ist im Grundgesetz geschützt (Art. 9 GG). Auch der Staat besitzt Produktionsmittel, z. B. Stadtwerke und Bahn."
+}
+]

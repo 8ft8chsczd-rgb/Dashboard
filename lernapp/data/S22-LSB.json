@@ -1,0 +1,142 @@
+[
+{
+"nr": 5,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Aussage über die Entstehung von Granit trifft zu?",
+"antworten": [
+"Ablagerung und Verfestigung kantiger Gesteinstrümmer",
+"Erstarrung glutflüssiger Lava",
+"Ablagerung von Muscheln",
+"Umprägung von Gesteinen in der Erdrinde durch Druck und Hitze",
+"Ablagerung und Verfestigung von Kiesen und Sanden"
+],
+"loesung": 2,
+"erklaerung": "Granit ist ein magmatisches Gestein, entstanden durch langsames Erstarren glutflüssiger Schmelze in der Tiefe (Tiefengestein)."
+},
+{
+"nr": 6,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "In einer Außenanlage werden Gabionenwände errichtet. Was versteht man darunter?",
+"antworten": [
+"Steinschüttungen",
+"Drahtkörbe mit Steinfüllung",
+"Trockenmauerwerk",
+"Steckhölzer mit Weidengeflecht",
+"Trennelemente aus Holz"
+],
+"loesung": 2,
+"erklaerung": "Gabionen sind mit Steinen gefüllte Drahtgitterkörbe; sie werden als Stützwände, Sicht- und Lärmschutz eingesetzt."
+},
+{
+"nr": 7,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Für ein Projekt wird eine öffentliche Ausschreibung durchgeführt. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Die abgegebenen Angebote werden sofort nach dem Eingang im Büro geöffnet und geprüft.",
+"Verspätet eingegangene Angebote können unter Angabe von plausiblen Gründen noch berücksichtigt werden.",
+"Angebotsunterlagen können, um Manipulationen zu verhindern, nur persönlich von benannten Firmenmitgliedern abgegeben werden.",
+"Für die Ausschreibungsunterlagen ist eine Schutzgebühr zu bezahlen.",
+"Ausschreibungsunterlagen werden grundsätzlich nur an bekannte Firmen abgegeben."
+],
+"loesung": 4,
+"erklaerung": "Für Vergabeunterlagen kann ein Entgelt (Schutzgebühr) verlangt werden. Angebote bleiben bis zum Eröffnungstermin verschlossen; verspätete Angebote werden ausgeschlossen."
+},
+{
+"nr": 9,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Bei einem Bürgerzentrum werden unter anderem Solitärbäume gepflanzt. Was versteht man darunter?",
+"antworten": [
+"Solitärbäume nennt man die Bäume einer Allee.",
+"Solitärbäume sind einzeln stehende Bäume mit markanter Erscheinung.",
+"Solitärbäume werden immer paarweise gepflanzt.",
+"Solitärbäume werden im Raster gepflanzt.",
+"Solitärbäume bilden immer eine Reihe mit kurzem Pflanzabstand."
+],
+"loesung": 2,
+"erklaerung": "Solitäre stehen einzeln und wirken durch ihre ausgeprägte Gestalt; in der Baumschule werden sie dafür mehrfach verpflanzt."
+},
+{
+"nr": 10,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Auswahl der Ziersträucher für Außenanlagen erfolgt nach dem Zierwert. Welches Kriterium gehört nicht dazu?",
+"antworten": [
+"Blüte",
+"Wuchsform",
+"Herbstfärbung des Laubs",
+"Anordnung der Triebe",
+"Belaubung"
+],
+"loesung": 4,
+"erklaerung": "Zierwerte sind sichtbare Gestaltungsmerkmale: Blüte, Frucht, Laub, Herbstfärbung, Wuchsform, Rinde. Die Anordnung der Triebe ist ein botanisches Bestimmungsmerkmal."
+},
+{
+"nr": 11,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für die Holzkonstruktion eines Fahrradunterstelldachs wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige bzw. lösemittelhaltige Mittel dringen nur in trockenes Holz ein; wasserlösliche Salze eignen sich auch für feuchtes Holz. Vollschutz bedeutet vollständige Durchtränkung."
+},
+{
+"nr": 12,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Möglichkeit gibt es, Parkplätze am stärksten zu entsiegeln?",
+"antworten": [
+"Verwendung von Betonsteinpflastern in gebundener Bauweise",
+"Verwendung einer Asphaltdeckschicht",
+"Verwendung einer Betondecke",
+"Verwendung von Natursteinpflaster",
+"Verwendung von Rasengittersteinen"
+],
+"loesung": 5,
+"erklaerung": "Rasengittersteine haben einen großen begrünten Öffnungsanteil (ca. 40 %); Asphalt, Beton und gebundenes Pflaster sind praktisch dicht."
+},
+{
+"nr": 13,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Rasenflächen werden als Spielflächen genutzt. Welcher Rasentyp sollte daher verwendet werden?",
+"antworten": [
+"Strapazierrasen",
+"Zierrasen",
+"Gebrauchsrasen",
+"Extensivrasen",
+"Landschaftsrasen"
+],
+"loesung": 1,
+"erklaerung": "Strapazierrasen (z. B. Spiel- und Sportflächen) verträgt hohe Trittbelastung; Zierrasen ist empfindlich, Landschaftsrasen extensiv."
+},
+{
+"nr": 14,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Pflanzflächen werden mit Rindenmulch belegt. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Rindenmulch schützt den Boden vor Austrocknung und Erosion.",
+"Rindenmulch dient vorrangig der Gestaltung der Pflanzfläche.",
+"Rindenmulch darf maximal 2 cm dick aufgetragen werden.",
+"Rindenmulch entzieht dem Boden Feuchtigkeit und trägt somit zur Entwässerung des Bodens bei.",
+"Rindenmulch reguliert die Nährstoffaufnahme der Pflanzen."
+],
+"loesung": 1,
+"erklaerung": "Mulch (ca. 5 bis 8 cm) hält den Boden feucht, mindert Erosion und Unkrautwuchs."
+},
+{
+"nr": 15,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Eine Treppe erhält ein Fundament aus Beton C20/25 F2. Was bedeutet dabei die Bezeichnung F2?",
+"antworten": [
+"Festigkeitsklasse 2 für Druckbelastung",
+"Frostwiderstandsklasse 2",
+"Konsistenzbereich plastisch",
+"Expositionsklasse frostsicher",
+"Frischbetonklasse 2"
+],
+"loesung": 3,
+"erklaerung": "F = Ausbreitmaßklasse des Frischbetons: F1 steif, F2 plastisch, F3 weich. Frost-Expositionsklassen heißen XF1 bis XF4."
+}
+]

@@ -1,0 +1,156 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Im Vorfeld des Neubaus einer Bundesstraße wurde ein Planfeststellungsverfahren durchgeführt. Was ist kein Bestandteil dieses Verfahrens?",
+"antworten": [
+"Anhörungsverfahren",
+"Planfeststellungsbeschluss",
+"Öffentliche Auslegung",
+"Submission",
+"Erörterung"
+],
+"loesung": 4,
+"erklaerung": "Zum Planfeststellungsverfahren gehören die öffentliche Auslegung der Pläne, das Anhörungsverfahren mit Einwendungen, der Erörterungstermin und am Ende der Planfeststellungsbeschluss. Die Submission (Angebotseröffnung) gehört zur Vergabe der Bauleistungen und findet erst danach statt."
+},
+{
+"nr": 2,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Funktion haben Fahrbahnteiler?",
+"antworten": [
+"Sie trennen gegenläufige Verkehrsströme voneinander.",
+"Sie führen zu einer höheren Geschwindigkeit innerorts.",
+"Sie führen gleichläufige Verkehrsströme zueinander.",
+"Sie führen zu einer höheren Geschwindigkeit außerorts.",
+"Sie haben eine rein ästhetische Funktion."
+],
+"loesung": 1,
+"erklaerung": "Fahrbahnteiler (Mittelinseln) trennen die Fahrtrichtungen. Sie dienen außerdem als Querungshilfe für Fußgänger, nehmen Verkehrszeichen auf und dämpfen die Geschwindigkeit, z. B. an Ortseingängen."
+},
+{
+"nr": 3,
+"kapitel": "Erdbau & Boden",
+"frage": "Welche Aussage zum Planum ist falsch?",
+"antworten": [
+"Es wird mit dem gleichen Quergefälle wie die Fahrbahnoberfläche hergestellt.",
+"Es muss mit einer Querneigung von mindestens 8 % hergestellt werden.",
+"Wasserempfindliche Böden, die nicht verfestigt oder mit Bindemitteln verbessert werden, erhalten eine Mindestquerneigung von 4 %.",
+"Unmittelbar vor dem Einbau der Tragschicht ist das Planum nachzuverdichten.",
+"Das fertig gestellte Planum darf besonders bei witterungsempfindlichen Böden nicht über längere Zeit ungeschützt liegen bleiben."
+],
+"loesung": 2,
+"erklaerung": "Das Planum braucht nach ZTV E-StB eine Mindestquerneigung von 2,5 %, bei wasserempfindlichen, nicht verbesserten Böden 4 %. In der Regel verläuft es parallel zur Fahrbahnoberfläche. Pauschal 8 % sind nicht gefordert."
+},
+{
+"nr": 4,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Eine Bundesstraße wird in Asphaltbauweise ausgeführt. Was gehört nicht zu den besonderen Beanspruchungen des Asphaltoberbaus?",
+"antworten": [
+"Spurfahrender Schwerverkehr",
+"Langsam fahrender Schwerverkehr",
+"Häufige Brems- und Beschleunigungsvorgänge",
+"Standverkehr",
+"Hohe Verkehrsdichte in den Wintermonaten"
+],
+"loesung": 5,
+"erklaerung": "Besondere Beanspruchungen nach RStO sind vor allem Belastungen, die zu Spurrinnen und Verformungen führen: spurfahrender oder langsamer Schwerverkehr, Brems- und Beschleunigungsstrecken (z. B. vor Ampeln), Standverkehr (Bushaltestellen, Parkflächen) und hohe Temperaturen. Kritisch ist also die Wärme im Sommer, nicht der Verkehr im Winter."
+},
+{
+"nr": 6,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Was sind die Entwurfselemente im Lageplan?",
+"antworten": [
+"Gradiente, Kreisbogen, Klotoide",
+"Gerade, Klotoide, Kuppe",
+"Gradiente, Kuppe, Wanne",
+"Gerade, Kreisbogen, Klotoide",
+"Gradiente, Tangentenschnittpunkt, Bogen"
+],
+"loesung": 4,
+"erklaerung": "Im Lageplan (Grundriss) gibt es drei Entwurfselemente: Gerade, Kreisbogen und Klotoide (Übergangsbogen). Gradiente, Kuppe und Wanne sind Elemente des Höhenplans."
+},
+{
+"nr": 7,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Welche Radienfolge entspricht der eines dreiteiligen Korbbogens?",
+"antworten": [
+"R1 : R2 : R3 = 1 : 2 : 3",
+"R1 : R2 : R3 = 2 : 1 : 3",
+"R1 : R2 : R3 = 3 : 2 : 1",
+"R1 : R2 : R3 = 1 : 3 : 2",
+"R1 : R2 : R3 = 3 : 1 : 2"
+],
+"loesung": 2,
+"erklaerung": "Der dreiteilige Korbbogen (z. B. für Fahrbahnränder an Knotenpunkten nach RASt/RAL) hat das Radienverhältnis R1 : R2 : R3 = 2 : 1 : 3. Er beginnt mit einem mittleren Radius, geht in einen kleinen Hauptbogen über und endet mit einem großen Radius. So entspricht er der Schleppkurve eines Lkw."
+},
+{
+"nr": 8,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Aussage zum Bankett ist richtig?",
+"antworten": [
+"Das Bankett ist der befestigte Seitenstreifen neben der Fahrbahn.",
+"Leiteinrichtungen und Verkehrsschilder werden im Bankett aufgestellt.",
+"Radwege sind immer im Bankett angeordnet.",
+"Das Bankett dient der Aufbringung von Fahrbahnmarkierungen.",
+"Die Versickerung von Oberflächenwasser erfolgt ausschließlich über das Bankett."
+],
+"loesung": 2,
+"erklaerung": "Das Bankett ist der unbefestigte (oder leicht befestigte) Randstreifen neben der Fahrbahn, meist 1,50 m breit mit 6–12 % Gefälle. Darin stehen Leitpfosten, Schutzplanken und Verkehrszeichen. Ein befestigter Seitenstreifen ist dagegen Teil der Fahrbahnbefestigung."
+},
+{
+"nr": 9,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Wie viel Prozent Mindestquerneigung muss für die Fahrbahn einer Bundesstraße eingehalten werden?",
+"antworten": [
+"1,0 %",
+"1,5 %",
+"2,0 %",
+"2,5 %",
+"3,0 %"
+],
+"loesung": 4,
+"erklaerung": "Für die Fahrbahn gilt eine Mindestquerneigung von 2,5 %, damit das Oberflächenwasser sicher abläuft. Im Verwindungsbereich darf sie kurzzeitig darunter liegen."
+},
+{
+"nr": 10,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Für die Frostschutzschicht werden 12 000 Tonnen Mineralstoffgemisch 0/56 verbaut. Wie groß ist das Volumen V (in m³) des verdichteten Materials bei einer Raumdichte von 2,15 t/m³ und einer Schüttdichte von 1,80 t/m³?",
+"antworten": [
+"V = 4628,395 m³",
+"V = 5581,395 m³",
+"V = 6666,670 m³",
+"V = 21 600,000 m³",
+"V = 25 800,000 m³"
+],
+"loesung": 2,
+"erklaerung": "Für das verdichtete Volumen zählt die Raumdichte: V = m / ρ = 12 000 t / 2,15 t/m³ = 5581,395 m³. Die Schüttdichte (1,80 t/m³) bräuchte man nur für das lose Volumen, z. B. bei der Lkw-Ladung: 6666,67 m³."
+},
+{
+"nr": 14,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Die Gerade sollte in einem Straßenentwurf die Länge L ≤ 20 · Ve nicht überschreiten. Was ist kein Grund für die Einhaltung dieses Erfahrungswerts?",
+"antworten": [
+"Die Aufmerksamkeit des Fahrers lässt nach.",
+"In der Dunkelheit besteht erhöhte Blendgefahr.",
+"Es ist die kürzeste Verbindung zwischen zwei Punkten.",
+"Geschwindigkeiten entgegenkommender Fahrzeuge werden falsch eingeschätzt.",
+"Abstände entgegenkommender Fahrzeuge werden falsch eingeschätzt."
+],
+"loesung": 3,
+"erklaerung": "Lange Geraden ermüden, verleiten zum Rasen und erschweren das Einschätzen von Gegenverkehr. Nachts kommt die Blendung hinzu. Dass die Gerade die kürzeste Verbindung ist, spricht eher für sie und ist kein Grund, ihre Länge zu begrenzen."
+},
+{
+"nr": 15,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Im Verlauf einer Bundesstraße ist ein Kreisverkehrsplatz geplant. Was ist ein Nachteil dieser Verkehrsführung?",
+"antworten": [
+"Einfache Vorfahrtsregelung",
+"Niedrigere gleichmäßige Geschwindigkeiten",
+"Verringerung von Wartezeiten",
+"Größere Umwege für Fußgänger und Radfahrer",
+"Verkehrsberuhigende Wirkung"
+],
+"loesung": 4,
+"erklaerung": "Kreisverkehre sind sicher, leistungsfähig und dämpfen die Geschwindigkeit. Nachteile sind der große Flächenbedarf und die Umwege für Fußgänger und Radfahrer, die die Arme des Kreisels getrennt queren müssen."
+}
+]

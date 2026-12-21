@@ -1,0 +1,114 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Die Straßenplanung unterteilt sich in verschiedene Abschnitte. Welche Aussage ist falsch?",
+"antworten": [
+"Beim Linienentwurf werden bereits die spätere Linienführung sowie der Straßenquerschnitt festgelegt.",
+"Der Vorentwurf ist Grundlage für die Aufnahme des Projekts in den Haushaltsplan.",
+"Im Anhörungsverfahren können die Öffentlichkeit sowie die Träger öffentlicher Belange Einsicht in die Planungen nehmen.",
+"Der Bauentwurf liefert lediglich gut ausgearbeitete Übersichtspläne; Querschnitte und Lagepläne entstehen erst in der Detailplanung.",
+"Das Planfeststellungsverfahren endet mit dem Planfeststellungsbeschluss."
+],
+"loesung": 4,
+"erklaerung": "Der Bauentwurf (Entwurfsplanung, RE-Entwurf) enthält bereits Lagepläne, Höhenpläne und Querschnitte im Detail, dazu den Erläuterungsbericht und die Kostenberechnung. Er ist Grundlage für die Planfeststellung."
+},
+{
+"nr": 2,
+"kapitel": "Erdbau & Boden",
+"frage": "Welche Aussage über das Erdplanum ist falsch?",
+"antworten": [
+"Das Erdplanum muss eine Querneigung von mindestens 2,5 % besitzen.",
+"Das Erdplanum muss verdichtet werden.",
+"Das Erdplanum muss aus nicht bindigem Material hergestellt werden.",
+"Das Erdplanum stellt den Übergang vom Unterbau zum Oberbau dar.",
+"Auf dem Erdplanum wird die Frostschutzschicht eingebaut."
+],
+"loesung": 3,
+"erklaerung": "Das Planum ist die Oberfläche des Untergrunds bzw. Unterbaus. Es kann auch in bindigem Boden liegen, dann wird es ggf. durch Bodenverbesserung (Kalk, Zement) tragfähig gemacht (Ev2 ≥ 45 MN/m²). Querneigung mind. 2,5 % (bei wasserempfindlichen Böden 4 %), damit Wasser abfließt."
+},
+{
+"nr": 3,
+"kapitel": "Erdbau & Boden",
+"frage": "Für welchen Zweck wird im Straßenbau Kalkhydrat verwendet?",
+"antworten": [
+"Bodenverbesserung",
+"Ausfugen von Kleinpflaster",
+"Bindemittel für Bettungsbeton",
+"Oberflächenbehandlung",
+"Fülleranteil in Asphaltmischgut"
+],
+"loesung": 1,
+"erklaerung": "Kalk (Kalkhydrat oder Feinkalk) entzieht nassen bindigen Böden Wasser und macht sie bröckelig, verdichtbar und tragfähig: Bodenverbesserung bzw. Bodenverfestigung."
+},
+{
+"nr": 8,
+"kapitel": "Entwässerung",
+"frage": "Hohe Böschungen werden teilweise durch Böschungssickerschichten gesichert. Welche Aufgabe haben diese?",
+"antworten": [
+"Sie fangen das an verschiedenen Stellen austretende Schichtenwasser auf und leiten es in den Sickerstrang am Böschungsfuß.",
+"Sie fangen Oberflächenwasser der Straße auf und leiten es in die Böschung zum Versickern.",
+"Dies sind terrassenförmig angelegte Querrinnen zur Aufnahme von Hangwasser.",
+"Sie senken den Grundwasserspiegel unter dem Oberbau der Straße.",
+"Sie werden senkrecht zur Böschung erstellt zur Erfassung von tief liegenden Wasserführungen."
+],
+"loesung": 1,
+"erklaerung": "Tritt in Einschnittsböschungen Schichtenwasser aus, kann die Böschung abrutschen. Eine Sickerschicht (Filterkies, Geotextil) auf der Böschung fasst das Wasser flächig und leitet es zum Sickerstrang (Drän) am Böschungsfuß."
+},
+{
+"nr": 9,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Weshalb wird die Gussasphaltdeckschicht beim Einbau mit feinem Splitt abgedeckt?",
+"antworten": [
+"Um die Temperaturbeständigkeit zu erhöhen",
+"Um die Standfestigkeit zu erhöhen",
+"Um die Griffigkeit zu erhöhen",
+"Um die Bildung von Spurrillen zu verhindern",
+"Um zu schnelles Abkühlen zu verhindern"
+],
+"loesung": 3,
+"erklaerung": "Gussasphalt hat eine glatte, bitumenreiche Oberfläche. Der eingestreute und angewalzte Splitt (z. B. 2/5 mm) sorgt für Griffigkeit (Rauheit)."
+},
+{
+"nr": 10,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Ein Ausschnitt aus dem Höhenplan zeigt die beiden Fahrbahnränder: Vor dem Bereich hat die Fahrbahn q = 2,5 % Querneigung zur einen Seite, danach q = 2,5 % zur anderen Seite. Auf 2 × 25,00 m kreuzen die Randlinien die Achse mit einer Anrampungsneigung Δs = 0,4 %. Was ist in diesem Ausschnitt dargestellt?",
+"antworten": [
+"Verbreiterungsbereich",
+"Krümmungsband",
+"Verwindungsbereich",
+"Neigungswechsel",
+"Aufweitungsbereich"
+],
+"loesung": 3,
+"erklaerung": "Im Verwindungsbereich wird die Fahrbahn um die Achse gedreht, z. B. von einer Kurve in die Gegenkurve. Die Ränder steigen bzw. fallen dabei mit der Anrampungsneigung Δs gegenüber der Achse. Er liegt in der Regel im Klothoidenbereich."
+},
+{
+"nr": 13,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Bedeutung hat bei Straßenbaubitumen die Kurzbezeichnung 70/100?",
+"antworten": [
+"Minimale und maximale Eindringtiefe der genormten Nadel (Penetration)",
+"Minimale und maximale Druckfestigkeit in N/mm²",
+"Einbautemperatur zwischen 70 °C und 100 °C",
+"Maximale Einbaudicke zwischen 70 mm und 100 mm",
+"Minimaler und maximaler Erweichungspunkt in °C"
+],
+"loesung": 1,
+"erklaerung": "Die Bitumensorte wird nach der Nadelpenetration bei 25 °C in 1/10 mm angegeben. 70/100 bedeutet 7–10 mm Eindringtiefe, also ein weiches Bitumen. 30/45 ist härter."
+},
+{
+"nr": 14,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Eine Landesstraße führt nahe an einem Wohngebiet vorbei. Welche Maßnahme trägt hier am wenigsten zur Lärmimmissionsminderung bei?",
+"antworten": [
+"Lärmschutzwand",
+"Lärmschutzwall",
+"Einhausung",
+"Dichte, mehrschichtige Bepflanzung mit Straßenbegleitgrün",
+"Lärmschutzwall-Wand-Kombination"
+],
+"loesung": 4,
+"erklaerung": "Bepflanzung mindert den Schall kaum (wenige dB erst bei sehr breiten, dichten Streifen), wirkt aber psychologisch. Wirksam sind Wände, Wälle, Kombinationen daraus und vor allem Einhausungen."
+}
+]

@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsschutz",
+"frage": "Unter Arbeitsbedingungen versteht man die Rahmenbedingungen, unter denen Arbeitnehmer arbeiten. Welches Gesetz regelt Arbeitsbedingungen der Arbeitnehmer?",
+"antworten": [
+"Jugendschutzgesetz (JuSchG)",
+"Arbeitsschutzgesetz (ArbSchG)",
+"Einkommensteuergesetz (EStG)",
+"Vermögensbildungsgesetz der Arbeitnehmer (VermBG)",
+"Betriebsvereinbarung"
+],
+"loesung": 2,
+"erklaerung": "Das ArbSchG verpflichtet den Arbeitgeber, Arbeitsbedingungen sicher und gesundheitsgerecht zu gestalten (u. a. Gefährdungsbeurteilung). Eine Betriebsvereinbarung ist kein Gesetz."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Wie kann ein Unternehmen die Vereinbarkeit von Familie und Beruf für Mitarbeiter unterstützen?",
+"antworten": [
+"Es richtet einen Betriebskindergarten ein.",
+"Es beschäftigt nur weibliche Auszubildende.",
+"Es zahlt Frauen und Männern das gleiche Entgelt.",
+"Es beschenkt Arbeitnehmer im Fall der Hochzeit.",
+"Es zahlt eine Anwesenheitsprämie."
+],
+"loesung": 1,
+"erklaerung": "Betriebliche Kinderbetreuung erleichtert berufstätigen Eltern die Arbeit. Gleiches Entgelt ist gesetzlich geboten, betrifft aber die Gleichbehandlung."
+},
+{
+"nr": 3,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem Fall gilt das Berufsbildungsgesetz (BBiG)?",
+"antworten": [
+"Herr Müller wird zum Werkzeugmechaniker umgeschult.",
+"Frau Hader studiert nach dem Abitur Wirtschaftswissenschaften.",
+"Frau Fischer besucht die Berufsfachschule, um biologisch-technische Assistentin zu werden.",
+"Herr Meier beginnt eine Ausbildung bei der Polizei.",
+"Frau Meißner lernt Spanisch an der Volkshochschule."
+],
+"loesung": 1,
+"erklaerung": "Das BBiG gilt für betriebliche Berufsausbildung, Fortbildung und Umschulung – nicht für Hochschulen, schulische Ausbildungen und öffentlich-rechtliche Dienstverhältnisse (Beamte)."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Ein Arbeitnehmer beginnt ein neues Arbeitsverhältnis. Wie lange muss er nach dem Bundesurlaubsgesetz (BUrlG) warten, bis er den vollen Urlaubsanspruch erwirbt?",
+"antworten": [
+"Einen Monat",
+"Zwei Monate",
+"Drei Monate",
+"Sechs Monate",
+"Zehn Monate"
+],
+"loesung": 4,
+"erklaerung": "§ 4 BUrlG: Der volle Urlaubsanspruch entsteht erstmals nach sechsmonatigem Bestehen des Arbeitsverhältnisses (Wartezeit)."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Was ist der Sinn von Kündigungsfristen aus der Sicht von Arbeitnehmern?",
+"antworten": [
+"Während der Kündigungsfrist kann der Arbeitnehmer überlegen, ob er das Vertragsverhältnis fortsetzen will.",
+"Während der Kündigungsfrist kann der Arbeitnehmer mit dem Arbeitgeber über die Rücknahme der Kündigung verhandeln.",
+"Während der Kündigungsfrist kann der Arbeitnehmer eine neue Stelle suchen.",
+"Während der Kündigungsfrist ist der Arbeitnehmer nicht mehr an den Arbeitsvertrag gebunden.",
+"Während der Kündigungsfrist hat der Arbeitnehmer Urlaub."
+],
+"loesung": 3,
+"erklaerung": "Die Frist gibt Zeit, eine neue Stelle zu finden; der Arbeitsvertrag gilt bis zum Ende der Frist weiter."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Folge hat die Mitgliedschaft in einer Gewerkschaft für einen Arbeitnehmer?",
+"antworten": [
+"Der Mitgliedsbeitrag wird von der Lohnsteuer abgezogen.",
+"Die Mitgliedschaft sichert den Anspruch auf Streikgeld.",
+"Die Mitgliedschaft verpflichtet zur Teilnahme an Aussperrungen.",
+"Die Mitgliedschaft schützt vor Arbeitslosigkeit.",
+"Die Mitgliedschaft sichert auf jeden Fall den Tariflohn."
+],
+"loesung": 2,
+"erklaerung": "Streikende Mitglieder erhalten von ihrer Gewerkschaft Streikgeld als Ersatz für den ausfallenden Lohn."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches der genannten Argumente führen die Arbeitgeber bei Tarifverhandlungen an?",
+"antworten": [
+"Höhere Löhne gefährden Arbeitsplätze, weil dadurch die Produktion teurer wird.",
+"Höhere Löhne sind nötig, um die steigenden Preise bezahlen zu können.",
+"Höhere Löhne stärken die Nachfrage.",
+"Höhere Löhne sichern dem Staat höhere Steuereinnahmen.",
+"Höhere Löhne verbessern die Exportchancen deutscher Unternehmen."
+],
+"loesung": 1,
+"erklaerung": "Arbeitgeber argumentieren mit Kosten und Wettbewerbsfähigkeit (Kostenargument), Gewerkschaften mit Kaufkraft und Preissteigerungen."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Eine der Auswirkungen eines Tarifvertragsabschlusses ist die Friedenspflicht. Was versteht man darunter?",
+"antworten": [
+"Die Tarifpartner dürfen vor Ende der vereinbarten Laufzeit des Tarifvertrags keine Streiks und Aussperrungen durchführen.",
+"Der Tarifvertrag darf von keinem Tarifpartner vor Ende der Laufzeit gekündigt werden.",
+"Alle Bestandteile des Tarifvertrags werden für allgemein gültig erklärt.",
+"Die Tarifpartner sind verpflichtet, ihre Verhandlungen in einem bestimmten Zeitraum zum Abschluss zu bringen.",
+"In der Tarifrunde dürfen die Tarifpartner nur mit der jeweils gleichen Anzahl von Teilnehmern vertreten sein."
+],
+"loesung": 1,
+"erklaerung": "Während der Laufzeit eines Tarifvertrags sind Arbeitskämpfe über die darin geregelten Punkte unzulässig."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Der Wandel von der Produktions- zur Dienstleistungsgesellschaft verändert die Arbeitswelt. Wie kann sich ein Arbeitnehmer auf diese Veränderungen einstellen?",
+"antworten": [
+"Anschaffung eines Kraftfahrzeugs",
+"Bildung von Geldvermögen",
+"Lebenslanges Lernen",
+"Eintritt in eine Gewerkschaft",
+"Eintritt in eine politische Partei"
+],
+"loesung": 3,
+"erklaerung": "Durch ständige Weiterbildung bleiben Kenntnisse aktuell und die Beschäftigungsfähigkeit erhalten."
+},
+{
+"nr": 10,
+"kapitel": "Berufsausbildung",
+"frage": "Eine Auszubildende plant ein Praktikum in einem EU-Land. Welches Dokument hilft ihr bei der Bewerbung?",
+"antworten": [
+"Europass",
+"Internationale Krankenkarte",
+"Europäischer Reisepass",
+"Internationaler Führerschein",
+"Europäischer Schülerausweis"
+],
+"loesung": 1,
+"erklaerung": "Der Europass (Lebenslauf, Mobilitätsnachweis, Zeugniserläuterungen, Sprachenpass) macht Qualifikationen europaweit verständlich."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "In der gesetzlichen Sozialversicherung spricht man vom „Solidarprinzip“. Was versteht man darunter?",
+"antworten": [
+"Alle Versicherten erhalten die gleichen Leistungen wie Privatversicherte.",
+"Die Beitragssätze sind für alle Mitglieder gleich hoch.",
+"Die Gemeinschaft der Versicherten unterstützt den Einzelnen.",
+"Der Staat übernimmt alle Beitragszahlungen für Rentner.",
+"Alle Versicherten bezahlen die gleichen Beiträge."
+],
+"loesung": 3,
+"erklaerung": "Solidarprinzip: Beiträge nach Leistungsfähigkeit (Einkommen), Leistungen nach Bedarf – Gesunde tragen Kranke, Gutverdiener Geringverdiener."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Wer übernimmt bei Bezug von Arbeitslosengeld I (ALG I) die Beiträge zur Sozialversicherung?",
+"antworten": [
+"Der Arbeitslose",
+"Der bisherige Arbeitgeber",
+"Die Bundesagentur für Arbeit",
+"Das Sozialamt",
+"Die gesetzliche Rentenversicherung"
+],
+"loesung": 3,
+"erklaerung": "Während des ALG-I-Bezugs zahlt die Bundesagentur für Arbeit die Beiträge zur Kranken-, Pflege- und Rentenversicherung."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Privatrechtliche Versicherungen ergänzen die gesetzlichen Sozialversicherungen. Welches Prinzip gilt für die privaten Versicherungen?",
+"antworten": [
+"Die Mitgliedschaft ist nur als Familienmitgliedschaft möglich.",
+"Die Leistungen richten sich nach dem Versicherungsvertrag.",
+"Der Staat legt die Leistungen fest.",
+"Die Mitgliedschaft ist nur während des aktiven Berufslebens möglich.",
+"Die Beiträge richten sich nach dem Bruttoarbeitsentgelt."
+],
+"loesung": 2,
+"erklaerung": "Bei Privatversicherungen gilt das Äquivalenzprinzip: Beitrag und Leistung ergeben sich aus dem individuellen Vertrag und Risiko, nicht aus dem Einkommen."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Die Kfz-Steuer ist eine direkte Steuer. Welche weitere Steuer ist eine direkte Steuer?",
+"antworten": [
+"Mehrwertsteuer",
+"Einkommensteuer",
+"Mineralölsteuer",
+"Tabaksteuer",
+"Kaffeesteuer"
+],
+"loesung": 2,
+"erklaerung": "Direkte Steuern werden beim Steuerpflichtigen selbst erhoben (Einkommen-, Lohn-, Kfz-Steuer); Verbrauchsteuern stecken im Preis (indirekt)."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Sie legen Geld zur Altersvorsorge auf einem Sparbuch an. Welche Aussage trifft zu?",
+"antworten": [
+"Die Ersparnisse sind nicht abgesichert.",
+"Die Zinseinkünfte sind sozialversicherungspflichtig.",
+"Bei einer Insolvenz des Geldinstituts gehen die Ersparnisse verloren.",
+"Die Ersparnisse können durch die Inflation an Wert verlieren.",
+"Die Geldinstitute sind nicht einbruchsicher."
+],
+"loesung": 4,
+"erklaerung": "Liegt der Zins unter der Inflationsrate, sinkt die Kaufkraft des Ersparten. Einlagen sind über die gesetzliche Einlagensicherung bis 100 000 € geschützt."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Viele Städte haben eigene Schwimmbäder. Welche Aussage trifft zu?",
+"antworten": [
+"Diese Schwimmbäder müssen Gewinne erzielen.",
+"Die Verluste werden durch die städtischen Haushalte gedeckt.",
+"Diese Schwimmbäder arbeiten immer kostendeckend.",
+"Die Gewinne dieser Schwimmbäder fließen in die Bundeskasse.",
+"Die Verluste werden durch die Landeskasse gedeckt."
+],
+"loesung": 2,
+"erklaerung": "Kommunale Bäder dienen der Daseinsvorsorge und sind meist Zuschussbetriebe; das Defizit trägt die Stadt."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Eine Unternehmung stellt Automobilzubehör her. Aufgrund der starken Konkurrenz auf dem Weltmarkt müssen die Preise gesenkt werden, wodurch die Verkaufserlöse sinken. Welche Aussage ist richtig?",
+"antworten": [
+"Der Gewinn wird größer.",
+"Die Produktivität steigt.",
+"Die Wirtschaftlichkeit wird größer.",
+"Die Rentabilität wird größer.",
+"Die Wirtschaftlichkeit wird kleiner."
+],
+"loesung": 5,
+"erklaerung": "Wirtschaftlichkeit = Ertrag : Aufwand. Sinkende Erlöse bei gleichem Aufwand verschlechtern die Kennzahl; die Produktivität (Menge je Einsatz) ändert sich nicht."
+},
+{
+"nr": 18,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Einem Auszubildenden werden monatlich für seinen Mobilfunkvertrag 40,00 EUR abgebucht. Falls sein Girokonto nicht gedeckt ist: Was kann der Auszubildende tun, damit die Abbuchung ausgeführt wird?",
+"antworten": [
+"Bausparvertrag abschließen",
+"Dispositionskredit vereinbaren",
+"Grundschuld eintragen lassen",
+"Sparbuch verpfänden",
+"Kreditkarte belasten"
+],
+"loesung": 2,
+"erklaerung": "Der Dispositionskredit erlaubt, das Girokonto bis zu einem vereinbarten Rahmen zu überziehen (hohe Zinsen)."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem Fall handelt es sich um ein einseitiges Rechtsgeschäft?",
+"antworten": [
+"Kauf eines Fahrrads",
+"Anmietung einer Wohnung",
+"Kündigung einer Mitgliedschaft im Sportverein",
+"Abschluss eines Arbeitsvertrags",
+"Abschluss eines Mietvertrags"
+],
+"loesung": 3,
+"erklaerung": "Einseitige Rechtsgeschäfte brauchen nur eine Willenserklärung (Kündigung, Testament). Verträge sind zwei- bzw. mehrseitig."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Eine bestellte Ware wird zu spät verschickt. Welche Vertragsstörung liegt hier vor?",
+"antworten": [
+"Schlechtleistung",
+"Zahlungsverzug",
+"Lieferungsverzug",
+"Schuldnerverzug",
+"Annahmeverzug"
+],
+"loesung": 3,
+"erklaerung": "Liefert der Verkäufer schuldhaft nicht rechtzeitig, gerät er in Lieferungsverzug; holt der Käufer nicht ab, liegt Annahmeverzug vor."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Sie haben einen Ratenkreditvertrag abgeschlossen und möchten diesen widerrufen. Welche Aussage ist richtig?",
+"antworten": [
+"Sie können den Vertrag schriftlich innerhalb von 14 Tagen widerrufen.",
+"Sie können den Vertrag grundsätzlich nicht widerrufen.",
+"Sie können jederzeit widerrufen, wenn Sie dies schriftlich begründen.",
+"Sie können den Vertrag nur sofort nach Abschluss widerrufen.",
+"Sie können den Vertrag mündlich innerhalb von 14 Tagen widerrufen."
+],
+"loesung": 1,
+"erklaerung": "Verbraucherkredite können innerhalb von 14 Tagen ohne Begründung widerrufen werden; zum Nachweis sollte der Widerruf schriftlich bzw. in Textform erfolgen."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Man unterscheidet zwischen Unternehmung und Betrieb. Welche Aussage über den Betrieb ist richtig?",
+"antworten": [
+"Betriebe gibt es nur in der Marktwirtschaft.",
+"Jeder Betrieb ist Teil einer Unternehmung.",
+"Die Leitung der Unternehmung ist an Anweisungen der Betriebsleitung gebunden.",
+"Betriebe gibt es nur bei Unternehmungen der Städte und Gemeinden.",
+"Der Betrieb ist immer eine Personengesellschaft."
+],
+"loesung": 2,
+"erklaerung": "Die Unternehmung ist die rechtlich-wirtschaftliche Einheit, der Betrieb die technisch-organisatorische Produktionsstätte; eine Unternehmung kann mehrere Betriebe haben."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welcher Aspekt ist für eine Existenzgründung nebensächlich?",
+"antworten": [
+"Finanzierung der Gründungsphase",
+"Originalität der Geschäftsidee",
+"Mietkosten, Pacht oder Kaufpreis des Firmengeländes",
+"Rechtsform der Hausbank",
+"Branchenkenntnisse der Existenzgründer"
+],
+"loesung": 4,
+"erklaerung": "Welche Rechtsform die eigene Bank hat, spielt für die Gründung keine Rolle; Finanzierung, Idee, Standortkosten und Fachwissen sind entscheidend."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Ein Tischlermeister möchte sich selbstständig machen. Er entscheidet sich, eine bestehende Tischlerei zu übernehmen, die aus Altersgründen verkauft wird. Welchen Vorteil hat die Übernahme für ihn?",
+"antworten": [
+"Das Unternehmen muss keine Gewerbesteuer zahlen.",
+"Das Unternehmen benötigt kein Startkapital.",
+"Das Unternehmen ist bereits am Markt bekannt.",
+"Das Unternehmen hat in jedem Fall Anspruch auf öffentliche Fördermittel.",
+"Das Unternehmen muss nicht als Gewerbe angemeldet werden."
+],
+"loesung": 3,
+"erklaerung": "Ein eingeführter Betrieb hat Bekanntheit, Kunden und Lieferanten; Kaufpreis, Steuern und Anmeldung bleiben trotzdem."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Aussage trifft auf die soziale Marktwirtschaft der Bundesrepublik Deutschland zu?",
+"antworten": [
+"Der Staat setzt die Arbeitsentgelte fest.",
+"Der Staat sorgt für eine soziale und arbeitsrechtliche Absicherung.",
+"Auf allen Märkten herrscht vollständige Konkurrenz.",
+"Investitionen werden zentral gelenkt.",
+"Preise werden grundsätzlich staatlich festgesetzt."
+],
+"loesung": 2,
+"erklaerung": "Marktwirtschaft mit sozialem Ausgleich: Der Staat schützt durch Sozialversicherung, Arbeitsrecht und Wettbewerbsrecht; Löhne verhandeln die Tarifpartner."
+}
+]

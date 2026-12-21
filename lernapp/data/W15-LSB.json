@@ -1,0 +1,72 @@
+[
+{
+"nr": 2,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Eine Promenade soll mit Natursteinpflaster gestaltet werden. Welche Aussage zu Natursteinpflaster ist falsch?",
+"antworten": [
+"Nahezu alle geometrischen oder freien Flächenformen sind herstellbar.",
+"Alle Steine sind maßgenau.",
+"Die Haltbarkeit der Steine ist nahezu unbegrenzt.",
+"Bei Bedarf kann Natursteinpflaster wiederverwendet werden.",
+"Natursteinbeläge sind in der Regel teurer als Betonpflaster."
+],
+"loesung": 2,
+"erklaerung": "Natursteinpflaster wird gespalten bzw. gebrochen und hat deshalb Maßtoleranzen: unterschiedliche Höhen und Kantenlängen, besonders bei Klein- und Mosaikpflaster. Maßgenau sind Betonsteine oder gesägte Natursteinplatten."
+},
+{
+"nr": 6,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Auswahl der Ziersträucher für die Außenanlagen erfolgt nach dem Zierwert. Welches Kriterium gehört nicht dazu?",
+"antworten": [
+"Blüte",
+"Wuchsform",
+"Herbstfärbung des Laubs",
+"Belaubung",
+"Anordnung der Triebe"
+],
+"loesung": 5,
+"erklaerung": "Zum Zierwert zählen alles, was man sieht: Blüte, Fruchtschmuck, Wuchsform (Habitus), Laub und Herbstfärbung, Rinde. Die Anordnung der Triebe ist ein botanisches Bestimmungsmerkmal, aber kein Zierwert."
+},
+{
+"nr": 7,
+"kapitel": "Vermessung & Berechnung",
+"frage": "An einem Pavillon soll eine Blumenampel mit zwei Stahlseilen befestigt werden. Beide Seile verlaufen im Winkel von 40° zur Horizontalen. Die Masse der Ampel beträgt 25 kg. Berechnen Sie die Seilkräfte F (in kN) mit g = 10 m/s².",
+"antworten": [
+"F = 0,389 kN",
+"F = 0,326 kN",
+"F = 0,194 kN",
+"F = 0,163 kN",
+"F = 0,080 kN"
+],
+"loesung": 3,
+"erklaerung": "G = 25 kg · 10 m/s² = 250 N. Die senkrechten Anteile beider Seile tragen G: 2 · F · sin 40° = 250 N. F = 250 N / (2 · 0,6428) = 194,5 N ≈ 0,194 kN. (Mit cos 40° würde man den Winkel fälschlich zur Senkrechten messen → 0,163 kN.)"
+},
+{
+"nr": 11,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Welches der angegebenen Vermessungsverfahren dient der Höhenmessung?",
+"antworten": [
+"Streckennivellement",
+"Polarverfahren",
+"Einbindeverfahren",
+"Orthogonalverfahren",
+"Lineare Messung"
+],
+"loesung": 1,
+"erklaerung": "Beim Nivellement werden Höhenunterschiede über Rück- und Vorblicke an der Nivellierlatte bestimmt. Polar-, Orthogonal- und Einbindeverfahren dienen der Lagemessung."
+},
+{
+"nr": 12,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Was ist eine Dossierung?",
+"antworten": [
+"Mischungsverhältnis von Zement und Gesteinskörnung",
+"Prozentualer Fugenanteil bei Natursteinmauern",
+"Wuchsform eines Baums",
+"Mulden-Rigolen-System",
+"Die Neigung der Vorderseite einer Natursteinmauer zur Senkrechten"
+],
+"loesung": 5,
+"erklaerung": "Dossierung (auch Anlauf, Anzug) = Neigung der Ansichtsfläche einer Mauer zur Senkrechten, bei Trockenmauern ca. 10–20 %. Sie lehnt die Mauer gegen den Hang und erhöht so die Standsicherheit."
+}
+]

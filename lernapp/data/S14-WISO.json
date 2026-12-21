@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "Welche Aussage über den Übergang von einem Ausbildungs- in ein Arbeitsverhältnis ist richtig?",
+"antworten": [
+"Wird dem Auszubildenden bis zum letzten Tag der Ausbildung nichts anderes mitgeteilt, beginnt ein unbefristetes Arbeitsverhältnis.",
+"Ausbildungsbetriebe müssen laut Berufsbildungsgesetz (BBiG) alle Auszubildenden nach bestandener Abschlussprüfung für drei Monate weiterbeschäftigen.",
+"Ausbildungsbetriebe müssen alle Auszubildenden nach der bestandenen Abschlussprüfung in ein unbefristetes Arbeitsverhältnis übernehmen.",
+"Die Auszubildenden dürfen im Ausbildungsvertrag nicht dazu verpflichtet werden, nach bestandener Abschlussprüfung im Betrieb weiterzuarbeiten.",
+"Übernimmt ein Ausbildungsbetrieb einen selbst ausgebildeten Auszubildenden, muss für diesen die Probezeit entfallen."
+],
+"loesung": 4,
+"erklaerung": "Nach § 12 BBiG ist eine Vereinbarung nichtig, die Azubis nach der Ausbildung an den Betrieb bindet. Nur in den letzten sechs Monaten der Ausbildung darf man eine Weiterbeschäftigung vereinbaren. Ein unbefristetes Arbeitsverhältnis entsteht nach § 24 BBiG erst, wenn der Azubi nach der Ausbildung tatsächlich weiterbeschäftigt wird, ohne dass etwas vereinbart wurde. Eine Übernahmepflicht gibt es nicht, außer für JAV- und Betriebsratsmitglieder."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Herr Meyer verletzt sich am Donnerstagabend beim Radfahren und wird vom Arzt am Freitagmorgen für zunächst eine Woche krankgeschrieben. Seinem Arbeitgeber teilt er die Arbeitsunfähigkeit und deren voraussichtliche Dauer am selben Tag mit. Wann muss er dem Arbeitgeber spätestens eine ärztliche Bescheinigung über die Arbeitsunfähigkeit vorlegen?",
+"antworten": [
+"Am Mittwoch",
+"Am Montag",
+"Unverzüglich, am selben Tag",
+"Am Dienstag",
+"Am ersten Arbeitstag nach Beendigung der Krankheit"
+],
+"loesung": 2,
+"erklaerung": "Dauert die Arbeitsunfähigkeit länger als drei Kalendertage, muss die Bescheinigung am darauffolgenden Arbeitstag vorliegen (§ 5 EntgFG). Freitag, Samstag und Sonntag sind die drei Kalendertage, also gilt Montag. Hinweis: Seit 2023 gibt es für gesetzlich Versicherte die eAU. Der Arbeitnehmer muss die AU dann bis zu diesem Tag ärztlich feststellen lassen, der Arbeitgeber ruft sie bei der Krankenkasse ab."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Unter welcher Voraussetzung darf der Erholungsurlaub laut Bundesurlaubsgesetz (BUrlG) ganz oder teilweise durch Geld abgegolten werden?",
+"antworten": [
+"Wenn der Arbeitnehmer den Urlaub aus persönlichen Gründen nicht nehmen will",
+"Wenn aus betrieblichen Gründen der Urlaub nicht gewährt werden kann",
+"Wenn das Arbeitsverhältnis nach dem 1.10. des Jahres begann und der anteilige Urlaub nur sechs Tage beträgt",
+"Wenn der Arbeitnehmer das 50. Lebensjahr vollendet hat",
+"Wenn wegen Beendigung des Arbeitsverhältnisses der Urlaub nicht mehr gewährt werden kann"
+],
+"loesung": 5,
+"erklaerung": "Urlaub dient der Erholung und muss grundsätzlich in Freizeit gewährt werden. Eine Auszahlung (Urlaubsabgeltung) ist nach § 7 Abs. 4 BUrlG nur erlaubt, wenn der Urlaub wegen Beendigung des Arbeitsverhältnisses nicht mehr genommen werden kann."
+},
+{
+"nr": 4,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Ein Arbeitnehmer ist seit sechs Monaten in einem Betrieb beschäftigt. Wie lang ist bei diesem Arbeitnehmer die gesetzlich vorgeschriebene Mindestkündigungsfrist bei ordentlicher Kündigung?",
+"antworten": [
+"Acht Wochen zum beliebigen Zeitpunkt",
+"Sechs Wochen zum Ende eines Quartals",
+"Vier Wochen zum 15. oder zum Ende eines Kalendermonats",
+"Drei Wochen zum Ende eines Kalendermonats",
+"Zwei Wochen zum beliebigen Zeitpunkt"
+],
+"loesung": 3,
+"erklaerung": "Grundkündigungsfrist nach § 622 Abs. 1 BGB: vier Wochen zum 15. oder zum Monatsende. Längere Fristen gelten erst ab 2 Jahren Betriebszugehörigkeit (für Kündigungen durch den Arbeitgeber)."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage über das qualifizierte Arbeitszeugnis ist falsch?",
+"antworten": [
+"Es muss vom Arbeitgeber unterschrieben werden.",
+"Es muss vom Wohlwollen für den Arbeitnehmer getragen sein.",
+"Es muss alle für die Gesamtbeurteilung des Arbeitnehmers wesentlichen Angaben enthalten.",
+"Es muss den Grund für die Auflösung des Arbeitsverhältnisses enthalten.",
+"Es muss in seinen Aussagen der Wahrheit entsprechen."
+],
+"loesung": 4,
+"erklaerung": "Das qualifizierte Zeugnis enthält Art und Dauer der Tätigkeit sowie Leistung und Verhalten. Es muss wahr, wohlwollend und unterschrieben sein. Der Beendigungsgrund darf nur auf Wunsch des Arbeitnehmers genannt werden, z. B. „auf eigenen Wunsch“."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage zur Mitgliedschaft in einer Gewerkschaft ist richtig?",
+"antworten": [
+"Die Mitgliedschaft ist in einigen Branchen gesetzlich vorgeschrieben.",
+"Die Mitgliedschaft ruht bei Arbeitslosigkeit.",
+"Die Mitgliedschaft endet automatisch mit dem altersbedingten Ausscheiden aus dem Berufsleben.",
+"Die Mitgliedschaft endet bei Wechsel des Wohnorts.",
+"Die Mitgliedschaft ist freiwillig."
+],
+"loesung": 5,
+"erklaerung": "Die Koalitionsfreiheit (Art. 9 Abs. 3 GG) garantiert, dass jeder einer Gewerkschaft beitreten darf, aber niemand muss (positive und negative Koalitionsfreiheit). Arbeitslose und Rentner können Mitglied bleiben."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches der genannten Argumente führen die Arbeitgeber bei Tarifverhandlungen an?",
+"antworten": [
+"Höhere Löhne gefährden Arbeitsplätze, weil dadurch die Produktion im Inland teurer wird.",
+"Höhere Löhne sind nötig, um die steigenden Preise bezahlen zu können.",
+"Höhere Löhne stärken die Nachfrage.",
+"Höhere Löhne sichern dem Staat höhere Steuereinnahmen.",
+"Höhere Löhne verbessern die Exportchancen deutscher Unternehmen."
+],
+"loesung": 1,
+"erklaerung": "Arbeitgeber argumentieren mit den Kosten: Höhere Löhne verteuern die Produktion und gefährden Wettbewerbsfähigkeit und Arbeitsplätze. Kaufkraft und Preissteigerung sind Argumente der Gewerkschaften."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "In welchem Betrieb oder in welcher Einrichtung kann nach dem Betriebsverfassungsgesetz (BetrVG) ein Betriebsrat gewählt werden?",
+"antworten": [
+"Bei der städtischen Berufsfeuerwehr mit 250 Beschäftigten",
+"In einem Ingenieurbüro mit 68 Beschäftigten",
+"In einer Kfz-Werkstatt mit vier Beschäftigten",
+"In einer Kreisverwaltung mit 48 Beschäftigten",
+"In der Nebenstelle einer Kfz-Zulassungsstelle mit fünf Beschäftigten"
+],
+"loesung": 2,
+"erklaerung": "Das BetrVG gilt für privatwirtschaftliche Betriebe mit mindestens fünf ständigen wahlberechtigten Arbeitnehmern, davon drei wählbar. Im öffentlichen Dienst (Feuerwehr, Kreisverwaltung, Zulassungsstelle) wird nach dem Personalvertretungsgesetz ein Personalrat gewählt."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Die berufliche Weiterbildung wird auf verschiedene Weise gefördert. In welchem der genannten Gesetze wird die Förderung geregelt?",
+"antworten": [
+"Betriebsverfassungsgesetz (BetrVG)",
+"Sozialgesetzbuch Drittes Buch (SGB III) – Arbeitsförderung",
+"Bundesurlaubsgesetz (BUrlG)",
+"Kündigungsschutzgesetz (KSchG)",
+"Bürgerliches Gesetzbuch (BGB)"
+],
+"loesung": 2,
+"erklaerung": "Das SGB III (Arbeitsförderung) regelt die Leistungen der Bundesagentur für Arbeit, darunter die Förderung der beruflichen Weiterbildung (Bildungsgutschein). Weitere Förderungen gibt es z. B. über das Aufstiegs-BAföG (AFBG)."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Was ist die Europäische Sozialcharta (ESC)?",
+"antworten": [
+"Die Liste der möglichen Beitrittsländer zur Europäischen Union (EU)",
+"Ein Abkommen, das den Menschen in der EU soziale Grundrechte garantiert",
+"Die Rangfolge der EU-Mitgliedstaaten nach ihren Sozialleistungen",
+"Die Organisation in der EU, die alle sozialen Fragen der Gemeinschaft bearbeitet",
+"Ein Verzeichnis aller Sozialgesetze der EU-Mitgliedstaaten"
+],
+"loesung": 2,
+"erklaerung": "Die Europäische Sozialcharta ist ein Abkommen des Europarats von 1961 (revidiert 1996). Sie garantiert soziale Grundrechte wie das Recht auf Arbeit, gerechte Arbeitsbedingungen, Gewerkschaftsfreiheit, soziale Sicherheit und Berufsausbildung."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage über die Berufsgenossenschaften (BG) ist richtig?",
+"antworten": [
+"Die Mitgliedschaft in einer BG ist freiwillig.",
+"Die Arbeit der BG wird vom Staat finanziert.",
+"Die BG sind staatliche Behörden.",
+"Die Beiträge für die BG zahlen die Arbeitgeber.",
+"Die BG sind die Träger der gesetzlichen Krankenversicherung."
+],
+"loesung": 4,
+"erklaerung": "Die Berufsgenossenschaften sind die Träger der gesetzlichen Unfallversicherung (im Bau: BG BAU). Sie sind Körperschaften des öffentlichen Rechts mit Selbstverwaltung. Die Mitgliedschaft ist Pflicht, die Beiträge zahlt allein der Arbeitgeber, abhängig von Lohnsumme und Gefahrklasse."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Einem Arbeitnehmer wird am 12. Januar zum 31. März gekündigt. Mit Datum vom 15. Januar teilt der Arbeitnehmer seine bevorstehende Arbeitslosigkeit der Agentur für Arbeit schriftlich mit. Am 15. April meldet er sich persönlich bei der Agentur für Arbeit. Ab welchem Tag erhält er Arbeitslosengeld I (ALG I)?",
+"antworten": [
+"Ab 13. Januar",
+"Ab 15. Januar",
+"Ab 31. März",
+"Ab 01. April",
+"Ab 15. April"
+],
+"loesung": 5,
+"erklaerung": "Die Arbeitsuchendmeldung am 15. Januar war rechtzeitig (innerhalb von drei Tagen nach Kenntnis). ALG I gibt es aber frühestens ab dem Tag der Arbeitslosmeldung, und die erfolgte erst am 15. April. Für die Zeit vom 1. bis 14. April gibt es kein Geld. Deshalb meldet man sich am besten schon vor dem ersten Tag der Arbeitslosigkeit arbeitslos, heute geht das auch online."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage über die Sozialgerichtsbarkeit ist richtig?",
+"antworten": [
+"Sie besteht aus nur einer Instanz.",
+"Die Gerichte sind den Verwaltungen der Sozialversicherungen unterstellt.",
+"Bei der Urteilsfindung wirken Vertreter der Arbeitgeber und der Versicherten mit.",
+"Die Gerichte sind nur mit Laienrichtern besetzt.",
+"Die Gerichtsgebühren müssen von den klagenden Versicherten übernommen werden."
+],
+"loesung": 3,
+"erklaerung": "Die Sozialgerichtsbarkeit hat drei Instanzen: Sozialgericht, Landessozialgericht und Bundessozialgericht. Die Kammern sind mit einem Berufsrichter und zwei ehrenamtlichen Richtern besetzt, die aus Kreisen der Versicherten und der Arbeitgeber kommen. Für Versicherte ist das Verfahren in der Regel gerichtskostenfrei."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über den Kauf von Aktien ist richtig?",
+"antworten": [
+"Die Geldanlage in Aktien ist mit einem geringen Risiko verbunden.",
+"Mit dem Kauf von Aktien beteiligt man sich an einem Unternehmen.",
+"Der Kurs einer Aktie unterschreitet nie den Nennwert.",
+"Der Aktionär erhält jährlich eine garantierte Dividende.",
+"Der Aktionär haftet mit seinem Privatvermögen für die Schulden der Aktiengesellschaft."
+],
+"loesung": 2,
+"erklaerung": "Aktionäre sind Miteigentümer der AG; sie haften nur mit ihrer Einlage, Dividende und Kurs sind nicht garantiert."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Wer darf Steuern erheben?",
+"antworten": [
+"Der Bund und die Finanzämter",
+"Die Länder und alle öffentlich-rechtlichen Körperschaften",
+"Der Bund, die Länder und die Gemeinden",
+"Die Sozialversicherungen und die Gemeinden",
+"Der Bund, die Länder und die Sozialversicherungen"
+],
+"loesung": 3,
+"erklaerung": "Steuerberechtigt sind die Gebietskörperschaften Bund, Länder und Gemeinden (z. B. Gewerbe- und Grundsteuer); Sozialversicherungen erheben Beiträge."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "In der Wirtschaftslehre unterscheidet man zwischen Unternehmung und Betrieb. Welche Behauptung über den Betrieb ist richtig?",
+"antworten": [
+"Betriebe gibt es nur in marktwirtschaftlichen Wirtschaftssystemen.",
+"Jeder Betrieb ist Teil einer Unternehmung.",
+"Die Unternehmensleitung ist der Betriebsleitung unterstellt.",
+"Betriebe gibt es nur bei Unternehmen der öffentlichen Hand.",
+"Der Betrieb ist immer eine Personengesellschaft."
+],
+"loesung": 2,
+"erklaerung": "Die Unternehmung ist die rechtliche und wirtschaftliche Einheit, z. B. eine GmbH. Der Betrieb ist die technisch-organisatorische Produktionsstätte, also ein Werk oder eine Niederlassung. Eine Unternehmung kann mehrere Betriebe haben, und die Unternehmensleitung steht über der Betriebsleitung."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Fall wird der Produktionsfaktor Arbeit teilweise durch den Faktor Kapital ersetzt?",
+"antworten": [
+"Das Betriebskapital wird zur Schaffung neuer Arbeitsplätze erhöht.",
+"Die Bandgeschwindigkeit wird erhöht.",
+"Die Löhne und Gehälter werden erhöht.",
+"Schichtarbeit wird eingeführt.",
+"Die Produktion am Fließband wird automatisiert."
+],
+"loesung": 5,
+"erklaerung": "Kapital meint hier Sachkapital wie Maschinen und Anlagen. Bei der Automatisierung (Rationalisierung) übernehmen Maschinen und Roboter Tätigkeiten, die vorher Menschen erledigt haben: Arbeit wird durch Kapital ersetzt (Substitution)."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der 15-jährige Martin kauft für 2000 EUR ein Mofa. Unter welchen Bedingungen ist der Kaufvertrag gültig?",
+"antworten": [
+"Der Kaufvertrag ist auf jeden Fall gültig.",
+"Der Kaufvertrag ist gültig, wenn er das Mofa auf Raten gekauft hat.",
+"Der Kaufvertrag ist gültig, falls die Eltern zustimmen.",
+"Der Kaufvertrag ist nur bei Anwesenheit von Martins 18-jährigem Freund gültig.",
+"Der Kaufvertrag ist nur bei Vorlage von Martins Mofa-Führerschein gültig."
+],
+"loesung": 3,
+"erklaerung": "Mit 15 ist Martin beschränkt geschäftsfähig (7 bis 17 Jahre). Den Kauf kann er nicht vom Taschengeld bezahlen, also ist der Vertrag schwebend unwirksam, bis die Eltern zustimmen (§ 108 BGB). Ratenkäufe sind ohne Zustimmung erst recht unwirksam (§ 110 BGB)."
+},
+{
+"nr": 19,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Fall wird im Betriebslabor der Firma Fix GmbH nach dem Maximalprinzip gehandelt?",
+"antworten": [
+"Laborantin Geier will mit geringerem Chemikalieneinsatz alle Aufträge erfüllen.",
+"Lutz Schulze bestellt Filterpapier zum niedrigsten Preis.",
+"Anna Berger kauft für 200 EUR die größtmögliche Menge Reagenzgläser ein.",
+"Für neue Versuche kauft Laborleiter Müller das teuerste Analysengerät.",
+"Toni Hupfer spart Kosten für Lauge ein, dafür kann eine große Menge neuer Glasgeräte gekauft werden."
+],
+"loesung": 3,
+"erklaerung": "Beim Maximalprinzip will man mit gegebenen Mitteln (200 EUR) den größtmöglichen Erfolg erreichen. Beim Minimalprinzip will man ein festes Ziel mit möglichst geringem Mitteleinsatz erreichen, so wie in den Antworten 1 und 2."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem Fall ist ein rechtskräftiger Vertrag zustande gekommen?",
+"antworten": [
+"Ein Unternehmer erhält eine schriftliche Kundenanfrage.",
+"Ein Kunde bestellt aufgrund eines Angebots.",
+"Ein Kunde erhält ein Angebot.",
+"Ein Anbieter schickt unbestellt eine Ware zur Ansicht.",
+"Ein Kaufinteressent bittet um ein schriftliches Angebot."
+],
+"loesung": 2,
+"erklaerung": "Ein Vertrag braucht zwei übereinstimmende Willenserklärungen, Antrag und Annahme. Das Angebot ist der Antrag, die Bestellung darauf die Annahme. Anfragen sind unverbindlich. Das Zusenden unbestellter Ware begründet gegenüber Verbrauchern keinen Anspruch (§ 241a BGB)."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der 18-jährige Azubi Paul schließt einen Handyvertrag mit zwei Jahren Laufzeit ab. Bei welcher Einrichtung kann der Händler Informationen über die Kreditwürdigkeit von Paul erhalten?",
+"antworten": [
+"Agentur für Arbeit",
+"Industrie- und Handelskammer (IHK)",
+"Berufsgenossenschaft",
+"Schutzgemeinschaft für allgemeine Kreditsicherung (Schufa)",
+"Kreditinstitut"
+],
+"loesung": 4,
+"erklaerung": "Die Schufa sammelt Daten zum Zahlungsverhalten und gibt Vertragspartnern mit berechtigtem Interesse Auskunft."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen ein Unternehmen gründen und müssen sich dabei für eine Rechtsform entscheiden. Worauf hat die Wahl der Rechtsform keinen Einfluss?",
+"antworten": [
+"Besteuerung",
+"Mitgliedschaft in der Industrie- und Handelskammer (IHK)",
+"Haftung",
+"Mindestgründungskapital",
+"Gewinnverteilung zwischen den Gesellschaftern"
+],
+"loesung": 2,
+"erklaerung": "Alle Gewerbetreibenden (außer Handwerk und freien Berufen) sind Pflichtmitglied in der IHK, egal in welcher Rechtsform. Haftung, Mindestkapital (z. B. 25 000 EUR bei der GmbH), Gewinnverteilung und Besteuerung (Einkommen- oder Körperschaftsteuer) hängen dagegen von der Rechtsform ab."
+},
+{
+"nr": 23,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Bei welcher der genannten Unternehmungen richtet sich der Betriebsstandort in erster Linie nach dem Absatzgebiet?",
+"antworten": [
+"Haushaltsgerätefabrik",
+"Gebäudereinigungsfirma",
+"Aluminiumhütte",
+"Schuhfabrik",
+"Möbelfabrik"
+],
+"loesung": 2,
+"erklaerung": "Eine Gebäudereinigung erbringt ihre Dienstleistung beim Kunden vor Ort und muss deshalb nah an ihrem Absatzgebiet sitzen (absatzorientierter Standort). Eine Aluminiumhütte ist energieorientiert, Fabriken für Haushaltsgeräte, Schuhe oder Möbel liefern überregional."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Für eine Existenzgründung benötigt man in der Regel Eigenkapital. Was gehört nicht zum Eigenkapital?",
+"antworten": [
+"Eigenleistung",
+"Erbschaft",
+"Sparguthaben",
+"Überziehungskredit",
+"Schenkung der Eltern"
+],
+"loesung": 4,
+"erklaerung": "Eigenkapital sind Mittel, die dem Gründer selbst gehören (Erspartes, Erbschaft, Schenkung, Eigenleistung). Ein Kredit ist geliehenes Geld, also Fremdkapital."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Zahlreiche Unternehmen haben Betriebsstätten in Asien errichtet. Welcher der genannten Standortfaktoren ist ein Hauptgrund für diese Investitionsentscheidung?",
+"antworten": [
+"Niedrige Löhne",
+"Gute Infrastruktur",
+"Modernes Verkehrssystem",
+"Besseres Gesundheitssystem",
+"Gutes Schulsystem"
+],
+"loesung": 1,
+"erklaerung": "Hauptgrund für Produktionsverlagerungen nach Asien sind die niedrigen Lohnkosten, besonders bei arbeitsintensiver Fertigung wie Textilien oder Elektronikmontage. Dazu kommen die Nähe zu wachsenden Absatzmärkten und teils geringere Auflagen."
+}
+]

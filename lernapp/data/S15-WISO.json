@@ -1,0 +1,338 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage über den Arbeitsvertrag ist richtig?",
+"antworten": [
+"Der Arbeitgeber kann einzelne Bedingungen des Arbeitsvertrags jederzeit verändern.",
+"Der Arbeitsvertrag kann mündlich abgeschlossen werden, muss aber danach schriftlich niedergelegt werden.",
+"Der Arbeitnehmer kann einzelne Bedingungen des Arbeitsvertrags jederzeit verändern.",
+"Jeder Arbeitsvertrag muss zwei Wochen vor Arbeitsbeginn von beiden Vertragspartnern unterschrieben werden.",
+"Mündlich abgeschlossene Verträge sind ungültig."
+],
+"loesung": 2,
+"erklaerung": "Ein Arbeitsvertrag ist auch mündlich gültig. Nach dem Nachweisgesetz muss der Arbeitgeber die wesentlichen Bedingungen aber schriftlich festhalten und aushändigen (heute: Kernpunkte spätestens am ersten Arbeitstag). Einseitige Änderungen sind nicht möglich. Befristungen müssen vor Arbeitsbeginn schriftlich vereinbart werden."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Vereinbarung in einem Arbeitsvertrag verstößt gegen geltendes Recht?",
+"antworten": [
+"Die tägliche Arbeitszeit beträgt acht Stunden.",
+"Der Arbeitgeber zahlt für die Arbeitskleidung einen Zuschuss.",
+"Nach sechs Stunden Arbeitszeit werden 20 Minuten Pause gewährt.",
+"Die Probezeit beträgt einen Monat.",
+"Lohn wird nach dem jeweils gültigen Tarifvertrag gezahlt."
+],
+"loesung": 3,
+"erklaerung": "§ 4 ArbZG: Bei mehr als 6 bis 9 Stunden Arbeit sind mindestens 30 Minuten Pause vorgeschrieben (aufteilbar in Blöcke von je 15 Minuten), bei mehr als 9 Stunden 45 Minuten. Jugendliche brauchen nach JArbSchG schon ab 4,5 Stunden 30 Minuten Pause."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage entspricht dem Bundesurlaubsgesetz (BUrlG)?",
+"antworten": [
+"Die zeitliche Festlegung des Erholungsurlaubs bestimmt der Arbeitnehmer.",
+"Der gesamte Urlaub muss stets zusammenhängend genommen werden.",
+"Bei der zeitlichen Festlegung des Urlaubs sind die Urlaubswünsche des Arbeitnehmers und die betrieblichen Belange zu berücksichtigen.",
+"In Tarifverträgen kann der Mindesturlaub herabgesetzt werden.",
+"Der gesetzliche Mindesturlaub beträgt 16 Werktage."
+],
+"loesung": 3,
+"erklaerung": "§ 7 BUrlG: Der Arbeitgeber legt den Urlaub fest und muss dabei die Wünsche des Arbeitnehmers berücksichtigen, außer dringende betriebliche Belange oder sozial vorrangige Wünsche anderer stehen entgegen. Der Mindesturlaub beträgt 24 Werktage und darf auch tariflich nicht unterschritten werden."
+},
+{
+"nr": 4,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Welche Aussage über den „allgemeinen Kündigungsschutz“ nach Kündigungsschutzgesetz ist richtig?",
+"antworten": [
+"Er gilt für alle Handwerksbetriebe.",
+"Er gilt nur für Betriebe, deren Eigentümer Ausländer sind.",
+"Er gilt in allen öffentlichen Betrieben.",
+"Er gilt nur in Betrieben mit mehr als zehn Arbeitnehmern.",
+"Er gilt nur für Betriebe, in denen mehr als zehn Prozent der Arbeitnehmer gewerkschaftlich organisiert sind."
+],
+"loesung": 4,
+"erklaerung": "Das KSchG gilt in Betrieben mit mehr als 10 Arbeitnehmern (Teilzeitkräfte anteilig) und für Arbeitnehmer, die länger als 6 Monate im Betrieb sind. Dann muss eine Kündigung sozial gerechtfertigt sein (personen-, verhaltens- oder betriebsbedingt)."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Eine Arbeitnehmerin spricht mit dem Betriebsrat über ihre Kündigung. Welche Aussage ist richtig?",
+"antworten": [
+"Eine mündlich ausgesprochene Kündigung ist rechtswirksam.",
+"Eine Kündigung ist ohne Anhörung des Betriebsrats wirksam.",
+"Eine Kündigung kann einseitig rechtswirksam zurückgenommen werden.",
+"Eine fristlose Kündigung kann nur vom Arbeitnehmer ausgesprochen werden.",
+"Eine ordentliche Kündigung bedarf der Schriftform."
+],
+"loesung": 5,
+"erklaerung": "§ 623 BGB: Jede Kündigung eines Arbeitsverhältnisses braucht die Schriftform mit eigenhändiger Unterschrift. Mündlich, per E-Mail oder WhatsApp ist sie unwirksam. Ohne Anhörung des Betriebsrats ist sie ebenfalls unwirksam (§ 102 BetrVG)."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über die Betriebsratswahl ist richtig?",
+"antworten": [
+"An der Betriebsratswahl können Arbeitnehmer jeder Nationalität teilnehmen.",
+"Hat man das 15. Lebensjahr vollendet, so kann man an dieser Wahl teilnehmen.",
+"In den Betriebsrat können nur Arbeitnehmer gewählt werden, die dem Betrieb mindestens zwei Jahre angehören.",
+"In den Betriebsrat dürfen nur deutsche Arbeitnehmer gewählt werden.",
+"In den Betriebsrat kann nur gewählt werden, wer Mitglied einer Gewerkschaft ist."
+],
+"loesung": 1,
+"erklaerung": "Wählen dürfen alle Arbeitnehmer des Betriebs, egal welcher Nationalität. Seit 2021 gilt das ab 16 Jahren (vorher ab 18). Wählbar ist, wer mindestens 18 Jahre alt ist und 6 Monate dem Betrieb angehört. Eine Gewerkschaftsmitgliedschaft ist nicht nötig. (Antwort 2 wurde an die heutige Rechtslage angepasst.)"
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches Ziel verfolgt ein Arbeitgeberverband?",
+"antworten": [
+"Ausweitung der betrieblichen Mitbestimmung",
+"Verbot von Samstags-, Sonntags- und Feiertagsarbeit",
+"Verbot der Aussperrung",
+"Verbesserung der Wettbewerbsfähigkeit seiner Mitgliedsbetriebe",
+"Verkürzung der Arbeitszeit bei vollem Lohnausgleich"
+],
+"loesung": 4,
+"erklaerung": "Arbeitgeberverbände vertreten die Interessen ihrer Mitgliedsunternehmen: moderate Lohnabschlüsse, flexible Arbeitszeiten und damit Wettbewerbsfähigkeit. Die übrigen Antworten sind Gewerkschaftsziele."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Vereinbarung ist in einem Tarifvertrag zulässig?",
+"antworten": [
+"Alle Arbeitnehmer eines Betriebs müssen Mitglied einer Gewerkschaft sein.",
+"Überstunden können durch Freizeit abgegolten werden.",
+"Der Jahresurlaub beträgt 20 Werktage.",
+"Den Arbeitnehmern ist jede entgeltliche Nebentätigkeit untersagt.",
+"Der gesetzliche Zusatzurlaub für Schwerbehinderte wird auf drei Tage begrenzt."
+],
+"loesung": 2,
+"erklaerung": "Ein Freizeitausgleich für Überstunden ist üblich und zulässig. Unzulässig sind ein Zwang zur Gewerkschaftsmitgliedschaft (negative Koalitionsfreiheit, Art. 9 GG), das Unterschreiten gesetzlicher Mindeststandards (24 Werktage Urlaub, 5 Tage Zusatzurlaub für Schwerbehinderte) und pauschale Nebentätigkeitsverbote."
+},
+{
+"nr": 9,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage über die gesetzlichen Sozialversicherungen ist richtig?",
+"antworten": [
+"Die Höhe der Beiträge ist unabhängig von der Einkommenshöhe der Versicherten.",
+"Die Arbeitnehmer überweisen die Beiträge an die Träger der Sozialversicherungen.",
+"Die Sozialversicherungen decken alle Risiken des Lebens ab.",
+"Die Pflichtleistungen der Versicherungen werden durch Gesetze vorgeschrieben.",
+"Die Beiträge der Sozialversicherungen werden von den Landesregierungen festgelegt."
+],
+"loesung": 4,
+"erklaerung": "Die Pflichtleistungen stehen im Sozialgesetzbuch (SGB). Die Beiträge sind ein Prozentsatz vom Bruttolohn bis zur Beitragsbemessungsgrenze. Der Arbeitgeber führt sie ab. Die Beitragssätze legt der Bund fest (bzw. die Kassen den Zusatzbeitrag)."
+},
+{
+"nr": 10,
+"kapitel": "Sozialversicherung",
+"frage": "Bei welcher Versicherung ist der Beitrag zwischen Arbeitgeber und Arbeitnehmer richtig aufgeteilt?",
+"antworten": [
+"Krankenversicherung: Arbeitgeber 30 %, Arbeitnehmer 70 %",
+"Krankenversicherung: Arbeitgeber –, Arbeitnehmer 100 %",
+"Rentenversicherung: Arbeitgeber 100 %, Arbeitnehmer –",
+"Arbeitslosenversicherung: Arbeitgeber –, Arbeitnehmer 100 %",
+"Unfallversicherung: Arbeitgeber 100 %, Arbeitnehmer –"
+],
+"loesung": 5,
+"erklaerung": "Die gesetzliche Unfallversicherung (Berufsgenossenschaft) zahlt der Arbeitgeber allein. Kranken-, Renten-, Arbeitslosen- und Pflegeversicherung werden ungefähr je zur Hälfte geteilt (Ausnahmen: Kinderlosenzuschlag in der Pflege, Sachsen)."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welchen Beitragsanteil zahlt der pflichtversicherte Arbeitnehmer zur gesetzlichen Rentenversicherung?",
+"antworten": [
+"Keinen, der Arbeitgeber zahlt die Beiträge in voller Höhe",
+"Ein Viertel des Beitrags",
+"Die Hälfte des Beitrags",
+"Drei Viertel des Beitrags",
+"Den gesamten Beitrag"
+],
+"loesung": 3,
+"erklaerung": "Der Rentenbeitrag (derzeit 18,6 % vom Brutto) wird je zur Hälfte von Arbeitnehmer und Arbeitgeber getragen, also je 9,3 %."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Warum wird die private Altersvorsorge immer wichtiger?",
+"antworten": [
+"Der sinkende Beitragssatz der gesetzlichen Rentenversicherung ermöglicht steigende Eigenvorsorge.",
+"Die stark steigende Geburtenzahl erfordert hohe Kindergeldzahlungen, die den Bundeszuschuss zur gesetzlichen Rentenversicherung senken.",
+"Der günstige Darlehenszins ermöglicht die Kapitalbildung.",
+"Die sinkende Zahl der Beitragszahler kann das jetzige Rentenniveau nicht sichern.",
+"Die stark gestiegenen Ansprüche der Arbeitnehmer erfordern steigende Eigenvorsorge."
+],
+"loesung": 4,
+"erklaerung": "Demografischer Wandel: Es gibt immer weniger Beitragszahler (niedrige Geburtenrate) und immer mehr Rentner, die länger leben. Das Umlageverfahren kann das Rentenniveau deshalb nicht halten, eine Versorgungslücke entsteht. Private und betriebliche Vorsorge sollen sie schließen."
+},
+{
+"nr": 13,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welchen Nachteil hat es, wenn Sie zur privaten Altersvorsorge Aktien kaufen?",
+"antworten": [
+"Aktien können vom Kartellamt abgewertet werden.",
+"Aktien müssen mindestens fünf Jahre gehalten werden.",
+"Der Nennwert von Aktien ist stark inflationsabhängig.",
+"Aktien können starken Kursschwankungen unterliegen.",
+"Aktienkäufe müssen durch eine Kreditausfallversicherung abgesichert werden."
+],
+"loesung": 4,
+"erklaerung": "Aktien bieten langfristig gute Renditechancen, ihr Kurs kann aber stark schwanken bis zum Totalverlust einzelner Werte. Streuung (z. B. ETF) und ein langer Anlagehorizont mindern das Risiko."
+},
+{
+"nr": 14,
+"kapitel": "Berufsausbildung",
+"frage": "Was versteht man unter beruflicher Flexibilität?",
+"antworten": [
+"Die Eigenschaft, durch kollegiales Verhalten zur Verbesserung des Betriebsklimas beitragen zu können",
+"Die Fähigkeit, sich den wandelnden Anforderungen am Arbeitsplatz anzupassen",
+"Die Bereitschaft zum Lohnverzicht",
+"Die Bereitschaft, sich körperlich fit zu halten",
+"Die Fähigkeit, im Berufsleben sowohl die Interessen der Arbeitgeber wie auch die der Arbeitnehmer vertreten zu können"
+],
+"loesung": 2,
+"erklaerung": "Flexibilität = Anpassungsfähigkeit an neue Technik, Aufgaben, Arbeitszeiten oder Arbeitsorte (z. B. durch Weiterbildung). Kollegiales Verhalten gehört zur Teamfähigkeit."
+},
+{
+"nr": 15,
+"kapitel": "Berufsausbildung",
+"frage": "Welche Aussage zum Begriff Kompetenz ist zutreffend?",
+"antworten": [
+"Soziale Kompetenz wird im beruflichen Alltag immer unwichtiger.",
+"Fachliche Kompetenz ist für jeden Arbeitnehmer wichtig, um auf dem Arbeitsmarkt zu bestehen.",
+"Unternehmen können durch den Einsatz moderner Technik auf alle Mitarbeiter mit Fachkompetenz verzichten.",
+"Personale Kompetenz ist ausschließlich eine Schlüsselqualifikation des Arbeitgebers.",
+"Langjährige Betriebszugehörigkeit ist immer mit hoher Fachkompetenz verbunden."
+],
+"loesung": 2,
+"erklaerung": "Berufliche Handlungskompetenz besteht aus Fach-, Sozial-, Personal- und Methodenkompetenz. Fachwissen bleibt die Grundlage für jeden Beruf, Sozialkompetenz (Teamarbeit, Kommunikation) wird sogar wichtiger."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welches Interesse verfolgt der Beschaffungsbereich eines Industriebetriebs?",
+"antworten": [
+"Vereinbarung niedriger Einkaufspreise mit dem Lieferanten",
+"Gewinnung von Rohstoffen in eigener Regie",
+"Herstellung der Produkte gemäß Kundenauftrag",
+"Vermarktung der angebotenen Produkte oder Dienstleistungen",
+"Verantwortung für die Produktgestaltung nach den Anforderungen des Kunden"
+],
+"loesung": 1,
+"erklaerung": "Die Beschaffung (Einkauf) besorgt Material, Waren und Dienstleistungen in der richtigen Menge, Qualität und Zeit zu möglichst günstigen Preisen. Herstellung = Produktion, Vermarktung = Absatz bzw. Marketing."
+},
+{
+"nr": 17,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche Aussage über die gemeinwirtschaftlichen Betriebe ist richtig?",
+"antworten": [
+"Die meisten dieser Betriebe erzielen Gewinne.",
+"Hauptaufgabe dieser Betriebe ist die Bereitstellung von Arbeitsplätzen.",
+"Die meisten dieser Betriebe sind im Kulturbereich tätig.",
+"In vielen Fällen müssen diese Betriebe bei der Festsetzung der Preise soziale und politische Gesichtspunkte berücksichtigen.",
+"In der überwiegenden Anzahl handelt es sich bei diesen Betrieben um Kleinbetriebe."
+],
+"loesung": 4,
+"erklaerung": "Gemeinwirtschaftliche Betriebe (z. B. Stadtwerke, Verkehrsbetriebe, Schwimmbäder) sollen die Bevölkerung versorgen (Bedarfsdeckungsprinzip), nicht den Gewinn maximieren. Ihre Preise und Gebühren werden oft sozial gestaltet, z. B. ermäßigte Tickets, auch wenn Verluste entstehen."
+},
+{
+"nr": 18,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Was ist das Hauptziel einer erwerbswirtschaftlich betriebenen Unternehmung?",
+"antworten": [
+"Schaffung von Arbeitsplätzen",
+"Erzielen eines Gewinns",
+"Verringerung der Produktivität",
+"Abgabe von Marktanteilen",
+"Erhöhung des Lagerbestands"
+],
+"loesung": 2,
+"erklaerung": "Erwerbswirtschaftliche (private) Unternehmen folgen dem erwerbswirtschaftlichen Prinzip: Gewinnerzielung bzw. -maximierung. Arbeitsplätze entstehen dabei als Folge, sind aber nicht das Hauptziel."
+},
+{
+"nr": 19,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen ein Unternehmen gründen und müssen eine Rechtsform wählen. Welches Kriterium ist dabei entscheidend?",
+"antworten": [
+"Mindestgründungskapital",
+"Mitgliedschaft in der Industrie- und Handelskammer (IHK) bzw. Handwerkskammer (HWK)",
+"Höhe der zu zahlenden Umsatzsteuer",
+"Höchstzahl an Beschäftigten",
+"Branche, in der Sie tätig werden wollen"
+],
+"loesung": 1,
+"erklaerung": "Wie viel Kapital die Gründer aufbringen können, entscheidet mit über die Rechtsform (GmbH 25.000 €, AG 50.000 €, UG ab 1 €, Personengesellschaften ohne Mindestkapital). Kammermitgliedschaft und Umsatzsteuer gelten für alle Rechtsformen gleich."
+},
+{
+"nr": 20,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Ein Tischlermeister möchte sich selbstständig machen. Er entscheidet sich, eine bestehende Tischlerei zu übernehmen, die aus Altersgründen verkauft wird. Welchen Vorteil hat die Übernahme für ihn?",
+"antworten": [
+"Das Unternehmen muss keine Gewerbesteuer zahlen.",
+"Das Unternehmen benötigt kein Startkapital.",
+"Das Unternehmen ist bereits am Markt eingeführt.",
+"Das Unternehmen hat in jedem Fall Anspruch auf öffentliche Fördermittel.",
+"Das Unternehmen muss nicht als Gewerbe angemeldet werden."
+],
+"loesung": 3,
+"erklaerung": "Bei der Übernahme gibt es schon Kunden, Lieferanten, Mitarbeiter, Ruf und Ausstattung, man muss also nicht bei null anfangen. Der Kaufpreis erfordert aber Kapital, und die Steuer- und Anmeldepflichten bleiben."
+},
+{
+"nr": 21,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Wie wird die Wirtschaftsordnung der Bundesrepublik Deutschland genannt?",
+"antworten": [
+"Föderale Marktwirtschaft",
+"Soziale Marktwirtschaft",
+"Zentrale Marktwirtschaft",
+"Sozialistische Marktwirtschaft",
+"Freie Marktwirtschaft"
+],
+"loesung": 2,
+"erklaerung": "Die soziale Marktwirtschaft (Ludwig Erhard, Alfred Müller-Armack) verbindet freien Wettbewerb mit sozialem Ausgleich durch den Staat."
+},
+{
+"nr": 23,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welchen Lebenszeitraum umfasst die beschränkte Geschäftsfähigkeit?",
+"antworten": [
+"Von der Geburt bis zum vollendeten 14. Lebensjahr",
+"Von der Geburt bis zum vollendeten 7. Lebensjahr",
+"Vom vollendeten 7. Lebensjahr bis zum vollendeten 18. Lebensjahr",
+"Vom vollendeten 7. Lebensjahr bis zum vollendeten 21. Lebensjahr",
+"Vom vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr"
+],
+"loesung": 3,
+"erklaerung": "Bis zum 7. Geburtstag ist man geschäftsunfähig (§ 104 BGB), vom 7. bis zum 18. Geburtstag beschränkt geschäftsfähig (§ 106 BGB) und danach voll geschäftsfähig."
+},
+{
+"nr": 24,
+"kapitel": "Verbraucher & Recht",
+"frage": "Was bedeutet in einem Kaufvertrag der Vermerk „frei Haus“?",
+"antworten": [
+"Der Käufer trägt das komplette Transportrisiko.",
+"Der Käufer holt die Ware ab Werk ab.",
+"Der Verkäufer übernimmt die Transportkosten.",
+"Der Käufer zahlt die Lieferung.",
+"Der Käufer bezahlt die Verpackungskosten."
+],
+"loesung": 3,
+"erklaerung": "„Frei Haus“: Der Verkäufer trägt alle Transportkosten bis zum Käufer. Gegenteil: „ab Werk“ bzw. „ab Lager“, dann zahlt der Käufer den Transport."
+},
+{
+"nr": 25,
+"kapitel": "Verbraucher & Recht",
+"frage": "Sie kaufen eine Ware bei einem Unternehmen im Internet. Welches Recht gilt?",
+"antworten": [
+"Die Lieferung muss innerhalb von 10 Tagen erfolgen.",
+"Sie können den Vertrag nicht widerrufen.",
+"Sie müssen bei mangelhafter Lieferung keine Reparatur akzeptieren.",
+"Sie können den Vertrag ohne Angabe von Gründen innerhalb von 14 Tagen widerrufen.",
+"Die Lieferung muss immer kostenlos (frei Haus) erfolgen."
+],
+"loesung": 4,
+"erklaerung": "Bei Fernabsatzverträgen (Internet, Telefon) haben Verbraucher ein 14-tägiges Widerrufsrecht ohne Begründung (§ 312g, § 355 BGB). Seit 2014 reicht jede eindeutige Erklärung, z. B. per E-Mail. Bei Mängeln darf der Verkäufer zuerst nachbessern (Reparatur oder Ersatz)."
+}
+]

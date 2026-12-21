@@ -1,0 +1,198 @@
+[
+{
+"nr": 1,
+"kapitel": "Abwasserbehandlung",
+"frage": "Die Gemeinde möchte die Abwässer eines Außengebiets in eine Pflanzenkläranlage einleiten. Welche Aussage ist richtig?",
+"antworten": [
+"Die Pflanzbeete dienen als biologische Reinigungsstufe.",
+"Pflanzbeete werden vorwiegend zur gewerblichen Abwasserreinigung eingesetzt.",
+"Es ist keine mechanische Vorreinigung erforderlich.",
+"Die Pflanzbeete werden künstlich belüftet.",
+"Das Pflanzmaterial filtert sehr effektiv Giftstoffe heraus."
+],
+"loesung": 1,
+"erklaerung": "In der Pflanzenkläranlage bauen Mikroorganismen im Bodenfilter (Kies/Sand mit Schilf) die Schmutzstoffe ab. Das Beet ist also die biologische Stufe. Davor ist eine mechanische Vorreinigung (Mehrkammergrube) nötig, damit der Filter nicht verstopft. Eingesetzt werden sie vor allem für häusliches Abwasser kleiner Orte."
+},
+{
+"nr": 2,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Aus welchem Material besteht im Normalfall der innere Korrosionsschutz eines GGG-Rohrs in der Trinkwasserversorgung?",
+"antworten": [
+"Teerhaltiges Präparat",
+"Zementmörtel",
+"PU-Inliner",
+"Kunstharzgetränktes Glasfasergewebe",
+"Galvanischer Kupferüberzug"
+],
+"loesung": 2,
+"erklaerung": "Duktile Gussrohre (GGG) werden innen standardmäßig mit Zementmörtel ausgekleidet. Außen schützt eine Zinkbeschichtung mit Deckschicht oder eine Zementmörtelumhüllung. Teerhaltige Beschichtungen sind für Trinkwasser nicht zulässig."
+},
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Zur Untersuchung einer Rohrleitungstrasse werden Sondierungen durchgeführt. Welche Aussage trifft zu?",
+"antworten": [
+"Bei einer Drucksondierung werden Stangen in den Boden gerammt.",
+"Bei einer Rammsondierung wird ein Gestänge in den Boden hineingepresst.",
+"Sondierungsergebnisse werden zur Unterstützung von Bohrergebnissen verwendet.",
+"Sondierungen gestatten die Entnahme ungestörter Bodenproben.",
+"Aus der Anzahl der Schläge einer Drucksondierung kann auf die Tragfähigkeit des Baugrunds geschlossen werden."
+],
+"loesung": 3,
+"erklaerung": "Sondierungen liefern nur indirekte Werte zur Lagerungsdichte und Festigkeit, aber keine Bodenproben. Deshalb ergänzen sie Bohrungen. Bei der Rammsondierung wird gerammt und die Schläge je 10 cm werden gezählt, bei der Drucksondierung wird das Gestänge hineingedrückt."
+},
+{
+"nr": 4,
+"kapitel": "Wasserversorgung",
+"frage": "Die Wasserversorgung eines Neubaugebiets erfolgt durch ein Ringnetz. Welche Aussage ist richtig?",
+"antworten": [
+"Das Wasser wird von zwei Seiten in das Leitungsnetz eingespeist.",
+"Die Bereitstellung von Löschwasser funktioniert schlechter als beim Verästelungsnetz.",
+"Die Kosten sind niedriger als die Kosten für ein Verästelungsnetz.",
+"Die Standzeit des Wassers im Leitungsnetz erhöht sich.",
+"Die Versorgungssicherheit ist geringer als beim Verästelungsnetz."
+],
+"loesung": 1,
+"erklaerung": "Im Ringnetz (vermaschten Netz) kann jeder Abnehmer von zwei Seiten versorgt werden. Das bedeutet höhere Versorgungssicherheit, bessere Löschwasserbereitstellung und weniger Stagnation. Nachteil sind die höheren Baukosten gegenüber dem Verästelungsnetz."
+},
+{
+"nr": 5,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welchem Zweck dient ein Regenrückhaltebecken in der Ortsentwässerung?",
+"antworten": [
+"Das Regenwasser wird mechanisch gereinigt und dem Kanalnetz zugeführt.",
+"Das Schmutzwasser wird mit Regenwasser verdünnt und dann der Kläranlage zugeführt.",
+"Das Regenwasser wird aufgestaut und versickert langsam.",
+"Der anfallende Schlamm wird in einer Vertiefung der Beckensohle gesammelt und entsorgt.",
+"Das Regenwasser wird bei starkem Regen zurückgehalten und dann gedrosselt und zeitversetzt dem Vorfluter zugeführt."
+],
+"loesung": 5,
+"erklaerung": "Das RRB puffert Abflussspitzen und gibt das Wasser über eine Drossel langsam an das Gewässer bzw. den weiterführenden Kanal ab (Hochwasserschutz)."
+},
+{
+"nr": 6,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Über ein Versickerungsbecken wird ein Wasservolumen V von 1920 m³ bei einer Sickergeschwindigkeit v von 3,0 · 10⁻⁵ m/s über eine Fläche von 1638,4 m² in den Boden versickert. Wie viele Stunden und Minuten dauert der Versickerungsprozess? (V = A · v · t)",
+"antworten": [
+"t = 7 h 32 min",
+"t = 8 h 56 min",
+"t = 9 h 49 min",
+"t = 10 h 51 min",
+"t = 11 h 24 min"
+],
+"loesung": 4,
+"erklaerung": "t = V / (A · v) = 1920 m³ / (1638,4 m² · 0,00003 m/s) = 1920 / 0,049152 = 39 062,5 s. Umgerechnet sind das 39 062,5 / 3600 = 10,85 h, also 10 h und 0,85 · 60 ≈ 51 min."
+},
+{
+"nr": 7,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Ein quaderförmiges Schachtbauwerk mit den Abmessungen l/b = 4,0 m/3,0 m steht 2,5 m tief im Grundwasser. Berechnen Sie die erforderliche Eigenlast FG (in kN) des Bauwerks bei einer 20%igen Sicherheit gegen Aufschwimmen.",
+"antworten": [
+"FG = 36,0 kN",
+"FG = 250,0 kN",
+"FG = 300,0 kN",
+"FG = 360,0 kN",
+"FG = 400,0 kN"
+],
+"loesung": 4,
+"erklaerung": "Der Auftrieb entspricht dem verdrängten Wasser: 4,0 · 3,0 · 2,5 = 30 m³, mal 10 kN/m³ ergibt 300 kN. Mit 20 % Sicherheit braucht das Bauwerk FG = 1,2 · 300 kN = 360 kN Eigenlast."
+},
+{
+"nr": 8,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage über die Abwasserbehandlung ist richtig?",
+"antworten": [
+"Nach den Pumpen werden Siebe eingebaut, um gröbere Feststoffanteile zurückzuhalten.",
+"Im Sandfang wird die Fließgeschwindigkeit des Abwassers erhöht.",
+"In das Vorklärbecken wird Belebtschlamm eingeleitet, damit sich weitere Feststoffanteile besser absetzen können.",
+"Im Belebungsbecken werden fäulnisfähige Bestandteile des Abwassers durch Bakterien und Einzeller abgebaut.",
+"Das Nachklärbecken dient der Erholung der Bakterien und Einzeller."
+],
+"loesung": 4,
+"erklaerung": "Im Belebungsbecken bauen Mikroorganismen (Belebtschlamm) unter Luftzufuhr die gelösten organischen Stoffe ab. Rechen und Siebe sitzen vor den Pumpen, damit diese nicht verstopfen. Im Sandfang wird das Wasser langsamer. Im Nachklärbecken setzt sich der Belebtschlamm ab."
+},
+{
+"nr": 9,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welche Zuordnung zu Regenwasserversickerungsanlagen ist richtig?",
+"antworten": [
+"Rigolenversickerung – besteht aus flachen, begrünten Vertiefungen.",
+"Muldenversickerung – wird aufgrund des fehlenden Schadstoffrückhalts kaum noch eingesetzt.",
+"Flächenversickerung – erfolgt großflächig auf Rasen- oder Schotterflächen.",
+"Wasserdurchlässige Verkehrsflächen – sind Flächen mit Gussasphaltdecken.",
+"Beckenversickerung – nimmt das Niederschlagswasser von kleineren Flächen auf."
+],
+"loesung": 3,
+"erklaerung": "Flächenversickerung über belebten Oberboden reinigt das Wasser am besten. Mulden sind flache begrünte Senken, Rigolen unterirdische Kies- oder Kunststoffspeicher; Gussasphalt ist dicht."
+},
+{
+"nr": 11,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Am Ende einer Rohrleitung (Außendurchmesser 110 mm) wird eine Kappe mit einer Breite von 20 mm ringsum aufgeklebt. Welche Kraft F (in kN) kann die Verbindung aufnehmen, wenn der Klebstoff eine Festigkeit von 8 N/mm² aufweist?",
+"antworten": [
+"F = 0,5 kN",
+"F = 2,2 kN",
+"F = 17,6 kN",
+"F = 55,3 kN",
+"F = 76,1 kN"
+],
+"loesung": 4,
+"erklaerung": "Die Klebefläche ist der Zylindermantel: A = π · d · b = π · 110 mm · 20 mm = 6912 mm². F = 8 N/mm² · 6912 mm² = 55 292 N ≈ 55,3 kN."
+},
+{
+"nr": 12,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über die Wassergewinnung ist richtig?",
+"antworten": [
+"Vertikalfilterbrunnen werden eingesetzt, wenn die Mächtigkeit der wasserführenden Schicht gering ist.",
+"Horizontalfilterbrunnen weisen horizontal liegende Fassungsstränge auf.",
+"Seewasser wird meistens an besonders flach liegenden Stellen entnommen.",
+"Wasser aus Uferfiltrat benötigt in der Regel keine weiteren Aufbereitungsmaßnahmen.",
+"Quellwasser kann bedenkenlos entnommen und unmittelbar ins Ortsnetz eingespeist werden."
+],
+"loesung": 2,
+"erklaerung": "Beim Horizontalfilterbrunnen gehen von einem Schacht sternförmig waagerechte Filterstränge ab. Er eignet sich gerade für geringmächtige Grundwasserleiter, Vertikalbrunnen für mächtige. Seewasser wird in der Tiefe entnommen, wo es kühl und sauber ist. Uferfiltrat und Quellwasser müssen in der Regel aufbereitet werden."
+},
+{
+"nr": 13,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aussage über Einlaufbauwerke ist falsch?",
+"antworten": [
+"Einlaufbauwerke sind Bauwerke, die das Oberflächenwasser in die Kanalisation aufnehmen.",
+"Das Oberflächenwasser soll ohne Überflutung des Geländes aufgenommen und abgeleitet werden.",
+"Ein Sand- und Geröllfang verhindert Ablagerungen im Kanalnetz.",
+"Einlaufbauwerke werden immer mit einem abnehmbaren Gitter von 40 mm Stababstand abgedeckt.",
+"Mönchbauwerke sind Einlaufbauwerke."
+],
+"loesung": 4,
+"erklaerung": "Einlaufbauwerke führen Oberflächen- oder Grabenwasser in den Kanal, oft mit Sand- und Geröllfang und einem Rechen. Ein festes Maß von „immer 40 mm Stababstand“ gibt es nicht, der Rechen wird je nach Bauwerk und Gewässer bemessen."
+},
+{
+"nr": 14,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Anforderung an Trinkwasser ist falsch? Trinkwasser soll …",
+"antworten": [
+"geschmacklich einwandfrei sein.",
+"keine pathogenen Keime enthalten.",
+"chemisch neutral oder gering alkalisch sein.",
+"eine Temperatur zwischen 15 und 20 Grad Celsius aufweisen.",
+"klar sein."
+],
+"loesung": 4,
+"erklaerung": "Trinkwasser soll kühl sein, ideal sind etwa 8–12 °C. Ab rund 20–25 °C können sich Keime wie Legionellen vermehren. Ansonsten muss es klar, geruch- und geschmacklos, frei von Krankheitserregern (pathogenen Keimen) und chemisch neutral bis leicht alkalisch sein."
+},
+{
+"nr": 15,
+"kapitel": "Abwasserbehandlung",
+"frage": "In einer Kläranlage werden die Reinigungsverfahren üblicherweise in mechanische, biologische und chemische Verfahren eingeteilt. Welche Aussage ist richtig?",
+"antworten": [
+"Mechanische Verfahren bilden die zweite Reinigungsstufe nach den biologischen Verfahren.",
+"In den mechanischen Verfahren werden abbaubare organische Abwasserbestandteile möglichst bis zu den anorganischen Endprodukten abgebaut.",
+"Im biologischen Verfahren werden die fäulnisfähigen Kohlenstoffverbindungen möglichst vollständig aus dem Abwasser entfernt.",
+"Im biologischen Verfahren werden durch Fällung oder Flockung ohne Beteiligung von Mikroorganismen Industrieabwässer gereinigt.",
+"Im chemischen Verfahren werden unter Beteiligung von Mikroorganismen chemische Reaktionen wie Oxidationen und Fällungen hervorgerufen."
+],
+"loesung": 3,
+"erklaerung": "Reihenfolge: mechanisch (Rechen, Sandfang, Vorklärung) → biologisch (Mikroorganismen bauen Kohlenstoffverbindungen ab) → chemisch (Fällung, z. B. von Phosphat, ohne Mikroorganismen). Abgebaut wird also in der biologischen Stufe."
+}
+]

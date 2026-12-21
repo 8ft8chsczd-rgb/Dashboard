@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsschutz",
+"frage": "Welches Gesetz regelt Arbeitsbedingungen der Arbeitnehmer?",
+"antworten": [
+"Jugendschutzgesetz (JuSchG)",
+"Einkommensteuergesetz (EStG)",
+"Arbeitszeitgesetz (ArbZG)",
+"Vermögensbildungsgesetz der Arbeitnehmer (VermBG)",
+"Berufsbildungsgesetz (BBiG)"
+],
+"loesung": 3,
+"erklaerung": "Das Arbeitszeitgesetz regelt Höchstarbeitszeiten (8 h, bis 10 h mit Ausgleich), Ruhepausen, Ruhezeiten von 11 h sowie Sonn- und Feiertagsarbeit. Das JuSchG schützt Jugendliche in der Öffentlichkeit (Alkohol, Filme), nicht am Arbeitsplatz. Dafür gilt das JArbSchG."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Die beruflichen Chancen von Männern und Frauen sind häufig unterschiedlich. Woran wird dies besonders deutlich?",
+"antworten": [
+"Männer sind häufiger in Leitungsfunktionen.",
+"Männer erhalten häufig einen geringeren Lohn.",
+"Männer können früher aus dem Erwerbsleben ausscheiden.",
+"Männer erhalten weniger Erholungsurlaub.",
+"Männer haben schlechtere Aufstiegschancen."
+],
+"loesung": 1,
+"erklaerung": "Frauen sind in Führungspositionen nach wie vor unterrepräsentiert und verdienen im Schnitt weniger (Gender Pay Gap). Urlaub und Renteneintrittsalter sind für Männer und Frauen gesetzlich gleich."
+},
+{
+"nr": 3,
+"kapitel": "Berufsausbildung",
+"frage": "Welche der folgenden Gesetze und Verordnungen regeln die duale Berufsausbildung?",
+"antworten": [
+"Berufsbildungsgesetz, Ausbildungsordnung",
+"Jugendarbeitsschutzgesetz, Arbeitszeitgesetz",
+"Betriebsverfassungsgesetz, Arbeitsstättenverordnung",
+"Jugendarbeitsschutzgesetz, Ausbildungsförderungsgesetz",
+"Bundesurlaubsgesetz, Arbeitszeitgesetz"
+],
+"loesung": 1,
+"erklaerung": "Das Berufsbildungsgesetz (BBiG) regelt den Ausbildungsvertrag, die Rechte und Pflichten sowie die Prüfungen. Die Ausbildungsordnung des jeweiligen Berufs legt Inhalte, Dauer und Prüfungsanforderungen fest. Für den schulischen Teil gelten die Schulgesetze der Länder und der Rahmenlehrplan."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Sie nehmen Ihren Resturlaub von 10 Arbeitstagen. Am Montag der zweiten Woche werden Sie für fünf Tage krankgeschrieben. Welche Aussage ist nach dem Bundesurlaubsgesetz (BUrlG) richtig?",
+"antworten": [
+"Ihre Urlaubstage sind auf jeden Fall aufgebraucht.",
+"Sie dürfen nach der Krankheit den Urlaub eine Woche fortsetzen.",
+"Ihnen bleiben 10 Urlaubstage erhalten, wenn Sie ins Krankenhaus müssen.",
+"Ihnen bleiben fünf Urlaubstage erhalten.",
+"Der Arbeitgeber streicht Ihnen anteilig das Entgelt."
+],
+"loesung": 4,
+"erklaerung": "Nach § 9 BUrlG werden durch ärztliches Attest nachgewiesene Krankheitstage im Urlaub nicht auf den Jahresurlaub angerechnet. Die 5 Tage bleiben also erhalten. Sie dürfen den Urlaub aber nicht eigenmächtig verlängern, sondern müssen ihn neu beantragen."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Der Arbeitgeber verweigert Ihnen das Urlaubsentgelt. Welches Gericht ist für diese Streitigkeit zuständig?",
+"antworten": [
+"Arbeitsgericht",
+"Sozialgericht",
+"Amtsgericht",
+"Finanzgericht",
+"Verwaltungsgericht"
+],
+"loesung": 1,
+"erklaerung": "Streitigkeiten aus dem Arbeitsverhältnis, z. B. Lohn, Urlaub oder Kündigung, gehören vor das Arbeitsgericht. Das Sozialgericht ist für Sozialversicherung und Bürgergeld zuständig, das Finanzgericht für Steuern."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Bei Tarifauseinandersetzungen kann es zu einer Aussperrung kommen. Was versteht man darunter?",
+"antworten": [
+"Den Aufruf der Gewerkschaft, bei einem bestimmten Betrieb die Arbeit vorübergehend niederzulegen",
+"Die Kündigung der gesamten Belegschaft durch den Arbeitgeber",
+"Die Kündigung aller Arbeitnehmer eines Betriebs aus Solidarität",
+"Den Ausschluss der Arbeitnehmer von der Arbeit durch den Arbeitgeber",
+"Die Bemühung von Streikposten, Arbeitswillige am Betreten des Betriebsgeländes zu hindern"
+],
+"loesung": 4,
+"erklaerung": "Die Aussperrung ist das Kampfmittel der Arbeitgeber: Sie schließen Arbeitnehmer vorübergehend von der Arbeit aus und zahlen keinen Lohn. Die Arbeitsverhältnisse werden dabei nur ausgesetzt, nicht gekündigt."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welcher Sachverhalt ist im Betriebsverfassungsgesetz (BetrVG) geregelt?",
+"antworten": [
+"Die Mitbestimmung des Betriebsrats",
+"Die Bedingungen für den Arbeitskampf",
+"Die Bedingungen für den Abschluss eines Tarifvertrags",
+"Die verpflichtenden Bestandteile des Arbeitsvertrags",
+"Die Bedingungen für die Beschäftigung von Jugendlichen im Betrieb"
+],
+"loesung": 1,
+"erklaerung": "Das BetrVG regelt Wahl, Aufgaben und Mitbestimmungsrechte des Betriebsrats und der JAV. Tarifverträge regelt das Tarifvertragsgesetz, Pflichtangaben zum Arbeitsvertrag das Nachweisgesetz, die Beschäftigung Jugendlicher das JArbSchG."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Wie alt muss man mindestens sein, um den Betriebsrat wählen zu können?",
+"antworten": [
+"16 Jahre",
+"18 Jahre",
+"21 Jahre",
+"24 Jahre",
+"25 Jahre"
+],
+"loesung": 1,
+"erklaerung": "Seit dem Betriebsrätemodernisierungsgesetz (2021) dürfen alle Arbeitnehmer ab 16 Jahren den Betriebsrat wählen (aktives Wahlrecht, § 7 BetrVG). Vorher lag die Grenze bei 18 Jahren. Gewählt werden kann man ab 18 Jahren (passives Wahlrecht)."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Eine berufliche Erstausbildung reicht meistens nicht aus, um den Anforderungen eines ganzen Arbeitslebens zu genügen. Welches Konzept soll die berufliche Anpassungsfähigkeit sichern?",
+"antworten": [
+"Lebenslanges Lernen",
+"Allgemeine Hochschulreife als Mindestschulabschluss",
+"Pflicht zur Weiterbildung für alle Bürger",
+"Kostenfreie Kurse in allen Volkshochschulen",
+"Pflicht zur regelmäßigen Fortbildung in allen Berufen"
+],
+"loesung": 1,
+"erklaerung": "Technik und Arbeitswelt ändern sich schnell. Lebenslanges Lernen, z. B. durch Fortbildung, Weiterbildung und Umschulung, hält die berufliche Handlungsfähigkeit aktuell. Eine allgemeine Pflicht dazu gibt es nicht."
+},
+{
+"nr": 10,
+"kapitel": "Berufsausbildung",
+"frage": "Sie möchten direkt nach Ihrer Abschlussprüfung ein berufliches Praktikum im Ausland absolvieren. Welches EU-Programm kann Sie dabei unterstützen?",
+"antworten": [
+"Erasmus+",
+"Europäischer Sozialfonds",
+"LIFE+",
+"Comenius",
+"Lingua"
+],
+"loesung": 1,
+"erklaerung": "Erasmus+ ist das EU-Programm für Bildung, Jugend und Sport. Es fördert auch Auslandsaufenthalte von Auszubildenden und Absolventen bis zu 12 Monate nach dem Abschluss. LIFE ist ein Umweltprogramm. Comenius und Lingua waren Vorgängerprogramme im Schulbereich."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Die Menschen werden immer älter. Durch welche Maßnahme soll die Finanzierung der Rentenversicherung gesichert werden?",
+"antworten": [
+"Stufenweise Anhebung des Renteneintrittsalters",
+"Senkung der Unternehmenssteuern",
+"Senkung der Gewerbesteuer",
+"Steuerentlastung von Arbeitnehmern",
+"Senkung der Beitragsbemessungsgrenze"
+],
+"loesung": 1,
+"erklaerung": "Im Umlageverfahren zahlen die Erwerbstätigen die laufenden Renten. Steigt die Lebenserwartung, wird das Rentenalter angehoben: Bis 2031 steigt die Regelaltersgrenze stufenweise auf 67 Jahre. Eine niedrigere Beitragsbemessungsgrenze würde die Einnahmen sogar senken."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Wer legt die Höhe der Beiträge für die gesetzliche Rentenversicherung fest?",
+"antworten": [
+"Berufsgenossenschaften",
+"Arbeitgeber und Gewerkschaften",
+"Geschäftsführung der Deutschen Rentenversicherung",
+"Bundesagentur für Arbeit",
+"Bundestag"
+],
+"loesung": 5,
+"erklaerung": "Den Beitragssatz zur gesetzlichen Rentenversicherung legt der Staat fest: Grundlage ist das SGB VI, der Gesetzgeber ist der Bundestag. Den jährlichen Satz setzt die Bundesregierung per Verordnung fest (2025: 18,6 %). Tarifpartner und Rentenversicherungsträger haben darauf keinen Einfluss."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Wonach richtet sich die Höhe des Beitrags, den ein Arbeitnehmer zur gesetzlichen Arbeitslosenversicherung zu zahlen hat?",
+"antworten": [
+"Nach dem Arbeitsentgelt und der Anzahl der Beschäftigungsjahre",
+"Nach dem Arbeitsentgelt und der Anzahl der Familienangehörigen",
+"Nach dem Arbeitsentgelt und dem Versicherungsrisiko",
+"Nach dem Arbeitsentgelt",
+"Nach dem Versicherungsrisiko"
+],
+"loesung": 4,
+"erklaerung": "Der Beitrag ist ein fester Prozentsatz des Bruttoentgelts bis zur Beitragsbemessungsgrenze (2,6 %, je zur Hälfte von Arbeitnehmer und Arbeitgeber). Alter, Familie oder Risiko spielen keine Rolle, anders als bei Privatversicherungen."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Das monatliche Bruttoentgelt eines Mitarbeiters beträgt 2200 EUR. Er hat einen Steuerfreibetrag von 100 EUR monatlich. Was bedeutet das?",
+"antworten": [
+"Die Lohnsteuer ermäßigt sich jeden Monat um 100 EUR.",
+"Das Bruttoentgelt erhöht sich monatlich um 100 EUR.",
+"Das lohnsteuerpflichtige Entgelt vermindert sich monatlich um 100 EUR.",
+"Das Finanzamt erstattet am Jahresende 1200 EUR.",
+"Die Beiträge zur Sozialversicherung reduzieren sich monatlich um 100 EUR."
+],
+"loesung": 3,
+"erklaerung": "Ein Freibetrag wird vom steuerpflichtigen Einkommen abgezogen, hier werden also nur 2100 EUR versteuert. Die Steuer sinkt dadurch nur um den Steuersatz × 100 EUR, nicht um 100 EUR. Sozialversicherungsbeiträge bleiben unverändert."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Sie wollen Ihren Wohlstand im Alter sichern. Welche der genannten Anlageformen hat das höchste Risiko?",
+"antworten": [
+"Aktien",
+"Haus für Eigenbedarf",
+"Sparbuch",
+"Riesterrente",
+"Betriebliche Altersvorsorge"
+],
+"loesung": 1,
+"erklaerung": "Aktienkurse schwanken stark und ein Totalverlust ist möglich. Dafür ist die Renditechance am höchsten. Sparbuch, Riester- und Betriebsrente sind über Einlagensicherung oder Garantien abgesichert, die eigene Immobilie ist ein Sachwert."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Rechtsformen der Unternehmen lassen sich gliedern in Einzelunternehmung, Personengesellschaften (z. B. OHG, KG) und eine weitere Gruppe. Zu welcher Gruppe gehören GmbH und AG?",
+"antworten": [
+"Genossenschaften",
+"Personengesellschaften",
+"Kartelle",
+"Kapitalgesellschaften",
+"Verbände"
+],
+"loesung": 4,
+"erklaerung": "GmbH und AG sind Kapitalgesellschaften: juristische Personen, bei denen die Gesellschafter nur mit ihrer Einlage haften. OHG und KG sind Personengesellschaften mit (mindestens einem) voll haftenden Gesellschafter."
+},
+{
+"nr": 17,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche Rechtsform der Unternehmen ist in Deutschland am häufigsten anzutreffen?",
+"antworten": [
+"Einzelunternehmung",
+"Offene Handelsgesellschaft (OHG)",
+"Aktiengesellschaft (AG)",
+"Kommanditgesellschaft (KG)",
+"Eingetragene Genossenschaft (eG)"
+],
+"loesung": 1,
+"erklaerung": "Rund zwei Drittel aller Unternehmen in Deutschland sind Einzelunternehmen, z. B. Handwerker, Händler oder Freiberufler. AGs sind zahlenmäßig selten, aber wirtschaftlich sehr bedeutend."
+},
+{
+"nr": 18,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Was wird als Inflation bezeichnet?",
+"antworten": [
+"Ständige Steuererhöhungen",
+"Fortschreitender Preisverfall",
+"Fortschreitende Geldentwertung",
+"Hebung des Geldwerts",
+"Steigerung der Staatsschulden"
+],
+"loesung": 3,
+"erklaerung": "Inflation bedeutet, dass das allgemeine Preisniveau anhaltend steigt. Mit demselben Geld kann man weniger kaufen, das Geld verliert also an Wert. Ein anhaltender Preisverfall heißt Deflation."
+},
+{
+"nr": 19,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Wie könnte die Arbeitsproduktivität eines Betriebes mit Fließbandfertigung gesteigert werden?",
+"antworten": [
+"Ein parallel arbeitendes zweites Fließband einrichten",
+"Die Bandgeschwindigkeit verringern",
+"Schichtarbeit einführen",
+"Die Arbeitsbedingungen (Beleuchtung, Belüftung, Geräuschdämpfung) verbessern",
+"Zusätzliche Mitarbeiter einstellen"
+],
+"loesung": 4,
+"erklaerung": "Arbeitsproduktivität = Produktionsmenge ÷ Arbeitsstunden. Bessere Arbeitsbedingungen erhöhen die Leistung je Stunde. Ein zweites Band, Schichtarbeit oder mehr Mitarbeiter erhöhen nur die Gesamtmenge, der Ertrag pro Arbeitsstunde bleibt gleich."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Verhalten eines Unternehmens verstößt gegen das Gesetz gegen den unlauteren Wettbewerb (UWG)?",
+"antworten": [
+"Erhöhung der Werbeausgaben",
+"Preissenkungen",
+"Ausweitung der Geschäftsaktivitäten in neuen Märkten",
+"Vertrieb von Produkten unter dem Warenzeichen der Konkurrenz",
+"Preisempfehlung für einen Markenartikel"
+],
+"loesung": 4,
+"erklaerung": "Wer Waren unter fremdem Marken- oder Warenzeichen verkauft, täuscht über die Herkunft. Das ist unlauter (UWG) und verletzt das Markenrecht. Preissenkungen, Werbung und unverbindliche Preisempfehlungen sind erlaubt."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Rechtsgeschäft muss ein Notar beurkunden?",
+"antworten": [
+"Kauf eines Pkw",
+"Abschluss eines Mietvertrags",
+"Abschluss eines Arbeitsvertrags",
+"Kauf eines Grundstücks",
+"Abschluss eines Berufsausbildungsvertrags"
+],
+"loesung": 4,
+"erklaerung": "Grundstückskaufverträge sind nach § 311b BGB notariell zu beurkunden. Danach folgt die Eintragung ins Grundbuch. Die anderen Verträge sind formfrei bzw. brauchen höchstens die Schriftform oder einen schriftlichen Nachweis."
+},
+{
+"nr": 22,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Kunde holt eine bestellte Ware nicht rechtzeitig beim Lieferanten ab. Welche Vertragsstörung liegt hier vor?",
+"antworten": [
+"Schlechtleistung",
+"Zahlungsverzug",
+"Lieferungsverzug",
+"Annahmeverzug",
+"Schuldnerverzug"
+],
+"loesung": 4,
+"erklaerung": "Nimmt der Käufer die ordnungsgemäß angebotene Ware nicht ab, gerät er in Annahmeverzug (Gläubigerverzug)."
+},
+{
+"nr": 23,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welchen Nachteil hat ein Automobilhersteller mit automatisierter Serienfertigung?",
+"antworten": [
+"Die Lohnkosten sind hoch.",
+"Es werden viele Arbeitskräfte benötigt.",
+"Der Betrieb muss in der Nähe der Fundstätten der Rohstoffe errichtet werden.",
+"Der Betrieb muss sich in der Nähe der Verbraucher befinden.",
+"Die kurzfristige Umstellung auf andere Erzeugnisse ist nicht möglich."
+],
+"loesung": 5,
+"erklaerung": "Automatisierte Anlagen sind teuer und auf bestimmte Produkte ausgelegt, sie sind also wenig flexibel. Dafür sinken Lohnkosten und Personalbedarf."
+},
+{
+"nr": 24,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Ein deutscher Maschinenhersteller produziert einzelne Bauteile im Rahmen der internationalen Arbeitsteilung (Globalisierung) in Asien. Welchen Vorteil verspricht er sich hiervon?",
+"antworten": [
+"Er kann sein technisches Knowhow verbreiten.",
+"Er spart Transportkosten.",
+"Er reduziert die Zahl der Montageschritte.",
+"Er kann Produktionskosten senken.",
+"Er kann seine Belegschaft vergrößern."
+],
+"loesung": 4,
+"erklaerung": "Niedrigere Löhne und Kosten in Asien senken die Produktionskosten. Die Transportkosten steigen eher. Know-how-Abfluss ist ein Risiko und kein Ziel."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welches Merkmal trifft für die soziale Marktwirtschaft zu?",
+"antworten": [
+"Staatliche Lohnfestsetzung",
+"Staatliche Planung der Produktion",
+"Kollektives Eigentum an den Produktionsmitteln",
+"Privateigentum an den Produktionsmitteln",
+"Vollbeschäftigungsgarantie"
+],
+"loesung": 4,
+"erklaerung": "Soziale Marktwirtschaft: Privateigentum, Wettbewerb und freie Preisbildung, ergänzt um sozialen Ausgleich durch den Staat; Löhne handeln die Tarifpartner aus."
+}
+]

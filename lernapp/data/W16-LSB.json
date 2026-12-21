@@ -1,0 +1,210 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Aussage zu Bebauungsplänen ist falsch?",
+"antworten": [
+"Die Bebauungspläne sind verbindliche Bauleitpläne.",
+"Bebauungspläne sollen nur dann aufgestellt werden, wenn eine zeitnahe Verwirklichung auf dem Gebiet sichergestellt ist.",
+"In Bebauungsplänen darf die Lage des Gebäudes auf dem Grundstück nicht eingeschränkt werden.",
+"Versiegelte Flächen sind durch einen entsprechenden Anteil an Ausgleichsflächen zu ersetzen.",
+"Bebauungspläne enthalten auch Anleitungen zur Begrünung der Flächen."
+],
+"loesung": 3,
+"erklaerung": "Der Bebauungsplan (verbindlicher Bauleitplan) legt gerade fest, wo gebaut werden darf: über Baulinien, Baugrenzen und Bebauungstiefe. Er enthält außerdem Festsetzungen zu Ausgleichsflächen und zur Begrünung (Pflanzgebote)."
+},
+{
+"nr": 2,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Für die Vergabe der Arbeiten an den Außenanlagen wird eine öffentliche Ausschreibung durchgeführt. Welche Aussage ist richtig?",
+"antworten": [
+"Die Leistungsbeschreibung stellt eine Übersicht über die Art und den Umfang der geforderten Leistungen dar.",
+"Leistungsverzeichnisse dürfen eine bestimmte Anzahl von Positionen nicht überschreiten.",
+"Da bei öffentlichen Ausschreibungen alle Firmen zugelassen werden, ist die VOB nicht bindend vorgeschrieben.",
+"Die Leistungsverzeichnisse müssen von einem Rechtsanwalt geprüft werden.",
+"Die Ausschreibungsunterlagen können vom Bieter jederzeit abgegeben werden, müssen aber nach dem Eingang sofort bearbeitet werden."
+],
+"loesung": 1,
+"erklaerung": "Nach VOB/A beschreibt die Leistungsbeschreibung (Baubeschreibung + Leistungsverzeichnis) die Leistung eindeutig und vollständig nach Art und Umfang. Für öffentliche Auftraggeber ist die VOB/A verbindlich. Angebote müssen bis zum Eröffnungstermin eingehen und bleiben bis dahin verschlossen."
+},
+{
+"nr": 4,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für eine Holzkonstruktion (Fahrradüberdachung) wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige (lösemittelhaltige) Mittel dringen nur in trockenes Holz ein. Wasserlösliche Salze gehören ebenfalls zum chemischen Holzschutz. Die Stufen sind: Oberflächenschutz (wenige mm, Streichen/Spritzen), Randschutz (≥ 10 mm, z. B. Trogtränkung) und Vollschutz (Splint vollständig durchtränkt, Kesseldruckverfahren)."
+},
+{
+"nr": 5,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Auf einem Grundstück wird eine Geländeaufnahme durchgeführt. Welche Aussage über die möglichen Verfahren ist richtig?",
+"antworten": [
+"Beim Orthogonalverfahren werden die zu messenden Punkte auf eine gerade Messlinie (Abszisse) abgelotet.",
+"Dreiecksverfahren und Koordinatenverfahren sind identische Verfahren.",
+"Beim Koordinatenverfahren sind die unterschiedlichen Winkel zwischen den Messlinien genau zu ermitteln.",
+"Beim Polarverfahren werden die rechten Winkel mit dem Winkelprisma abgesteckt.",
+"Das Polarverfahren kann aufgrund der relativ ungenauen Winkelmessung nur in sehr eingeschränkter Weise zur Geländeaufnahme verwendet werden."
+],
+"loesung": 1,
+"erklaerung": "Orthogonalverfahren (Rechtwinkelverfahren): Die Punkte werden mit dem Winkelprisma rechtwinklig auf eine Messlinie gelotet, gemessen werden Abszisse und Ordinate. Beim Polarverfahren misst man Richtungswinkel und Strecke vom Standpunkt aus (Tachymeter). Es ist heute das Standardverfahren."
+},
+{
+"nr": 6,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Ein Betonfundament wird aus Beton C16/20, F1 hergestellt. Was bedeutet dabei die Bezeichnung F1?",
+"antworten": [
+"Frostwiderstandsklasse 1",
+"Konsistenzbereich steif",
+"Hohe Widerstandsfähigkeit gegen Tausalz",
+"Expositionsklasse F1",
+"Frühfester Beton"
+],
+"loesung": 2,
+"erklaerung": "F1 bis F6 sind Konsistenzklassen nach dem Ausbreitmaß. F1 = steif (≤ 340 mm), F3 = weich. Frost und Tausalz werden über die Expositionsklassen XF1 bis XF4 angegeben."
+},
+{
+"nr": 9,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Wesentliche Teile der befestigten Flächen der Außenanlagen werden entsiegelt. Welche Aussage ist falsch?",
+"antworten": [
+"Der Luft- und Wasseraustausch von oben nach unten und umgekehrt ist möglich.",
+"Bei Abflussbeiwerten Ψ > 0,5 versickert bereits mehr Niederschlag als abgeleitet werden muss.",
+"Bauwerke für die Entwässerung können kleiner dimensioniert werden.",
+"Bei großen Niederschlagsmengen werden die Kanalleitungen, Bäche und Flüsse weniger belastet.",
+"Beim Herstellen von versickerungsfähigen Deckflächen muss auch die Eignung des Untergrunds beachtet werden."
+],
+"loesung": 2,
+"erklaerung": "Der Abflussbeiwert Ψ gibt den Anteil des Niederschlags an, der abfließt. Bei Ψ > 0,5 fließt also mehr als die Hälfte ab und weniger als die Hälfte versickert. Erst bei Ψ < 0,5 versickert mehr, als abgeleitet wird."
+},
+{
+"nr": 10,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Welche Breite b (in m) müssen Parkstände für Menschen mit Behinderung (Rollstuhlnutzer) mindestens aufweisen?",
+"antworten": [
+"b = 2,50 m",
+"b = 2,75 m",
+"b = 3,00 m",
+"b = 3,25 m",
+"b = 3,50 m"
+],
+"loesung": 5,
+"erklaerung": "Nach DIN 18040-3 bzw. EAR sind barrierefreie Pkw-Stellplätze mindestens 3,50 m breit (5,00 m lang). Die zusätzliche Breite wird zum Ein- und Aussteigen mit dem Rollstuhl gebraucht. Normale Stellplätze sind ca. 2,50 m breit."
+},
+{
+"nr": 12,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Die vorhandenen Pflanzflächen werden mit 19,5 m³ Rindenmulch belegt, Schichtdicke 6 cm. Für die gesamte Fläche ist eine Stickstoffdüngung von 20 g/m² erforderlich. Berechnen Sie die Masse m (in kg) an Stickstoffdünger mit einem Stickstoffanteil von 16 %.",
+"antworten": [
+"m = 0,416 kg",
+"m = 4,163 kg",
+"m = 40,625 kg",
+"m = 406,255 kg",
+"m = 4062,523 kg"
+],
+"loesung": 3,
+"erklaerung": "Fläche = 19,5 m³ : 0,06 m = 325 m². Reiner Stickstoff = 325 m² · 20 g/m² = 6,5 kg. Dünger = 6,5 kg : 0,16 = 40,625 kg."
+},
+{
+"nr": 15,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Berechnen Sie mit dem Nivellement-Protokoll den Höhenunterschied Δh zwischen OK Betonsockel (Punkt 7) und dem Verbindungsweg Ost (Punkt 3).",
+"tabelle": [
+[
+"Nr.",
+"Rückblick",
+"Zwischenblick",
+"Vorblick",
+"Punkthöhe in m ü. NHN",
+"Bemerkung"
+],
+[
+"1",
+"2,893",
+"",
+"",
+"313,950",
+"Ausgangswert Zugang"
+],
+[
+"2",
+"1,798",
+"",
+"1,584",
+"",
+""
+],
+[
+"3",
+"",
+"1,695",
+"",
+"",
+"Verbindungsweg Ost"
+],
+[
+"4",
+"",
+"1,411",
+"",
+"",
+"Zufahrt Parkplatz"
+],
+[
+"5",
+"1,459",
+"",
+"1,609",
+"",
+""
+],
+[
+"6",
+"",
+"1,533",
+"",
+"",
+"Behindertenparkstände"
+],
+[
+"7",
+"",
+"1,115",
+"",
+"",
+"OK Betonsockel"
+],
+[
+"8",
+"1,412",
+"",
+"1,458",
+"",
+""
+],
+[
+"9",
+"",
+"",
+"1,298",
+"",
+""
+]
+],
+"antworten": [
+"Δh = 0,15 m",
+"Δh = 0,27 m",
+"Δh = 0,43 m",
+"Δh = 0,84 m",
+"Δh = 0,98 m"
+],
+"loesung": 3,
+"erklaerung": "Horizont (Instrumentenhöhe) = Punkthöhe + Rückblick, Punkthöhe = Horizont − Zwischen- bzw. Vorblick. Horizont 1 = 313,950 + 2,893 = 316,843 → Pkt 2 = 315,259. Horizont 2 = 315,259 + 1,798 = 317,057 → Pkt 3 = 317,057 − 1,695 = 315,362. Pkt 5 = 317,057 − 1,609 = 315,448. Horizont 3 = 315,448 + 1,459 = 316,907 → Pkt 7 = 316,907 − 1,115 = 315,792. Δh = 315,792 − 315,362 = 0,43 m."
+}
+]

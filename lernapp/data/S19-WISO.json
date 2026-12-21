@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Die Schweigepflicht ist eine der Pflichten in Ausbildungs- und Arbeitsverhältnissen. In welchem Fall wird dagegen verstoßen?",
+"antworten": [
+"Ein Arbeitnehmer informiert den Betriebsrat über Unfallrisiken an seinem Arbeitsplatz.",
+"Ein Arbeitgeber gibt Auskünfte an die Eltern eines minderjährigen Auszubildenden.",
+"Ein Auszubildender erzählt seinen Freunden von der Freischaltung der neuen Website der Firma.",
+"Eine Mitarbeiterin der Personalabteilung übermittelt angefragte Daten an das Finanzamt.",
+"Ein Arbeitnehmer erzählt seinen Freunden von einem neuen Produkt, das sein Betrieb im Moment erprobt."
+],
+"loesung": 5,
+"erklaerung": "Informationen über Produkte in der Entwicklung sind Betriebsgeheimnisse. Eine bereits freigeschaltete Website ist öffentlich."
+},
+{
+"nr": 2,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Vergütungsart beteiligt Mitarbeiter am Erfolg des Unternehmens?",
+"antworten": [
+"Festgehalt",
+"Akkordlohn",
+"Gewinnbeteiligung",
+"Leistungslohn",
+"Zeitlohn"
+],
+"loesung": 3,
+"erklaerung": "Bei der Gewinnbeteiligung erhalten Beschäftigte einen Anteil am Unternehmensgewinn. Akkord- und Leistungslohn hängen von der eigenen Leistung ab."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Ein Arbeitnehmer scheidet nach drei Monaten aus dem Betrieb aus. Im Arbeitsvertrag war ein Erholungsurlaub von 24 Werktagen vereinbart. Welchen Anspruch auf Urlaub hat der Arbeitnehmer nach dem Bundesurlaubsgesetz (BUrlG)?",
+"antworten": [
+"Es besteht kein Urlaubsanspruch.",
+"Er hat Anspruch auf unbezahlten Urlaub.",
+"Er hat Anspruch auf die Hälfte des Jahresurlaubs.",
+"Er hat Anspruch auf sechs Werktage Urlaub.",
+"Er hat Anspruch auf drei Werktage Urlaub."
+],
+"loesung": 4,
+"erklaerung": "Vor Ablauf der 6-monatigen Wartezeit gibt es Teilurlaub: 1/12 des Jahresurlaubs je vollen Monat, also 24 : 12 · 3 = 6 Werktage (§ 5 BUrlG)."
+},
+{
+"nr": 4,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Das ‚Urlaubsentgelt‘ und das ‚Urlaubsgeld‘ sind Leistungen des Arbeitgebers an den Arbeitnehmer. Welche Aussage trifft auf das Urlaubsentgelt zu?",
+"antworten": [
+"Urlaubsentgelt ist eine freiwillige Leistung des Arbeitgebers.",
+"Urlaubsentgelt wird nur an unbefristet Beschäftigte gezahlt.",
+"Urlaubsentgelt ist die gesetzlich vorgeschriebene Lohnfortzahlung während des Urlaubs.",
+"Urlaubsentgelt und Urlaubsgeld sind unterschiedliche Begriffe für die Lohnfortzahlung im Urlaub.",
+"Urlaubsentgelt wird nur in tarifgebundenen Unternehmen gezahlt."
+],
+"loesung": 3,
+"erklaerung": "Urlaubsentgelt = Weiterzahlung des Lohns im Urlaub (§ 11 BUrlG). Urlaubsgeld ist eine zusätzliche, meist tarifliche oder freiwillige Zahlung."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Ein Arbeitnehmer will seine Rechte aus dem Kündigungsschutzgesetz (KSchG) geltend machen. Welche Voraussetzung muss er erfüllen?",
+"antworten": [
+"Der Arbeitnehmer muss Mitglied der Gewerkschaft sein.",
+"Der Arbeitnehmer muss das 55. Lebensjahr vollendet haben.",
+"Der Arbeitnehmer muss dem Betriebsrat angehören.",
+"Der Arbeitnehmer muss dem Betrieb länger als sechs Monate angehören.",
+"Der Arbeitnehmer muss mindestens 25 Jahre alt sein."
+],
+"loesung": 4,
+"erklaerung": "Das KSchG gilt nach mehr als 6 Monaten Betriebszugehörigkeit (Wartezeit) und in Betrieben mit mehr als 10 Beschäftigten."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche der genannten Folgen hat die Mitgliedschaft in einer Gewerkschaft für einen Arbeitnehmer?",
+"antworten": [
+"Der Mitgliedsbeitrag wird von der Lohnsteuer abgezogen.",
+"Die Mitgliedschaft beinhaltet kostenlosen Arbeitsrechtsschutz.",
+"Die Mitgliedschaft verpflichtet zur Teilnahme an Aussperrungen.",
+"Die Mitgliedschaft schützt vor Arbeitslosigkeit.",
+"Die Mitgliedschaft sichert auf jeden Fall den Tariflohn."
+],
+"loesung": 2,
+"erklaerung": "Gewerkschaften bieten ihren Mitgliedern u. a. Rechtsberatung und Rechtsschutz in arbeits- und sozialrechtlichen Streitigkeiten sowie Streikgeld."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Das Betriebsverfassungsgesetz (BetrVG) regelt die Wahl eines Betriebsrats. Für welche Betriebe gelten diese Regelungen?",
+"antworten": [
+"Sie gelten in allen inländischen Betrieben.",
+"Sie gelten für Betriebe im europäischen Ausland, wenn sie Eigentum von Deutschen sind.",
+"Sie gelten für Kleinbetriebe, die weniger als fünf wahlberechtigte Arbeitnehmer beschäftigen.",
+"Sie gelten für Betriebe mit mindestens fünf wahlberechtigten Arbeitnehmern, von denen mindestens drei wählbar sind.",
+"Sie gelten für die Verwaltungen der Bundesländer und der Gemeinden."
+],
+"loesung": 4,
+"erklaerung": "§ 1 BetrVG: Betriebsräte werden in Betrieben mit in der Regel mindestens 5 ständigen wahlberechtigten Arbeitnehmern gewählt, von denen 3 wählbar sind."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Der Betriebsrat ist mit einer Maßnahme des Arbeitgebers nicht einverstanden und hat rechtliche Bedenken. Welche Maßnahme ist unzulässig?",
+"antworten": [
+"Er informiert die Jugend- und Auszubildendenvertretung (JAV) über den Konflikt.",
+"Er lässt sich von der zuständigen Gewerkschaft beraten.",
+"Er plant das Arbeitsgericht einzuschalten.",
+"Er organisiert einen Warnstreik.",
+"Er lädt den Arbeitgeber in eine Betriebsratssitzung ein."
+],
+"loesung": 4,
+"erklaerung": "Der Betriebsrat unterliegt der Friedenspflicht (§ 74 BetrVG) und darf keine Arbeitskampfmaßnahmen durchführen; Streiks führen nur Gewerkschaften."
+},
+{
+"nr": 9,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Was ist die Europäische Sozialcharta?",
+"antworten": [
+"Ein vom Europarat beschlossenes Abkommen, das militärische Zusammenarbeit regelt",
+"Die Liste der Staaten, die der Europäischen Union (EU) angehören",
+"Ein vom Europarat beschlossenes Abkommen, das den Menschen in den EU-Staaten soziale Grundrechte garantiert",
+"Die Liste der EU-Beitrittskandidaten",
+"Ein Gesetz, das für die Überwachung und Kontrolle der Rechte und Pflichten der EU-Bürger sorgt"
+],
+"loesung": 3,
+"erklaerung": "Die Europäische Sozialcharta des Europarats sichert soziale Grundrechte wie Recht auf Arbeit, gerechte Arbeitsbedingungen, soziale Sicherheit und Schutz von Familien."
+},
+{
+"nr": 10,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welchen Zweck verfolgt die Förderung von Umschulungsmaßnahmen in der Hauptsache?",
+"antworten": [
+"Verhinderung von Kurzarbeit",
+"Erhöhung der Einkommen",
+"Verbesserung der Arbeitsbedingungen",
+"Verhinderung von Arbeitslosigkeit",
+"Erweiterung der Kenntnisse und Fertigkeiten im erlernten Beruf"
+],
+"loesung": 4,
+"erklaerung": "Umschulung führt in einen neuen Beruf mit besseren Beschäftigungschancen. Die Erweiterung von Kenntnissen im erlernten Beruf ist Fortbildung."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage zur Mitgliedschaft in einer gesetzlichen Krankenversicherung trifft zu?",
+"antworten": [
+"Der Arbeitgeber entscheidet allein über die zuständige Krankenkasse.",
+"Der Träger der Rentenversicherung entscheidet über die zuständige Krankenkasse.",
+"Jede Versichertengruppe ist einer bestimmten Krankenkasse zugeordnet.",
+"Alle Versicherungspflichtigen werden einer Betriebskrankenkasse zugewiesen.",
+"Alle Versicherungspflichtigen können selbst entscheiden, bei welcher Krankenkasse sie versichert sein wollen."
+],
+"loesung": 5,
+"erklaerung": "In der gesetzlichen Krankenversicherung gilt die freie Kassenwahl."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Wer finanziert die Leistungen der gesetzlichen Rentenversicherung insgesamt?",
+"antworten": [
+"Arbeitgeber, Arbeitnehmer und der Bund",
+"Nur die Arbeitnehmer",
+"Jeweils zu 50 % der Bund und die Arbeitgeber",
+"Jeweils zu 50 % der Bund und die Arbeitnehmer",
+"Nur die Arbeitgeber"
+],
+"loesung": 1,
+"erklaerung": "Die Beiträge zahlen Arbeitnehmer und Arbeitgeber je zur Hälfte; zusätzlich leistet der Bund einen hohen Bundeszuschuss aus Steuermitteln."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Wer legt den Beitragssatz für die Rentenversicherung fest?",
+"antworten": [
+"Der Bundesminister für Wirtschaft und Technologie",
+"Die Tarifpartner",
+"Der Bundespräsident",
+"Der Bundestag",
+"Der Arbeitgeber mit dem Betriebsrat"
+],
+"loesung": 4,
+"erklaerung": "Die Beitragssätze der Sozialversicherung werden gesetzlich bzw. per Verordnung auf gesetzlicher Grundlage festgelegt, also vom Gesetzgeber (Bundestag)."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über Steuern in der Bundesrepublik Deutschland ist richtig?",
+"antworten": [
+"Über die Verwendung des Steueraufkommens können die Steuerpflichtigen direkt mitentscheiden.",
+"Steuern sind alle an den Staat zu entrichtenden Abgaben, Gebühren und Beiträge.",
+"Steuern werden ohne unmittelbare Gegenleistung zwangsweise erhoben.",
+"Das gesamte Steueraufkommen wird prozentual zwischen Bund und Ländern aufgeteilt.",
+"Alle Steuern sind Einnahmen des Bundes."
+],
+"loesung": 3,
+"erklaerung": "Steuern sind Geldleistungen ohne Anspruch auf eine bestimmte Gegenleistung (§ 3 AO). Gebühren und Beiträge sind dagegen an eine Leistung gebunden."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Bei welcher Steuer erhöht sich der Steuerbetrag für den Verbraucher automatisch mit jeder Preissteigerung?",
+"antworten": [
+"Bei der Mehrwertsteuer",
+"Bei der Gewerbesteuer",
+"Bei der Lohnsteuer",
+"Bei der Einkommensteuer",
+"Bei der Erbschaftsteuer"
+],
+"loesung": 1,
+"erklaerung": "Die Mehrwertsteuer ist ein Prozentsatz vom Preis; steigt der Nettopreis, steigt der Steuerbetrag mit."
+},
+{
+"nr": 16,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche wirtschaftliche Entwicklung kann die Wirtschaftlichkeit eines Unternehmens des produzierenden Gewerbes verbessern?",
+"antworten": [
+"Umsatzrückgang",
+"Steigende Rohstoffpreise",
+"Steuererhöhungen",
+"Sinkende Energiepreise",
+"Tariferhöhungen"
+],
+"loesung": 4,
+"erklaerung": "Wirtschaftlichkeit = Ertrag : Aufwand. Sinkende Energiekosten senken den Aufwand; alle anderen Entwicklungen verschlechtern das Verhältnis."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In einem Betrieb wird die Produktion rationalisiert. Was soll damit erreicht werden?",
+"antworten": [
+"Senkung der Kapitalkosten",
+"Aufstockung des Personals",
+"Steigerung der Arbeitsbelastung",
+"Steigerung der Arbeitsproduktivität",
+"Verringerung der Rentabilität"
+],
+"loesung": 4,
+"erklaerung": "Rationalisierung soll mit gleichem oder geringerem Aufwand mehr produzieren, also die Produktivität und Wirtschaftlichkeit erhöhen."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "Bei der Suche nach einer neuen Wohnung möchte der Makler von Ihnen einen Nachweis, dass Sie nicht überschuldet sind. Bei welcher Einrichtung können Sie ein entsprechendes Dokument erhalten?",
+"antworten": [
+"Agentur für Arbeit",
+"Industrie- und Handelskammer (IHK)",
+"Berufsgenossenschaft",
+"Schutzgemeinschaft für allgemeine Kreditsicherung (Schufa)",
+"Kreditinstitut"
+],
+"loesung": 4,
+"erklaerung": "Die Schufa erteilt Verbrauchern eine Bonitätsauskunft über gespeicherte Kredit- und Zahlungsdaten."
+},
+{
+"nr": 19,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Bei Aufnahme eines Kredits ist es wichtig, möglichst alle Kosten zu kennen. Wie heißt der Zinssatz, in dem sämtliche Kosten des Kredits eingerechnet sind?",
+"antworten": [
+"Nominalzins",
+"Monatlicher Sollzins",
+"Effektiver Jahreszins",
+"Habenzins",
+"Kapitalmarktzins"
+],
+"loesung": 3,
+"erklaerung": "Der effektive Jahreszins enthält Zinsen und alle Kreditnebenkosten und muss nach der Preisangabenverordnung angegeben werden."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem Fall sind die beiden Partner für Kaufverträge genannt?",
+"antworten": [
+"Arbeitgeber und Arbeitnehmer",
+"Mieter und Vermieter",
+"Auszubildender und Ausbilder",
+"Käufer und Verkäufer",
+"Kreditnehmer und Kreditgeber"
+],
+"loesung": 4,
+"erklaerung": "Der Kaufvertrag kommt durch übereinstimmende Willenserklärungen von Verkäufer und Käufer zustande (§ 433 BGB)."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Um welche besondere Art von Kaufvertrag handelt es sich bei Einkäufen im Internet?",
+"antworten": [
+"Dienstvertrag",
+"Fernabsatzvertrag",
+"Darlehensvertrag",
+"Werkvertrag",
+"Haustürgeschäft"
+],
+"loesung": 2,
+"erklaerung": "Verträge über Internet, Telefon oder Katalog sind Fernabsatzverträge mit 14 Tagen Widerrufsrecht."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Bei welcher der genannten Firmen handelt es sich um eine Personengesellschaft?",
+"antworten": [
+"Werkzeugbau Hans Müller e. Kfm.",
+"B. Hintz UG (haftungsbeschränkt)",
+"W. Schultz GmbH",
+"Maschinenwerke AG",
+"Walter, Niemüller und Fink OHG"
+],
+"loesung": 5,
+"erklaerung": "OHG und KG sind Personengesellschaften. e. Kfm. ist ein Einzelunternehmen, UG, GmbH und AG sind Kapitalgesellschaften."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen eine GmbH gründen. Welches Kriterium ist für die Wahl dieser Rechtsform entscheidend?",
+"antworten": [
+"Mindestgründungskapital",
+"Mitgliedschaft in der Industrie- und Handelskammer (IHK) bzw. Handwerkskammer (HWK)",
+"Höhe der zu zahlenden Umsatzsteuer",
+"Höchstzahl an Beschäftigten",
+"Branche, in der Sie tätig werden wollen"
+],
+"loesung": 1,
+"erklaerung": "Für die GmbH muss ein Stammkapital von mindestens 25 000 € aufgebracht werden (davon mind. 12 500 € bei Anmeldung)."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Existenzgründer entscheiden sich häufig dafür, benötigte Anlagen zu leasen, statt zu kaufen. Welchen Vorteil haben sie davon?",
+"antworten": [
+"Sie müssen nicht sofort den gesamten Kaufpreis der Anlage aufbringen.",
+"Sie werden mit der ersten Leasingrate Eigentümer der Anlage.",
+"Der Leasinggeber trägt das gesamte Risiko, wenn mit der Anlage nicht produziert werden kann.",
+"Sie können die Anlage am Ende der Vertragslaufzeit zum Neuwert erwerben.",
+"Die Anlage wird auf das Mindestgründungskapital angerechnet."
+],
+"loesung": 1,
+"erklaerung": "Leasing schont die Liquidität: Statt des Kaufpreises werden laufende Raten gezahlt. Eigentümer bleibt der Leasinggeber."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Zahlreiche Unternehmen der Textilindustrie lassen in Asien produzieren. Welcher der genannten Standortfaktoren ist ein Hauptgrund für diese Entscheidung?",
+"antworten": [
+"Niedrige Löhne",
+"Gute Infrastruktur",
+"Modernes Verkehrssystem",
+"Besseres Gesundheitssystem",
+"Gutes Schulsystem"
+],
+"loesung": 1,
+"erklaerung": "Textilfertigung ist lohnintensiv; niedrige Lohnkosten sind deshalb der entscheidende Standortfaktor."
+}
+]

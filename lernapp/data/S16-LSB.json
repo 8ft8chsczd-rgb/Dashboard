@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Pflanzflächen werden mit Rindenmulch belegt. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Rindenmulch reguliert die Nährstoffaufnahme der Pflanzen.",
+"Rindenmulch entzieht dem Boden Feuchtigkeit und trägt somit zur Entwässerung des Bodens bei.",
+"Rindenmulch darf maximal 2 cm dick aufgetragen werden.",
+"Rindenmulch schützt den Boden vor Austrocknung und Erosion.",
+"Rindenmulch dient vorrangig der Gestaltung der Pflanzflächen."
+],
+"loesung": 4,
+"erklaerung": "Mulch (üblich 5–8 cm) hält die Feuchtigkeit im Boden, schützt vor Erosion und Temperaturschwankungen und unterdrückt Unkraut. Weil beim Abbau Stickstoff gebunden wird, düngt man vorher mit Stickstoff."
+},
+{
+"nr": 2,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Auf dem Gelände werden Solitärbäume gepflanzt. Was versteht man darunter?",
+"antworten": [
+"Solitärbäume nennt man die Bäume einer Allee.",
+"Solitärbäume sind einzeln stehende Bäume mit markanter Erscheinung.",
+"Solitärbäume werden immer paarweise gepflanzt.",
+"Solitärbäume werden im Raster gepflanzt.",
+"Solitärbäume bilden immer eine Reihe mit kurzem Pflanzabstand."
+],
+"loesung": 2,
+"erklaerung": "Solitär (frz. „einzeln“) = frei stehendes Gehölz mit besonders schönem, allseitig ausgebildetem Wuchs. In der Baumschule werden Solitäre mehrfach verpflanzt und mit großem Abstand kultiviert."
+},
+{
+"nr": 3,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Vor einem Gebäude werden senkrecht angeordnete Parkstände für Menschen mit Behinderung (Rollstuhlnutzer) ausgewiesen. Wie unterscheiden sich diese von den anderen Parkständen?",
+"antworten": [
+"Die Parkstände werden durch Rasenstreifen einzeln getrennt.",
+"Die Parkstände sind nur entsprechend ausgeschildert.",
+"Die Parkstände sind gleich lang, aber 3,50 m breit.",
+"Die Parkstände sind mit farbigen Pflastersteinen belegt.",
+"Die Parkstände sind breiter und länger als normale Parkstände."
+],
+"loesung": 3,
+"erklaerung": "Nach DIN 18040-3 sind barrierefreie Stellplätze 3,50 m breit und 5,00 m lang. Ein normaler Senkrechtparkstand ist 2,50 m breit und ebenfalls 5,00 m lang (4,30 m + 0,70 m Überhang). Die Mehrbreite ist zum Ein- und Aussteigen mit dem Rollstuhl nötig."
+},
+{
+"nr": 4,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Für ein Projekt erfolgt eine öffentliche Ausschreibung. Welche der Aussagen dazu ist richtig?",
+"antworten": [
+"Ausschreibungsunterlagen werden grundsätzlich nur an bekannte Firmen abgegeben.",
+"Angebotsunterlagen können, um Manipulation zu verhindern, nur persönlich von benannten Firmenmitgliedern abgegeben werden.",
+"Die abgegebenen Angebote werden sofort nach Eingang im Büro geöffnet und geprüft.",
+"Für die Ausschreibungsunterlagen ist eine Schutzgebühr zu entrichten.",
+"Verspätet eingegangene Angebote können unter Angabe von plausiblen Gründen noch berücksichtigt werden."
+],
+"loesung": 4,
+"erklaerung": "Öffentliche Ausschreibung = unbeschränkter Bieterkreis. Angebote bleiben bis zum Eröffnungstermin verschlossen, verspätete Angebote werden ausgeschlossen. Zum Prüfungszeitpunkt (2016) war für Papierunterlagen eine Schutzgebühr üblich. Heute stehen die Vergabeunterlagen meist kostenlos elektronisch zur Verfügung (eVergabe)."
+},
+{
+"nr": 5,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Vorschrift im Baugewerbe ist ein Bundesgesetz?",
+"antworten": [
+"Bauordnung (BauO)",
+"Baugesetzbuch (BauGB)",
+"Vergabe- und Vertragsordnung für Bauleistungen (VOB)",
+"Verdingungsordnung für Leistungen (VOL)",
+"Honorarordnung (HOAI)"
+],
+"loesung": 2,
+"erklaerung": "Das BauGB (Bauplanungsrecht) ist ein Bundesgesetz. Die Bauordnungen sind Landesrecht, die HOAI ist eine Rechtsverordnung, VOB und VOL sind Regelwerke von Vergabeausschüssen und keine Gesetze."
+},
+{
+"nr": 7,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Mit welchem Versuch wird die Konsistenz von Frischbeton geprüft?",
+"antworten": [
+"Proctorversuch",
+"Penetrationsversuch",
+"Ausbreitversuch",
+"Elastizitätsversuch",
+"Siebversuch"
+],
+"loesung": 3,
+"erklaerung": "Ausbreitversuch (Ausbreitmaß → Klassen F1–F6) oder Setzversuch (Slump, S1–S5). Der Proctorversuch gehört zur Bodenverdichtung, der Penetrationsversuch zum Bitumen, der Siebversuch zur Korngrößenverteilung."
+},
+{
+"nr": 8,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Gehwege haben einen standardisierten Schichtenaufbau. Welche Aussage zu den einzelnen Schichten ist falsch?",
+"antworten": [
+"Die Deckschicht bestimmt das Aussehen, die Begehbarkeit und die Befahrbarkeit.",
+"Die Bettung ermöglicht die Ableitung von eindringendem Oberflächenwasser bereits über der Tragschicht.",
+"Die Tragschicht nimmt die Verkehrslasten auf und leitet diese weiter.",
+"Die Frostschutzschicht verhindert das Aufsteigen von Kapillarwasser.",
+"Das Planum leitet durchsickerndes Wasser aus dem Wegebereich ab."
+],
+"loesung": 2,
+"erklaerung": "Die Bettung (Pflastersand/-splitt, 3–5 cm) dient als Auflager und Ausgleich für die Steine. Sie muss durchlässig sein, damit Wasser nach unten in die Tragschicht versickert, sie leitet es aber nicht seitlich ab. Abgeleitet wird über Planum bzw. Tragschicht mit Gefälle."
+},
+{
+"nr": 9,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Eigenschaft ist für die Frostempfindlichkeit eines Bodens verantwortlich?",
+"antworten": [
+"Die Kornoberfläche",
+"Die Kornform",
+"Die Verdichtbarkeit",
+"Die Kapillarität",
+"Die Lösbarkeit"
+],
+"loesung": 4,
+"erklaerung": "Feinkörnige Böden (Schluff, Ton) saugen kapillar Wasser zur Frostgrenze nach. Dort bilden sich Eislinsen, die den Boden heben (Frosthebung). Grobkörnige Böden ohne Kapillarwirkung sind frostsicher (F1)."
+},
+{
+"nr": 13,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Eine Grünfläche wird u. a. als Sport- und Spielfläche genutzt. Welcher Rasentyp sollte daher verwendet werden?",
+"antworten": [
+"Zierrasen",
+"Gebrauchsrasen",
+"Strapazierrasen",
+"Extensivrasen",
+"Landschaftsrasen"
+],
+"loesung": 3,
+"erklaerung": "Strapazierrasen (DIN 18917, RSM 3) ist für hohe Belastung durch Sport und Spiel ausgelegt. Gebrauchsrasen ist für normal genutzte Flächen gedacht, Zierrasen ist repräsentativ und wenig belastbar, Landschaftsrasen dient der Begrünung von Böschungen und freien Flächen."
+},
+{
+"nr": 15,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Auswahl der Ziersträucher für die Außenanlagen erfolgt nach dem Zierwert. Welches Kriterium gehört nicht dazu?",
+"antworten": [
+"Blüte",
+"Wuchsform",
+"Herbstfärbung des Laubs",
+"Belaubung",
+"Anordnung der Triebe"
+],
+"loesung": 5,
+"erklaerung": "Zum Zierwert zählen alles, was man sieht: Blüte, Fruchtschmuck, Wuchsform (Habitus), Laub und Herbstfärbung, Rinde. Die Anordnung der Triebe ist ein botanisches Bestimmungsmerkmal, aber kein Zierwert."
+}
+]

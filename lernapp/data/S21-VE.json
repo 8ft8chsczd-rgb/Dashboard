@@ -1,0 +1,128 @@
+[
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Zur Untersuchung der Rohrleitungstrassen werden Sondierungen durchgeführt. Welche Aussage trifft zu?",
+"antworten": [
+"Bei einer Drucksondierung werden Stangen in den Boden gerammt.",
+"Bei einer Rammsondierung wird ein Gestänge in den Boden hineingepresst.",
+"Sondierungsergebnisse werden zur Unterstützung von Bohrergebnissen verwendet.",
+"Sondierungen gestatten die Entnahme ungestörter Bodenproben.",
+"Aus der Anzahl der Schläge einer Rammsondierung lassen sich Rückschlüsse auf die Lagerungsdichte ziehen."
+],
+"loesung": 5,
+"erklaerung": "Die Schlagzahl je 10 cm Eindringtiefe ist ein Maß für die Lagerungsdichte bzw. Festigkeit des Bodens. Rammsonden werden gerammt, Drucksonden gedrückt; Proben liefern nur Bohrungen."
+},
+{
+"nr": 4,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage zur chemischen Reinigung in der Kläranlage ist richtig?",
+"antworten": [
+"Hier werden organische Bestandteile des Abwassers beseitigt.",
+"Durch Mikroorganismen werden Schmutzstoffe abgebaut.",
+"Durch Fällmittel werden Phosphor- und Stickstoffverbindungen chemisch ausgefällt.",
+"In einem rechteckigen oder runden Becken können sich Schwebstoffe als Schlamm am Boden absetzen.",
+"Durch Zugabe von Fällmitteln werden organische Bestandteile chemisch ausgefällt."
+],
+"loesung": 3,
+"erklaerung": "In der chemischen Stufe werden Nährstoffe (vor allem Phosphat) mit Fällmitteln gebunden und abgetrennt. Organik wird biologisch abgebaut, Absetzen ist mechanische Reinigung."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage zu Hydranten trifft zu?",
+"antworten": [
+"Unterflurhydranten benötigen zur Inbetriebnahme keine weiteren Zusatzteile.",
+"Unterflurhydranten können ohne erhöhten Zeitaufwand in Betrieb gesetzt werden.",
+"Unterflurhydranten sind durch den abschließenden Deckel nicht vor Verunreinigungen durch Straßenschmutz geschützt.",
+"Überflurhydranten haben eine höhere Durchflussleistung als Unterflurhydranten.",
+"Überflurhydranten stellen keine Einschränkungen des Verkehrsraums dar."
+],
+"loesung": 4,
+"erklaerung": "Überflurhydranten sind schnell einsatzbereit und leistungsfähiger, stehen aber im Verkehrsraum. Unterflurhydranten brauchen ein Standrohr und müssen erst freigelegt werden."
+},
+{
+"nr": 7,
+"kapitel": "Regenwasser & Versickerung",
+"frage": "Welche Zuordnung der Aussage zu den einzelnen Versickerungsanlagen ist richtig?",
+"antworten": [
+"Rigolenversickerung – Dies sind flach begrünte Vertiefungen in Rasenflächen.",
+"Muldenversickerung – Sie wird aufgrund des fehlenden Schadstoffrückhalts kaum noch eingesetzt.",
+"Flächenversickerung – Sie erfolgt großflächig auf Rasen- und Schotterflächen.",
+"Schachtversickerung – Sie führt aufgrund der geringen Fläche zu keinem brauchbaren Reinigungseffekt.",
+"Beckenversickerung – Sie nimmt das Niederschlagswasser von kleineren Dachflächen auf."
+],
+"loesung": 3,
+"erklaerung": "Flächenversickerung: Wasser versickert breitflächig über bewachsenen Boden. Mulden sind flache begrünte Senken, Rigolen unterirdische Speicher, Becken nehmen große Mengen auf."
+},
+{
+"nr": 8,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage zu den Wasserschutzgebieten um die Wassergewinnungsanlagen ist richtig?",
+"antworten": [
+"Eine begrenzte Flächennutzung in der Schutzzone I ist nach Genehmigung der Wasserwirtschaftsämter zugelassen.",
+"Bei Talsperren erstreckt sich die Schutzzone I lediglich über den Bereich des Entnahmeturms und der unmittelbar angrenzenden Uferzone.",
+"Die Ausdehnung der Schutzzone II wird durch die Fließzeit des Grundwassers vom äußersten Rand der Schutzzone bis zur Fassung festgelegt (50-Tage-Regel).",
+"Die Schutzzone III erstreckt sich mit einer Breite von 50 m um die Schutzzone II. Als Übergangsstreifen hat sie keine Nutzungsbeschränkungen.",
+"Die Festlegungen von Wasserschutzgebieten sind nichtöffentliche Verfahren, da es hier um die Versorgung der Bevölkerung mit sauberem Trinkwasser geht."
+],
+"loesung": 3,
+"erklaerung": "Zone I = Fassungsbereich (betreten verboten), Zone II = engere Zone, bemessen nach 50 Tagen Fließzeit (Abbau von Keimen), Zone III = weitere Zone bis zur Grenze des Einzugsgebiets."
+},
+{
+"nr": 9,
+"kapitel": "Wasserversorgung",
+"frage": "Die Wasserversorgung eines Ortes erfolgt durch ein Ringnetz. Welche Aussage ist richtig?",
+"antworten": [
+"Das Wasser kann von zwei Seiten in das Leitungsnetz eingespeist werden.",
+"Die Bereitstellung von Löschwasser kann bei einem Ringnetz nicht sichergestellt werden.",
+"Die Standzeit des Wassers im Leitungsnetz erhöht sich.",
+"Die Versorgungssicherheit für die Haushalte ist nur in geringem Maße gegeben.",
+"Ringnetze eignen sich nur in dünnbesiedelten Außengebieten mit einer geringen Anzahl von Hausanschlüssen."
+],
+"loesung": 1,
+"erklaerung": "Im Ringnetz fließt Wasser von zwei Seiten zu: hohe Versorgungssicherheit, gute Löschwasserbereitstellung, kaum Stagnation."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über die Wassergewinnung ist richtig?",
+"antworten": [
+"Vertikalfilterbrunnen werden eingesetzt, wenn die Mächtigkeit der wasserführenden Schichten gering ist.",
+"Horizontalfilterbrunnen weisen waagerecht liegende Fassungsstränge auf.",
+"Seewasser wird meist an Stellen mit Niedrigwasser entnommen.",
+"Wasser aus Uferfiltrat benötigt in der Regel keine weiteren Aufbereitungsmaßnahmen.",
+"Quellwasser kann bedenkenlos entnommen und unmittelbar ins Ortsnetz eingespeist werden."
+],
+"loesung": 2,
+"erklaerung": "Horizontalfilterbrunnen: Schacht mit waagerecht vorgetriebenen Filtersträngen, geeignet für geringmächtige Grundwasserleiter."
+},
+{
+"nr": 11,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über Trinkwasserleitungen im Versorgungsgebiet ist richtig?",
+"antworten": [
+"Anschlussleitungen bilden die Verbindung zwischen Zubringerleitung und Hauptleitung.",
+"Hauptleitungen haben sehr viele direkte Hausanschlussleitungen.",
+"Versorgungsleitungen werden in der Regel in einer Tiefe von 1,00 m bis 1,80 m verlegt.",
+"Die Hauptleitung endet im Kellerraum oder einem Schacht mit dem Hauptabsperrventil und dem Wasserzähler.",
+"Für den Hausanschluss der Trinkwasserrohre werden meistens Steinzeugrohre verwendet."
+],
+"loesung": 3,
+"erklaerung": "Die Überdeckung (ca. 1,0 bis 1,8 m) schützt vor Frost und Erwärmung. Hausanschlüsse zweigen von Versorgungsleitungen ab und enden an der Hauptabsperreinrichtung."
+},
+{
+"nr": 12,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Der Querschnitt eines Druckrohrs zur Trinkwasserversorgung verjüngt sich von DN 500 auf DN 400. Vor der Verjüngung beträgt die Fließgeschwindigkeit v1 = 2,2 m/s. Berechnen Sie die veränderte Fließgeschwindigkeit v2 (in m/s).",
+"antworten": [
+"v2 = 1,14 m/s",
+"v2 = 1,41 m/s",
+"v2 = 3,44 m/s",
+"v2 = 4,85 m/s",
+"v2 = 5,16 m/s"
+],
+"loesung": 3,
+"erklaerung": "v2 = v1 · (d1/d2)² = 2,2 · (500/400)² = 3,44 m/s (Kontinuitätsgleichung)."
+}
+]

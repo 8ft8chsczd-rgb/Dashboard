@@ -1,0 +1,142 @@
+[
+{
+"nr": 2,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Welche der unten aufgeführten Verbandsregeln ist für ein geplantes Trockenmauerwerk nicht zulässig?",
+"antworten": [
+"Optimale Auflage der einzelnen Steine und möglichst schmale Fugen der Steine untereinander ergeben einen Trockenmauerverband.",
+"Keilsteine sorgen für den höhenmäßigen Ausgleich verschiedener Steine.",
+"An den Ecken und Enden sind größere Steine einzubauen.",
+"Hohes Eigengewicht führt zu zusätzlicher Standfestigkeit.",
+"Für die erste Schicht sind kleinteilige Steine zu wählen, um eine stabile und plane Fläche zu erhalten."
+],
+"loesung": 5,
+"erklaerung": "Die unterste Schicht (Fundamentschicht) einer Trockenmauer besteht aus den größten und schwersten Steinen, die leicht nach hinten geneigt ins Erdreich gesetzt werden. Kleine Steine würden unter der Last nachgeben. Weitere Regeln: Ecken mit großen Bindern ausbilden, Fugen versetzen, Hohlräume mit Keilsteinen (Zwickeln) ausfüllen."
+},
+{
+"nr": 3,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Was versteht man unter dem Begriff „Dossierung“?",
+"antworten": [
+"Mischungsverhältnis von Zement und Gesteinskörnung für Beton, der im Freien verwendet wird",
+"Die Neigung der Vorderseite einer Natursteinmauer zur Senkrechten",
+"Prozentualer Fugenanteil bei Natursteinmauern",
+"Die Geschwindigkeitsreduzierung im Bereich der Zufahrt zur Schule",
+"Den prozentualen Anteil der Grünflächen im Verhältnis zur bebauten Fläche bei öffentlichen Gebäuden"
+],
+"loesung": 2,
+"erklaerung": "Die Dossierung (Anzug) ist die Neigung der Mauerfront zum Erdreich hin, angegeben in % oder als Verhältnis; sie erhöht die Standsicherheit von Stütz- und Trockenmauern."
+},
+{
+"nr": 4,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "In Parkanlagen werden zur Überwindung der Höhenunterschiede Freitreppen verwendet. Welche Aussage zu diesen Treppen ist richtig?",
+"antworten": [
+"Zur Berechnung des Steigungsverhältnisses wird, bezogen auf die ältere Besuchergeneration im Park, ausschließlich die Bequemlichkeitsformel angewandt.",
+"Bei öffentlichen Freitreppen beträgt die Mindeststeigung 16 cm.",
+"Diese Freitreppen benötigen grundsätzlich keine eigenen Fundamente.",
+"Bei Freitreppen beträgt die Geländerhöhe wegen des geringen Höhenunterschieds von Stufe zu Stufe maximal 80 cm.",
+"Bei Freitreppen ist die Bauhöhe wegen der Auftrittslängsneigung größer als die Summe der Steigungshöhen."
+],
+"loesung": 5,
+"erklaerung": "Auftritte von Freitreppen erhalten ein Gefälle von etwa 1–2 % nach vorn, damit Wasser abläuft. Dieses Gefälle muss bei der Höhenberechnung zusätzlich berücksichtigt werden. Für das Steigungsverhältnis nutzt man vor allem die Schrittmaßregel 2s + a = 63–65 cm. Freitreppen brauchen ein frostsicheres Fundament, Geländer sind in der Regel 90–110 cm hoch."
+},
+{
+"nr": 5,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für Einzelfundamente an Spielgeräten wird Beton C16/20 eingebaut. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Die Korngröße der Gesteinskörnung liegt aufgrund der geringen Fundamentabmessung zwischen 16 mm und 20 mm.",
+"Der erhärtete Beton muss eine Dichte von 16 kg/dm³ bis 20 kg/dm³ erreichen.",
+"Die Mindestdruckfestigkeit am Würfel beträgt 20 N/mm².",
+"Das Ausbreitmaß liegt zwischen 16 cm und 20 cm.",
+"Der Abbindevorgang dauert 16 h, nach 20 h darf ausgeschalt werden."
+],
+"loesung": 3,
+"erklaerung": "C16/20 ist die Druckfestigkeitsklasse: 16 N/mm² charakteristische Festigkeit am Zylinder, 20 N/mm² am Würfel (150 mm Kantenlänge), jeweils nach 28 Tagen. Normalbeton hat eine Rohdichte von etwa 2,0–2,6 kg/dm³."
+},
+{
+"nr": 6,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Auf einem Gelände werden einzelne Sportflächen mit einer wassergebundenen Decke befestigt. Was bedeutet dieser Begriff?",
+"antworten": [
+"Dazu wird Schotter mit Pflanzsubstrat gemischt und erdfeucht eingebaut.",
+"Der Gesamtaufbau besteht aus mehrschichtig korngestuften Schichten, die feucht eingebaut werden.",
+"Es ist ein Belag aus Mineralstoffen, die zementgebunden sind, und Oberflächenfeuchte.",
+"Kunststoffgebundene Feinkiesdecken haben eine wassergebundene Tragschicht.",
+"Wegebeläge aus kunstharzgetränktem Dränbelag entsprechen einer wassergebundenen Decke."
+],
+"loesung": 2,
+"erklaerung": "Eine wassergebundene Decke besteht aus korngestuften Mineralgemischen, z. B. Tragschicht, dynamische Schicht und Deckschicht 0/5 oder 0/8. Diese werden feucht eingebaut und verdichtet. Den Zusammenhalt bringen nur Kornverzahnung und die Feinanteile mit Wasser, kein Bindemittel. Schotter mit Substrat ergibt dagegen Schotterrasen."
+},
+{
+"nr": 7,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Aufgabe erfüllt die kapillarbrechende Schicht im Oberbau einer Pflasterfläche?",
+"antworten": [
+"Sie verhindert das Versickern von Oberflächenwasser über die gesamte Breite des Planums.",
+"Sie korrigiert die Unebenheiten der Bettung.",
+"Sie verhindert das Aufsteigen von Bodenfeuchtigkeit.",
+"Sie nimmt horizontale Kräfte auf.",
+"Sie verhindert das Eindringen von Bettungsmaterial in die Tragschicht."
+],
+"loesung": 3,
+"erklaerung": "Grobkörniges, feinkornarmes Material unterbricht die Kapillaren, sodass Wasser nicht aus dem Untergrund in den Oberbau hochsteigt (Frostschutz)."
+},
+{
+"nr": 8,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "In Parkanlagen werden Dränbetonsteine verwendet. Welche Aussage ist richtig?",
+"antworten": [
+"Die Oberfläche der Dränbetonsteine wird durch Sandstrahlen aufgeraut.",
+"Dränbetonsteine werden aus Einkornbeton hergestellt und haben ein hohlraumreiches, wasserdurchlässiges Gefüge.",
+"Dränbetonsteine sind sehr frostempfindlich.",
+"Dränbetonsteine haben sichtbare Öffnungen, die das Wasser vertikal ableiten.",
+"Dränbetonsteine bestehen aus Normalbeton und werden mit ca. 3 cm Fugenabstand verlegt."
+],
+"loesung": 2,
+"erklaerung": "Dränbeton- (Porenbetonpflaster-)Steine bestehen aus haufwerksporigem Einkornbeton. Das Wasser versickert durch den ganzen Stein, nicht durch Fugen oder Öffnungen. Steine mit Öffnungen sind Öko- oder Rasengittersteine, Steine mit breiten Fugen sind Rasenfugenpflaster."
+},
+{
+"nr": 9,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Welche Vorteile bietet ein Gründach gegenüber einem herkömmlichen Dach?",
+"antworten": [
+"Das Niederschlagswasser wird zu annähernd 100 % in die Kanalisation geleitet.",
+"Der Wasserabfluss des Niederschlagwassers wird verlangsamt.",
+"Es besteht durch die Verdunstung eine Gefahr der Überhitzung.",
+"Durch die Begrünung wird die Staubbindung unterbunden.",
+"Durch die Begrünung wird der CO₂-O₂-Austausch künstlich herabgesetzt."
+],
+"loesung": 2,
+"erklaerung": "Ein Gründach speichert Regenwasser im Substrat und gibt es verzögert und gemindert ab (Abflussbeiwert etwa 0,1–0,5). Weitere Vorteile: Kühlung durch Verdunstung, Staubbindung, Lebensraum für Tiere, Schutz der Dachabdichtung und bessere Dämmung."
+},
+{
+"nr": 10,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Wie nennt man die Ausschreibungs- und Vergabeart, bei der durch den Bauherrn einige ausgewählte Bieter zur Angebotsabgabe aufgefordert werden?",
+"antworten": [
+"Eingeschränkte Vergabe",
+"Kundenorientierte Vergabe",
+"Öffentliche Ausschreibung",
+"Freihändige Vergabe",
+"Beschränkte Ausschreibung"
+],
+"loesung": 5,
+"erklaerung": "Bei der beschränkten Ausschreibung (VOB/A) wird nur eine begrenzte Zahl ausgewählter Unternehmen (mindestens drei) zur Angebotsabgabe aufgefordert. Bei der öffentlichen Ausschreibung kann jeder ein Angebot abgeben. Die frühere freihändige Vergabe heißt heute Verhandlungsvergabe und läuft ohne förmliches Verfahren."
+},
+{
+"nr": 11,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Parkstände sind mit Betonpflastersteinen mit 3 cm Rasenfuge befestigt. Welche Aussage ist richtig?",
+"antworten": [
+"Weniger als 20 % der Niederschlagsmenge können der natürlichen Versickerung zugeführt werden.",
+"Durch die Rasenfugen wird eine großflächige, dichte Begrünung erreicht.",
+"Das Pflaster verhindert das unkontrollierte Versickern von Oberflächenwasser.",
+"Zum Sicherstellen der Abstände werden schmale Holzklötze in die Fugen gelegt und anschließend mit Substrat bedeckt.",
+"Dieses Pflaster wird nur bei geringer Belastung durch Fahrzeuge und gleichzeitig nicht regelmäßiger Benutzung verlegt."
+],
+"loesung": 5,
+"erklaerung": "Rasenfugenpflaster ist wasserdurchlässig, aber nur für gering belastete, selten befahrene Flächen geeignet, sonst stirbt der Rasen in den Fugen ab."
+}
+]

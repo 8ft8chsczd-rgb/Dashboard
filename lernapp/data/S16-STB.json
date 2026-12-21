@@ -1,0 +1,156 @@
+[
+{
+"nr": 1,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Richtlinie regelt die Anlage von Erschließungsstraßen?",
+"antworten": [
+"RASt",
+"RAL",
+"RAA",
+"RStO",
+"RStE"
+],
+"loesung": 1,
+"erklaerung": "RASt = Richtlinien für die Anlage von Stadtstraßen (Erschließungs- und angebaute Hauptverkehrsstraßen). RAL gilt für Landstraßen, RAA für Autobahnen, RStO für die Standardisierung des Oberbaus."
+},
+{
+"nr": 2,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Kurzbezeichnung einer Straßenkategorie ist falsch?",
+"antworten": [
+"AS – Autobahnen",
+"ER – Erschließungsstraßen",
+"LS – Landstraßen",
+"VS – anbaufreie Hauptverkehrsstraßen",
+"HS – angebaute Hauptverkehrsstraßen"
+],
+"loesung": 2,
+"erklaerung": "Nach den RIN (Richtlinien für integrierte Netzgestaltung) heißen die Kategoriengruppen AS, LS, VS, HS und ES. Erschließungsstraßen werden also mit ES abgekürzt, nicht mit ER."
+},
+{
+"nr": 3,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Welche Aussage über die Frostempfindlichkeit des Untergrunds ist richtig?",
+"antworten": [
+"Ein Untergrund der Frostempfindlichkeitsklasse F1 ist frostempfindlich.",
+"Bei F2-Böden muss die Frostschutzschicht mindestens 25 cm betragen.",
+"Ist der Untergrund mindestens bis in eine Tiefe von 1,20 m unter OK Fahrbahn ein F1-Boden, kann die Frostschutzschicht entfallen.",
+"Die Frostschutzschicht über Böden der Frostempfindlichkeitsklasse F2 muss generell dicker ausgebildet werden als die über Böden der Frostempfindlichkeitsklasse F3.",
+"Die Frostempfindlichkeit des Untergrunds hat keinen Einfluss auf die Dicke der Frostschutzschicht."
+],
+"loesung": 3,
+"erklaerung": "F1 = nicht frostempfindlich, F2 = gering bis mittel frostempfindlich, F3 = sehr frostempfindlich. Ein ausreichend mächtiger F1-Boden übernimmt selbst die Aufgabe der Frostschutzschicht. Bei F3 ist der frostsichere Oberbau dicker als bei F2 (RStO: z. B. F2 50 cm, F3 60 cm bei Bk3,2)."
+},
+{
+"nr": 4,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Welche Aussage über die Zuordnung der üblichen Verfahren zu den Planungsstufen (Leistungsphasen) ist falsch?",
+"antworten": [
+"Linienbestimmung → Vorplanung",
+"Regelquerschnitt → Entwurfsplanung",
+"Kostenberechnung → Entwurfsplanung",
+"Ausschreibung → Vorplanung",
+"Detailzeichnungen → Ausführungsplanung"
+],
+"loesung": 4,
+"erklaerung": "Nach HOAI: Vorplanung (LP 2) mit Variantenuntersuchung, Linienbestimmung und Kostenschätzung. Entwurfsplanung (LP 3) mit Querschnitt und Kostenberechnung. Ausführungsplanung (LP 5) mit Detailzeichnungen. Die Ausschreibung gehört zur Vorbereitung der Vergabe (LP 6)."
+},
+{
+"nr": 7,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Eigenschaft besitzt Straßenbaubitumen nicht?",
+"antworten": [
+"Es ist thermoplastisch.",
+"Es haftet flüssig gut an Mineralstoffen.",
+"Es ist wasserbeständig.",
+"Es ist ausreichend wasserdurchlässig.",
+"Es ist durch Diesel und Benzin lösbar."
+],
+"loesung": 4,
+"erklaerung": "Bitumen wird bei Wärme weich und bei Kälte hart (thermoplastisch). Es klebt gut am Gestein und ist wasserbeständig und wasserdicht, deshalb wird es auch zur Abdichtung eingesetzt. Kraftstoffe lösen Bitumen an."
+},
+{
+"nr": 8,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Für welche Maßnahme werden Bitumenemulsionen nicht eingesetzt?",
+"antworten": [
+"Verbesserung des Schichtenverbunds zwischen Asphaltschichten",
+"Anspritzen von Straßenoberflächen und Abstreuen mit Splitt zur besseren Griffigkeit",
+"Herstellung dünner Schichten im Kalteinbau",
+"Verfestigung ungebundener Tragschichten",
+"Ausgleichen leichter Spurrillen"
+],
+"loesung": 4,
+"erklaerung": "Bitumenemulsion wird kalt verarbeitet: als Haftkleber (Schichtenverbund), für Oberflächenbehandlungen, Dünne Schichten im Kalteinbau (DSK) und Mikrobeläge, die auch Spurrinnen ausgleichen. Verfestigungen werden mit hydraulischen Bindemitteln (Zement, Kalk) hergestellt."
+},
+{
+"nr": 10,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Wovon ist die Mindestdicke der Asphaltschicht im verdichteten Zustand abhängig?",
+"antworten": [
+"Sie ist unabhängig vom Größtkorndurchmesser.",
+"Sie ist maximal das 3-Fache des Größtkorndurchmessers.",
+"Sie ist im verdichteten Zustand mindestens das 2,5-Fache des Größtkorndurchmessers.",
+"Sie richtet sich nach dem Anteil an Füller.",
+"Sie ist mindestens das 5-Fache des Kleinstkorndurchmessers."
+],
+"loesung": 3,
+"erklaerung": "Faustregel: Einbaudicke ≥ 2,5- bis 3-mal Größtkorn, damit sich die Körner beim Verdichten umlagern können und nicht zerdrückt werden. Beispiel: AC 11 D → mind. ca. 3 cm."
+},
+{
+"nr": 12,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welcher Naturstein eignet sich als Straßenpflaster?",
+"antworten": [
+"Granit",
+"Marmor",
+"Sandstein",
+"Kalkstein",
+"Kalksandstein"
+],
+"loesung": 1,
+"erklaerung": "Granit ist hart, abriebfest, frost- und witterungsbeständig und deshalb der klassische Pflasterstein. Marmor, Kalk- und Sandstein sind zu weich bzw. nicht beständig genug. Kalksandstein ist ein künstlicher Mauerstein."
+},
+{
+"nr": 13,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Eine tropfenförmige Verkehrsinsel besteht aus einem großen Bogen (r = 1,50 m) und einem kleinen Bogen (r = 0,50 m), die durch zwei tangentiale Geraden verbunden sind. Die Gesamtlänge der Insel (Außenkante zu Außenkante) beträgt 7,00 m. Berechnen Sie die Gesamtlänge l (in m) der Bordsteine rund um die Verkehrsinsel.",
+"antworten": [
+"l = 11,35 m",
+"l = 14,49 m",
+"l = 16,48 m",
+"l = 18,80 m",
+"l = 21,92 m"
+],
+"loesung": 3,
+"erklaerung": "Mittelpunktabstand e = 7,00 − 1,50 − 0,50 = 5,00 m. Tangentenlänge = √(5,00² − 1,00²) = 4,899 m (2×). sin α = 1,00/5,00 → α = 11,54°. Großer Bogen: 180° + 2α = 203,07° → 1,50 · 203,07 · π/180 = 5,317 m. Kleiner Bogen: 180° − 2α = 156,93° → 0,50 · 156,93 · π/180 = 1,370 m. Summe = 9,798 + 5,317 + 1,370 = 16,48 m."
+},
+{
+"nr": 14,
+"kapitel": "Erdbau & Boden",
+"frage": "Bei einem Plattendruckversuch erzeugt eine Platte von 300 mm Durchmesser eine Spannung von 0,7 MN/m². Wie groß ist die Druckkraft F (in kN)?",
+"antworten": [
+"F = 0,495 kN",
+"F = 1,979 kN",
+"F = 49,480 kN",
+"F = 197,920 kN",
+"F = 4948,000 kN"
+],
+"loesung": 3,
+"erklaerung": "F = σ · A. A = π · (0,30 m)² / 4 = 0,07069 m². σ = 0,7 MN/m² = 700 kN/m². F = 700 · 0,07069 = 49,48 kN."
+},
+{
+"nr": 15,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Welche Aussage über die Aufgabe eines Fahrbahnteilers ist falsch?",
+"antworten": [
+"Fahrbahnteiler erleichtern Fußgängern das Überqueren der Fahrbahn.",
+"Fahrbahnteiler bieten Platz für Verkehrszeichen und Hinweisschilder.",
+"Fahrbahnteiler dienen der Führung des Verkehrs.",
+"Fahrbahnteiler dienen zur Verdeutlichung der Wartepflicht.",
+"Fahrbahnteiler dürfen sich aus Sicherheitsgründen nicht von der Fahrbahn abheben."
+],
+"loesung": 5,
+"erklaerung": "Fahrbahnteiler (Tropfen) sind erhöht und mit Bordsteinen eingefasst, damit sie gut erkennbar sind. Sie dienen als Querungshilfe, als Standort für Schilder und zur Verkehrsführung an Knotenpunkten."
+}
+]

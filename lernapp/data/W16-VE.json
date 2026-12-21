@@ -1,0 +1,142 @@
+[
+{
+"nr": 3,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welches Gefälle p (in ‰) hat eine 55 m lange Haltung, wenn der Höhenunterschied zwischen den beiden Schächten 1/125 der Haltungslänge beträgt?",
+"antworten": [
+"p = 2,3 ‰",
+"p = 6,9 ‰",
+"p = 8,0 ‰",
+"p = 9,2 ‰",
+"p = 12,5 ‰"
+],
+"loesung": 3,
+"erklaerung": "1/125 = 0,008 = 0,8 % = 8,0 ‰. Probe: Δh = 55 m : 125 = 0,44 m; 0,44 m : 55 m · 1000 = 8,0 ‰. Die Haltungslänge spielt für das Gefälle hier also keine Rolle."
+},
+{
+"nr": 4,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Bestandteile einer Kläranlage gehören zur mechanischen Reinigungsstufe?",
+"antworten": [
+"Zulauf, Rechen, Sand- und Fettfang",
+"Rechen, Sand- und Fettfang, Vorklärung",
+"Sand- und Fettfang, Vorklärung, Tropfkörper",
+"Anaerobbecken, Denitrifikation, Nitrifikation",
+"Vorklärung, Tropfkörper, Anaerobbecken"
+],
+"loesung": 2,
+"erklaerung": "Mechanische Stufe = Rechen (Grobstoffe), Sand- und Fettfang, Vorklärbecken (absetzbare Stoffe). Tropfkörper, Belebung, Nitrifikation/Denitrifikation und Anaerobbecken gehören zur biologischen Stufe. Der Zulauf ist keine Reinigungsstufe."
+},
+{
+"nr": 5,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Eine Leitung zwischen zwei Schächten hat nur 0,1 ‰ Gefälle, sodass Feststoffe im Abwasser nicht sicher abtransportiert werden. Mit welcher Maßnahme lässt sich das Transportproblem vernünftig lösen?",
+"antworten": [
+"Größeren Nenndurchmesser verwenden",
+"Kunststoffrohre statt Steinzeugrohre einsetzen",
+"Den oberen Schacht gegenüber dem unteren Schacht tiefer setzen",
+"Sohlgefälle erhöhen",
+"Druckleitung anstatt Freispiegelleitung verwenden"
+],
+"loesung": 4,
+"erklaerung": "Mehr Gefälle = höhere Fließgeschwindigkeit = Schleppspannung reicht, um Feststoffe mitzunehmen (Mindestgeschwindigkeit ca. 0,5 m/s). Ein größerer Durchmesser verschlechtert die Teilfüllung und damit den Transport, ein tieferer oberer Schacht verringert das Gefälle sogar."
+},
+{
+"nr": 7,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Aussage über die Herstellung von Hausanschlussleitungen in der Abwasserentsorgung ist richtig?",
+"antworten": [
+"Sie können mit sogenannten Erdraketen hergestellt werden.",
+"Sie können nicht in offener Bauweise hergestellt werden.",
+"Sie liegen in der Regel tiefer als die Rohrsohle des Sammlers.",
+"Sie müssen mindestens 4 % Gefälle zum Sammler hin aufweisen.",
+"Sie werden meistens mit dem Werkstoff GJS hergestellt."
+],
+"loesung": 1,
+"erklaerung": "Hausanschlüsse werden offen oder grabenlos hergestellt, z. B. mit der Erdrakete (Bodenverdrängungshammer). Sie münden oberhalb der Sammlersohle ein. Das Mindestgefälle liegt bei DN 150 bei 1 : DN, also 0,67 %, nicht bei 4 %. GJS (duktiles Gusseisen) ist eher bei Druckleitungen üblich."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über die Wasserkammern eines Trinkwasserbehälters ist richtig?",
+"antworten": [
+"Es sollen mindestens zwei Wasserkammern im Behälter vorhanden sein.",
+"Im Versorgungsbetrieb sind möglichst lange Verweilzeiten des Wassers im Behälter erforderlich.",
+"Die Wasserkammern sind luftdicht abzuschließen.",
+"Die Wasserkammern werden ständig über das einfallende Tageslicht belichtet, um vorhandene Bakterien durch die UV-Strahlung der Sonne unschädlich zu machen.",
+"Auf eine Wärmedämmung auf dem Behälterdach bzw. alternativ eine Erdüberdeckung kann verzichtet werden."
+],
+"loesung": 1,
+"erklaerung": "Zwei Kammern sind nötig, damit eine Kammer gereinigt oder repariert werden kann, während die andere weiter versorgt. Lange Verweilzeiten, Licht (Algen) und Wärme verschlechtern die Wasserqualität. Kammern werden über Filter belüftet, also nicht luftdicht verschlossen."
+},
+{
+"nr": 11,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über das Ringnetz der Wasserversorgung ist richtig?",
+"antworten": [
+"Das Ringnetz ist in der Herstellung kostengünstiger als das Verästelungsnetz.",
+"Bei einem Rohrbruch sind die nachfolgenden Leitungsabschnitte von der Wasserversorgung abgeschnitten.",
+"Ein Ringnetz enthält im Vergleich zum Verästelungsnetz viele Endstränge.",
+"Beim Ringnetz ist die Anzahl der Schieber größer als beim Verästelungsnetz.",
+"Im Ringnetz verringert sich der Nenndurchmesser der Leitung kontinuierlich."
+],
+"loesung": 4,
+"erklaerung": "Im Ringnetz (vermaschten Netz) wird jeder Punkt von zwei Seiten versorgt. Damit man einzelne Abschnitte absperren kann, braucht es mehr Schieber. Es ist teurer, hat kaum Endstränge (wenig Stagnation) und fällt bei Rohrbruch nur abschnittsweise aus. Abnehmende Durchmesser und Endstränge sind typisch für das Verästelungsnetz."
+},
+{
+"nr": 12,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aufgabe hat eine Armatur, die am Hochpunkt der Hauptleitung eines Wasserversorgungsnetzes eingebaut ist?",
+"antworten": [
+"Druckerhöhung",
+"Entlüftung",
+"Durchflussmessung",
+"Entleerung und Entschlammung",
+"Dichtheitsmessung"
+],
+"loesung": 2,
+"erklaerung": "Luft sammelt sich an den Hochpunkten der Leitung, deshalb sitzen dort Be- und Entlüftungsventile. An den Tiefpunkten werden Entleerungen bzw. Spülauslässe (Entschlammung) angeordnet."
+},
+{
+"nr": 13,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über Entlüftungseinrichtungen in einer Wasserleitung ist richtig?",
+"antworten": [
+"Die Luft wird über Schieber aus den Leitungsteilen entfernt.",
+"Die Luft wird über Absperrklappen aus den Leitungsteilen entfernt.",
+"Entlüftungseinrichtungen reichern das Trinkwasser mit Sauerstoff aus der Luft an.",
+"Entlüftungseinrichtungen sind an allen Tiefpunkten der Leitung einzubauen.",
+"Luftansammlungen führen in der Wasserleitung zu Druckverlusten."
+],
+"loesung": 5,
+"erklaerung": "Luftpolster verengen den Fließquerschnitt und verursachen zusätzliche Druckverluste (bis hin zu Druckstößen). Deshalb werden an den Hochpunkten Entlüftungsventile eingebaut. Schieber und Absperrklappen sperren nur ab."
+},
+{
+"nr": 14,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Eine Wasserleitung mit dem Innendurchmesser d = 12,5 cm und einer Fließgeschwindigkeit von v = 0,5 m/s wird so verjüngt, dass im nachfolgenden Leitungsabschnitt v = 0,8 m/s erreicht wird. Berechnen Sie den Innendurchmesser d (in cm) der nachfolgenden Leitung.",
+"antworten": [
+"d = 6,26 cm",
+"d = 6,38 cm",
+"d = 7,97 cm",
+"d = 9,88 cm",
+"d = 12,71 cm"
+],
+"loesung": 4,
+"erklaerung": "Kontinuitätsgleichung: Q = A₁ · v₁ = A₂ · v₂. Daraus folgt d₂ = d₁ · √(v₁ / v₂) = 12,5 cm · √(0,5 / 0,8) = 12,5 cm · 0,7906 = 9,88 cm."
+},
+{
+"nr": 15,
+"kapitel": "Wasserversorgung",
+"frage": "Zu Reparaturzwecken wird ein Schieber in einer Wasserleitung DN 150 geschlossen. Der Druck in der Leitung beträgt p = 6,5 bar. Berechnen Sie die Kraft F (in kN) in der Schiebermitte nach dem Schließvorgang.",
+"antworten": [
+"F = 11,5 kN",
+"F = 14,6 kN",
+"F = 45,9 kN",
+"F = 97,5 kN",
+"F = 650,0 kN"
+],
+"loesung": 1,
+"erklaerung": "F = p · A. A = π · (0,15 m)² / 4 = 0,01767 m². p = 6,5 bar = 650 kN/m² (1 bar = 100 kN/m²). F = 650 kN/m² · 0,01767 m² = 11,5 kN."
+}
+]

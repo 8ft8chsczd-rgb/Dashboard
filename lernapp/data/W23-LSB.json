@@ -1,0 +1,100 @@
+[
+{
+"nr": 4,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Welche Aussage über den Rindenmulch im Bereich der Pflanzflächen ist richtig?",
+"antworten": [
+"Er dient vorrangig der Gestaltung der Pflanzflächen.",
+"Er darf maximal 2 cm dick aufgetragen werden.",
+"Er entzieht dem Boden Feuchtigkeit und trägt somit zur Entwässerung des Bodens bei.",
+"Er reguliert die Nährstoffaufnahme der Pflanzen.",
+"Er schützt den Boden vor Austrocknung und Erosion."
+],
+"loesung": 5,
+"erklaerung": "Eine 5 bis 8 cm dicke Mulchschicht hält Feuchtigkeit im Boden, unterdrückt Unkraut und schützt vor Erosion."
+},
+{
+"nr": 5,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für eine Holzkonstruktion (Fahrradüberdachung) wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige (lösemittelhaltige) Mittel dringen nur in trockenes Holz ein. Wasserlösliche Salze gehören ebenfalls zum chemischen Holzschutz. Die Stufen sind: Oberflächenschutz (wenige mm, Streichen/Spritzen), Randschutz (≥ 10 mm, z. B. Trogtränkung) und Vollschutz (Splint vollständig durchtränkt, Kesseldruckverfahren)."
+},
+{
+"nr": 6,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die neu gepflanzten Bäume in den Außenanlagen erhalten eine Baumverankerung. Welche Ausführungsart zählt nicht dazu?",
+"antworten": [
+"Schrägpfahl",
+"Stangengerüst",
+"Dreibock",
+"Ballenanker",
+"Drahtanker"
+],
+"loesung": 2,
+"erklaerung": "Bäume werden mit Pfählen (senkrecht oder schräg), Zwei- oder Dreibock, unterirdischer Ballenverankerung oder Drahtseil-Abspannung (Drahtanker) gesichert. Ein Stangengerüst ist keine Baumverankerung."
+},
+{
+"nr": 7,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Messwerte werden bei einer durchgeführten Bodenuntersuchung mit der leichten Rammsonde protokolliert?",
+"antworten": [
+"Die Eindringtiefe der Rammsonde in Zentimeter nach jeweils 10 Schlägen",
+"Die reflektierten Schallwellen der Schläge",
+"Die Anzahl der Schläge für jeweils zehn Zentimeter Eindringtiefe der Sonde",
+"Die Wucht der Schläge, die für jeweils zehn Zentimeter Eindringtiefe der Sonde notwendig sind",
+"Die Fallhöhe des Gewichts, mit der die Sonde in den Boden getrieben wird"
+],
+"loesung": 3,
+"erklaerung": "Bei der Rammsondierung (DPL = leichte Rammsonde) wird die Schlagzahl N10 gezählt, also die Anzahl der Schläge je 10 cm Eindringtiefe. Fallgewicht und Fallhöhe sind genormt und werden nicht gemessen."
+},
+{
+"nr": 8,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "In Außenanlagen werden zur Überwindung der Höhenunterschiede Freitreppen verwendet. Welche Aussage zu einer Freitreppe ist richtig?",
+"antworten": [
+"Zur Berechnung des Steigungsverhältnisses wird ausschließlich die Bequemlichkeitsformel angewandt.",
+"Bei öffentlichen Freitreppen beträgt die Mindeststeigung 16 cm.",
+"Freitreppen benötigen keine eigenen Fundamente.",
+"Bei Freitreppen ist die Bauhöhe wegen der Auftrittslängsneigung größer als die Summe der Steigungshöhen.",
+"Bei Freitreppen beträgt die Geländerhöhe maximal 80 cm."
+],
+"loesung": 4,
+"erklaerung": "Jede Stufe erhält 1 bis 2 % Gefälle nach vorn; diese Gefällehöhen addieren sich zur Summe der Steigungen."
+},
+{
+"nr": 9,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für Einzelfundamente an Spielgeräten wird Beton C16/20 eingebaut. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Die Korngröße der Gesteinskörnung liegt aufgrund der geringen Fundamentabmessung zwischen 16 mm und 20 mm.",
+"Der erhärtete Beton muss eine Dichte von 16 kg/dm³ bis 20 kg/dm³ erreichen.",
+"Die Mindestdruckfestigkeit am Würfel beträgt 20 N/mm².",
+"Das Ausbreitmaß liegt zwischen 16 cm und 20 cm.",
+"Der Abbindevorgang dauert 16 h, nach 20 h darf ausgeschalt werden."
+],
+"loesung": 3,
+"erklaerung": "C16/20 ist die Druckfestigkeitsklasse: 16 N/mm² charakteristische Festigkeit am Zylinder, 20 N/mm² am Würfel (150 mm Kantenlänge), jeweils nach 28 Tagen. Normalbeton hat eine Rohdichte von etwa 2,0–2,6 kg/dm³."
+},
+{
+"nr": 11,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Wesentliche Teile der befestigten Flächen der Außenanlagen werden entsiegelt. Welche Aussage ist zutreffend?",
+"antworten": [
+"Der Luft- und Wasseraustausch von oben nach unten und umgekehrt ist unterbunden.",
+"Bei Abflussbeiwerten Ψ > 0,5 versickert bereits mehr Niederschlag, als abgeleitet werden muss.",
+"Bauwerke für die Entwässerung müssen um 10 % größer dimensioniert werden.",
+"Bei großen Niederschlagsmengen werden die Kanalleitungen, Bäche und Flüsse weniger belastet.",
+"Beim Herstellen von versickerungsfähigen Deckflächen kann der Untergrund auch wasserundurchlässig sein."
+],
+"loesung": 4,
+"erklaerung": "Auf entsiegelten Flächen versickert ein Teil des Regens. Das entlastet Kanäle und Gewässer bei Starkregen, und Entwässerungsanlagen können sogar kleiner werden. Ein Abflussbeiwert Ψ > 0,5 bedeutet, dass mehr als die Hälfte des Regens abfließt. Versickerungsfähige Beläge brauchen einen durchlässigen Untergrund, sonst staut sich das Wasser. Der Luft- und Wasseraustausch wird durch die Entsiegelung gerade ermöglicht."
+}
+]

@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Welches Kriterium ist für die Einteilung der Straßen in Kategoriengruppen maßgebend?",
+"antworten": [
+"Straßenaufbau",
+"Dicke der Straßendecke",
+"Belastungsklasse",
+"Verbindungsfunktionsstufe",
+"Verkehrsdichte"
+],
+"loesung": 4,
+"erklaerung": "Nach den RIN werden Straßen nach ihrer Lage bzw. ihrem Umfeld (anbaufrei oder angebaut, außerorts oder innerorts) und nach ihrer Verbindungsfunktionsstufe (0 kontinental bis VI Erschließung) eingeteilt. Daraus ergibt sich die Kategorie, z. B. LS II. Die Belastungsklasse betrifft nur den Oberbau (RStO)."
+},
+{
+"nr": 5,
+"kapitel": "Erdbau & Boden",
+"frage": "Welche Aussage trifft auf einen Geländeanschnitt zu?",
+"antworten": [
+"Zur Herstellung des Planums und der Böschungen muss Bodenmaterial an- und abgetragen werden.",
+"Zur Herstellung des Planums und der Böschungen muss nur Bodenmaterial abgetragen werden.",
+"Er liegt stets an einem Tiefpunkt.",
+"Der Boden muss ausgetauscht werden.",
+"Er dient zur Lagerung des Oberbodens."
+],
+"loesung": 2,
+"erklaerung": "Einschnitt bzw. Anschnitt = die Straße liegt tiefer als das Gelände, also nur Abtrag. Beim Damm wird nur aufgetragen, beim Anschnitt am Hang (halb Abtrag, halb Auftrag) beides."
+},
+{
+"nr": 6,
+"kapitel": "Erdbau & Boden",
+"frage": "Welche Aussage zu Untergrund und Unterbau ist richtig?",
+"antworten": [
+"Untergrund und Unterbau sind dasselbe.",
+"Untergrund und Unterbau liegen immer auf dem Erdplanum.",
+"Der Untergrund ist der natürliche und verdichtete Boden, der Unterbau ist ein künstlich hergestellter Erdkörper.",
+"Der Unterbau ist der natürliche und verdichtete Boden, der Untergrund ist ein künstlich hergestellter Erdkörper.",
+"Der Untergrund liegt immer direkt unter dem Oberbau."
+],
+"loesung": 3,
+"erklaerung": "Untergrund = anstehender, gewachsener Boden. Unterbau = künstlich geschütteter Erdkörper (z. B. Damm) zwischen Untergrund und Oberbau. Im Einschnitt gibt es keinen Unterbau, dort liegt der Oberbau direkt auf dem Untergrund. Die Oberfläche darunter heißt Planum."
+},
+{
+"nr": 7,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Ein Dammquerschnitt hat eine Kronenbreite von 4,20 m, beide Böschungen sind 1 : 1,5 geneigt. Rechts liegt der Böschungsfuß 3,60 m unter der Krone, links 5,10 m (3,60 m + 1,50 m) unter der Krone. Die Geländelinie verläuft geradlinig zwischen den Böschungsfüßen. Wie groß ist die Querschnittsfläche A (in m²) des Damms?",
+"antworten": [
+"A = 45,81 m²",
+"A = 47,49 m²",
+"A = 47,50 m²",
+"A = 53,79 m²",
+"A = 54,20 m²"
+],
+"loesung": 1,
+"erklaerung": "Böschungsbreiten: rechts 3,60 · 1,5 = 5,40 m, links 5,10 · 1,5 = 7,65 m. Koordinaten (Krone links = 0/0): A(−7,65/−5,10), B(0/0), C(4,20/0), D(9,60/−3,60). Gaußsche Flächenformel: 2A = |4,20 · (−3,60) + 9,60 · (−5,10) − 7,65 · 3,60| = |−15,12 − 48,96 − 27,54| = 91,62 → A = 45,81 m²."
+},
+{
+"nr": 8,
+"kapitel": "Erdbau & Boden",
+"frage": "Was kann durch den Proctorversuch bestimmt werden?",
+"antworten": [
+"Die Härte der Deckschicht",
+"Die Korngrößenverteilung des Bodens",
+"Die Wasserverhältnisse des Untergrunds",
+"Der Wassergehalt, bei dem sich der Boden maximal verdichten lässt",
+"Die Konsistenz des Bodens"
+],
+"loesung": 4,
+"erklaerung": "Der Proctorversuch liefert die Proctordichte ρPr (größte Trockendichte) und den optimalen Wassergehalt wPr. Auf der Baustelle wird dann der Verdichtungsgrad DPr = ρd / ρPr geprüft (z. B. ≥ 100 % bzw. 98 %)."
+},
+{
+"nr": 9,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Was versteht man unter der Abkürzung HGT?",
+"antworten": [
+"Hydraulisch gebundene Betontragschicht",
+"Hydraulisch gebundene Tragschicht",
+"Hydraulische Gesteinskörnung",
+"Hydraulisch gebundene Binder- und Tragschicht",
+"Hydraulisch gebundene Tausalze"
+],
+"loesung": 2,
+"erklaerung": "HGT = hydraulisch gebundene Tragschicht (Gesteinskörnung mit Zement oder hydraulischem Kalk), z. B. unter Betondecken. Weitere Abkürzungen: ATS = Asphalttragschicht, STS = Schottertragschicht, FSS = Frostschutzschicht."
+},
+{
+"nr": 10,
+"kapitel": "Entwässerung",
+"frage": "Unter welcher Voraussetzung kommt bei der Straßenentwässerung eine Pendelrinne zum Einsatz?",
+"antworten": [
+"Bei pendelndem Längsgefälle",
+"Bei einem Längsgefälle kleiner 0,5 %",
+"Bei einem Quergefälle kleiner 2,5 %",
+"Bei der Anordnung von Tiefborden",
+"Immer im Verwindungsbereich"
+],
+"loesung": 2,
+"erklaerung": "Ist die Fahrbahn fast eben (Längsneigung < 0,5 %), würde das Wasser in der Rinne stehen bleiben. Die Pendelrinne bekommt deshalb ein eigenes, zwischen Hoch- und Tiefpunkten (Abläufen) pendelndes Gefälle, indem die Bordsteinhöhe bzw. Rinnentiefe verändert wird."
+},
+{
+"nr": 11,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Mindestquerneigung ist für Pflasterdecken aus Natursteinen vorgeschrieben?",
+"antworten": [
+"1,50 %",
+"2,00 %",
+"2,50 %",
+"3,00 %",
+"4,00 %"
+],
+"loesung": 4,
+"erklaerung": "Pflasterdecken brauchen wegen der Fugen und Unebenheiten mehr Neigung als Asphalt: Betonpflaster mind. 2,5 %, Natursteinpflaster mind. 3,0 %. Asphalt- und Betondecken kommen mit mind. 2,5 % aus."
+},
+{
+"nr": 13,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Bitumeneigenschaft wird durch die Eindringtiefe der Nadel beim Penetrationsversuch geprüft?",
+"antworten": [
+"Härte",
+"Abriebfestigkeit",
+"Tragfähigkeit",
+"Frostbeständigkeit",
+"Sprödigkeit"
+],
+"loesung": 1,
+"erklaerung": "Je tiefer die genormte Nadel bei 25 °C in 5 s eindringt, desto weicher ist das Bitumen. Die Sortenbezeichnung (z. B. 50/70) gibt die Eindringtiefe in 1/10 mm an. Die Sprödigkeit wird mit dem Brechpunkt nach Fraaß geprüft."
+},
+{
+"nr": 14,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Welcher Baustoff wird bei der Herstellung von Tragschichten nicht eingesetzt?",
+"antworten": [
+"Zement",
+"Bitumen",
+"Hydraulischer Kalk",
+"Hochhydraulischer Kalk",
+"Gips"
+],
+"loesung": 5,
+"erklaerung": "Gebundene Tragschichten werden mit Bitumen (Asphalttragschicht) oder hydraulischen Bindemitteln (Zement, hydraulischer Kalk) hergestellt. Gips ist wasserlöslich und nicht frostbeständig, also im Straßenbau ungeeignet."
+}
+]

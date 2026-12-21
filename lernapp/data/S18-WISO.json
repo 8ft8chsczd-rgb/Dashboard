@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Sie erhalten nach bestandener Prüfung vom Arbeitgeber den Entwurf eines Arbeitsvertrags. Welche der aufgeführten Vereinbarungen entspricht dem Bundesurlaubsgesetz (BUrlG)?",
+"antworten": [
+"Der kalenderjährlich zu gewährende Urlaub beträgt 24 Werktage.",
+"Der Zeitpunkt des Urlaubs richtet sich allein nach den betrieblichen Erfordernissen.",
+"Im Kalenderjahr nicht genommener Urlaub ist bis zum 31. Januar des Folgejahrs zu nehmen.",
+"Krankheitsbedingte Arbeitsunfähigkeit im Urlaub wird auf den Urlaub angerechnet.",
+"Für die Zeit des Urlaubs wird kein Entgelt gezahlt."
+],
+"loesung": 1,
+"erklaerung": "Der gesetzliche Mindesturlaub beträgt 24 Werktage. Übertragener Urlaub verfällt erst Ende März, Krankheitstage mit Attest werden nicht angerechnet."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Pflicht ergibt sich für eine Arbeitnehmerin aus dem Arbeitsverhältnis?",
+"antworten": [
+"Sie darf keinerlei bezahlte Nebentätigkeit ausüben.",
+"Sie ist auch ohne besondere Vereinbarung verpflichtet, Schichtarbeit zu leisten.",
+"Sie darf bei einer Nebentätigkeit ihrem Arbeitgeber keine Konkurrenz machen.",
+"Sie muss auf Wunsch des Arbeitgebers einer Gewerkschaft beitreten.",
+"Sie darf sich in ihrer Freizeit nicht politisch betätigen."
+],
+"loesung": 3,
+"erklaerung": "Aus der Treuepflicht folgt das Wettbewerbsverbot während des Arbeitsverhältnisses. Nebentätigkeiten sind sonst grundsätzlich erlaubt."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Ein Arbeitnehmer beginnt zum 01.10. ein neues Arbeitsverhältnis. Vom vorigen Arbeitgeber wurde für das laufende Kalenderjahr der gesamte Jahresurlaub gewährt. Wie viele Urlaubstage muss ihm der neue Arbeitgeber für den Rest des Jahres gewähren?",
+"antworten": [
+"0 Werktage",
+"3 Werktage",
+"4 Werktage",
+"5 Werktage",
+"6 Werktage"
+],
+"loesung": 1,
+"erklaerung": "§ 6 BUrlG schließt Doppelansprüche aus: Bereits vom früheren Arbeitgeber gewährter Urlaub wird angerechnet (Nachweis durch Urlaubsbescheinigung)."
+},
+{
+"nr": 4,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Ein Arbeitnehmer ist länger als sechs Monate ohne Unterbrechung beschäftigt. Ihm wird ordentlich gekündigt. In welchem Fall ist die Kündigung unwirksam?",
+"antworten": [
+"Die Kündigung wird mit mangelnder Leistung begründet.",
+"Die Kündigung erfolgt gegen den Willen des Arbeitnehmers.",
+"Der Betriebsrat wurde zuvor nicht angehört.",
+"Die Kündigung ist mit einer bezahlten Freistellung von der Arbeit verbunden.",
+"Das Unternehmen befindet sich in einer schwierigen finanziellen Lage."
+],
+"loesung": 3,
+"erklaerung": "§ 102 BetrVG: Eine ohne Anhörung des Betriebsrats ausgesprochene Kündigung ist unwirksam."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsschutz",
+"frage": "Das Mutterschutzgesetz (MuSchG) benennt Fristen, in denen ein Beschäftigungsverbot für Frauen vor und nach der Entbindung besteht. Wie lange besteht das Beschäftigungsverbot insgesamt?",
+"antworten": [
+"4 Wochen",
+"6 Wochen",
+"14 Wochen",
+"6 Monate",
+"9 Monate"
+],
+"loesung": 3,
+"erklaerung": "Schutzfrist 6 Wochen vor und 8 Wochen nach der Entbindung (bei Früh- und Mehrlingsgeburten 12 Wochen danach)."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welcher der nachstehenden Begriffe bezeichnet eine Arbeitnehmerorganisation?",
+"antworten": [
+"Industriegewerkschaft Metall (IG Metall)",
+"Industrie- und Handelskammer (IHK)",
+"Bundesverband der Deutschen Industrie (BDI)",
+"Berufsgenossenschaft (BG)",
+"Deutscher Industrie- und Handelskammertag (DIHK)"
+],
+"loesung": 1,
+"erklaerung": "Gewerkschaften vertreten Arbeitnehmer. IHK, DIHK und BDI sind Organisationen der Unternehmen, die BG ist Träger der Unfallversicherung."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche der genannten Folgen hat die Mitgliedschaft in einer Gewerkschaft für einen Arbeitnehmer?",
+"antworten": [
+"Der Mitgliedsbeitrag wird zur Hälfte vom Arbeitgeber bezahlt.",
+"Die Mitgliedschaft berechtigt zur Teilnahme an gewerkschaftlichen Bildungsmaßnahmen.",
+"Die Mitgliedschaft verpflichtet zur Teilnahme an Aussperrungen.",
+"Die Mitgliedschaft schützt vor Arbeitslosigkeit.",
+"Die Mitgliedschaft sichert ein übertarifliches Entgelt."
+],
+"loesung": 2,
+"erklaerung": "Mitglieder erhalten Leistungen wie Rechtsschutz, Streikgeld und Bildungsangebote; den Beitrag zahlen sie selbst."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "In welchem Fall kann der Betriebsrat mitbestimmen?",
+"antworten": [
+"Bei der Verwendung des Gewinns",
+"Bei der Festlegung der Anzahl der Ausbildungsplätze",
+"Bei einer beabsichtigten Erweiterung der Produktion",
+"Bei der Schließung der Kantine",
+"Bei der Kündigung eines leitenden Angestellten"
+],
+"loesung": 4,
+"erklaerung": "Form, Ausgestaltung und Verwaltung von Sozialeinrichtungen (z. B. Kantine) unterliegen der Mitbestimmung (§ 87 BetrVG). Für leitende Angestellte ist der Betriebsrat nicht zuständig."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Welcher Fall gehört in den Bereich der beruflichen Fortbildung im Sinne des Berufsbildungsgesetzes (BBiG)?",
+"antworten": [
+"Frau Werner besucht nach dem Realschulabschluss die Berufsfachschule für elektrotechnische Assistentinnen.",
+"Frau Schulz nimmt nach der Ausbildung zur Mechatronikerin an einem Fernlehrgang „Technisches Englisch“ teil.",
+"Frau Wagner besucht bei der Volkshochschule einen Nähkurs.",
+"Herr Müller studiert nach dem Abitur an der Fachhochschule Maschinenbau.",
+"Herr Franz nimmt als Auszubildender in einer überbetrieblichen Ausbildungsstätte an einem Lehrgang in der Kunststoffbearbeitung teil."
+],
+"loesung": 2,
+"erklaerung": "Berufliche Fortbildung baut auf einer abgeschlossenen Berufsausbildung auf und erweitert die berufliche Handlungsfähigkeit."
+},
+{
+"nr": 10,
+"kapitel": "Berufsausbildung",
+"frage": "Der Europass besteht aus fünf Bausteinen. Welcher Baustein gehört nicht dazu?",
+"antworten": [
+"Europass Lebenslauf",
+"Europass Zeugniserläuterungen",
+"Europass Sozialversicherungsnachweis",
+"Europass Sprachendokument",
+"Europass Mobilitätsnachweis"
+],
+"loesung": 3,
+"erklaerung": "Europass: Lebenslauf, Sprachenpass, Mobilitätsnachweis, Zeugniserläuterungen und Diplomzusatz. Er macht Qualifikationen in Europa vergleichbar."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welches Ziel hat das Netz der sozialen Sicherung in der Bundesrepublik Deutschland?",
+"antworten": [
+"Ausgleich der unterschiedlichen Einkommen der Erwerbstätigen",
+"Schutz vor allen erdenklichen Lebensrisiken",
+"Sicherstellung einer menschenwürdigen Existenz bei persönlicher oder beruflicher Notlage",
+"Ersatz der individuellen Vorsorge durch staatliche Fürsorge",
+"Humanisierung privatwirtschaftlicher Erwerbsverhältnisse"
+],
+"loesung": 3,
+"erklaerung": "Der Sozialstaat sichert in Notlagen (Krankheit, Arbeitslosigkeit, Alter) eine menschenwürdige Existenz; private Vorsorge ersetzt er nicht."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Welche der folgenden Aussagen trifft für die gesetzliche Sozialversicherung zu?",
+"antworten": [
+"Beitragshöhe und damit individueller Umfang der Leistungen sind frei wählbar.",
+"Der Umfang der Leistungen richtet sich nach dem Alter des Versicherten.",
+"Die Sozialversicherung deckt alle Risiken des Lebens ab.",
+"Die Leistungen sind gesetzlich geregelt.",
+"Werden keine Leistungen in Anspruch genommen, erhält der Versicherte seinen Jahresbeitrag erstattet."
+],
+"loesung": 4,
+"erklaerung": "Leistungen und Beitragssätze der Sozialversicherung sind gesetzlich festgelegt; Beiträge richten sich nach dem Einkommen."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Ein Arbeitsloser bezieht Arbeitslosengeld I (ALG I). Welche Aussage über die gesetzliche Krankenversicherung ist richtig?",
+"antworten": [
+"Arbeitslose müssen sich selbst privat versichern.",
+"Der ehemalige Arbeitgeber muss den Beitrag drei Wochen lang weiterzahlen.",
+"Arbeitslose werden automatisch Mitglied einer Betriebskrankenkasse.",
+"Die Bundesagentur für Arbeit zahlt die Beiträge.",
+"Mit Beginn der Arbeitslosigkeit erlischt die Mitgliedschaft in der gesetzlichen Krankenversicherung."
+],
+"loesung": 4,
+"erklaerung": "Bezieher von ALG I bleiben in ihrer Krankenkasse pflichtversichert; die Beiträge trägt die Bundesagentur für Arbeit."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Sie legen Geld zur Altersvorsorge auf einem Sparbuch an. Welche Aussage trifft zu?",
+"antworten": [
+"Die Ersparnisse sind nicht abgesichert.",
+"Die Zinseinkünfte sind sozialversicherungspflichtig.",
+"Bei einer Insolvenz des Geldinstituts gehen die Ersparnisse verloren.",
+"Die Ersparnisse können durch die Inflation an Wert verlieren.",
+"Die Geldinstitute sind nicht einbruchsicher."
+],
+"loesung": 4,
+"erklaerung": "Liegt der Zins unter der Inflationsrate, sinkt die Kaufkraft des Ersparten. Einlagen sind über die gesetzliche Einlagensicherung bis 100 000 € geschützt."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über Steuern in der Bundesrepublik Deutschland ist richtig?",
+"antworten": [
+"Über die Verwendung des Steueraufkommens kann der Steuerpflichtige direkt mitentscheiden.",
+"Alle Abzüge vom Bruttoentgelt sind Steuern.",
+"Steuern werden ohne unmittelbare Gegenleistung zwangsweise erhoben.",
+"Das gesamte Steueraufkommen wird prozentual zwischen Bund und Ländern aufgeteilt.",
+"Alle Steuern sind Einnahmen des Bunds."
+],
+"loesung": 3,
+"erklaerung": "Steuern sind Zwangsabgaben ohne Anspruch auf eine bestimmte Gegenleistung. Vom Brutto werden außerdem Sozialversicherungsbeiträge abgezogen, die keine Steuern sind."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche Aussage über die von der öffentlichen Hand betriebenen Theater und Schwimmbäder ist richtig?",
+"antworten": [
+"Diese Betriebe werden grundsätzlich nach dem erwerbswirtschaftlichen Prinzip betrieben und müssen Gewinne erzielen.",
+"Die Gewinne dieser Betriebe fließen in die Bundeskasse.",
+"Entstandene Verluste werden aus den öffentlichen Haushalten der Städte und Gemeinden gedeckt.",
+"Diese Betriebe arbeiten kostendeckend.",
+"Diese Betriebe betreiben keine Werbung."
+],
+"loesung": 3,
+"erklaerung": "Kommunale Einrichtungen der Daseinsvorsorge sind oft Zuschussbetriebe; Eintrittspreise sind sozial verträglich, Defizite trägt der kommunale Haushalt."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Durch welche Maßnahme kann die Arbeitsproduktivität eines Unternehmens erhöht werden?",
+"antworten": [
+"Durch Vergrößerung der Anzahl der Belegschaftsmitglieder",
+"Durch Erhöhung der Anzahl der Überstunden",
+"Durch Rationalisierung der Fertigung",
+"Durch Abschaffung von Schichtarbeit",
+"Durch Senkung der Materialkosten"
+],
+"loesung": 3,
+"erklaerung": "Arbeitsproduktivität = Produktionsmenge je Arbeitsstunde. Rationalisierung (bessere Verfahren, Maschinen) steigert die Menge je Stunde."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welche Aussage über die Vertragsfreiheit ist richtig?",
+"antworten": [
+"Jeder abgeschlossene Vertrag ist wirksam.",
+"Der Grundsatz der Vertragsfreiheit ist nur für Vollgeschäftsfähige anwendbar.",
+"Verträge können im Rahmen der Gesetze nach dem freien Willen der Vertragspartner gestaltet werden.",
+"Jeder Vertrag kann formfrei abgeschlossen werden.",
+"Alle Menschen können rechtswirksam Verträge abschließen."
+],
+"loesung": 3,
+"erklaerung": "Vertragsfreiheit gilt innerhalb gesetzlicher Grenzen (Form, Geschäftsfähigkeit, gute Sitten)."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Kunde holt eine bestellte Ware nicht rechtzeitig beim Lieferanten ab. Welche Vertragsstörung liegt hier vor?",
+"antworten": [
+"Schlechtleistung",
+"Zahlungsverzug",
+"Lieferungsverzug",
+"Annahmeverzug",
+"Schuldnerverzug"
+],
+"loesung": 4,
+"erklaerung": "Nimmt der Käufer die ordnungsgemäß angebotene Ware nicht ab, gerät er in Annahmeverzug (Gläubigerverzug)."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem Fall besteht ein Widerrufsrecht innerhalb von 14 Tagen?",
+"antworten": [
+"Herr Müller kauft beim Händler günstig einen gebrauchten Pkw.",
+"Im benachbarten „Telefonshop“ unterschreibt Herr Meier einen Mobilfunkvertrag.",
+"Herr Schmidt unterschreibt einen Ratenkreditvertrag für ein TV-Gerät.",
+"Herr Cen kauft eine Monatskarte für den öffentlichen Nahverkehr.",
+"Frau Janssen gefällt das neue Computerspiel nicht mehr, nachdem sie es zu Hause gespielt hat."
+],
+"loesung": 3,
+"erklaerung": "Verbraucherkreditverträge können 14 Tage widerrufen werden. Kaufverträge im Ladengeschäft haben kein gesetzliches Widerrufsrecht."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der 18-jährige Azubi Paul schließt einen Handyvertrag mit zwei Jahren Laufzeit ab. Bei welcher Einrichtung kann der Händler Informationen über die Kreditwürdigkeit von Paul erhalten?",
+"antworten": [
+"Agentur für Arbeit",
+"Industrie- und Handelskammer (IHK)",
+"Berufsgenossenschaft",
+"Schutzgemeinschaft für allgemeine Kreditsicherung (Schufa)",
+"Kreditinstitut"
+],
+"loesung": 4,
+"erklaerung": "Die Schufa sammelt Daten zum Zahlungsverhalten und gibt Vertragspartnern mit berechtigtem Interesse Auskunft."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen einen Pizza-Lieferservice gründen und müssen sich für eine Rechtsform entscheiden. Wonach richtet sich die Wahl der Rechtsform?",
+"antworten": [
+"Nach der Rechtsform der Konkurrenz",
+"Nach der Höhe des angestrebten Jahresgewinns",
+"Nach dem Umfang der Haftung",
+"Nach der Einwohnerzahl des Standorts",
+"Nach der Branche"
+],
+"loesung": 3,
+"erklaerung": "Wichtigstes Kriterium ist die Haftung (persönlich unbeschränkt oder auf das Gesellschaftsvermögen beschränkt), daneben Kapitalbedarf und Leitungsbefugnis."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Zu welcher Gruppe der Unternehmungen gehört die Gesellschaft mit beschränkter Haftung (GmbH)?",
+"antworten": [
+"Stille Gesellschaften",
+"Einzelunternehmungen",
+"Personengesellschaften",
+"Genossenschaften",
+"Kapitalgesellschaften"
+],
+"loesung": 5,
+"erklaerung": "GmbH und AG sind Kapitalgesellschaften (juristische Personen, Haftung auf das Gesellschaftsvermögen beschränkt)."
+},
+{
+"nr": 24,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Unternehmen wirkt sich eine Lohnerhöhung am stärksten auf die Produktionskosten aus?",
+"antworten": [
+"Erdölraffinerie",
+"Bauunternehmen",
+"Zementfabrik",
+"Automobilunternehmen mit Serienfertigung",
+"Chemisches Großunternehmen"
+],
+"loesung": 2,
+"erklaerung": "Bauunternehmen sind lohnintensiv; Raffinerien, Zement- und Chemiewerke sind kapitalintensiv."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welches Merkmal trifft für die soziale Marktwirtschaft zu?",
+"antworten": [
+"Staatliche Lohnfestsetzung",
+"Staatliche Planung der Produktion",
+"Kollektives Eigentum an den Produktionsmitteln",
+"Privateigentum an den Produktionsmitteln",
+"Vollbeschäftigungsgarantie"
+],
+"loesung": 4,
+"erklaerung": "Soziale Marktwirtschaft: Privateigentum, Wettbewerb und freie Preisbildung, ergänzt um sozialen Ausgleich durch den Staat; Löhne handeln die Tarifpartner aus."
+}
+]

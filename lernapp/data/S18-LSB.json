@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welches Bettungsmaterial kann für die Verlegung der Pflastersteine verwendet werden?",
+"antworten": [
+"Kies 32/64",
+"Splitt 0/5",
+"Schotter 0/56",
+"Splitt 8/16",
+"Quarzsand"
+],
+"loesung": 2,
+"erklaerung": "Geeignet sind Brechsand-Splitt-Gemische 0/5 bzw. Splitt 1/3, 2/5 oder Sand 0/4 in 3 bis 5 cm Dicke."
+},
+{
+"nr": 2,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Für die Prüfung der Lagerungsdichte des Baugrunds wird die Methode der Rammsondierung gewählt. Welche Aussage zu dieser Prüfmethode ist richtig?",
+"antworten": [
+"Sie liefert genaue Kenntnisse über die vorhandenen Bodenarten.",
+"Sie erfordert aufwendige Spezialmaschinen.",
+"Sie ist mit einem hohen Arbeitsaufwand verbunden.",
+"Ein Prüflabor ist zur Auswertung erforderlich.",
+"Sie ist einfach und schnell durchzuführen."
+],
+"loesung": 5,
+"erklaerung": "Die leichte Rammsonde wird mit einem Fallgewicht von Hand eingetrieben; aus der Schlagzahl je 10 cm schließt man auf die Lagerungsdichte. Bodenarten erkennt man damit nicht."
+},
+{
+"nr": 4,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Außenanlagen weisen große Rasenflächen auf. Welcher Rasen ist kein Rasentyp nach DIN 18917?",
+"antworten": [
+"Zierrasen",
+"Gebrauchsrasen",
+"Kulturrasen",
+"Strapazierrasen",
+"Landschaftsrasen"
+],
+"loesung": 3,
+"erklaerung": "DIN 18917 unterscheidet Zier-, Gebrauchs-, Strapazier- und Landschaftsrasen. „Kulturrasen“ ist kein Rasentyp der Norm."
+},
+{
+"nr": 5,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Welches Gehölz ist sehr giftig und darf deshalb nicht im Bereich der Außenanlagen einer Schule gepflanzt werden?",
+"antworten": [
+"Sambucus nigra (Holunder)",
+"Rosa canina (Gemeine Heckenrose)",
+"Laburnum anagyroides (Goldregen)",
+"Sorbus aucuparia (Vogelbeerbaum)",
+"Cornus mas (Kornelkirsche)"
+],
+"loesung": 3,
+"erklaerung": "Goldregen enthält das stark giftige Cytisin, besonders in den Samen. Er gehört zu den Pflanzen, die an Kinderspielflächen ausgeschlossen sind."
+},
+{
+"nr": 6,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für die Holzkonstruktion eines Fahrradunterstelldachs wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige bzw. lösemittelhaltige Mittel dringen nur in trockenes Holz ein; wasserlösliche Salze eignen sich auch für feuchtes Holz. Vollschutz bedeutet vollständige Durchtränkung."
+},
+{
+"nr": 7,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Ein Zwischenpodest einer Außentreppe wird für 2 Schritte ausgelegt. Es werden Blockstufen 40/15 cm mit 5 cm Auflager und 1 cm Stufengefälle verbaut. Welche Berechnung der Podestlänge ist richtig?",
+"antworten": [
+"lP0 = 2 · 65 cm + 35 cm",
+"lP0 = 2 · 65 cm − 35 cm",
+"lP0 = 2 · 65 cm + (15 cm + 1 cm)",
+"lP0 = 2 · 65 cm + 40 cm",
+"lP0 = 2 · 65 cm − 40 cm"
+],
+"loesung": 1,
+"erklaerung": "Podestlänge = Anzahl Schritte · Schrittmaß + Auftrittsbreite. Auftritt = Stufentiefe 40 cm − 5 cm Auflager = 35 cm → 2 · 65 + 35 = 165 cm."
+},
+{
+"nr": 8,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Welche Aussage zu Zwischenpodesten bei Freitreppenanlagen trifft nicht zu?",
+"antworten": [
+"Hausausgänge mit Treppenabgang müssen mit einem Podest beginnen.",
+"Das Längsgefälle beträgt für glatte Beläge ≥ 2 % und für raue Beläge ≥ 3 %.",
+"Die Podeste müssen mit einem Quergefälle von ≥ 3,5 % zur besseren Oberflächenentwässerung ausgebildet werden.",
+"Podeste sind mit einer Entwässerungsrinne im Anschluss an die Austrittsstufe zu entwässern.",
+"Die Berechnung der Podestlänge lP0 gilt auch für Schleppstufen."
+],
+"loesung": 3,
+"erklaerung": "Podeste erhalten ein Gefälle von ca. 2 % (glatt) bis 3 % (rau). Ein Quergefälle von 3,5 % und mehr wäre zu steil und für die Begehbarkeit ungünstig."
+},
+{
+"nr": 9,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Einzeiler für Gehwege werden aus Granit hergestellt. Wodurch entsteht Granit?",
+"antworten": [
+"Ablagerung und Verfestigung kantiger Gesteinstrümmer",
+"Erstarren von ausgeworfenen Magmen",
+"Umprägung von Gesteinen in der Erdrinde durch Druck und Hitze",
+"Ablagerung und Verfestigung von Kiesen und Sanden",
+"Erstarrung glutflüssiger Magmen"
+],
+"loesung": 5,
+"erklaerung": "Granit ist ein Tiefengestein (Plutonit): Magma ist langsam in der Erdkruste erstarrt. Ausgeworfene Magmen ergeben Ergussgesteine wie Basalt."
+},
+{
+"nr": 10,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Was versteht man unter dem Begriff „Dossierung“?",
+"antworten": [
+"Mischungsverhältnis von Zement und Gesteinskörnung für Beton, der im Freien verwendet wird",
+"Die Neigung der Vorderseite einer Natursteinmauer zur Senkrechten",
+"Prozentualer Fugenanteil bei Natursteinmauern",
+"Die Geschwindigkeitsreduzierung im Bereich der Zufahrt zur Schule",
+"Den prozentualen Anteil der Grünflächen im Verhältnis zur bebauten Fläche bei öffentlichen Gebäuden"
+],
+"loesung": 2,
+"erklaerung": "Die Dossierung (Anzug) ist die Neigung der Mauerfront zum Erdreich hin, angegeben in % oder als Verhältnis; sie erhöht die Standsicherheit von Stütz- und Trockenmauern."
+},
+{
+"nr": 11,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Ein Fußweg wird aus einer wassergebundenen Decke hergestellt. Was bedeutet dieser Begriff?",
+"antworten": [
+"Wegebelag aus Schotterrasen",
+"Wegebelag aus mehrschichtig korngestuften Schichten",
+"Wegebelag aus Betonsteinpflaster",
+"Wegebelag aus Asphalt",
+"Wegebelag aus kunstharzgebundenem Dränbelag"
+],
+"loesung": 2,
+"erklaerung": "Die wassergebundene Wegedecke besteht aus Tragschicht, dynamischer Schicht und Deckschicht aus feinem, korngestuftem Material, das allein durch Wasser und Verdichtung zusammenhält."
+}
+]

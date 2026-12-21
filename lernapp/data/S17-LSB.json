@@ -1,0 +1,100 @@
+[
+{
+"nr": 2,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die neu gepflanzten Bäume in den Außenanlagen erhalten eine Baumverankerung. Welche Ausführungsart zählt nicht dazu?",
+"antworten": [
+"Schrägpfahl",
+"Stangengerüst",
+"Dreibock",
+"Ballenanker",
+"Drahtanker"
+],
+"loesung": 2,
+"erklaerung": "Bäume werden mit Pfählen (senkrecht oder schräg), Zwei- oder Dreibock, unterirdischer Ballenverankerung oder Drahtseil-Abspannung (Drahtanker) gesichert. Ein Stangengerüst ist keine Baumverankerung."
+},
+{
+"nr": 4,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Messwerte werden bei einer durchgeführten Bodenuntersuchung mit der leichten Rammsonde protokolliert?",
+"antworten": [
+"Die Eindringtiefe der Rammsonde in Zentimeter nach jeweils 10 Schlägen",
+"Die reflektierten Schallwellen der Schläge",
+"Die Anzahl der Schläge für jeweils zehn Zentimeter Eindringtiefe der Sonde",
+"Die Wucht der Schläge, die für jeweils zehn Zentimeter Eindringtiefe der Sonde notwendig sind",
+"Die Fallhöhe des Gewichts, mit der die Sonde in den Boden getrieben wird"
+],
+"loesung": 3,
+"erklaerung": "Bei der Rammsondierung (DPL = leichte Rammsonde) wird die Schlagzahl N10 gezählt, also die Anzahl der Schläge je 10 cm Eindringtiefe. Fallgewicht und Fallhöhe sind genormt und werden nicht gemessen."
+},
+{
+"nr": 5,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Beim konstruktiven Holzschutz für die Überdachung südwestlich der Ausstellungshalle handelt es sich um …",
+"antworten": [
+"vorbeugende gärtnerische Maßnahmen, die das Holz vor Pflanzenbewuchs schützen.",
+"das zweimalige Streichen von Hölzern zum Versiegeln der Holzoberfläche.",
+"die Verwendung öliger und wasserunlöslicher Holzschutzmittel.",
+"vorbeugende bauliche Maßnahmen, um Nässe schnell vom Holz abzuleiten oder fernzuhalten.",
+"die Kesseldruckimprägnierung von Hölzern."
+],
+"loesung": 4,
+"erklaerung": "Konstruktiver (baulicher) Holzschutz heißt: Holz durch die Konstruktion trocken halten, z. B. Abstand zum Boden, Dachüberstand, Abdeckungen, Gefälle. Anstriche und Imprägnierungen gehören zum chemischen Holzschutz."
+},
+{
+"nr": 8,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Der nördliche Zugang zur Verwaltung wird mit einer Freitreppe aus Legstufen geplant: Porphyrplatten 42/5 cm auf Unterlegsteinen 5/10 cm, 80 cm Treppenbauhöhe, 1 cm Stufengefälle, 3 cm Unterschneidung. Laut Skizze liegen zwischen der Vorderkante einer Platte und der Vorderseite des nächsten Unterlegsteins 38 cm. Wie lautet das Steigungsverhältnis?",
+"antworten": [
+"5 × 16/35",
+"5 × 16/38",
+"5 × 15/35",
+"4 × 15/35",
+"4 × 14/38"
+],
+"loesung": 1,
+"erklaerung": "Steigung = Platte 5 cm + Unterlegstein 10 cm + Stufengefälle 1 cm = 16 cm; 80 cm : 16 cm = 5 Steigungen. Auftritt = 38 cm − 3 cm Unterschneidung = 35 cm. Kontrolle Schrittmaß: 2 · 16 + 35 = 67 cm (für Außentreppen üblich)."
+},
+{
+"nr": 10,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Die Trittstufen der Freitreppe zum Zugang Nord sind Porphyrplatten. Zu welcher Gesteinsart gehört Porphyr?",
+"antworten": [
+"Erstarrungsgestein",
+"Sedimentgestein",
+"Ablagerungsgestein",
+"Umprägungsgestein",
+"Auswurfgestein"
+],
+"loesung": 1,
+"erklaerung": "Porphyr ist ein magmatisches Gestein (Erstarrungsgestein, genauer Ergussgestein). Sediment- bzw. Ablagerungsgesteine sind z. B. Sandstein und Kalkstein, Umprägungsgesteine (metamorph) z. B. Gneis und Marmor."
+},
+{
+"nr": 11,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für die zu erstellenden Betonbauteile der Treppen wird Beton mit folgender Bezeichnung angeliefert: C12/15, F1, X0. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Der Beton hat eine Würfeldruckfestigkeit von 12 N/mm².",
+"Der Beton hat ein Ausbreitmaß von 500 mm.",
+"Der Beton ist plastisch.",
+"Der Beton erreicht nach 15 Tagen die Normfestigkeit.",
+"Der Beton kann für Fundamente ohne Bewehrung verwendet werden."
+],
+"loesung": 5,
+"erklaerung": "X0 = kein Korrosions- oder Angriffsrisiko, also nur für unbewehrten Beton. C12/15: 12 N/mm² Zylinder-, 15 N/mm² Würfeldruckfestigkeit (nach 28 Tagen). F1 = steif, Ausbreitmaß ≤ 340 mm."
+},
+{
+"nr": 13,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Die vorhandenen Pflanzflächen werden mit 19,5 m³ Rindenmulch belegt, Schichtdicke 6 cm. Für die gesamte Fläche ist eine Stickstoffdüngung von 20 g/m² erforderlich. Berechnen Sie die Masse m (in kg) an Stickstoffdünger mit einem Stickstoffanteil von 16 %.",
+"antworten": [
+"m = 0,416 kg",
+"m = 4,163 kg",
+"m = 40,625 kg",
+"m = 406,255 kg",
+"m = 4062,523 kg"
+],
+"loesung": 3,
+"erklaerung": "Fläche = 19,5 m³ : 0,06 m = 325 m². Reiner Stickstoff = 325 m² · 20 g/m² = 6,5 kg. Dünger = 6,5 kg : 0,16 = 40,625 kg."
+}
+]

@@ -1,0 +1,142 @@
+[
+{
+"nr": 1,
+"kapitel": "Erdbau & Boden",
+"frage": "Welche Aussage zur Dammschüttung einer Landstraße ist richtig?",
+"antworten": [
+"Organischer Boden ist für die Dammschüttung geeignet.",
+"Die Dammschüttung bezeichnet man auch als Untergrund der Fahrbahn.",
+"Nicht bindige Böden sind für die Dammschüttung ungeeignet.",
+"Die Bodenklasse 2 ist für die Dammschüttung ungeeignet.",
+"Bei Verwendung von bindigen Böden wie Lehm und Ton usw. für die Dammschüttung treten langfristig keine Setzungen auf."
+],
+"loesung": 4,
+"erklaerung": "Bodenklasse 2 (DIN 18300 alt) = fließende Bodenarten (z. B. Schlamm). Sie sind nicht tragfähig und ungeeignet, ebenso organische Böden. Nichtbindige Böden (Sand, Kies) sind gut geeignet. Der Damm ist der Unterbau, nicht der Untergrund. Hinweis: Seit 2016 ersetzen Homogenbereiche die Bodenklassen."
+},
+{
+"nr": 2,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Welche Bedeutung hat bei einem Brückenbauwerk (Unterführung) die Angabe KrW = 75 gon?",
+"antworten": [
+"Der Kreuzungswinkel der Fahrbahnachsen beträgt 75 gon.",
+"Der Böschungswinkel im Unterführungsbereich beträgt 75 gon.",
+"Der Anstellwinkel der Bogenwiderlager beträgt 75 gon.",
+"Der Krümmungswinkel der Kurve im Bereich der Unterführung umschließt 75 gon.",
+"Der Krümmungswinkel des überschütteten Bauwerks beträgt 75 gon."
+],
+"loesung": 1,
+"erklaerung": "KrW = Kreuzungswinkel zwischen den Achsen der beiden Verkehrswege. Bei 100 gon kreuzen sie rechtwinklig, bei 75 gon schiefwinklig. Das Bauwerk wird dann als schiefe Brücke ausgeführt."
+},
+{
+"nr": 5,
+"kapitel": "Oberbau & Frostschutz",
+"frage": "Welche Aussage über die Frostschutzschicht ist falsch?",
+"antworten": [
+"Die Frostschutzschicht ist die erste Tragschicht des Straßenoberbaus.",
+"Die Frostschutzschicht ist kapillarbrechend.",
+"Zum Einbau kann ein Gemisch aus Kies und Sand verwendet werden.",
+"Die Frostschutzschicht ist eine wärmedämmende Tragschicht.",
+"Die Dicke der Frostschutzschicht wird aus dem notwendigen Gesamtaufbau berechnet."
+],
+"loesung": 4,
+"erklaerung": "Die FSS ist die unterste ungebundene Tragschicht aus frostunempfindlichem Kies-Sand oder Schotter. Sie unterbricht den kapillaren Wasseraufstieg. Ihre Dicke ergibt sich aus der Mindestdicke des frostsicheren Oberbaus minus den darüberliegenden Schichten. Wärmedämmend ist sie nicht, dafür gibt es besondere Dämmschichten."
+},
+{
+"nr": 6,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Wonach richtet sich bei der Festlegung der Linienführung einer Landstraße der empfohlene Radienbereich?",
+"antworten": [
+"Nach dem Aneinanderreihen der Lageplankurven",
+"Nach dem Quer- und Längsgefälle",
+"Nach den Untergrundverhältnissen",
+"Nach dem Abrieb des Straßenbaustoffs",
+"Nach der Entwurfsklasse (EKL)"
+],
+"loesung": 5,
+"erklaerung": "Die RAL ordnen jeder Entwurfsklasse (EKL 1 bis 4) einen empfohlenen Radienbereich zu, z. B. EKL 3: 300 bis 600 m. Dazu kommen Regelquerschnitt, Höchstlängsneigung und Kuppen- bzw. Wannenhalbmesser."
+},
+{
+"nr": 7,
+"kapitel": "Entwurf & Trassierung",
+"frage": "Ein Ausschnitt aus dem Höhenplan zeigt die beiden Fahrbahnränder: Vor dem Bereich hat die Fahrbahn q = 2,5 % Querneigung zur einen Seite, danach q = 2,5 % zur anderen Seite. Auf 2 × 25,00 m kreuzen die Randlinien die Achse mit einer Anrampungsneigung Δs = 0,4 %. Was ist in diesem Ausschnitt dargestellt?",
+"antworten": [
+"Verbreiterungsbereich",
+"Krümmungsband",
+"Verwindungsbereich",
+"Neigungswechsel",
+"Aufweitungsbereich"
+],
+"loesung": 3,
+"erklaerung": "Im Verwindungsbereich wird die Fahrbahn um die Achse gedreht, z. B. von einer Kurve in die Gegenkurve. Die Ränder steigen bzw. fallen dabei mit der Anrampungsneigung Δs gegenüber der Achse. Er liegt in der Regel im Klothoidenbereich."
+},
+{
+"nr": 10,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Aussage zu Deckschichten ist richtig?",
+"antworten": [
+"Asphaltbeton wird kalt eingebaut und muss nicht verdichtet werden.",
+"Splittmastix hat einen hohen Splittanteil der gröbsten Korngruppe, jedoch weniger Feinsplitt und Sand, dafür viel Füller.",
+"Nach RStO 2012 sind die Binder- und die Deckschicht als einheitliche Schicht auszuführen.",
+"Als Asphaltmastix wird das Korngerüst in einer bestimmten Kornzusammensetzung bezeichnet.",
+"Gussasphalt ist gießfähig, kann aber nur für Plätze mit leichtem Verkehr eingesetzt werden."
+],
+"loesung": 2,
+"erklaerung": "Splittmastixasphalt (SMA) hat eine Ausfallkörnung: ein tragendes Splittgerüst, dessen Hohlräume mit Mastix (Bitumen + Füller + Sand) gefüllt sind. Er ist sehr verformungsbeständig. Asphaltbeton wird heiß eingebaut und gewalzt, Gussasphalt eignet sich auch für hoch belastete Straßen."
+},
+{
+"nr": 11,
+"kapitel": "Entwässerung",
+"frage": "Wozu dient bei einer Entwässerungsmulde, die zum Regenrückhaltebecken führt, die raue Sohlbefestigung?",
+"antworten": [
+"Zur Anpassung der Mulde an das Landschaftsbild",
+"Zur Reinigung des abfließenden Wassers",
+"Zur Herabsetzung der Fließgeschwindigkeit des Wassers",
+"Zur Verbesserung der Abflussleistung",
+"Zum Auffangen und Einsammeln von Laub"
+],
+"loesung": 3,
+"erklaerung": "Eine raue Sohle (z. B. Wasserbausteine, Rasengittersteine) bremst das Wasser und verhindert, dass die Sohle ausgespült wird (Erosion). Glatte Sohlen erhöhen die Abflussleistung."
+},
+{
+"nr": 12,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Welche Bedeutung hat bei Straßenbaubitumen die Kurzbezeichnung 70/100?",
+"antworten": [
+"Minimale und maximale Eindringtiefe der genormten Nadel (Penetration)",
+"Minimale und maximale Druckfestigkeit in N/mm²",
+"Einbautemperatur zwischen 70 °C und 100 °C",
+"Maximale Einbaudicke zwischen 70 mm und 100 mm",
+"Minimaler und maximaler Erweichungspunkt in °C"
+],
+"loesung": 1,
+"erklaerung": "Die Bitumensorte wird nach der Nadelpenetration bei 25 °C in 1/10 mm angegeben. 70/100 bedeutet 7–10 mm Eindringtiefe, also ein weiches Bitumen. 30/45 ist härter."
+},
+{
+"nr": 13,
+"kapitel": "Querschnitt & Verkehrsanlagen",
+"frage": "Eine Landesstraße führt nahe an einem Wohngebiet vorbei. Welche Maßnahme trägt hier am wenigsten zur Lärmimmissionsminderung bei?",
+"antworten": [
+"Lärmschutzwand",
+"Lärmschutzwall",
+"Einhausung",
+"Dichte, mehrschichtige Bepflanzung mit Straßenbegleitgrün",
+"Lärmschutzwall-Wand-Kombination"
+],
+"loesung": 4,
+"erklaerung": "Bepflanzung mindert den Schall kaum (wenige dB erst bei sehr breiten, dichten Streifen), wirkt aber psychologisch. Wirksam sind Wände, Wälle, Kombinationen daraus und vor allem Einhausungen."
+},
+{
+"nr": 15,
+"kapitel": "Asphalt, Beton & Pflaster",
+"frage": "Weshalb wird die Gussasphaltdeckschicht beim Einbau mit feinem Splitt abgedeckt?",
+"antworten": [
+"Um die Temperaturbeständigkeit zu erhöhen",
+"Um die Standfestigkeit zu erhöhen",
+"Um die Griffigkeit zu erhöhen",
+"Um die Bildung von Spurrillen zu verhindern",
+"Um zu schnelles Abkühlen zu verhindern"
+],
+"loesung": 3,
+"erklaerung": "Gussasphalt hat eine glatte, bitumenreiche Oberfläche. Der eingestreute und angewalzte Splitt (z. B. 2/5 mm) sorgt für Griffigkeit (Rauheit)."
+}
+]

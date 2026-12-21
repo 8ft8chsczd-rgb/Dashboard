@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "Das Berufsbildungsgesetz unterscheidet zwischen dem Ausbildenden und dem Ausbilder. Welche Aussage über die zwei Begriffe ist richtig?",
+"antworten": [
+"Der Begriff „Ausbildender“ wird für die Person verwendet, welche die Ausbildungsinhalte vermittelt.",
+"Der Ausbildende muss immer eine natürliche Person sein.",
+"Der Ausbildende kann auch eine juristische Person des privaten Rechts sein, z. B. eine AG oder eine GmbH.",
+"Der Begriff „Ausbilder“ wird für den Ausbildungsbetrieb verwendet.",
+"Der Ausbilder kann nur eine juristische Person sein."
+],
+"loesung": 3,
+"erklaerung": "Ausbildender = Vertragspartner des Azubis, also der Betrieb bzw. Unternehmer (auch AG oder GmbH). Ausbilder = die fachlich und persönlich geeignete Person (natürliche Person, AEVO), die die Inhalte vermittelt."
+},
+{
+"nr": 2,
+"kapitel": "Berufsausbildung",
+"frage": "Der 16-jährige Auszubildende Walter R. verursacht unabsichtlich an einer Maschine seines Ausbildungsbetriebs einen Schaden von 600,– EUR. Wie wird der Schaden geregelt?",
+"antworten": [
+"Dem Auszubildenden wird das Geld von der Ausbildungsvergütung in Raten abgezogen.",
+"Da Walter R. erst 16 Jahre alt ist, muss sein Vater für den Schaden aufkommen.",
+"Der Ausbildungsbetrieb muss die Kosten übernehmen.",
+"Die Versicherung von Walter R. übernimmt die Kosten.",
+"Die Kostenregulierung muss zwischen dem Ausbildungsbetrieb und Walter R. ausgehandelt werden."
+],
+"loesung": 3,
+"erklaerung": "Nach den Grundsätzen der Arbeitnehmerhaftung (innerbetrieblicher Schadensausgleich) haftet ein Arbeitnehmer oder Azubi bei leichter Fahrlässigkeit nicht. Den Schaden trägt der Betrieb. Erst bei grober Fahrlässigkeit oder Vorsatz haftet man selbst."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Was gehört zu den Pflichten des Arbeitgebers gegenüber dem Arbeitnehmer?",
+"antworten": [
+"Für ausreichende Verpflegung zu sorgen",
+"Für die Sicherheit aller Sachen zu sorgen, die der Arbeitnehmer in den Betrieb mitbringt",
+"Die Sozialversicherungsbeiträge abzuführen",
+"Im Rahmen der Gleichbehandlungspflicht allen Arbeitnehmern eines Betriebs den gleichen Lohn zu zahlen",
+"Bei Krankheit des Arbeitnehmers den Lohn unbefristet weiterzuzahlen"
+],
+"loesung": 3,
+"erklaerung": "Der Arbeitgeber muss den Gesamtsozialversicherungsbeitrag (Arbeitgeber- und Arbeitnehmeranteil) an die Krankenkasse abführen. Weitere Pflichten sind Lohnzahlung, Fürsorge, Beschäftigung und Zeugnis. Entgeltfortzahlung gibt es für max. 6 Wochen. Gleichbehandlung heißt keine Willkür, aber nicht gleicher Lohn für alle."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage über den gesetzlichen Mindesturlaub ist zutreffend?",
+"antworten": [
+"Der volle Urlaubsanspruch wird erstmalig nach dreimonatigem Bestehen des Arbeitsverhältnisses erworben.",
+"Für Arbeitnehmer über 18 Jahre beträgt der gesetzliche Mindesturlaub 21 Arbeitstage.",
+"Kann der Urlaub aus betrieblichen Gründen nicht genommen werden, verfällt der Anspruch.",
+"Scheidet ein Arbeitnehmer aus einem Arbeitsverhältnis aus, muss eine Urlaubsbescheinigung vom Arbeitgeber ausgestellt werden.",
+"Hat der Arbeitnehmer einen Urlaubsanspruch auf mehr als zwölf Werktage, muss einer der Urlaubsteile mindestens sechs Werktage dauern."
+],
+"loesung": 4,
+"erklaerung": "§ 6 Abs. 2 BUrlG: Beim Ausscheiden muss der Arbeitgeber eine Bescheinigung über den gewährten Urlaub ausstellen, damit kein Doppelanspruch entsteht. Die Wartezeit beträgt 6 Monate, der Mindesturlaub 24 Werktage (= 20 Arbeitstage bei 5-Tage-Woche). Nicht genommener Urlaub wird übertragen. Ein Urlaubsteil muss mindestens 12 Werktage umfassen."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Welche Aussage über die Kündigungsfristen bei der ordentlichen Kündigung ist richtig?",
+"antworten": [
+"Sie sind für alle Arbeitnehmer gleich lang.",
+"Sie können im Arbeitsvertrag beliebig lang vereinbart werden.",
+"Sie sind abhängig von der Dauer der Betriebszugehörigkeit des Arbeitnehmers bei der Kündigung durch den Arbeitgeber.",
+"Sie müssen für beide Vertragsparteien immer gleich lang sein.",
+"Sie sind im Betriebsverfassungsgesetz festgelegt."
+],
+"loesung": 3,
+"erklaerung": "§ 622 BGB: Grundkündigungsfrist 4 Wochen zum 15. oder Monatsende. Kündigt der Arbeitgeber, verlängert sich die Frist mit der Betriebszugehörigkeit (2 Jahre → 1 Monat … 20 Jahre → 7 Monate zum Monatsende). Für den Arbeitnehmer darf die Frist nicht länger sein als für den Arbeitgeber."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über Tarifverträge ist richtig?",
+"antworten": [
+"Tarifverträge können zwischen einem Betriebsrat und einem Arbeitgeberverband abgeschlossen werden.",
+"Tarifverträge zwischen Gewerkschaften und einzelnen Unternehmen sind grundsätzlich verboten.",
+"Tarifverträge können zwischen der Agentur für Arbeit und einem Arbeitgeberverband abgeschlossen werden.",
+"Flächentarifverträge bedürfen der Zustimmung des Bundeswirtschaftsministeriums.",
+"Tarifverträge können zwischen einer Gewerkschaft und einem Arbeitgeberverband abgeschlossen werden."
+],
+"loesung": 5,
+"erklaerung": "Tarifvertragsparteien sind Gewerkschaften auf der einen Seite und Arbeitgeberverbände oder einzelne Arbeitgeber (Haus- bzw. Firmentarifvertrag) auf der anderen Seite. Der Betriebsrat schließt nur Betriebsvereinbarungen ab."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches Ziel verfolgt ein Arbeitgeberverband in Tarifverhandlungen unter anderem?",
+"antworten": [
+"Ausweitung der betrieblichen Mitbestimmung",
+"Verbot von Samstags-, Sonntags- und Feiertagsarbeit",
+"Verbot der Aussperrung",
+"Flexibilisierung der Arbeitszeit",
+"Verkürzung der Arbeitszeit bei vollem Lohnausgleich"
+],
+"loesung": 4,
+"erklaerung": "Arbeitgeber wollen flexible Arbeitszeiten (Arbeitszeitkonten, Schichtmodelle), um auf Auftragsschwankungen reagieren zu können. Mehr Mitbestimmung, Arbeitszeitverkürzung bei vollem Lohnausgleich und ein Aussperrungsverbot sind typische Gewerkschaftsforderungen."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "In welchem Fall können die Arbeitnehmer eines Industriebetriebs auf der Wahl eines Betriebsrats bestehen?",
+"antworten": [
+"Wenn in diesem Betrieb mindestens drei ständige wahlberechtigte Arbeitnehmer beschäftigt sind, die auch wählbar sind.",
+"Nur dann, wenn in dem Betrieb mehr als zehn ständige wahlberechtigte Arbeitnehmer beschäftigt sind, von denen fünf wählbar sind.",
+"Wenn mindestens fünf ständige wahlberechtigte Arbeitnehmer beschäftigt sind, von denen drei wählbar sind.",
+"Nur dann, wenn mehr als 20 ständige wahlberechtigte Arbeitnehmer beschäftigt werden.",
+"Nur dann, wenn mehr als 50 wählbare Arbeitnehmer beschäftigt sind."
+],
+"loesung": 3,
+"erklaerung": "§ 1 BetrVG: In Betrieben mit in der Regel mindestens fünf ständigen wahlberechtigten Arbeitnehmern (ab 16 Jahre), von denen drei wählbar sind, werden Betriebsräte gewählt. Wählbar ist man nach 6 Monaten Betriebszugehörigkeit."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Der Wandel von der Produktions- zur Dienstleistungsgesellschaft verändert auch die Arbeitswelt. Wie kann sich ein Arbeitnehmer am besten auf diese Veränderungen einstellen?",
+"antworten": [
+"Durch Anschaffung eines Kraftfahrzeugs",
+"Durch Bildung von Geldvermögen",
+"Durch lebensbegleitendes Lernen",
+"Durch Eintritt in eine Gewerkschaft",
+"Durch Eintritt in eine politische Partei"
+],
+"loesung": 3,
+"erklaerung": "Lebenslanges (lebensbegleitendes) Lernen, also Fort- und Weiterbildung, hält die eigene Qualifikation aktuell und sichert die Beschäftigungsfähigkeit bei technischem und strukturellem Wandel."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welches Merkmal kennzeichnet die soziale Marktwirtschaft gegenüber der freien Marktwirtschaft?",
+"antworten": [
+"Der Staat greift nicht in den Wirtschaftsprozess ein.",
+"Alle Unternehmen befinden sich im Staatsbesitz.",
+"Alle Preise werden von einer staatlichen Behörde festgelegt.",
+"Der Staat legt Quoten für die Herstellung der Güter und Dienstleistungen fest.",
+"Es existiert ein umfassendes soziales Netz."
+],
+"loesung": 5,
+"erklaerung": "Die soziale Marktwirtschaft verbindet den freien Markt mit sozialem Ausgleich: Sozialversicherung, Kündigungsschutz, Kartellrecht, Mindestlohn, Bürgergeld. Staatsbesitz, Preisfestsetzung und Produktionsquoten gehören zur Zentralverwaltungswirtschaft."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Die gesetzliche Rentenversicherung beruht auf dem Prinzip des Generationenvertrags. Was ist damit gemeint?",
+"antworten": [
+"Aus den Beiträgen der Erwerbstätigen wird die Rente der nicht mehr erwerbstätigen Generation bezahlt.",
+"Aus den Beiträgen der nicht mehr Erwerbstätigen wird später die Rente der erwerbstätigen Generation bezahlt.",
+"Die Generation der Erwerbstätigen finanziert mit ihren Beiträgen die eigene Rente.",
+"Die Generation der Erwerbstätigen betreibt mit ihren Beiträgen zur Rentenversicherung Eigenvorsorge.",
+"Die Beiträge der Erwerbstätigen werden bis zu deren Renteneintritt gespart und daraus die Renten bezahlt."
+],
+"loesung": 1,
+"erklaerung": "Umlageverfahren: Die heutigen Beitragszahler finanzieren die heutigen Renten und erwerben dafür Anspruch auf eine Rente, die später die nächste Generation zahlt. Angespart wird nichts (anders als beim Kapitaldeckungsverfahren)."
+},
+{
+"nr": 12,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Der Europäische Binnenmarkt ist der gemeinsame Wirtschaftsraum der Staaten der Europäischen Union. Welche ist keine „Grundfreiheit“ innerhalb des Binnenmarkts?",
+"antworten": [
+"Freier Personenverkehr",
+"Freier Warenverkehr",
+"Freier Dienstleistungsverkehr",
+"Freier Kapitalverkehr",
+"Freier Datenverkehr"
+],
+"loesung": 5,
+"erklaerung": "Die vier Grundfreiheiten des EU-Binnenmarkts sind freier Waren-, Personen-, Dienstleistungs- und Kapitalverkehr. Daten unterliegen sogar besonderem Schutz (DSGVO)."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Wonach richten sich die Leistungen der gesetzlichen Pflegeversicherung?",
+"antworten": [
+"Nach den gezahlten Beiträgen",
+"Nach dem Familienstand",
+"Nach dem privaten Vermögen",
+"Nach dem Grad der Pflegebedürftigkeit",
+"Nach dem Lebensalter"
+],
+"loesung": 4,
+"erklaerung": "Maßgeblich ist der Pflegegrad (1 bis 5, bis 2016 Pflegestufen), den der Medizinische Dienst feststellt. Davon hängen Pflegegeld, Sachleistungen und Zuschüsse ab."
+},
+{
+"nr": 14,
+"kapitel": "Sozialversicherung",
+"frage": "Wer übernimmt bei Bezug von Arbeitslosengeld I (ALG I) die Beiträge zur Sozialversicherung?",
+"antworten": [
+"Der Arbeitslose",
+"Der bisherige Arbeitgeber",
+"Die Bundesagentur für Arbeit",
+"Das Sozialamt",
+"Die Rentenversicherung"
+],
+"loesung": 3,
+"erklaerung": "Während des ALG-I-Bezugs zahlt die Bundesagentur für Arbeit die Beiträge zur Kranken-, Pflege- und Rentenversicherung. Der Versicherungsschutz bleibt erhalten."
+},
+{
+"nr": 15,
+"kapitel": "Sozialversicherung",
+"frage": "In welchem Fall zahlt die gesetzliche Unfallversicherung?",
+"antworten": [
+"Sportunfall in der Freizeit",
+"Unfall beim Tapezieren der eigenen Wohnung",
+"Verkehrsunfall in der Freizeit",
+"Unfall am Arbeitsplatz",
+"Unfall im Haushalt"
+],
+"loesung": 4,
+"erklaerung": "Die Berufsgenossenschaft zahlt bei Arbeitsunfällen, Wegeunfällen (direkter Weg zur Arbeit und zurück) und Berufskrankheiten. Freizeit und Haushalt sind nicht versichert, dort hilft die Krankenkasse bzw. eine private Unfallversicherung."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie wollen einen Pizza-Lieferservice gründen und müssen sich dabei für eine Rechtsform entscheiden. Welcher der Faktoren hat keinen Einfluss auf die Wahl der Rechtsform?",
+"antworten": [
+"Anzahl der Eigentümer",
+"Mitgliedschaft in der Industrie- und Handelskammer (IHK)",
+"Haftung",
+"Mindestgründungskapital",
+"Gewinnverteilung zwischen den Gesellschaftern"
+],
+"loesung": 2,
+"erklaerung": "Gewerbetreibende sind unabhängig von der Rechtsform Pflichtmitglied der IHK. Für die Wahl der Rechtsform zählen Anzahl der Gründer, Haftung, Kapital, Gewinnverteilung, Geschäftsführung und Steuern."
+},
+{
+"nr": 17,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie gründen einen Pizza-Lieferservice in der Rechtsform der GmbH. Welche Voraussetzung muss dafür erfüllt sein?",
+"antworten": [
+"Sie müssen sich vorher bei einer Krankenkasse anmelden.",
+"Sie müssen einen Mitgesellschafter finden.",
+"Sie müssen das Mindestgründungskapital aufbringen.",
+"Sie müssen vorher einen Aufsichtsrat berufen.",
+"Sie müssen sich vorher beim Finanzamt eine Steuerklasse zuweisen lassen."
+],
+"loesung": 3,
+"erklaerung": "Die GmbH braucht 25.000 € Stammkapital (mind. 12.500 € bei Gründung eingezahlt), einen notariellen Gesellschaftsvertrag und die Eintragung ins Handelsregister. Eine Ein-Personen-GmbH ist zulässig. Einen Aufsichtsrat braucht sie erst ab 500 Arbeitnehmern."
+},
+{
+"nr": 18,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Zur Finanzierung seiner Aufgaben benötigt jeder Staat Geld. Welche der genannten Möglichkeiten hat die Bundesrepublik Deutschland, um sich die erforderlichen Einnahmen zu verschaffen?",
+"antworten": [
+"Große Vermögenswerte enteignen",
+"Geld drucken",
+"Überschüsse aus den Lebensversicherungen der Bürger verwenden",
+"Leistungen der Krankenkassen kürzen",
+"Staatseigentum verkaufen"
+],
+"loesung": 5,
+"erklaerung": "Der Staat kann Staatseigentum (z. B. Unternehmensbeteiligungen, Grundstücke) verkaufen (Privatisierung). Geld druckt nur die Zentralbank. Kürzungen bei den Krankenkassen bringen dem Staat keine Einnahmen, da diese eigenständig finanziert sind."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Ehepaar lässt sich scheiden. Es gibt keinen Ehevertrag. Was gilt für das Vermögen des Ehepaars?",
+"antworten": [
+"Der Ehemann bekommt das gesamte Vermögen.",
+"Die Ehefrau bekommt das gesamte Vermögen.",
+"Das gesamte Vermögen wird zur Hälfte geteilt.",
+"Nur das während der Ehe erwirtschaftete Vermögen wird zur Hälfte geteilt.",
+"Jeder Partner erhält das, was von ihm selbst erwirtschaftet wurde."
+],
+"loesung": 4,
+"erklaerung": "Ohne Ehevertrag gilt die Zugewinngemeinschaft. Was jeder mit in die Ehe gebracht hat, bleibt ihm. Ausgeglichen wird nur der Zugewinn: Wer mehr hinzugewonnen hat, gibt die Hälfte der Differenz ab."
+},
+{
+"nr": 20,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Was ist unter Logistik im Unternehmen zu verstehen?",
+"antworten": [
+"Die Präsentation von Waren im Verkauf",
+"Die Beratung beim Verkauf von Waren",
+"Die Personalplanung und die Einstellung von Personal",
+"Die Abwicklung von Materialflüssen von der Bestellung bis zur Versendung",
+"Die Überwachung der Produktion"
+],
+"loesung": 4,
+"erklaerung": "Logistik plant und steuert Material-, Waren- und Informationsflüsse von der Beschaffung über Lager und Produktion bis zur Auslieferung."
+},
+{
+"nr": 21,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Fall wird der Produktionsfaktor Arbeit teilweise durch den Faktor Kapital ersetzt?",
+"antworten": [
+"Ein Unternehmen erhöht das Betriebskapital zur Schaffung neuer Arbeitsplätze.",
+"Die Bandgeschwindigkeit wird erhöht und bringt ein höheres Produktionsergebnis.",
+"Durch Lohnerhöhung wird für den Produktionsprozess ein höherer Kapitalaufwand erforderlich.",
+"Durch Einführung der Schichtarbeit werden die vorhandenen Produktionsanlagen besser ausgenutzt.",
+"Die Produktion am Fließband wird durch Automation abgelöst."
+],
+"loesung": 5,
+"erklaerung": "Kapital als Produktionsfaktor = Sachkapital (Maschinen, Anlagen, Roboter). Bei der Automatisierung übernehmen Maschinen Tätigkeiten von Menschen. Man spricht von Substitution von Arbeit durch Kapital."
+},
+{
+"nr": 22,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Rechtsgeschäft ist ein einseitiges Rechtsgeschäft?",
+"antworten": [
+"Mobilfunkvertrag",
+"Kaufvertrag",
+"Eheschließung",
+"Berufsausbildungsvertrag",
+"Kündigung"
+],
+"loesung": 5,
+"erklaerung": "Ein einseitiges Rechtsgeschäft braucht nur eine Willenserklärung, z. B. Kündigung oder Testament. Verträge, auch die Eheschließung, sind zwei- bzw. mehrseitige Rechtsgeschäfte mit zwei übereinstimmenden Willenserklärungen."
+},
+{
+"nr": 23,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der 16-jährige Schüler Hans F. kauft einen Laptop im Wert von 1.800 EUR. Welche Aussage über diesen Kaufvertrag ist richtig?",
+"antworten": [
+"Der Kaufvertrag ist rechtsgültig.",
+"Der Kaufvertrag ist nur bei Zustimmung des gesetzlichen Vertreters gültig.",
+"Der Kaufvertrag ist nichtig.",
+"Der Kaufvertrag ruht, bis Hans F. volljährig ist.",
+"Der Kaufvertrag muss schriftlich abgeschlossen werden."
+],
+"loesung": 2,
+"erklaerung": "Mit 16 ist Hans beschränkt geschäftsfähig. Der Vertrag ist schwebend unwirksam und wird erst mit Genehmigung der Eltern wirksam (§ 108 BGB). Der Taschengeldparagraf (§ 110 BGB) greift bei 1.800 € nicht."
+},
+{
+"nr": 24,
+"kapitel": "Verbraucher & Recht",
+"frage": "Sie haben ein neues TV-Gerät auf Raten gekauft. Welche Angabe muss in dem Ratenkreditvertrag nicht enthalten sein?",
+"antworten": [
+"Anzahl der Raten",
+"Effektiver Jahreszins",
+"Widerrufsbelehrung",
+"Vertragsdatum",
+"Familienstand"
+],
+"loesung": 5,
+"erklaerung": "Für Verbraucherkreditverträge sind u. a. Nettodarlehensbetrag, Anzahl, Höhe und Fälligkeit der Raten, effektiver Jahreszins, Gesamtbetrag und Widerrufsbelehrung vorgeschrieben (Art. 247 EGBGB). Der Familienstand gehört nicht dazu."
+},
+{
+"nr": 25,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage zum Überziehungskredit (Dispositionskredit) ist richtig?",
+"antworten": [
+"Er deckt den langfristigen Geldbedarf zur Finanzierung einer Immobilie.",
+"Die Rückzahlung erfolgt durch gleichbleibende Raten.",
+"Der Zinssatz ist fest.",
+"Die Laufzeit ist vertraglich geregelt.",
+"Der Zinssatz ist deutlich höher als bei anderen Bankkrediten."
+],
+"loesung": 5,
+"erklaerung": "Der Dispo ist ein kurzfristiger Kreditrahmen auf dem Girokonto, ohne feste Laufzeit und Raten, mit variablem und meist sehr hohem Zinssatz. Für größere Anschaffungen ist ein Ratenkredit günstiger."
+}
+]

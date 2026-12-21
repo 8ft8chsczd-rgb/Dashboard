@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "Bei einem Auszubildenden findet die Abschlussprüfung vor dem vertraglich vereinbarten Ende des Ausbildungsverhältnisses statt. Zu welchem Zeitpunkt endet das Ausbildungsverhältnis?",
+"antworten": [
+"Mit dem Bestehen der Kenntnisprüfung",
+"Mit dem vertraglich vereinbarten Vertragsende",
+"Mit dem Ablauf des Monats, in dem die Kenntnisprüfung bestanden wurde",
+"Mit der Bekanntgabe durch den Prüfungsausschuss, dass der Azubi die Abschlussprüfung bestanden hat",
+"Mit der Zulassung zur Abschlussprüfung"
+],
+"loesung": 4,
+"erklaerung": "§ 21 Abs. 2 BBiG: Besteht der Auszubildende vor Ablauf der Ausbildungszeit die Abschlussprüfung, endet das Ausbildungsverhältnis mit Bekanntgabe des Ergebnisses durch den Prüfungsausschuss."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Sie erhalten den Entwurf eines Arbeitsvertrags für eine Vollzeitbeschäftigung. Welche Regelung verstößt gegen geltendes Recht?",
+"antworten": [
+"Bei Krankheit ist der Arbeitgeber unverzüglich zu informieren.",
+"Die Probezeit beträgt 6 Monate.",
+"Dieser Vertrag ist unbefristet.",
+"Die Wochenarbeitszeit beträgt 40 Stunden.",
+"Der Jahresurlaub beträgt 20 Werktage."
+],
+"loesung": 5,
+"erklaerung": "Der gesetzliche Mindesturlaub beträgt 24 Werktage (bei 6-Tage-Woche) bzw. 20 Arbeitstage bei 5-Tage-Woche. 20 Werktage unterschreiten das Minimum."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "In einem Betrieb soll der Erholungsurlaub der Beschäftigten geplant werden. Welche Aussage zum Erholungsurlaub ist richtig?",
+"antworten": [
+"Der jeweilige Zeitraum des Erholungsurlaubs wird grundsätzlich in Tarifverträgen geregelt.",
+"Der Erholungsurlaub darf nur nach Rücksprache mit dem Betriebsrat gewährt werden.",
+"Der Arbeitgeber muss die Urlaubswünsche unverändert genehmigen.",
+"Arbeitnehmer können verabredete Urlaubstermine untereinander selbstständig tauschen.",
+"Der Arbeitgeber muss die Wünsche des Arbeitnehmers bei seiner zeitlichen Planung berücksichtigen."
+],
+"loesung": 5,
+"erklaerung": "§ 7 BUrlG: Urlaubswünsche sind zu berücksichtigen, es sei denn, dringende betriebliche Belange oder sozial vorrangige Wünsche anderer stehen entgegen."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsschutz",
+"frage": "Ein Mitarbeiter stürzt auf dem direkten Nachhauseweg vom Betrieb und bricht sich einen Arm. Welches Gericht ist bei Rechtsstreitigkeiten mit der Berufsgenossenschaft zuständig?",
+"antworten": [
+"Amtsgericht",
+"Landgericht",
+"Arbeitsgericht",
+"Verwaltungsgericht",
+"Sozialgericht"
+],
+"loesung": 5,
+"erklaerung": "Wegeunfälle sind durch die gesetzliche Unfallversicherung (BG) versichert; Streitigkeiten in der Sozialversicherung entscheidet das Sozialgericht."
+},
+{
+"nr": 5,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Welche Aussage über die Kündigung eines Arbeitsverhältnisses nach der Probezeit ist richtig?",
+"antworten": [
+"Eine Kündigung kann erst nach einem Jahr Betriebszugehörigkeit erfolgen.",
+"Eine Kündigung ist nur mit Zustimmung der Agentur für Arbeit möglich.",
+"Bei einer ordentlichen Kündigung muss keine Kündigungsfrist beachtet werden.",
+"Eine fristlose Kündigung kann nur vom Arbeitgeber ausgesprochen werden.",
+"Die Frist für eine ordentliche Kündigung beträgt in der Regel mindestens 4 Wochen."
+],
+"loesung": 5,
+"erklaerung": "Grundkündigungsfrist: 4 Wochen zum 15. oder Monatsende (§ 622 BGB). Fristlos aus wichtigem Grund können beide Seiten kündigen."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches Ziel verfolgt ein Arbeitgeberverband?",
+"antworten": [
+"Ausweitung der betrieblichen Mitbestimmung",
+"Verbot von Samstags-, Sonntags- und Feiertagsarbeit",
+"Verbot der Aussperrung",
+"Verbesserung der Wettbewerbsfähigkeit der Mitgliedsbetriebe",
+"Verkürzung der Arbeitszeit bei vollem Lohnausgleich"
+],
+"loesung": 4,
+"erklaerung": "Arbeitgeberverbände vertreten die Interessen ihrer Mitgliedsunternehmen, u. a. in Tarifverhandlungen, mit dem Ziel wettbewerbsfähiger Arbeitskosten."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage zur Mitgliedschaft in einer Gewerkschaft ist richtig?",
+"antworten": [
+"Die Mitgliedschaft ist in einigen Branchen gesetzlich vorgeschrieben.",
+"Die Mitgliedschaft beinhaltet einen kostenlosen Arbeitsrechtsschutz.",
+"Die Mitgliedschaft verpflichtet zur Teilnahme an Aussperrungen.",
+"Die Mitgliedschaft muss jedes Jahr neu erklärt werden.",
+"Die Mitgliedschaft verpflichtet zur Teilnahme an Betriebsratswahlen."
+],
+"loesung": 2,
+"erklaerung": "Gewerkschaftsmitglieder erhalten Rechtsberatung und -schutz in arbeitsrechtlichen Fragen. Die Mitgliedschaft ist freiwillig."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Tarifpartner regeln in einem Tarifvertrag die Bezahlung der Arbeitnehmer für die gesamte Branche eines Tarifgebiets. Wie nennt man diesen Tarifvertrag?",
+"antworten": [
+"Haustarifvertrag",
+"Flächentarifvertrag",
+"Manteltarifvertrag",
+"Einzeltarifvertrag",
+"Betriebsvereinbarung"
+],
+"loesung": 2,
+"erklaerung": "Flächentarifverträge gelten für eine Branche in einer Region; Haus- bzw. Firmentarifverträge für ein einzelnes Unternehmen."
+},
+{
+"nr": 9,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Was versteht man unter beruflicher Flexibilität?",
+"antworten": [
+"Die Eigenschaft, durch kollegiales Verhalten zur Verbesserung des Betriebsklimas beitragen zu können",
+"Die Fähigkeit, sich den wandelnden Anforderungen am Arbeitsplatz anzupassen",
+"Die Bereitschaft zum Lohnverzicht",
+"Die Bereitschaft, sich körperlich fit zu halten",
+"Die Fähigkeit, im Berufsleben sowohl die Interessen der Arbeitgeber wie auch die der Arbeitnehmer vertreten zu können"
+],
+"loesung": 2,
+"erklaerung": "Flexibilität heißt Anpassungsfähigkeit an neue Techniken, Aufgaben und Arbeitsorte, z. B. durch Weiterbildung."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In allen Staaten der Europäischen Union sollen bestimmte Rechte und Grundsätze für alle Bürgerinnen und Bürger gelten. Dazu haben die Mitgliedsstaaten ein Dokument unterzeichnet. Wie heißt dieses Dokument?",
+"antworten": [
+"Bürgerliches Gesetzbuch (BGB)",
+"Förderprogramm Erasmus+",
+"Sozialistische Internationale",
+"Europäische Sozialcharta",
+"Sozialgesetzbuch (SGB)"
+],
+"loesung": 4,
+"erklaerung": "Die Europäische Sozialcharta garantiert soziale Grundrechte wie faire Arbeitsbedingungen, soziale Sicherheit und Schutz der Familie."
+},
+{
+"nr": 11,
+"kapitel": "Arbeitsschutz",
+"frage": "Welche Institution ist gesetzlich beauftragt, Unfallverhütungsvorschriften zu erstellen?",
+"antworten": [
+"Die Gewerbeaufsichtsbehörde",
+"Der Betriebsarzt",
+"Die Berufsgenossenschaft",
+"Der Betriebsrat",
+"Der Technische Überwachungsverein (TÜV)"
+],
+"loesung": 3,
+"erklaerung": "Die Berufsgenossenschaften (Träger der Unfallversicherung) erlassen Unfallverhütungsvorschriften (DGUV-Vorschriften) und überwachen deren Einhaltung."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Wer überweist Ihre Beiträge zur Sozialversicherung an die gesetzliche Krankenversicherung?",
+"antworten": [
+"Sie selbst",
+"Die Agentur für Arbeit",
+"Ihr Arbeitgeber",
+"Das Finanzamt",
+"Ihr Arbeitgeber und Sie"
+],
+"loesung": 3,
+"erklaerung": "Der Arbeitgeber zieht den Arbeitnehmeranteil vom Lohn ab und überweist den Gesamtsozialversicherungsbeitrag an die Krankenkasse."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Wonach richten sich die Leistungen der gesetzlichen Pflegeversicherung?",
+"antworten": [
+"Nach den gezahlten Beiträgen",
+"Nach dem Familienstand",
+"Nach dem privaten Vermögen",
+"Nach dem Grad der Pflegebedürftigkeit",
+"Nach dem Lebensalter"
+],
+"loesung": 4,
+"erklaerung": "Der Medizinische Dienst stuft Pflegebedürftige in Pflegegrade 1 bis 5 ein; davon hängen Pflegegeld und Sachleistungen ab."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Wer darf Steuern erheben?",
+"antworten": [
+"Der Bund und die Finanzämter",
+"Die Länder und alle öffentlich-rechtlichen Körperschaften",
+"Der Bund, die Länder und die Gemeinden",
+"Die Sozialversicherungen und die Gemeinden",
+"Der Bund, die Länder und die Sozialversicherungen"
+],
+"loesung": 3,
+"erklaerung": "Steuerberechtigt sind die Gebietskörperschaften Bund, Länder und Gemeinden (z. B. Gewerbe- und Grundsteuer); Sozialversicherungen erheben Beiträge."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über den Kauf von Aktien ist richtig?",
+"antworten": [
+"Die Geldanlage in Aktien ist mit einem geringen Risiko verbunden.",
+"Mit dem Kauf von Aktien beteiligt man sich an einem Unternehmen.",
+"Der Kurs einer Aktie unterschreitet nie den Nennwert.",
+"Der Aktionär erhält jährlich eine garantierte Dividende.",
+"Der Aktionär haftet mit seinem Privatvermögen für die Schulden der Aktiengesellschaft."
+],
+"loesung": 2,
+"erklaerung": "Aktionäre sind Miteigentümer der AG; sie haften nur mit ihrer Einlage, Dividende und Kurs sind nicht garantiert."
+},
+{
+"nr": 16,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Ehepaar lässt sich scheiden. Es gibt keinen Ehevertrag. Was gilt für das Vermögen des Ehepaars?",
+"antworten": [
+"Der Ehemann bekommt das gesamte Vermögen.",
+"Die Ehefrau bekommt das gesamte Vermögen.",
+"Das gesamte Vermögen wird zur Hälfte geteilt.",
+"Das während der Ehe erwirtschaftete Vermögen wird zur Hälfte geteilt.",
+"Jeder Partner erhält das, was von ihm selbst während der Ehe erwirtschaftet wurde."
+],
+"loesung": 4,
+"erklaerung": "Ohne Ehevertrag gilt die Zugewinngemeinschaft: Bei der Scheidung wird der während der Ehe erzielte Vermögenszuwachs ausgeglichen (Zugewinnausgleich)."
+},
+{
+"nr": 17,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Müller und Schulze sind die Gesellschafter der Bau GmbH. Das Unternehmen ist insolvent und wird abgewickelt. Wie ist die Haftung geregelt?",
+"antworten": [
+"Müller haftet nur mit dem Geschäftsvermögen, Schulze überhaupt nicht.",
+"Die GmbH haftet mit ihrem Geschäftsvermögen.",
+"Müller und Schulze haften auch mit ihren Privatvermögen.",
+"Schulze haftet mit seinem Geschäfts- und Privatvermögen, Müller überhaupt nicht.",
+"Schulze haftet nur mit dem Geschäftsvermögen, Müller überhaupt nicht."
+],
+"loesung": 2,
+"erklaerung": "Die GmbH ist eine juristische Person und haftet nur mit ihrem Gesellschaftsvermögen; die Gesellschafter riskieren nur ihre Einlage."
+},
+{
+"nr": 18,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem der genannten Fälle steigt die Rentabilität eines Unternehmens?",
+"antworten": [
+"Die Wochenarbeitszeit wird bei vollem Lohnausgleich verkürzt.",
+"Die Energie- und Materialkosten sinken.",
+"Maschinen und Fertigungseinrichtungen werden teurer.",
+"Wegen zunehmender Konkurrenz werden die Verkaufspreise gesenkt.",
+"Nach Abschluss eines Tarifvertrags steigen die Löhne und Gehälter."
+],
+"loesung": 2,
+"erklaerung": "Rentabilität = Gewinn : eingesetztes Kapital. Sinkende Kosten erhöhen bei gleichem Kapital den Gewinn."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Was bedeutet der Begriff der Rechtsfähigkeit?",
+"antworten": [
+"Als Anwalt zu arbeiten",
+"Volljährig zu sein",
+"Als Sachverständiger bestellt zu werden",
+"Vor Gericht als Zeuge auszusagen",
+"Träger von Rechten und Pflichten zu sein"
+],
+"loesung": 5,
+"erklaerung": "Rechtsfähig ist jeder Mensch ab Vollendung der Geburt (§ 1 BGB) sowie jede juristische Person."
+},
+{
+"nr": 20,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Für die Lieferung eines Druckers ist vereinbart: „Bei Bezahlung des Rechnungsbetrags von 100 EUR innerhalb von 14 Tagen gewähren wir Ihnen drei Prozent Skonto.“ Welchen Betrag überweisen Sie, wenn Sie Skonto in Anspruch nehmen?",
+"antworten": [
+"30 EUR",
+"97 EUR",
+"99 EUR",
+"100 EUR",
+"103 EUR"
+],
+"loesung": 2,
+"erklaerung": "3 % von 100 EUR = 3 EUR Nachlass → 97 EUR."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Sie kaufen in einem Einkaufszentrum ein Sweatshirt. Nach einer Woche gefällt Ihnen die Farbe nicht mehr. Auf welches Entgegenkommen des Händlers sind Sie bei einem Umtausch angewiesen?",
+"antworten": [
+"Minderung",
+"Kulanz",
+"Garantie",
+"Schadenersatz",
+"Nachbesserung"
+],
+"loesung": 2,
+"erklaerung": "Bei mangelfreier Ware im Laden gibt es kein gesetzliches Umtauschrecht; ein Umtausch ist freiwillige Kulanz des Händlers."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Unternehmensgründer müssen sich für eine Rechtsform entscheiden. Welcher Faktor beeinflusst diese Entscheidung?",
+"antworten": [
+"Haftung",
+"Mitgliedschaft in der IHK",
+"Qualifikation der Arbeitnehmer",
+"Produktionsverfahren",
+"Zusammensetzung des Betriebsrats"
+],
+"loesung": 1,
+"erklaerung": "Kriterien der Rechtsformwahl sind u. a. Haftung, Kapitalbedarf, Geschäftsführung, Steuern und Gründungskosten."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Eine Tischlermeisterin möchte sich selbstständig machen. Sie entscheidet sich, eine gut gehende Tischlerei zu übernehmen, die aus Altersgründen verkauft wird. Welchen Vorteil hat die Übernahme für sie?",
+"antworten": [
+"Die Tischlermeisterin benötigt kein Startkapital.",
+"Die Tischlermeisterin muss keine Beiträge zur Unfallversicherung zahlen.",
+"Die Tischlerei muss keine Gewerbesteuer zahlen.",
+"Die Tischlerei hat in jedem Fall Anspruch auf öffentliche Fördermittel.",
+"Die Tischlerei macht vom Tage der Übernahme an Umsatz."
+],
+"loesung": 5,
+"erklaerung": "Ein eingeführter Betrieb hat Kunden, Aufträge und Personal und erwirtschaftet sofort Umsatz; Kaufpreis, Steuern und Beiträge fallen trotzdem an."
+},
+{
+"nr": 24,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Fall sind variable Kosten genannt?",
+"antworten": [
+"Miete für eine Lagerhalle",
+"Versicherungsprämie",
+"Materialkosten",
+"Leasingrate für den Geschäftswagen",
+"Entgelt des Hausmeisters"
+],
+"loesung": 3,
+"erklaerung": "Variable Kosten ändern sich mit der Produktionsmenge (Material, Energie für die Fertigung); Miete, Versicherung und Leasing sind fix."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Was widerspricht den Grundsätzen der sozialen Marktwirtschaft?",
+"antworten": [
+"Privateigentum an Produktionsmitteln",
+"Staatliche Festsetzung der Preise",
+"Staatliche Prämien für Sparleistungen",
+"Tarifautonomie",
+"Freier Außenhandel"
+],
+"loesung": 2,
+"erklaerung": "In der sozialen Marktwirtschaft bilden sich Preise am Markt; staatliche Preisfestsetzung ist ein Merkmal der Zentralverwaltungswirtschaft."
+}
+]

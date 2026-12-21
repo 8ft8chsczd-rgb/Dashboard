@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem der genannten Fälle gilt das Berufsbildungsgesetz (BBiG)?",
+"antworten": [
+"Herr Müller wird zum Werkzeugmechaniker umgeschult.",
+"Frau Hader studiert nach dem Abitur Wirtschaftswissenschaften.",
+"Frau Fischer besucht die Berufsfachschule, um elektronische Assistentin zu werden.",
+"Herr Meier beginnt den Vorbereitungsdienst für die Polizeilaufbahn.",
+"Frau Meißner besucht einen Spanischkurs an der Volkshochschule."
+],
+"loesung": 1,
+"erklaerung": "Das BBiG regelt die betriebliche Berufsbildung: Berufsausbildungsvorbereitung, Ausbildung, Fortbildung und Umschulung. Hochschulstudium, schulische Ausbildung (Berufsfachschule) und öffentlich-rechtliche Dienstverhältnisse (Beamte) fallen nicht darunter."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage zur Personalakte im Betrieb ist richtig?",
+"antworten": [
+"Eine Personalakte darf nur in Papierform, aber nicht digital geführt werden.",
+"Mitglieder des Betriebsrats dürfen alle Personalakten jederzeit einsehen.",
+"Die Personalakte muss dem Arbeitnehmer nach dem Ende des Arbeitsverhältnisses ausgehändigt werden.",
+"Der Arbeitnehmer hat das Recht, eigene Erklärungen zum Inhalt in die Akte aufnehmen zu lassen.",
+"Die Personalakte darf nur vom Arbeitgeber eingesehen werden."
+],
+"loesung": 4,
+"erklaerung": "Nach § 83 BetrVG darf der Arbeitnehmer seine Personalakte einsehen und eigene Erklärungen beifügen lassen. Ein Betriebsratsmitglied darf er dabei hinzuziehen. Ohne Zustimmung des Arbeitnehmers hat der Betriebsrat aber kein Einsichtsrecht."
+},
+{
+"nr": 3,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Welche Aussage über die fristlose Kündigung ist richtig?",
+"antworten": [
+"Die fristlose Kündigung eines Auszubildenden ist nicht möglich.",
+"Betriebsräten kann nicht fristlos gekündigt werden.",
+"Die fristlose Kündigung leitender Angestellter ist nur mit Zustimmung des Betriebsrats möglich.",
+"Die fristlose Kündigung kann nur innerhalb von zwei Wochen erfolgen, nachdem der Arbeitgeber den Kündigungsgrund erfahren hat.",
+"Die fristlose Kündigung eines Jugend- und Auszubildendenvertreters ist nicht möglich."
+],
+"loesung": 4,
+"erklaerung": "§ 626 Abs. 2 BGB: Die außerordentliche Kündigung muss innerhalb von zwei Wochen ab Kenntnis des wichtigen Grundes erklärt werden. Auszubildende, Betriebsräte und JAV-Mitglieder können aus wichtigem Grund fristlos gekündigt werden, bei Betriebsrat und JAV braucht es die Zustimmung des Betriebsrats."
+},
+{
+"nr": 4,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Zwei Wochen vor Ende seines Arbeitsverhältnisses erkrankt ein Arbeitnehmer und ist sechs Wochen arbeitsunfähig. Wie lange muss der Arbeitgeber das Arbeitsentgelt fortzahlen?",
+"antworten": [
+"Bis zum Ende der Arbeitsunfähigkeit",
+"Zehn Wochen",
+"Sechs Wochen",
+"Bis zum Ende des Arbeitsverhältnisses, also zwei Wochen",
+"Eine Pflicht zur Fortzahlung des Arbeitsentgelts besteht nicht, weil das Arbeitsverhältnis gekündigt ist"
+],
+"loesung": 4,
+"erklaerung": "Die Entgeltfortzahlung (max. 6 Wochen) endet mit dem Arbeitsverhältnis (§ 8 EFZG). Danach zahlt die Krankenkasse Krankengeld. Nur wenn der Arbeitgeber wegen der Krankheit kündigt, muss er trotzdem weiterzahlen."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "In welchem Fall ist die Zuordnung von Streitfall und Gericht korrekt?",
+"antworten": [
+"Das Sozialgericht entscheidet über die Rechtmäßigkeit einer Kündigung wegen Verletzung der Sozialauswahl.",
+"Das Finanzgericht entscheidet bei Streitigkeiten zwischen einem Arbeitnehmer und einem Arbeitgeber über die Höhe des Arbeitsentgelts.",
+"Das Verwaltungsgericht entscheidet über den Streit eines öffentlichen Arbeitgebers mit einem Arbeitnehmer wegen der Verweigerung einer Leistungsprämie.",
+"Das Arbeitsgericht entscheidet über die Rechtmäßigkeit einer Sperre des Arbeitslosengelds I (ALG I).",
+"Das Arbeitsgericht entscheidet bei Streit zwischen Arbeitgeber und Arbeitnehmer wegen der Zahlung von Überstundenzuschlägen."
+],
+"loesung": 5,
+"erklaerung": "Streit aus dem Arbeitsverhältnis (Lohn, Zuschläge, Kündigung) gehört vor das Arbeitsgericht, auch bei öffentlichen Arbeitgebern mit Angestellten. Streit um Leistungen der Sozialversicherung bzw. Arbeitsagentur (z. B. Sperrzeit) gehört vor das Sozialgericht, Steuerstreit vor das Finanzgericht."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Frau Müller tritt in die Gewerkschaft ein. Welcher Vorteil ergibt sich dadurch für sie?",
+"antworten": [
+"Sie erhält ein höheres Gehalt als ihre nicht organisierten Kolleginnen.",
+"Sie hat Anspruch auf gewerkschaftlichen Rechtsschutz bei einem Arbeitsgerichtsverfahren.",
+"Sie darf bei einer Tarifauseinandersetzung nicht ausgesperrt werden.",
+"Sie hat Anspruch auf fünf Tage Bildungsurlaub.",
+"Sie darf an den Bildungsmaßnahmen sämtlicher Gewerkschaften teilnehmen."
+],
+"loesung": 2,
+"erklaerung": "Gewerkschaftsmitglieder bekommen kostenlosen Rechtsschutz vor dem Arbeits- und Sozialgericht und Streikgeld. In der Praxis zahlen Arbeitgeber den Tariflohn meist allen. Aussperren darf der Arbeitgeber auch Mitglieder, und Bildungsurlaub regeln die Landesgesetze."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Was bedeutet der Begriff Tarifautonomie?",
+"antworten": [
+"Das Recht der Arbeitgeber, übertarifliche Löhne zu zahlen",
+"Das Recht der Gewerkschaften, einen Streik auszurufen",
+"Das Recht des Arbeitgebers, den Urlaub zu verweigern",
+"Das Recht der Gewerkschaften, die Rente ab 63 Jahren zu fordern",
+"Das Recht der Tarifvertragsparteien, unabhängig vom Staat Tarifverträge auszuhandeln"
+],
+"loesung": 5,
+"erklaerung": "Tarifautonomie (Art. 9 Abs. 3 GG): Gewerkschaften und Arbeitgeber(verbände) handeln Löhne und Arbeitsbedingungen ohne staatliche Einmischung aus."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über Tarifverträge ist richtig?",
+"antworten": [
+"Tarifverträge können zwischen einem Betriebsrat und einem Arbeitgeberverband abgeschlossen werden.",
+"Tarifverträge zwischen Gewerkschaften und einzelnen Unternehmen sind grundsätzlich verboten.",
+"Tarifverträge können zwischen der Agentur für Arbeit und einem Arbeitgeberverband abgeschlossen werden.",
+"Flächentarifverträge bedürfen der Zustimmung des Bundeswirtschaftsministeriums.",
+"Tarifverträge können zwischen einer Gewerkschaft und einem Arbeitgeberverband abgeschlossen werden."
+],
+"loesung": 5,
+"erklaerung": "Tarifvertragsparteien sind Gewerkschaften auf der einen Seite und Arbeitgeberverbände oder einzelne Arbeitgeber (Haus- bzw. Firmentarifvertrag) auf der anderen Seite. Der Betriebsrat schließt nur Betriebsvereinbarungen ab."
+},
+{
+"nr": 9,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Wovon ist die Anzahl der Mitglieder des Betriebsrats abhängig?",
+"antworten": [
+"Von der Anzahl der wahlberechtigten Arbeitnehmer im Betrieb",
+"Von der Anzahl der gewerkschaftlich organisierten Mitarbeiter im Betrieb",
+"Von der Anzahl der Betriebsstandorte",
+"Von der Anzahl aller Beschäftigten im Unternehmen",
+"Von der Anzahl aller unbefristet Beschäftigten im Betrieb"
+],
+"loesung": 1,
+"erklaerung": "§ 9 BetrVG: Die Größe des Betriebsrats richtet sich nach der Zahl der (in der Regel wahlberechtigten) Arbeitnehmer des Betriebs. Beispiel: 5 bis 20 wahlberechtigte Arbeitnehmer = 1 Betriebsratsmitglied, 21 bis 50 = 3 Mitglieder."
+},
+{
+"nr": 10,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem Fall handelt es sich um eine Maßnahme der beruflichen Fortbildung?",
+"antworten": [
+"Fahrsicherheitstraining für Auszubildende",
+"Lehrgang für Industriemechaniker/-innen zu Normänderungen",
+"CAD-Lehrgang für Auszubildende in einer überbetrieblichen Ausbildungsstätte",
+"Seminar für neu gewählte Betriebsräte",
+"Englischkurs zum Erwerb des mittleren Bildungsabschlusses"
+],
+"loesung": 2,
+"erklaerung": "Berufliche Fortbildung baut auf einem abgeschlossenen Beruf auf: Anpassungsfortbildung (z. B. neue Normen) oder Aufstiegsfortbildung (z. B. Meister, Techniker). Lehrgänge für Azubis gehören zur Ausbildung, ein Schulabschluss ist allgemeine Bildung."
+},
+{
+"nr": 11,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Eine deutsche Brauerei möchte ihre Produkte auch in den Niederlanden anbieten. Darf die Brauerei dies tun?",
+"antworten": [
+"Nein, dies ist aus steuerlichen Gründen nicht möglich.",
+"Ja, sie muss dann aber eine Zweigniederlassung in den Niederlanden eröffnen.",
+"Ja, aber sie muss zuerst eine Genehmigung der IHK beantragen.",
+"Ja, der freie Waren- und Dienstleistungsverkehr in der EU macht das möglich.",
+"Ja, sie muss aber nachweisen, dass sie ausschließlich niederländische Mitarbeiter beschäftigt."
+],
+"loesung": 4,
+"erklaerung": "Im EU-Binnenmarkt gelten vier Grundfreiheiten: freier Warenverkehr, Personenverkehr, Dienstleistungsverkehr und Kapitalverkehr. Waren dürfen ohne Zölle und Genehmigung in andere EU-Staaten verkauft werden."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage über die gesetzliche Rentenversicherung ist richtig?",
+"antworten": [
+"Altersrente kann ohne Rentenminderung vorzeitig in Anspruch genommen werden.",
+"In der gesetzlichen Rentenversicherung gibt es keine allgemeine Wartezeit.",
+"Das Renteneintrittsalter wird stufenweise angehoben.",
+"Die Ausgaben der Rentenversicherung werden allein durch die Beiträge finanziert.",
+"Familienmitglieder sind in der Rentenversicherung beitragsfrei versichert."
+],
+"loesung": 3,
+"erklaerung": "Die Regelaltersgrenze steigt schrittweise von 65 auf 67 Jahre (Jahrgänge ab 1964: 67). Wer früher in Rente geht, hat in der Regel Abschläge (0,3 % je Monat). Die allgemeine Wartezeit beträgt 5 Jahre, und der Bund zahlt einen hohen Zuschuss. Eine Familienversicherung gibt es nur in der Kranken- und Pflegeversicherung."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "In welchem Fall ist die genannte Person in der gesetzlichen Unfallversicherung nicht versichert?",
+"antworten": [
+"Der fünfjährige Klaus fällt im Kindergarten vom Stuhl und bricht sich den Arm.",
+"Die 14-jährige Ilse fällt in der Schule die Treppe herunter und bricht sich ein Bein.",
+"Herr Müller rettet einen Autofahrer aus dem im Straßengraben liegenden Auto und zieht sich dabei erhebliche Schnittverletzungen zu.",
+"Der Polier Herr Schulz stürzt auf der Baustelle und bricht sich den Knöchel.",
+"Frau Maier putzt die Fenster ihrer Wohnung. Dabei fällt sie von der Leiter und bricht sich ein Bein."
+],
+"loesung": 5,
+"erklaerung": "Die gesetzliche Unfallversicherung (Berufsgenossenschaft bzw. Unfallkasse) versichert Arbeitnehmer, Kinder in Kita und Schule, Studierende und Ersthelfer bzw. Lebensretter. Private Hausarbeit in der eigenen Wohnung ist nicht versichert."
+},
+{
+"nr": 14,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Voraussetzung muss ein Arbeitsloser unter anderem erfüllen, um Arbeitslosengeld I (ALG I) zu erhalten?",
+"antworten": [
+"Er muss bedürftig sein.",
+"Er muss das 21. Lebensjahr vollendet haben.",
+"Er darf nicht älter als 63 Jahre sein.",
+"Er darf im letzten Jahr vor der Arbeitslosigkeit monatlich nicht mehr als 3.500,– EUR verdient haben.",
+"Er muss in den letzten zwei Jahren mindestens 12 Monate versicherungspflichtig beschäftigt gewesen sein."
+],
+"loesung": 5,
+"erklaerung": "Die Anwartschaftszeit für ALG I beträgt mindestens 12 Monate versicherungspflichtige Beschäftigung innerhalb der Rahmenfrist. Zur Prüfung 2016 waren das 2 Jahre, seit 2020 sind es 30 Monate. Außerdem muss man sich arbeitslos melden. Bedürftigkeit wird nur beim Bürgergeld geprüft."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Zur Finanzierung seiner Aufgaben benötigt der Staat Geld. Welche der genannten Möglichkeiten hat die Bundesrepublik Deutschland, um sich die erforderlichen Einnahmen zu verschaffen?",
+"antworten": [
+"Große Vermögenswerte enteignen",
+"Geld drucken",
+"Überschüsse aus den Lebensversicherungen der Bürger verwenden",
+"Neuverschuldung senken",
+"Staatseigentum verkaufen"
+],
+"loesung": 5,
+"erklaerung": "Neben Steuern, Gebühren, Beiträgen und Krediten kann der Staat Einnahmen durch den Verkauf von Staatseigentum (Privatisierung) erzielen. Geld druckt nur die unabhängige Zentralbank (EZB). Weniger Neuverschuldung bringt keine Einnahmen."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Was ist unter Logistik im Unternehmen zu verstehen?",
+"antworten": [
+"Die Präsentation von Waren im Verkauf",
+"Die Beratung beim Verkauf von Waren",
+"Die Personalplanung und die Einstellung von Personal",
+"Die Abwicklung von Materialflüssen von der Bestellung bis zur Versendung",
+"Die Überwachung der Produktion"
+],
+"loesung": 4,
+"erklaerung": "Logistik plant und steuert Material-, Waren- und Informationsflüsse von der Beschaffung über Lager und Produktion bis zur Auslieferung."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welcher Auswahlantwort ist der Betrieb dem Wirtschaftsbereich richtig zugeordnet?",
+"antworten": [
+"Großbäckerei → Grundstoffindustrie",
+"Maschinenfabrik → Konsumgüterindustrie",
+"Möbelfabrik → Investitionsgüterindustrie",
+"Salzbergwerk → Urproduktion",
+"Tiefbauunternehmen → Konsumgüterindustrie"
+],
+"loesung": 4,
+"erklaerung": "Urproduktion (primärer Sektor) = Gewinnung von Rohstoffen: Land- und Forstwirtschaft, Fischerei, Bergbau. Maschinenfabriken stellen Investitionsgüter her, Möbel und Backwaren sind Konsumgüter. Ein Tiefbauunternehmen gehört zum Baugewerbe."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem Fall ist die genannte Person Besitzer und Eigentümer zugleich?",
+"antworten": [
+"Eine Auszubildende leiht eine DVD aus.",
+"Ein Landwirt pachtet das Nachbargrundstück.",
+"Ein Unternehmen least für seine Mitarbeiter Pkws.",
+"Ein Unternehmer kauft für seinen Betrieb eine neue Maschine.",
+"Ein Unternehmen mietet eine Produktionshalle."
+],
+"loesung": 4,
+"erklaerung": "Besitzer = tatsächliche Herrschaft über die Sache. Eigentümer = rechtliche Herrschaft. Wer kauft, wird mit der Übergabe Eigentümer und Besitzer. Bei Leihe, Pacht, Leasing und Miete ist man nur Besitzer."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welcher Altersabschnitt umfasst die gesamte Zeit der „beschränkten Geschäftsfähigkeit“?",
+"antworten": [
+"Unter 7 Jahre",
+"Unter 14 Jahre",
+"7 bis unter 14 Jahre",
+"7 bis unter 18 Jahre",
+"14 bis unter 18 Jahre"
+],
+"loesung": 4,
+"erklaerung": "Unter 7 Jahren ist man geschäftsunfähig, von 7 bis unter 18 Jahren beschränkt geschäftsfähig (§ 106 BGB) und ab 18 Jahren voll geschäftsfähig."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Rechtsgeschäft kann eine 17-Jährige ohne Zustimmung ihrer gesetzlichen Vertreter rechtswirksam vornehmen?",
+"antworten": [
+"Ratenkauf einer Stereoanlage",
+"Abschluss eines Mietvertrags",
+"Abschluss eines Berufsausbildungsvertrags",
+"Annahme eines Laptops als Geschenk",
+"Aufnahme eines Darlehens"
+],
+"loesung": 4,
+"erklaerung": "Beschränkt Geschäftsfähige dürfen Geschäfte, die ihnen lediglich einen rechtlichen Vorteil bringen, allein abschließen (§ 107 BGB), z. B. ein Geschenk annehmen. Ratenkauf, Miete, Darlehen und Ausbildungsvertrag brauchen die Zustimmung der Eltern."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Ziel hat die Preisangabenverordnung (PAngV)?",
+"antworten": [
+"Information und Schutz der Verbraucher",
+"Schutz des Anbieters",
+"Senkung der Preise",
+"Stabilität der Preise",
+"Information und Schutz des Lieferanten"
+],
+"loesung": 1,
+"erklaerung": "Die PAngV verpflichtet Anbieter, Endpreise inkl. Umsatzsteuer und Grundpreise (z. B. je kg oder Liter) anzugeben. So können Verbraucher Preise vergleichen und werden geschützt."
+},
+{
+"nr": 22,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Warum fördert der Staat Existenzgründungen?",
+"antworten": [
+"Um den Wettbewerb zu schwächen",
+"Um Arbeitsplätze zu schaffen",
+"Um den Krankenkassen mehr Mitglieder zu verschaffen",
+"Um die Konjunktur zu dämpfen",
+"Um das Kapital in Arbeitnehmerhänden zu vergrößern"
+],
+"loesung": 2,
+"erklaerung": "Neue Unternehmen schaffen Arbeitsplätze, beleben den Wettbewerb und bringen Innovationen. Deshalb gibt es z. B. Gründungszuschuss, KfW-Kredite und Beratung."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Zusammen mit einem Bekannten bringen Sie ein Gründungskapital von 10.000,– EUR auf und wollen damit gemeinsam einen Pizza-Lieferservice gründen und führen. Welche der genannten Rechtsformen kommt infrage?",
+"antworten": [
+"Einzelunternehmen",
+"Gesellschaft bürgerlichen Rechts (GbR)",
+"Kommanditgesellschaft (KG)",
+"Gesellschaft mit beschränkter Haftung (GmbH)",
+"Aktiengesellschaft (AG)"
+],
+"loesung": 2,
+"erklaerung": "Zwei Personen, die gemeinsam führen, und kein Mindestkapital: Das passt zur GbR. Ein Einzelunternehmen hat nur einen Inhaber. In der KG darf der Kommanditist nicht mitführen. Eine GmbH braucht 25.000 € Stammkapital, eine AG 50.000 € Grundkapital."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "In welchem Fall sind fixe Kosten genannt?",
+"antworten": [
+"Energiekosten für die Produktion",
+"Fertigungslöhne",
+"Kosten für den Toner des Druckers",
+"Kosten für Fertigungsmaterial",
+"Flatrate für das Firmenhandy"
+],
+"loesung": 5,
+"erklaerung": "Fixe Kosten bleiben unabhängig von der Produktionsmenge gleich (Miete, Gehälter, Pauschalen wie eine Flatrate). Energie für die Produktion, Fertigungslöhne und Material sind variable Kosten, die mit der Menge steigen."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Aussage über die freie Marktwirtschaft ist richtig?",
+"antworten": [
+"Der Staat bestimmt die Höhe aller Arbeitsentgelte.",
+"Der Staat sorgt für einen freien Wettbewerb.",
+"Der Staat legt Höchstpreise fest.",
+"Der Staat sorgt für kostenlose Krankenbehandlung.",
+"Der Staat erlaubt kein Privateigentum."
+],
+"loesung": 2,
+"erklaerung": "In der freien Marktwirtschaft greift der Staat nicht in Preise und Löhne ein („Nachtwächterstaat“). Er sichert nur den Rahmen: Privateigentum, Vertragsfreiheit und freien Wettbewerb. Festgelegte Preise und Löhne sind Merkmale der Zentralverwaltungswirtschaft."
+}
+]

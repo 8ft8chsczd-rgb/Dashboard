@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Berufsausbildung",
+"frage": "Bei einem Auszubildenden findet die Abschlussprüfung vor dem vertraglich vereinbarten Ende des Ausbildungsverhältnisses statt. Zu welchem Zeitpunkt endet das Ausbildungsverhältnis?",
+"antworten": [
+"Mit dem Bestehen der Kenntnisprüfung",
+"Mit dem vertraglich vereinbarten Vertragsende",
+"Mit dem Ablauf des Monats, in dem die Kenntnisprüfung bestanden wurde",
+"Mit der Bekanntgabe durch den Prüfungsausschuss, dass der Azubi die Abschlussprüfung bestanden hat",
+"Mit der Zulassung zur Abschlussprüfung"
+],
+"loesung": 4,
+"erklaerung": "§ 21 Abs. 2 BBiG: Besteht der Auszubildende vor Ablauf der Ausbildungszeit die Abschlussprüfung, endet das Ausbildungsverhältnis mit Bekanntgabe des Ergebnisses durch den Prüfungsausschuss."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Wo sind die persönlichen Arbeitsbedingungen eines Arbeitnehmers festgelegt?",
+"antworten": [
+"Arbeitsvertrag",
+"Betriebsvereinbarung",
+"Arbeitsgesetz",
+"Betriebsverfassungsgesetz",
+"Arbeitsstättenverordnung"
+],
+"loesung": 1,
+"erklaerung": "Der Arbeitsvertrag regelt die individuellen Bedingungen wie Tätigkeit, Gehalt, Arbeitszeit, Urlaub und Beginn. Betriebsvereinbarungen gelten für alle im Betrieb, Tarifverträge für die ganze Branche, Gesetze für alle Arbeitnehmer. Der Arbeitsvertrag darf von diesen Mindeststandards nur zugunsten des Arbeitnehmers abweichen."
+},
+{
+"nr": 3,
+"kapitel": "Berufsausbildung",
+"frage": "Was versteht man in der Berufsausbildung unter „Dualer Ausbildung“?",
+"antworten": [
+"Ausbildung in zwei Berufen",
+"Zweijährige Fortbildung",
+"Ausbildung in zwei Betrieben",
+"Zweijährige Ausbildung",
+"Ausbildung an den Lernorten Betrieb und Berufsschule"
+],
+"loesung": 5,
+"erklaerung": "„Dual“ heißt zweigleisig: Die Praxis lernt man im Ausbildungsbetrieb (geregelt durch BBiG und Ausbildungsordnung), die Theorie in der Berufsschule (geregelt durch Schulgesetze der Länder und den Rahmenlehrplan). Dazu kommen oft überbetriebliche Lehrgänge."
+},
+{
+"nr": 4,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Wodurch wird ein Arbeitsverhältnis nicht beendet?",
+"antworten": [
+"Durch ordentliche (fristgerechte) Kündigung",
+"Durch außerordentliche (fristlose) Kündigung",
+"Durch Tod des Arbeitnehmers",
+"Durch Verkauf des Betriebs",
+"Durch Zeitablauf bei einem befristeten Arbeitsverhältnis"
+],
+"loesung": 4,
+"erklaerung": "Beim Betriebsübergang (§ 613a BGB) tritt der neue Inhaber mit allen Rechten und Pflichten in die bestehenden Arbeitsverhältnisse ein. Eine Kündigung wegen des Verkaufs ist unwirksam. Arbeitnehmer können dem Übergang allerdings widersprechen."
+},
+{
+"nr": 5,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Wodurch unterscheidet sich ein „qualifiziertes“ Arbeitszeugnis von einem „einfachen“ Arbeitszeugnis?",
+"antworten": [
+"Es enthält nur Angaben über Art und Dauer der Beschäftigung.",
+"Es enthält nur eine besonders ausführliche Beschreibung des Arbeitsgebiets.",
+"Es enthält auch Angaben über Führung und Leistung des Arbeitnehmers.",
+"Es wird nur bei langjähriger Tätigkeit und besonderen Verdiensten ausgestellt.",
+"Es ist ein besonders wahrheitsgetreues Zeugnis."
+],
+"loesung": 3,
+"erklaerung": "Das einfache Zeugnis nennt nur Art und Dauer der Tätigkeit. Das qualifizierte Zeugnis bewertet zusätzlich Leistung und Verhalten (Führung). Der Arbeitnehmer kann es verlangen (§ 109 GewO), und auch Azubis haben Anspruch darauf (§ 16 BBiG). Wahr sein müssen beide Zeugnisse."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Wer vertritt nach dem Betriebsverfassungsgesetz (BetrVG) die Arbeitnehmer innerhalb eines Betriebs?",
+"antworten": [
+"Die für den Betrieb zuständige Einzelgewerkschaft",
+"Die Gewerkschaften, denen die Beschäftigten angehören",
+"Der Betriebsrat",
+"Die Industrie- und Handelskammer (IHK)",
+"Der Deutsche Gewerkschaftsbund (DGB)"
+],
+"loesung": 3,
+"erklaerung": "Der Betriebsrat ist die gewählte Interessenvertretung aller Arbeitnehmer im Betrieb, egal ob sie Gewerkschaftsmitglied sind oder nicht. Gewerkschaften verhandeln überbetrieblich die Tarifverträge."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Ein Produktionsbetrieb plant, 40 Arbeitsplätze durch die Einführung von Fertigungsautomaten zu ersetzen. Es wird ein Sozialplan erstellt. Wer sind die Verhandlungspartner?",
+"antworten": [
+"Arbeitgeber und Agentur für Arbeit",
+"Gewerkschaft und Betriebsrat",
+"Arbeitgeber und Integrationsamt",
+"Arbeitgeber und Betriebsrat",
+"Gewerkschaft und Berufsgenossenschaft"
+],
+"loesung": 4,
+"erklaerung": "Den Sozialplan (Ausgleich wirtschaftlicher Nachteile bei Betriebsänderungen) vereinbaren Arbeitgeber und Betriebsrat (§ 112 BetrVG)."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Wie lange dauert die Amtsperiode eines Jugend- und Auszubildendenvertreters?",
+"antworten": [
+"1 Jahr",
+"2 Jahre",
+"3 Jahre",
+"4 Jahre",
+"5 Jahre"
+],
+"loesung": 2,
+"erklaerung": "Die Jugend- und Auszubildendenvertretung (JAV) wird für zwei Jahre gewählt, regulär zwischen 1. Oktober und 30. November (§ 64 BetrVG). Der Betriebsrat hat dagegen eine Amtszeit von vier Jahren."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "Ein Arbeitnehmer stellt fest, dass in seinem vor 10 Jahren erlernten Beruf immer weniger Facharbeiter benötigt und Berufskollegen arbeitslos werden. Was sollte er tun?",
+"antworten": [
+"Abwarten, weil solche Erscheinungen auch schon in anderen Berufen aufgetreten sind und wieder vergehen",
+"Sich rechtzeitig um eine Tätigkeit als ungelernter Arbeiter bemühen und seinen Beruf aufgeben",
+"Sich so schnell wie möglich in seinem erlernten Beruf selbstständig machen",
+"Ein Angebot zur beruflichen Fortbildung oder Umschulung annehmen",
+"Einen Antrag auf Berufsunfähigkeitsrente stellen"
+],
+"loesung": 4,
+"erklaerung": "Bei Strukturwandel sichert lebenslanges Lernen den Arbeitsplatz. Mit Fortbildung oder Umschulung passt man seine Qualifikation an den Arbeitsmarkt an. Die Agentur für Arbeit kann das fördern (Bildungsgutschein, SGB III)."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Voraussetzung muss ein Mensch erfüllen, damit er Bürger der Europäischen Union (EU) ist?",
+"antworten": [
+"Er muss an einer Wahl zum Europäischen Parlament teilgenommen haben.",
+"Er muss mindestens zehn Jahre im Gebiet der EU gelebt haben.",
+"Er muss einen Eid auf die EU-Verfassung abgelegt haben.",
+"Er muss den Aufnahmetest der EU bestehen.",
+"Er muss die Staatsbürgerschaft eines EU-Staates besitzen."
+],
+"loesung": 5,
+"erklaerung": "Unionsbürger ist automatisch jeder, der die Staatsangehörigkeit eines EU-Mitgliedstaats besitzt (Art. 20 AEUV). Damit hat er z. B. Freizügigkeit, darf sich überall in der EU niederlassen und arbeiten und bei Kommunal- und Europawahlen am Wohnort wählen."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage trifft für die gesetzliche Rentenversicherung zu?",
+"antworten": [
+"Alle Leistungen der Rentenversicherung sind unabhängig von der Dauer der Beitragszahlung.",
+"Altersrente wird nach dem 60. Lebensjahr automatisch gewährt.",
+"Die Höhe der Altersrente richtet sich vor allem nach Dauer und Höhe der Beitragszahlungen.",
+"Kindererziehungszeiten werden nicht angerechnet.",
+"Arbeitnehmer sind grundsätzlich freiwillig versichert."
+],
+"loesung": 3,
+"erklaerung": "Die Rente hängt von den gesammelten Entgeltpunkten ab, also davon, wie lange und wie viel man eingezahlt hat. Kindererziehungszeiten werden angerechnet (bis zu 3 Jahre pro Kind). Rente gibt es nur auf Antrag, die Regelaltersgrenze steigt auf 67. Arbeitnehmer sind pflichtversichert."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Ein Arbeitsloser bezieht Arbeitslosengeld I (ALG I). Welche Aussage über die gesetzliche Krankenversicherung ist richtig?",
+"antworten": [
+"Arbeitslose müssen sich selbst privat versichern.",
+"Der ehemalige Arbeitgeber muss den Beitrag drei Wochen lang weiterzahlen.",
+"Arbeitslose werden automatisch Mitglied einer Betriebskrankenkasse.",
+"Die Bundesagentur für Arbeit zahlt die Beiträge.",
+"Mit Beginn der Arbeitslosigkeit erlischt die Mitgliedschaft in der gesetzlichen Krankenversicherung."
+],
+"loesung": 4,
+"erklaerung": "Bezieher von ALG I bleiben in ihrer Krankenkasse pflichtversichert; die Beiträge trägt die Bundesagentur für Arbeit."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Welchen Zweck soll das Netz der sozialen Sicherung unter anderem erfüllen?",
+"antworten": [
+"Verbesserung des Lebensstandards für Besserverdienende",
+"Verkürzung der Wochen- und der Lebensarbeitszeit",
+"Hilfe bei materieller und sozialer Not",
+"Finanzielle Absicherung aller Lebensrisiken",
+"Bildung von Vermögen in Arbeitnehmerhand"
+],
+"loesung": 3,
+"erklaerung": "Das soziale Netz (Sozialversicherung, Bürgergeld, Wohngeld usw.) soll die Existenz bei Krankheit, Unfall, Arbeitslosigkeit, Pflege, Alter und Not sichern (Sozialstaatsprinzip, Art. 20 GG). Alle Lebensrisiken kann es nicht absichern, daher bleibt Eigenvorsorge wichtig."
+},
+{
+"nr": 14,
+"kapitel": "Sozialversicherung",
+"frage": "Warum wird die private Altersvorsorge immer wichtiger?",
+"antworten": [
+"Der sinkende Beitragssatz der gesetzlichen Rentenversicherung ermöglicht steigende Eigenvorsorge.",
+"Der Bundeszuschuss zur gesetzlichen Rentenversicherung wird gestrichen.",
+"Der günstige Darlehenszins ermöglicht die Kapitalbildung.",
+"Die Beitragszahlungen können zukünftig das jetzige Rentenniveau nicht sichern.",
+"Die sinkenden Ansprüche der Arbeitnehmer erfordern steigende Eigenvorsorge."
+],
+"loesung": 4,
+"erklaerung": "Wegen des demografischen Wandels müssen immer weniger Beitragszahler immer mehr Rentner finanzieren (Umlageverfahren, Generationenvertrag). Das Rentenniveau sinkt deshalb langfristig, und die Lücke muss mit privater und betrieblicher Vorsorge geschlossen werden."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über den Kauf von Aktien ist richtig?",
+"antworten": [
+"Die Geldanlage in Aktien ist mit einem geringen Risiko verbunden.",
+"Mit dem Kauf von Aktien beteiligt man sich an einem Unternehmen.",
+"Der Kurs einer Aktie unterschreitet nie den Nennwert.",
+"Der Aktionär erhält jährlich eine garantierte Dividende.",
+"Der Aktionär haftet mit seinem Privatvermögen für die Schulden der Aktiengesellschaft."
+],
+"loesung": 2,
+"erklaerung": "Aktionäre sind Miteigentümer der AG; sie haften nur mit ihrer Einlage, Dividende und Kurs sind nicht garantiert."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Was ist unter Logistik im Unternehmen zu verstehen?",
+"antworten": [
+"Die Präsentation von Waren im Verkauf",
+"Die Beratung beim Verkauf von Waren",
+"Die Personalplanung und die Einstellung von Personal",
+"Die Abwicklung von Materialflüssen von der Bestellung bis zur Versendung",
+"Die Überwachung der Produktion"
+],
+"loesung": 4,
+"erklaerung": "Logistik plant und steuert Material-, Waren- und Informationsflüsse von der Beschaffung über Lager und Produktion bis zur Auslieferung."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In einem Preis-Mengen-Diagramm für den Markt für Werkzeugmaschinen schneiden sich die Angebots- und die Nachfragekurve. Welche Aussage über den Schnittpunkt der beiden Kurven ist richtig?",
+"antworten": [
+"Die Nachfrage ist größer als das Angebot.",
+"Das Angebot ist größer als die Nachfrage.",
+"Angebot und Nachfrage sind ausgeglichen.",
+"Preis und Menge sind gleich.",
+"Je mehr nachgefragt wird, desto höher ist der Preis."
+],
+"loesung": 3,
+"erklaerung": "Im Schnittpunkt liegt das Marktgleichgewicht: Zum Gleichgewichtspreis ist die angebotene gleich der nachgefragten Menge, der Markt wird geräumt."
+},
+{
+"nr": 18,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Aussage zum Thema Bedürfnisse ist richtig?",
+"antworten": [
+"Werbung kann die Bedürfnisse des Menschen nicht beeinflussen.",
+"Bedürfnisse werden nur durch Sachgüter befriedigt.",
+"Eine Urlaubsreise ist ein Existenzbedürfnis.",
+"Nahrung ist für alle Menschen ein Existenzbedürfnis.",
+"Landesverteidigung ist ein Individualbedürfnis."
+],
+"loesung": 4,
+"erklaerung": "Existenzbedürfnisse (Grundbedürfnisse) sichern das Überleben: Nahrung, Kleidung, Wohnung. Eine Urlaubsreise ist ein Luxus- bzw. Kulturbedürfnis, Landesverteidigung ein Kollektivbedürfnis. Bedürfnisse werden auch durch Dienstleistungen befriedigt und von Werbung beeinflusst."
+},
+{
+"nr": 19,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Durch einen neuen Entgelttarifvertrag erhöht sich das Nettoarbeitsentgelt um 3,0 Prozent. Die Preissteigerungsrate der Volkswirtschaft beträgt 2,0 Prozent. Welche Auswirkungen hat das auf den Reallohn?",
+"antworten": [
+"Der Reallohn sinkt um 1,0 Prozent.",
+"Der Reallohn bleibt gleich.",
+"Der Reallohn steigt um 1,0 Prozent.",
+"Der Reallohn steigt um 3,0 Prozent.",
+"Der Reallohn steigt um 5,0 Prozent."
+],
+"loesung": 3,
+"erklaerung": "Der Reallohn gibt die Kaufkraft des Lohns an: Nominallohnsteigerung minus Preissteigerung = 3,0 % − 2,0 % ≈ 1,0 %."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "In welchem der genannten Fälle ist ein einseitiges Rechtsgeschäft genannt?",
+"antworten": [
+"Kauf eines Fahrrads",
+"Anmietung einer Wohnung",
+"Kündigung eines Arbeitsvertrags",
+"Abschluss eines Arbeitsvertrags",
+"Leasing eines Fahrzeugs"
+],
+"loesung": 3,
+"erklaerung": "Ein einseitiges Rechtsgeschäft braucht nur die Willenserklärung einer Person, z. B. Kündigung, Testament oder Anfechtung. Die Kündigung muss dem anderen nur zugehen, er muss nicht zustimmen. Kauf, Miete, Leasing und Arbeitsvertrag sind Verträge, also zweiseitige Rechtsgeschäfte."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welche Regelung gilt für Käufe im Internet?",
+"antworten": [
+"Es besteht ein Widerrufsrecht innerhalb von 24 Stunden.",
+"Es besteht ein Widerrufsrecht innerhalb von 7 Tagen.",
+"Es besteht ein Widerrufsrecht innerhalb von 14 Tagen.",
+"Es besteht ein Widerrufsrecht innerhalb von 21 Tagen.",
+"Es besteht ein Widerrufsrecht innerhalb von 28 Tagen."
+],
+"loesung": 3,
+"erklaerung": "Bei Fernabsatzverträgen (Internet, Telefon, Katalog) haben Verbraucher ein 14-tägiges Widerrufsrecht ohne Angabe von Gründen (§§ 312g, 355 BGB). Die Frist beginnt bei Waren mit dem Erhalt. Fehlt die Belehrung, verlängert sie sich auf bis zu 12 Monate und 14 Tage."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Ein Existenzgründer muss verschiedene Fragen klären. Welche der fünf Fragen gehört dazu?",
+"antworten": [
+"Welche Krankenkasse sollen die Mitarbeiter wählen?",
+"Wo soll der Sitz des Unternehmens sein?",
+"In welcher Kammer soll das Unternehmen Mitglied werden?",
+"Soll das Unternehmen in den Deutschen Gewerkschaftsbund (DGB) eintreten?",
+"Welche Steuern sollen bezahlt werden?"
+],
+"loesung": 2,
+"erklaerung": "Die Standortwahl ist eine zentrale Gründungsentscheidung. Krankenkassen wählen die Mitarbeiter selbst, die Kammerzugehörigkeit (IHK/HWK) und die Steuern ergeben sich aus dem Gesetz. Der DGB ist ein Dachverband der Gewerkschaften, also der Arbeitnehmer."
+},
+{
+"nr": 23,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Warum fördert der Staat Existenzgründungen?",
+"antworten": [
+"Er möchte den Wettbewerb schwächen.",
+"Er möchte Arbeitsplätze schaffen.",
+"Er möchte den Krankenkassen mehr Mitglieder verschaffen.",
+"Er möchte die Konjunktur dämpfen.",
+"Er möchte das Kapital in Arbeitnehmerhänden vergrößern."
+],
+"loesung": 2,
+"erklaerung": "Neue Unternehmen schaffen Arbeitsplätze, Innovation und Wettbewerb."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Für eine Existenzgründung benötigt man in der Regel Eigenkapital. Was gehört nicht zum Eigenkapital?",
+"antworten": [
+"Eigenleistung",
+"Erbschaft",
+"Sparguthaben",
+"Überziehungskredit",
+"Schenkung der Eltern"
+],
+"loesung": 4,
+"erklaerung": "Eigenkapital sind Mittel, die dem Gründer selbst gehören (Erspartes, Erbschaft, Schenkung, Eigenleistung). Ein Kredit ist geliehenes Geld, also Fremdkapital."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Manche deutsche Automobilunternehmen errichten Betriebsstätten im Ausland. Welcher der genannten Gründe spricht dafür?",
+"antworten": [
+"Niedrige Produktivität der Arbeitnehmer am neuen Standort",
+"Strenge Umweltauflagen am neuen Standort",
+"Marodes Verkehrssystem am neuen Standort",
+"Nähe zu den Märkten am neuen Standort",
+"Hohes Steuerniveau am neuen Standort"
+],
+"loesung": 4,
+"erklaerung": "Wer dort produziert, wo die Kunden sitzen (z. B. in China oder den USA), spart Transportkosten und Zölle, kennt den Markt besser und umgeht Handelsbarrieren. Das ist ein absatzorientierter Standortfaktor. Die anderen Antworten sprechen gegen einen Standort."
+}
+]

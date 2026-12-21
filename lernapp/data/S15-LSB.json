@@ -1,0 +1,114 @@
+[
+{
+"nr": 1,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Der Zugang zu einer Terrasse wird über zwei barrierefreie Rampen ermöglicht. Welche Aussage ist falsch?",
+"antworten": [
+"Die Rampe benötigt nach maximal 6,00 m ein Zwischenpodest.",
+"Die Rampe hat eine Mindestneigung von 6 %.",
+"Das Zwischenpodest hat eine Länge von ≥ 1,50 m.",
+"Die Radabweiser sind zu beiden Seiten der Rampe anzubringen.",
+"Die Bewegungsräume vor und nach der Rampe haben eine Länge von ≥ 1,50 m."
+],
+"loesung": 2,
+"erklaerung": "Nach DIN 18040 dürfen barrierefreie Rampen höchstens 6 % geneigt sein (keine Mindestneigung) und keine Querneigung haben. Nach max. 6,00 m kommt ein Zwischenpodest (≥ 1,50 m). Dazu gehören beidseitig Handläufe und 10 cm hohe Radabweiser sowie Bewegungsflächen 1,50 × 1,50 m am Anfang und Ende."
+},
+{
+"nr": 2,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Ein Landschaftsarchitekt führt für ein Projekt die öffentliche Ausschreibung durch. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Die abgegebenen Angebote werden sofort nach dem Eingang im Büro geöffnet und geprüft.",
+"Für die Ausschreibungsunterlagen ist eine Schutzgebühr zu bezahlen.",
+"Verspätet eingegangene Angebote können unter Angabe von plausiblen Gründen noch berücksichtigt werden.",
+"Angebotsunterlagen können, um Manipulationen zu verhindern, nur persönlich von benannten Firmenmitgliedern abgegeben werden.",
+"Ausschreibungsunterlagen werden grundsätzlich nur an bekannte Firmen abgegeben."
+],
+"loesung": 2,
+"erklaerung": "Bei der öffentlichen Ausschreibung kann sich jedes Unternehmen beteiligen. Angebote bleiben bis zum Eröffnungstermin verschlossen, verspätete werden ausgeschlossen. Zum Prüfungszeitpunkt (2015) wurde für Papierunterlagen eine Schutzgebühr erhoben. Heute sind die Unterlagen meist kostenlos online abrufbar (eVergabe)."
+},
+{
+"nr": 3,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Welche Aussage zu den Natursteinverbänden ist falsch?",
+"antworten": [
+"Es dürfen nirgends mehr als drei Fugen zusammenstoßen.",
+"Es dürfen keine Stoßfugen durch mehr als zwei Schichten verlaufen.",
+"Die Überdeckung der Stoßfugen muss beim Schichtenmauerwerk mindestens 10 cm betragen.",
+"An den Ecken sind möglichst kleine Steine einzubauen.",
+"Läufer- und Binderschichten müssen sich abwechseln."
+],
+"loesung": 4,
+"erklaerung": "An Ecken und Enden kommen die größten, lagerhaften Steine hin (Eckverband), weil dort die Mauer am stärksten beansprucht wird. Weitere Verbandsregeln: max. drei Fugen an einem Punkt, Stoßfugen nicht über mehr als zwei Schichten, Überbindemaß ≥ 10 cm, Binder einbauen."
+},
+{
+"nr": 6,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für die zu erstellenden Betonbauteile der Treppen wird Beton mit folgender Bezeichnung angeliefert: C12/15, F1, X0. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Der Beton hat eine Würfeldruckfestigkeit von 12 N/mm².",
+"Der Beton hat ein Ausbreitmaß von 500 mm.",
+"Der Beton ist plastisch.",
+"Der Beton erreicht nach 15 Tagen die Normfestigkeit.",
+"Der Beton kann für Fundamente ohne Bewehrung verwendet werden."
+],
+"loesung": 5,
+"erklaerung": "X0 = kein Korrosions- oder Angriffsrisiko, also nur für unbewehrten Beton. C12/15: 12 N/mm² Zylinder-, 15 N/mm² Würfeldruckfestigkeit (nach 28 Tagen). F1 = steif, Ausbreitmaß ≤ 340 mm."
+},
+{
+"nr": 7,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Materialbeschreibung für Pflasterbeläge trifft zu?",
+"antworten": [
+"Porphyr ist ein Ablagerungsgestein.",
+"Klinker ist bis zur Sinterung gebrannter Ton.",
+"Dränbetonsteine haben Öffnungen, die das Wasser vertikal ableiten.",
+"Rasengitterplatten haben einen Hohlraumanteil von ≤ 5 %.",
+"Die Farbgebung der Betonsteine erfolgt durch Zugabe von wasserunlöslichen Abtönfarben."
+],
+"loesung": 2,
+"erklaerung": "Pflasterklinker wird bei ca. 1.100–1.300 °C bis zur Sinterung gebrannt. Er ist dicht, hart und frostbeständig. Porphyr ist ein Erstarrungsgestein. Dränbetonsteine sind durch ihr haufwerksporiges Gefüge durchlässig. Rasengitter haben ca. 25–40 % Öffnungsanteil. Betonsteine werden mit Pigmenten (Eisenoxid) eingefärbt."
+},
+{
+"nr": 8,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Bei der Erstellung eines Vermessungsrisses für Außenanlagen wurde ein Baulaser (Rotationslaser) eingesetzt. Für welche der nachfolgend genannten Arbeiten kann er nicht verwendet werden?",
+"antworten": [
+"Ebenheitsmessung von Parkständen",
+"Höhenübertragung auf dem Gelände",
+"Setzen von Hochbordsteinen",
+"Verlegen von Treppenstufen",
+"Längenbestimmung von Kanalleitungen"
+],
+"loesung": 5,
+"erklaerung": "Der Rotationslaser erzeugt eine waagerechte oder geneigte Bezugsebene. Damit kann man Höhen übertragen, nach Höhe und Gefälle setzen und Ebenheit prüfen. Längen misst er nicht, dafür braucht man Bandmaß, Tachymeter oder GNSS."
+},
+{
+"nr": 11,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Was versteht man unter konstruktivem Holzschutz?",
+"antworten": [
+"Schutz durch bauliche Maßnahmen",
+"Schutz durch chemische Holzschutzmittel",
+"Oberflächenschutz durch Streichen der Holzoberfläche",
+"Tiefenschutz durch eine Kesselschutztränkung",
+"Randschutz durch eine vollständige Diffusionstränkung"
+],
+"loesung": 1,
+"erklaerung": "Konstruktiver (baulicher) Holzschutz hält Holz durch die Bauweise trocken: Abstand zum Boden (Pfostenschuh), Dachüberstand, Abdeckungen, abgeschrägte Hirnholzflächen, gute Belüftung. Anstriche und Tränkungen sind chemischer Holzschutz."
+},
+{
+"nr": 14,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Aussage zu Böden ist falsch?",
+"antworten": [
+"Für vegetationstechnische Zwecke muss Boden hohlraumreich und locker sein.",
+"Oberboden eignet sich aufgrund seiner guten Verdichtbarkeit hervorragend als Baugrund.",
+"Oberboden enthält organische Substanzen.",
+"Oberboden ist in der Regel in ca. 0,20 m Dicke vorhanden.",
+"Oberboden wird abseits vom Baubetrieb gelagert."
+],
+"loesung": 2,
+"erklaerung": "Oberboden (Mutterboden) ist wegen seines Humusanteils kaum verdichtbar, setzungsempfindlich und deshalb kein Baugrund. Er wird zu Baubeginn abgeschoben, in Mieten (max. ca. 2 m hoch) gelagert und später wieder für Vegetationsflächen eingebaut (§ 202 BauGB, DIN 18915)."
+}
+]

@@ -1,0 +1,170 @@
+[
+{
+"nr": 1,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Wie setzt sich der Trockenwetterabfluss einer Ortsentwässerung zusammen?",
+"antworten": [
+"Häusliches Schmutzwasser und Fremdwasser",
+"Häusliches Schmutzwasser und gewerbliches Schmutzwasser",
+"Häusliches und gewerbliches Schmutzwasser und Fremdwasser",
+"Häusliches und gewerbliches Schmutzwasser, Fremdwasser und Regenwasser",
+"Häusliches Schmutzwasser und Regenwasser"
+],
+"loesung": 3,
+"erklaerung": "Der Trockenwetterabfluss Qt fließt auch ohne Regen. Er besteht aus häuslichem Schmutzwasser Qh, gewerblichem bzw. industriellem Schmutzwasser Qg und Fremdwasser Qf, also eindringendem Grund- oder Drainagewasser: Qt = Qh + Qg + Qf. Regenwasser gehört zum Regenwetterabfluss."
+},
+{
+"nr": 2,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Aussage über den Einbau der Rohrleitungen ist richtig?",
+"antworten": [
+"Nach dem Einbau der Rohre wird die Rohrbettung hergestellt.",
+"Nachträglich herzustellende Anschlussöffnungen im Betonrohr werden mit Hammer und Meißel sorgfältig hergestellt.",
+"Das Verfüllen der Leitungszone erfolgt lagenweise aus verdichtungsfähigem Material.",
+"Schwere Verdichtungsgeräte können bereits ab 0,20 m über dem Rohrscheitel eingesetzt werden.",
+"Die Verdichtungskontrolle der Leitungszone erfolgt zusammen mit der Verdichtungskontrolle des Straßenoberbaus."
+],
+"loesung": 3,
+"erklaerung": "Nach DIN EN 1610 wird die Leitungszone lagenweise mit verdichtungsfähigem Material verfüllt und auf beiden Seiten gleichmäßig verdichtet. Die Bettung muss vor dem Verlegen fertig sein. Anschlussöffnungen werden gebohrt (Kernbohrung), nicht gestemmt. Schwere Verdichtungsgeräte sind erst ab etwa 1 m Überdeckung erlaubt."
+},
+{
+"nr": 3,
+"kapitel": "Abwasserbehandlung",
+"frage": "In einer Kläranlage werden die Reinigungsverfahren üblicherweise in mechanische, biologische und chemische Verfahren eingeteilt. Welche Aussage ist richtig?",
+"antworten": [
+"Mechanische Verfahren bilden die zweite Reinigungsstufe nach den biologischen Verfahren.",
+"In den mechanischen Verfahren werden abbaubare organische Abwasserbestandteile möglichst bis zu den anorganischen Endprodukten abgebaut.",
+"Im biologischen Verfahren werden die fäulnisfähigen Kohlenstoffverbindungen möglichst vollständig aus dem Abwasser entfernt.",
+"Im biologischen Verfahren werden durch Fällung oder Flockung ohne Beteiligung von Mikroorganismen Industrieabwässer gereinigt.",
+"Im chemischen Verfahren werden unter Beteiligung von Mikroorganismen chemische Reaktionen wie Oxidationen und Fällungen hervorgerufen."
+],
+"loesung": 3,
+"erklaerung": "Reihenfolge: mechanisch (Rechen, Sandfang, Vorklärung) → biologisch (Mikroorganismen bauen Kohlenstoffverbindungen ab) → chemisch (Fällung, z. B. von Phosphat, ohne Mikroorganismen). Abgebaut wird also in der biologischen Stufe."
+},
+{
+"nr": 4,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Im Lageplan einer Ortsentwässerung steht in einem Kreis im Einzugsgebiet zwischen zwei Schächten die Angabe „62 | 0,38 | 0,52“. Welche Bedeutung haben die drei Zahlen?",
+"antworten": [
+"Gebietsnummer 62, 52 m² Flächenanteil, 38 % Geländeneigung",
+"Gebietsnummer 62, Abflussbeiwert 52 %, 0,38 ha Flächenanteil",
+"Gebietsnummer 52, 62 m² Flächenanteil, 38 min Abflusszeit",
+"Gebietsnummer 52, 62 l/(s·ha) Niederschlag, Zeitbeiwert 0,38",
+"Gebietsnummer 38, 0,52 l/s maximales Abflussvolumen, 62 min Abflusszeit"
+],
+"loesung": 2,
+"erklaerung": "Im Entwässerungslageplan wird jede Teilfläche im Kreis gekennzeichnet: oben die Gebietsnummer, darunter die Fläche in ha und der Abflussbeiwert ψ. Daraus ergibt sich der Regenabfluss Qr = r · ψ · A, hier mit 0,38 ha und ψ = 0,52."
+},
+{
+"nr": 5,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zum Begriff betriebliche Rauigkeit kb bei Abwasserleitungen ist richtig?",
+"antworten": [
+"Die betriebliche Rauigkeit kb ist eine Kenngröße, die nur bei der Herstellung der Rohre in Bezug auf den gewählten Rohrwerkstoff von Bedeutung ist.",
+"Strömungsverluste werden über die betriebliche Rauigkeit kb verhindert.",
+"Die betriebliche Rauigkeit kb ist ein pauschales Maß, das die anfallenden Strömungswiderstände oder -verluste und die rohrwerkstoffspezifischen Widerstände erfasst.",
+"Die hydraulisch wirksame Wandrauigkeit steht in keinem Zusammenhang zur betrieblichen Rauigkeit.",
+"Die betriebliche Rauigkeit ist eine Kenngröße für die Abflussgeschwindigkeit und -menge in den Kanälen."
+],
+"loesung": 3,
+"erklaerung": "Die betriebliche Rauigkeit kb (z. B. 0,25 mm, 0,75 mm oder 1,5 mm nach DWA-A 110) fasst die Wandrauigkeit des Rohrs und alle zusätzlichen Verluste durch Schächte, Zuläufe, Lageabweichungen und Ablagerungen zusammen. Mit ihr liest man in den Prandtl-Colebrook-Tabellen Abflussvermögen und Geschwindigkeit ab."
+},
+{
+"nr": 7,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "In einem Schmutzwasserkanal werden Steinzeugrohre (Stz) verlegt. Welche Aussage trifft auf diesen Rohrwerkstoff nicht zu?",
+"antworten": [
+"Der Rohrwerkstoff hat eine hohe Abriebfestigkeit.",
+"Der Rohrwerkstoff hat eine geringe chemische Widerstandsfähigkeit.",
+"Der Rohrwerkstoff hat eine geringe Wandrauigkeit.",
+"Der Rohrwerkstoff ist innen und in der Regel auch außen glasiert.",
+"Der Rohrwerkstoff besteht aus bis zur Sinterung gebranntem Ton."
+],
+"loesung": 2,
+"erklaerung": "Steinzeug wird aus Ton bis zur Sinterung gebrannt und glasiert. Es ist hart, abriebfest, glatt und gegen fast alle Chemikalien im Abwasser beständig (pH 0–14). Deshalb wird es gerade für aggressives Schmutzwasser gern verwendet."
+},
+{
+"nr": 8,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welche Aussage zu Druckrohrleitungen ist richtig?",
+"antworten": [
+"Druckrohrleitungen nutzen generell das natürliche Gefälle aus und benötigen daher zum Betrieb keine externe Energie.",
+"Druckrohrleitungen benötigen einen geringeren Durchmesser zur Durchleitung des gleichen Volumenstroms als Freispiegelleitungen, da der gesamte Querschnitt genutzt wird.",
+"Druckrohrleitungen werden ohne vorherige Druckprobe in Betrieb genommen. Die Dichtigkeit wird über das Material nachgewiesen.",
+"Als Druckrohrleitung bezeichnet man eine Rohrleitung, in der atmosphärischer Druck herrscht.",
+"Die Entnahme von Trinkwasser aus einem Druckrohrleitungsnetz erfolgt grundsätzlich im Vakuumverfahren."
+],
+"loesung": 2,
+"erklaerung": "In der Druckleitung ist der Querschnitt voll gefüllt und das Wasser wird mit Pumpendruck befördert, auch bergauf. Dadurch reicht ein kleinerer Durchmesser als bei der teilgefüllten Freispiegelleitung, in der atmosphärischer Druck herrscht. Vor der Inbetriebnahme ist eine Druckprüfung vorgeschrieben."
+},
+{
+"nr": 9,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage trifft auf eine Überlaufquelle zu?",
+"antworten": [
+"Die Grundwassersohle eines Grundwasserleiters tritt an die freie Oberfläche.",
+"Das Grundwasser wird aufgestaut und tritt dadurch zutage.",
+"Das Grundwasser liegt unterhalb einer undurchlässigen Deckschicht unter Spannung. Wird die Deckschicht durchbrochen, tritt es an die Oberfläche.",
+"Gespanntes Grundwasser tritt an einer Verwerfungszone aus.",
+"Oberflächenwasser versickert als Bachwasser und kommt weiter unterhalb wieder an die Oberfläche."
+],
+"loesung": 2,
+"erklaerung": "Bei der Überlaufquelle staut eine undurchlässige Schicht das Grundwasser wie eine Schüssel auf, bis es überläuft. Schichtquelle: Sohle tritt zutage; artesische Quelle: gespanntes Wasser."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "An welchen Stellen im Wasserversorgungsnetz muss kein Formstück angeordnet werden?",
+"antworten": [
+"Bei Leitungsabzweigen",
+"Bei Dimensionsänderungen",
+"Bei Leitungsanschlüssen",
+"Bei Richtungsänderungen",
+"Bei gleichbleibender Neigung"
+],
+"loesung": 5,
+"erklaerung": "Formstücke (z. B. T-Stücke, Reduzierstücke, Bögen, Anschlussstücke) braucht man überall dort, wo sich Richtung, Durchmesser oder Leitungsführung ändert. Bei gerader Leitung mit gleicher Neigung reichen normale Rohre mit Muffen."
+},
+{
+"nr": 11,
+"kapitel": "Wasserversorgung",
+"frage": "Welchen Geltungsbereich umfasst die Trinkwasserverordnung?",
+"antworten": [
+"Die Trinkwasserverordnung ist für den Bereich der Trinkwassergewinnung anzuwenden. Sie gilt also nur bis zur Einspeisung des Trinkwassers in das Versorgungsnetz.",
+"Die Trinkwasserverordnung ist für den Bereich von der Trinkwassergewinnung bis zur Anbohrschelle am Hausanschluss gültig.",
+"Die Trinkwasserverordnung ist für den Bereich von der Trinkwassergewinnung bis zur Hauptabsperreinrichtung auf dem Kundengrundstück anzuwenden.",
+"Die Trinkwasserverordnung ist für den Bereich von der Trinkwassergewinnung bis zu den Entnahmestellen im Haus anzuwenden.",
+"Die Trinkwasserverordnung ist für den Bereich von der Ventilanbohrstelle bis zur Entnahmestelle anzuwenden."
+],
+"loesung": 4,
+"erklaerung": "Die TrinkwV gilt vom Wasserwerk bis zum Wasserhahn: Die Grenzwerte müssen an der Entnahmestelle (Zapfstelle) im Haus eingehalten werden. Deshalb ist auch der Hausinhaber für seine Trinkwasser-Installation verantwortlich, z. B. bei Legionellen."
+},
+{
+"nr": 13,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Berechnen Sie den erforderlichen Durchmesser d (in mm) der Pumpendruckleitung für eine Gemeinde mit 5300 Einwohnern bei einer Betriebszeit von 15 h und einer Fließgeschwindigkeit von v = 0,80 m/s. Hinweis: Wasserbedarf 125 l/(E·d)",
+"antworten": [
+"d = 140 mm",
+"d = 215 mm",
+"d = 345 mm",
+"d = 482 mm",
+"d = 556 mm"
+],
+"loesung": 1,
+"erklaerung": "Tagesbedarf: 5300 E · 125 l/(E·d) = 662,5 m³/d. Bei 15 h Pumpzeit: Q = 662,5 m³ / (15 · 3600 s) = 0,01227 m³/s. Querschnitt: A = Q / v = 0,01227 / 0,80 = 0,01534 m². Durchmesser: d = √(4 · A / π) = √(4 · 0,01534 / 3,1416) = 0,140 m, also 140 mm."
+},
+{
+"nr": 15,
+"kapitel": "Wasserversorgung",
+"frage": "Von einem Bohrbrunnen soll Wasser in einen Hochbehälter gefördert werden. Als Verluste können 8,9 m/km angenommen werden. Berechnen Sie die manometrische Förderhöhe h (in m).\n– Entfernung Luftlinie: 1760 m\n– Höhe Bohrbrunnen: 342 m ü. NHN\n– Höhe Hochbehälter: 459 m ü. NHN",
+"antworten": [
+"h = 22,79 m",
+"h = 117,00 m",
+"h = 132,66 m",
+"h = 357,66 m",
+"h = 465,66 m"
+],
+"loesung": 3,
+"erklaerung": "Geodätische Höhe 459 − 342 = 117 m; Verluste 1,76 km · 8,9 m/km = 15,66 m; h = 117 + 15,66 = 132,66 m."
+}
+]

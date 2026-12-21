@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Sie haben die Abschlussprüfung bestanden und erhalten den Entwurf eines Arbeitsvertrags. Welche Regelung verstößt gegen geltendes Recht?",
+"antworten": [
+"Bei Krankheit ist der Arbeitgeber unverzüglich zu informieren.",
+"Die Probezeit beträgt 6 Monate.",
+"Dieser Vertrag ist unbefristet.",
+"Die Wochenarbeitszeit beträgt 40 Stunden.",
+"Der Jahresurlaub beträgt 20 Werktage."
+],
+"loesung": 5,
+"erklaerung": "Nach § 3 BUrlG beträgt der Mindesturlaub 24 Werktage (Montag bis Samstag), bei einer 5-Tage-Woche also 20 Arbeitstage. 20 Werktage liegen darunter. Eine Probezeit von bis zu 6 Monaten und 40 Wochenstunden sind zulässig."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage über den Arbeitsvertrag ist richtig?",
+"antworten": [
+"Änderungen wesentlicher Bedingungen des Arbeitsvertrags kann der Arbeitgeber nur durch eine Änderungskündigung erreichen.",
+"Ein Arbeitsvertrag muss von der Agentur für Arbeit bestätigt werden.",
+"Arbeitsbedingungen werden in den Betriebsvereinbarungen und nicht im Arbeitsvertrag geregelt.",
+"Eine einseitige Änderung der Bedingungen des Arbeitsvertrags durch den Arbeitnehmer ist jederzeit möglich.",
+"Der Arbeitsvertrag wird erst nach Ablauf der Probezeit gültig."
+],
+"loesung": 1,
+"erklaerung": "Ein Vertrag bindet beide Seiten. Wesentliche Änderungen gehen nur einvernehmlich (Änderungsvertrag) oder einseitig durch eine Änderungskündigung, also Kündigung mit Angebot eines neuen Vertrags. Der Vertrag gilt ab Abschluss, auch in der Probezeit."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Aussage entspricht dem Bundesurlaubsgesetz (BUrlG)?",
+"antworten": [
+"Während des Urlaubs erhält der Arbeitnehmer kein Arbeitsentgelt.",
+"Der Arbeitgeber zahlt während des Urlaubs nur das Urlaubsgeld.",
+"Die Agentur für Arbeit zahlt während des Urlaubs Entgeltersatz in voller Höhe.",
+"Der Arbeitgeber zahlt während des Urlaubs das Arbeitsentgelt weiter.",
+"Die Rentenversicherung zahlt während des Urlaubs 60 Prozent des Nettoentgelts."
+],
+"loesung": 4,
+"erklaerung": "Urlaub ist bezahlte Freistellung: Der Arbeitgeber zahlt das Urlaubsentgelt (§ 11 BUrlG, Durchschnittsverdienst der letzten 13 Wochen). Urlaubsgeld ist eine zusätzliche freiwillige oder tarifliche Leistung."
+},
+{
+"nr": 4,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Der Nominallohn eines Arbeitnehmers wächst um 4,0 Prozent. Gleichzeitig steigen die Preise um 2,0 Prozent. Wie wirkt sich dies auf den Reallohn aus?",
+"antworten": [
+"Der Reallohn sinkt um 2,0 Prozent.",
+"Reallohn und Nominallohn sind gleich.",
+"Der Reallohn steigt um 2,0 Prozent.",
+"Der Reallohn steigt um 4,0 Prozent.",
+"Der Reallohn steigt um 6,0 Prozent."
+],
+"loesung": 3,
+"erklaerung": "Reallohn = Kaufkraft des Lohns. Vereinfacht gilt: Reallohnänderung ≈ Nominallohnänderung − Inflationsrate = 4 % − 2 % = 2 %. Genau gerechnet: 1,04 / 1,02 = 1,0196, also ca. +2 %."
+},
+{
+"nr": 5,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem Fall handelt es sich um eine Maßnahme der beruflichen Fortbildung?",
+"antworten": [
+"Fahrsicherheitstraining für Auszubildende",
+"Lehrgang für technische Produktdesigner/-innen zu Normänderungen",
+"CAD-Lehrgang für Auszubildende in einer überbetrieblichen Ausbildungsstätte",
+"Seminar für neu gewählte Betriebsräte",
+"Englischkurs zum Erwerb des mittleren Bildungsabschlusses"
+],
+"loesung": 2,
+"erklaerung": "Fortbildung setzt einen abgeschlossenen Beruf voraus: Anpassungsfortbildung (neue Normen, Technik) oder Aufstiegsfortbildung (Meister, Techniker). Lehrgänge für Azubis gehören zur Ausbildung, Schulabschlüsse zur Allgemeinbildung."
+},
+{
+"nr": 6,
+"kapitel": "Kündigung & Kündigungsschutz",
+"frage": "Einem Arbeitnehmer wird betriebsbedingt gekündigt. Welche Bedingung muss der Arbeitgeber nach dem Kündigungsschutzgesetz (KSchG) erfüllen?",
+"antworten": [
+"Er muss eine Sozialauswahl vornehmen.",
+"Er muss dem Arbeitnehmer vorher einen Aufhebungsvertrag anbieten.",
+"Er muss die Zustimmung der Gewerkschaft einholen.",
+"Er muss in jedem Fall den Arbeitnehmer vorher abmahnen.",
+"Er muss in jedem Fall eine Abfindung zahlen."
+],
+"loesung": 1,
+"erklaerung": "Bei betriebsbedingter Kündigung muss der Arbeitgeber nach § 1 Abs. 3 KSchG sozial auswählen: Betriebszugehörigkeit, Lebensalter, Unterhaltspflichten und Schwerbehinderung. Eine Abmahnung ist nur bei verhaltensbedingter Kündigung nötig. Eine Abfindung ist nicht automatisch vorgeschrieben."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Ein Betrieb hat 280 Mitarbeiter. Die Geschäftsführung plant die Einführung von Bandarbeit (Betriebsänderung). Mit wem muss sich die Geschäftsführung beraten?",
+"antworten": [
+"Mit der Industrie- und Handelskammer",
+"Mit dem Arbeitgeberverband",
+"Mit den Gewerkschaften",
+"Mit dem gewählten Betriebsrat",
+"Mit dem Bundesministerium für Arbeit und Soziales"
+],
+"loesung": 4,
+"erklaerung": "Bei Betriebsänderungen in Unternehmen mit mehr als 20 wahlberechtigten Arbeitnehmern muss der Arbeitgeber den Betriebsrat rechtzeitig unterrichten und mit ihm beraten (§ 111 BetrVG, Interessenausgleich und Sozialplan)."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welcher der genannten Arbeitnehmer kann in die Jugend- und Auszubildendenvertretung (JAV) gewählt werden?",
+"antworten": [
+"Betriebsratsmitglied, 21 Jahre alt",
+"Ungelernter Arbeitnehmer, 29 Jahre",
+"Auszubildender, 19 Jahre alt",
+"Facharbeiter, 28 Jahre alt",
+"Praktikantin, 17 Jahre alt"
+],
+"loesung": 3,
+"erklaerung": "Wählbar zur JAV sind Arbeitnehmer bis 25 Jahre (§ 61 BetrVG). Betriebsratsmitglieder können nicht gleichzeitig der JAV angehören. Die 29- und 28-Jährigen sind zu alt. Ein Schülerpraktikum begründet kein Arbeitsverhältnis."
+},
+{
+"nr": 9,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Ein Arbeitnehmer geht während der Arbeitszeit zur Sprechstunde des Betriebsrats. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Der Arbeitnehmer muss die versäumte Zeit nacharbeiten.",
+"Der Arbeitnehmer riskiert eine Abmahnung.",
+"Der Arbeitnehmer riskiert die fristlose Kündigung.",
+"Der Arbeitnehmer darf nur gehen, wenn der Arbeitgeber einverstanden ist.",
+"Der Arbeitnehmer erhält auch für diese Zeit das volle Arbeitsentgelt."
+],
+"loesung": 5,
+"erklaerung": "§ 39 Abs. 3 BetrVG: Versäumnis von Arbeitszeit durch den Besuch der Sprechstunde berechtigt den Arbeitgeber nicht zur Minderung des Arbeitsentgelts. Man meldet sich beim Vorgesetzten ab, braucht aber keine Erlaubnis."
+},
+{
+"nr": 10,
+"kapitel": "Berufsausbildung",
+"frage": "Der Europass soll das Leben und Arbeiten in Europa erleichtern. Welches Dokument ist ein Baustein des Europasses?",
+"antworten": [
+"Europäischer Führerschein",
+"Europass Sprachenpass",
+"Europäischer Sozialversicherungsausweis",
+"Europäische Lohnsteuerkarte",
+"Europäischer Reisepass"
+],
+"loesung": 2,
+"erklaerung": "Bausteine des Europasses: Lebenslauf, Sprachenpass, Mobilitätsnachweis (Auslandsaufenthalte), Zeugniserläuterung (Berufsabschluss) und Diploma Supplement (Hochschule)."
+},
+{
+"nr": 11,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage zur gesetzlichen Pflegeversicherung ist richtig?",
+"antworten": [
+"Die Leistungen sind abhängig von der Pflegestufe (heute: Pflegegrad).",
+"Der Arbeitgeber zahlt 100 Prozent der Beiträge.",
+"Der Arbeitnehmer zahlt 100 Prozent der Beiträge.",
+"Die Agentur für Arbeit ist Träger der Pflegeversicherung.",
+"Alle Arbeitnehmer sind freiwillig versichert."
+],
+"loesung": 1,
+"erklaerung": "Die Leistungen richten sich nach dem Grad der Pflegebedürftigkeit: bis 2016 Pflegestufen 0–3, seit 2017 Pflegegrade 1–5. Die Beiträge zahlen Arbeitgeber und Arbeitnehmer etwa je zur Hälfte (Kinderlose mit Zuschlag). Träger sind die Pflegekassen bei den Krankenkassen. Es besteht Pflichtversicherung."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Herr Müller hat Werkzeugmechaniker gelernt und wird nach der bestandenen Abschlussprüfung sofort arbeitslos. Hat er Anspruch auf Arbeitslosengeld (ALG) I?",
+"antworten": [
+"Nein, da Auszubildende keine Beiträge zur gesetzlichen Arbeitslosenversicherung zahlen",
+"Nein, da er noch keine Beiträge als Facharbeiter gezahlt hat",
+"Nein, da er weniger als vier Jahre beschäftigt war",
+"Nein, da es in diesem Beruf noch offene Stellen gibt",
+"Ja, da er die Anwartschaftszeit erfüllt hat"
+],
+"loesung": 5,
+"erklaerung": "Azubis sind versicherungspflichtig und zahlen Beiträge zur Arbeitslosenversicherung. Nach einer Ausbildung von mindestens 12 Monaten ist die Anwartschaftszeit erfüllt. Man sollte sich spätestens 3 Monate vor Ende arbeitssuchend melden."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Welche Aussage über die Leistungspflicht der Berufsgenossenschaft ist richtig?",
+"antworten": [
+"Die Leistungspflicht ist auf sechs Wochen begrenzt.",
+"Die Leistungspflicht ist auf ein Jahr begrenzt.",
+"Die Leistungspflicht besteht so lange, wie die Voraussetzungen für Leistungen gegeben sind.",
+"Die Leistungspflicht besteht nur während der Krankenhausbehandlung.",
+"Die Leistungspflicht besteht nur, solange Aussicht auf Wiederherstellung der Erwerbsfähigkeit besteht."
+],
+"loesung": 3,
+"erklaerung": "Die gesetzliche Unfallversicherung zahlt nach Arbeits- und Wegeunfällen sowie Berufskrankheiten ohne zeitliche Begrenzung: Heilbehandlung, Reha, Verletztengeld und ggf. lebenslange Verletztenrente."
+},
+{
+"nr": 14,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Bei welcher Steuer erhöht sich der Steuerbetrag für den Verbraucher automatisch mit jeder Preissteigerung?",
+"antworten": [
+"Bei der Mehrwertsteuer",
+"Bei der Gewerbesteuer",
+"Bei der Lohnsteuer",
+"Bei der Einkommensteuer",
+"Bei der Erbschaftsteuer"
+],
+"loesung": 1,
+"erklaerung": "Die Mehrwertsteuer (Umsatzsteuer, 19 % bzw. 7 %) ist ein Prozentsatz vom Nettopreis. Steigt der Preis, steigt der Steuerbetrag automatisch mit."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Aussage über das Sparbuch ist richtig?",
+"antworten": [
+"Ein Sparbuch wird erst ab einem Guthaben von 1.000 EUR ausgestellt.",
+"Der Zinssatz liegt immer über der Inflationsrate.",
+"Es dient dem bargeldlosen Zahlungsverkehr.",
+"Sparbücher können an der Börse gehandelt werden.",
+"Die Geldanlage ist risikoarm."
+],
+"loesung": 5,
+"erklaerung": "Sparbuch-Guthaben sind über die Einlagensicherung (bis 100.000 € je Kunde und Bank) geschützt, also risikoarm. Dafür ist die Verzinsung gering, oft unter der Inflationsrate. Für den Zahlungsverkehr nutzt man das Girokonto."
+},
+{
+"nr": 16,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche der folgenden Behauptungen über die GmbH ist falsch?",
+"antworten": [
+"Die GmbH ist eine Kapitalgesellschaft.",
+"Die GmbH ist eine juristische Person.",
+"Die GmbH muss in das Handelsregister eingetragen werden.",
+"Die Gesellschafter der GmbH haften auch mit ihrem Privatvermögen.",
+"Das Stammkapital der GmbH muss mindestens 25.000 EUR betragen."
+],
+"loesung": 4,
+"erklaerung": "Bei der GmbH haftet nur das Gesellschaftsvermögen, die Gesellschafter riskieren nur ihre Einlage. Mit ihrem Privatvermögen haften z. B. Einzelunternehmer, OHG-Gesellschafter und Komplementäre."
+},
+{
+"nr": 17,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Wodurch unterscheiden sich die Rechtsformen der Unternehmen?",
+"antworten": [
+"Durch die Pflicht, einen Betriebsrat einzurichten",
+"Durch die Fertigungsart der Produkte",
+"Durch die unterschiedlichen Haftungsregelungen",
+"Durch die Wahl des Standorts",
+"Durch die Anzahl der Beschäftigten"
+],
+"loesung": 3,
+"erklaerung": "Rechtsformen unterscheiden sich vor allem in Haftung, Geschäftsführung, Gewinnverteilung, Mindestkapital und Gründungsformalitäten. Einen Betriebsrat kann es in jeder Rechtsform geben (ab 5 Arbeitnehmern)."
+},
+{
+"nr": 18,
+"kapitel": "Verbraucher & Recht",
+"frage": "Ein Verbraucher hat ein TV-Gerät auf Raten gekauft. Zehn Tage nach dem Kauf will er den Ratenkreditvertrag auflösen. Welches Recht nimmt er damit in Anspruch?",
+"antworten": [
+"Recht auf Minderung",
+"Recht auf Gewährleistung",
+"Recht auf Schadenersatz",
+"Recht auf Umtausch",
+"Recht auf Widerruf"
+],
+"loesung": 5,
+"erklaerung": "Bei Verbraucherdarlehen und Ratenkäufen hat der Verbraucher ein 14-tägiges Widerrufsrecht (§§ 355, 495 BGB), ohne Begründung. Minderung, Schadenersatz und Gewährleistung setzen einen Mangel voraus."
+},
+{
+"nr": 19,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der 16-jährige Schüler Hans F. kauft einen Laptop im Wert von 1.800 EUR. Welche Aussage über diesen Kaufvertrag ist richtig?",
+"antworten": [
+"Der Kaufvertrag ist rechtsgültig.",
+"Der Kaufvertrag ist nur bei Zustimmung des gesetzlichen Vertreters gültig.",
+"Der Kaufvertrag ist nichtig.",
+"Der Kaufvertrag ruht, bis Hans F. volljährig ist.",
+"Der Kaufvertrag muss schriftlich abgeschlossen werden."
+],
+"loesung": 2,
+"erklaerung": "Mit 16 ist Hans beschränkt geschäftsfähig. Der Vertrag ist schwebend unwirksam und wird erst mit Genehmigung der Eltern wirksam (§ 108 BGB). Der Taschengeldparagraf (§ 110 BGB) greift bei 1.800 € nicht."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Welches Rechtsgeschäft muss ein Notar beurkunden?",
+"antworten": [
+"Abschluss eines Arbeitsvertrags",
+"Abschluss eines Mietvertrags",
+"Aufsetzen eines eigenhändigen Testaments",
+"Kauf eines Grundstücks",
+"Abschluss eines Berufsausbildungsvertrags"
+],
+"loesung": 4,
+"erklaerung": "Grundstückskaufverträge müssen notariell beurkundet werden (§ 311b BGB). Erst danach folgt die Eintragung ins Grundbuch. Ein eigenhändiges Testament braucht nur die eigene Handschrift und Unterschrift."
+},
+{
+"nr": 21,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Aussage zum Thema Bedürfnisse ist richtig?",
+"antworten": [
+"Werbung kann die Bedürfnisse des Menschen nicht beeinflussen.",
+"Bedürfnisse werden nur durch Sachgüter befriedigt.",
+"Eine Urlaubsreise ist ein Existenzbedürfnis.",
+"Nahrung ist für alle Menschen ein Existenzbedürfnis.",
+"Landesverteidigung ist ein Individualbedürfnis."
+],
+"loesung": 4,
+"erklaerung": "Existenzbedürfnisse (Grundbedürfnisse) sichern das Überleben: Nahrung, Kleidung, Wohnung. Eine Urlaubsreise ist ein Luxus- bzw. Kulturbedürfnis, Landesverteidigung ein Kollektivbedürfnis. Bedürfnisse werden auch durch Dienstleistungen befriedigt und von Werbung beeinflusst."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Zahlreiche Betriebe werden nach dem Franchise-System geführt. Welche Aufgabe übernimmt der Franchise-Geber im Rahmen dieses Systems?",
+"antworten": [
+"Zahlung der Gewerbesteuer",
+"Anmeldung des Betriebs",
+"Einstellung des Personals",
+"Anmeldung der Beschäftigten bei der gesetzlichen Unfallversicherung",
+"Ausarbeitung der Marketingstrategie"
+],
+"loesung": 5,
+"erklaerung": "Der Franchise-Geber stellt Marke, Konzept, Know-how und Marketing zur Verfügung und erhält dafür Gebühren. Der Franchise-Nehmer ist selbstständig: Er meldet den Betrieb an, stellt Personal ein und zahlt die Steuern."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Ein Existenzgründer muss verschiedene Fragen klären. Welche der fünf Fragen gehört dazu?",
+"antworten": [
+"Welche Krankenkasse sollen die Mitarbeiter wählen?",
+"Wo soll der Sitz des Unternehmens sein?",
+"In welcher Kammer soll das Unternehmen Mitglied werden?",
+"Soll das Unternehmen in den Deutschen Gewerkschaftsbund (DGB) eintreten?",
+"Welche Steuern sollen bezahlt werden?"
+],
+"loesung": 2,
+"erklaerung": "Die Standortwahl ist eine zentrale Gründungsentscheidung. Krankenkassen wählen die Mitarbeiter selbst, die Kammerzugehörigkeit (IHK/HWK) und die Steuern ergeben sich aus dem Gesetz. Der DGB ist ein Dachverband der Gewerkschaften, also der Arbeitnehmer."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Existenzgründer entscheiden sich häufig dafür, benötigte Anlagen zu leasen, statt zu kaufen. Welchen Vorteil haben sie davon?",
+"antworten": [
+"Sie müssen nicht sofort den gesamten Kaufpreis der Anlage aufbringen.",
+"Sie werden mit der ersten Leasingrate Eigentümer der Anlage.",
+"Der Leasinggeber trägt das gesamte Risiko, wenn mit der Anlage nicht produziert werden kann.",
+"Sie können die Anlage am Ende der Vertragslaufzeit zum Neuwert erwerben.",
+"Die Anlage wird auf das Mindestgründungskapital angerechnet."
+],
+"loesung": 1,
+"erklaerung": "Leasing schont die Liquidität: Statt des Kaufpreises zahlt man monatliche Raten. Eigentümer bleibt der Leasinggeber, und das Nutzungsrisiko trägt der Leasingnehmer. Am Ende ist oft ein Kauf zum Restwert möglich, nicht zum Neuwert."
+},
+{
+"nr": 25,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welches Merkmal kennzeichnet das Modell der freien Marktwirtschaft?",
+"antworten": [
+"Staatliche Investitionslenkung",
+"Eingeschränkter Wettbewerb",
+"Staatliche Bedarfsdeckung",
+"Angebot und Nachfrage regeln den Preis",
+"Gemeineigentum an Produktionsmitteln"
+],
+"loesung": 4,
+"erklaerung": "Freie Marktwirtschaft: Privateigentum, freier Wettbewerb, Preisbildung über Angebot und Nachfrage. Staatliche Lenkung, Planung und Gemeineigentum kennzeichnen die Zentralverwaltungswirtschaft."
+}
+]

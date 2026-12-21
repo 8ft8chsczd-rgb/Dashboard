@@ -1,0 +1,100 @@
+[
+{
+"nr": 1,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Die Pflanzflächen werden mit Rindenmulch belegt. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Rindenmulch reguliert die Nährstoffaufnahme der Pflanzen.",
+"Rindenmulch entzieht dem Boden Feuchtigkeit und trägt somit zur Entwässerung des Bodens bei.",
+"Rindenmulch darf maximal 2 cm dick aufgetragen werden.",
+"Rindenmulch schützt den Boden vor Austrocknung und Erosion.",
+"Rindenmulch dient vorrangig der Gestaltung der Pflanzflächen."
+],
+"loesung": 4,
+"erklaerung": "Mulch (üblich 5–8 cm) hält die Feuchtigkeit im Boden, schützt vor Erosion und Temperaturschwankungen und unterdrückt Unkraut. Weil beim Abbau Stickstoff gebunden wird, düngt man vorher mit Stickstoff."
+},
+{
+"nr": 3,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Eine Wassermulde muss abgedichtet werden. Welcher Baustoff kann dazu verwendet werden?",
+"antworten": [
+"Dränbeton",
+"Vliesstoff",
+"Bentonit",
+"Erdfeuchter Kiessand",
+"Recyclingmaterial"
+],
+"loesung": 3,
+"erklaerung": "Bentonit ist ein quellfähiger Ton. Mit Wasser quillt er stark auf und wird praktisch wasserdicht (z. B. Bentonitmatten für Teiche und Mulden). Dränbeton, Vlies, Kiessand und Recyclingmaterial sind wasserdurchlässig."
+},
+{
+"nr": 7,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Eine Fläche wird mit Fertigrasen belegt. Welchen Nachteil hat Fertigrasen gegenüber Hand- oder Maschineneinsaat?",
+"antworten": [
+"Es entstehen höhere Kosten.",
+"Es wird eine sofortige Begrünung erzielt.",
+"Die dichte Grasnarbe verhindert die Entwicklung von Wildkräutern.",
+"Der Fertigrasen kann nach kurzer Zeit genutzt werden.",
+"Die Fertigrasendecke ergibt einen sofortigen Erosionsschutz."
+],
+"loesung": 1,
+"erklaerung": "Fertig- bzw. Rollrasen ist deutlich teurer als Ansaat (Material, Transport, schnelles Verlegen nötig). Die übrigen Antworten sind Vorteile: sofort grün, schnell belastbar, unkrautarm, sofortiger Erosionsschutz."
+},
+{
+"nr": 8,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für eine Holzkonstruktion (Fahrradüberdachung) wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige (lösemittelhaltige) Mittel dringen nur in trockenes Holz ein. Wasserlösliche Salze gehören ebenfalls zum chemischen Holzschutz. Die Stufen sind: Oberflächenschutz (wenige mm, Streichen/Spritzen), Randschutz (≥ 10 mm, z. B. Trogtränkung) und Vollschutz (Splint vollständig durchtränkt, Kesseldruckverfahren)."
+},
+{
+"nr": 9,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Die Fundamente einer Außentreppe werden aus Beton C20/25 – F1 – XF1 hergestellt. Welche Aussage zu diesem Beton ist richtig?",
+"antworten": [
+"Die Würfelfestigkeit des Betons beträgt 20 N/mm².",
+"Es handelt sich um Beton der Frostsicherheitsklasse F1.",
+"Der Beton kann in wechselnd nasser oder trockener Umgebung eingesetzt werden.",
+"Es handelt sich um steifen Beton.",
+"Es handelt sich um frühfesten Beton."
+],
+"loesung": 4,
+"erklaerung": "F1 = Konsistenzklasse steif (Ausbreitmaß ≤ 340 mm). C20/25: Zylinderfestigkeit 20 N/mm², Würfelfestigkeit 25 N/mm². XF1 = Frostangriff bei mäßiger Wassersättigung ohne Taumittel. Wechselnd nass und trocken wäre XC4."
+},
+{
+"nr": 12,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Mit welcher Formel wird die Podestlänge bei Außentreppen berechnet? (n = Anzahl der Schritte auf dem Podest, a = Auftrittsbreite, s = Steigungshöhe)",
+"antworten": [
+"l = (n · 65) + a",
+"l = (n · 65) − a",
+"l = (n · 65) + s",
+"l = (n · 65) / a",
+"l = (n · 65) / s"
+],
+"loesung": 1,
+"erklaerung": "Damit man das Podest im gleichen Schrittrhythmus begeht, ist seine Länge ein Vielfaches der Schrittlänge (ca. 63–65 cm) plus ein Auftritt: l = n · 65 + a. Beispiel: 1 Schritt, a = 35 cm → l = 100 cm."
+},
+{
+"nr": 14,
+"kapitel": "Wege, Plätze & Treppen",
+"frage": "Gehwege haben einen standardisierten Schichtenaufbau. Welche Aussage zu den einzelnen Schichten ist falsch?",
+"antworten": [
+"Die Deckschicht bestimmt das Aussehen, die Begehbarkeit und die Befahrbarkeit.",
+"Die Bettung ermöglicht die Ableitung von eindringendem Oberflächenwasser bereits über der Tragschicht.",
+"Die Tragschicht nimmt die Verkehrslasten auf und leitet diese weiter.",
+"Die Frostschutzschicht verhindert das Aufsteigen von Kapillarwasser.",
+"Das Planum leitet durchsickerndes Wasser aus dem Wegebereich ab."
+],
+"loesung": 2,
+"erklaerung": "Die Bettung (Pflastersand/-splitt, 3–5 cm) dient als Auflager und Ausgleich für die Steine. Sie muss durchlässig sein, damit Wasser nach unten in die Tragschicht versickert, sie leitet es aber nicht seitlich ab. Abgeleitet wird über Planum bzw. Tragschicht mit Gefälle."
+}
+]

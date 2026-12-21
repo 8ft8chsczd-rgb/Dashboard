@@ -1,0 +1,156 @@
+[
+{
+"nr": 1,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Anforderung muss Trinkwasser erfüllen?",
+"antworten": [
+"pH-Wert über 10",
+"Mindestens zwei Milligramm Chlor pro Liter Wasser",
+"Geruchlos",
+"Frei von Salzen",
+"Frei von mineralischen Stoffen"
+],
+"loesung": 3,
+"erklaerung": "Nach der Trinkwasserverordnung muss Trinkwasser klar, farblos, geruchlos, geschmacklich einwandfrei und frei von Krankheitserregern sein. Der pH-Wert liegt zwischen 6,5 und 9,5. Gelöste Mineralstoffe und Salze sind erlaubt und erwünscht. Chlor wird nur in geringen Mengen zugesetzt (max. 0,3 mg/l)."
+},
+{
+"nr": 2,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Rohre dürfen nicht für Trinkwasserleitungen verwendet werden?",
+"antworten": [
+"Stahlrohre",
+"Kunststoffrohre aus HD-PE",
+"Bleirohre",
+"Faserzementrohre",
+"Duktile Gussrohre"
+],
+"loesung": 3,
+"erklaerung": "Blei ist giftig und geht ins Wasser über. Bleileitungen sind deshalb verboten und müssen ausgetauscht werden (Grenzwert 10 µg/l, ab 2028 5 µg/l). Gebräuchlich sind PE-HD, duktiler Guss (GJS) und Stahl."
+},
+{
+"nr": 3,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Ein Trinkwasserbehälter mit einem Volumen von 960 m³ wird durch ein Rohr DN 180 in 5 Stunden gefüllt. Berechnen Sie die dazu nötige Fließgeschwindigkeit v (in m/s) des Wassers.",
+"antworten": [
+"v = 1,10 m/s",
+"v = 1,40 m/s",
+"v = 1,70 m/s",
+"v = 2,10 m/s",
+"v = 2,40 m/s"
+],
+"loesung": 4,
+"erklaerung": "Q = 960 m³ : (5 · 3600 s) = 0,0533 m³/s. A = π · (0,18 m)² / 4 = 0,02545 m². v = Q / A = 0,0533 / 0,02545 = 2,10 m/s."
+},
+{
+"nr": 4,
+"kapitel": "Wasserversorgung",
+"frage": "Wie wird die Innenseite der Stahlrohre in der Trinkwasserversorgung gegen Korrosion geschützt?",
+"antworten": [
+"Anstrich mit Kalkhydratlösung",
+"Innenverkleidung mit PE-Folie",
+"Einbringen einer Zementmörtelschicht",
+"Anstrich mit Rostschutzfarbe",
+"Umhüllung von außen mit einer Faserzementschicht"
+],
+"loesung": 3,
+"erklaerung": "Stahl- und Gussrohre erhalten innen eine Zementmörtelauskleidung (ZM). Das alkalische Milieu schützt den Stahl vor Korrosion und ist trinkwasserhygienisch unbedenklich. Außen werden PE- oder ZM-Umhüllungen verwendet."
+},
+{
+"nr": 5,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Was versteht man unter „grabenlosem Bau“ bei der Verlegung von Trinkwasserleitungen?",
+"antworten": [
+"Verlegung von Rohren in einem bestehenden Graben",
+"Oberflächige Verlegung von Rohren auf Betonsockeln",
+"Verlegen von Rohren in Rohrtunneln",
+"Rohrverlegung entlang von Flüssen",
+"Einbringen von Rohren mittels Horizontalspülbohrverfahren"
+],
+"loesung": 5,
+"erklaerung": "Grabenlose Verfahren arbeiten ohne offenen Graben, z. B. Horizontalspülbohrverfahren (HDD), Pressbohren, Rohrvortrieb und Berstlining. Es werden nur Start- und Zielgruben ausgehoben."
+},
+{
+"nr": 6,
+"kapitel": "Wasserversorgung",
+"frage": "Welcher der aufgeführten Begriffe bezeichnet keine Armatur in der Wasserversorgung?",
+"antworten": [
+"Rückschlagsicherung",
+"Flanschstück",
+"Unterflurhydrant",
+"Entlüftungsventil",
+"Schieber"
+],
+"loesung": 2,
+"erklaerung": "Armaturen sperren, regeln oder sichern den Durchfluss (Schieber, Klappen, Hydranten, Be- und Entlüftungsventile, Rückflussverhinderer). Ein Flanschstück ist ein Formstück, also ein Verbindungsteil ohne Funktion zum Absperren oder Regeln."
+},
+{
+"nr": 7,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage zu Trinkwasserbehältern ist falsch?",
+"antworten": [
+"Für die Wartung der Behälter müssen Einsteighilfen und Leitern vorhanden sein.",
+"Die gesamten Anlagen sind gegen unbefugten Zugang zu sichern.",
+"Der Personal- und Wartungsaufwand soll möglichst gering sein.",
+"Für die Wasserqualität ist ausreichender Tageslichteinfall zu gewährleisten.",
+"Ein- und Auslauf des Wassers müssen so angeordnet sein, dass das gesamte Wasser in den Behältern bewegt und ausgetauscht wird."
+],
+"loesung": 4,
+"erklaerung": "Wasserkammern müssen dunkel sein: Licht fördert Algen- und Keimwachstum. Außerdem sollen sie kühl sein und durchströmt werden, damit kein Wasser stagniert."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage trifft auf Horizontalfilterbrunnen zu?",
+"antworten": [
+"Sie sammeln das Grundwasser über horizontal verlaufende absperrbare Filterrohre.",
+"Das in der Regel stark verunreinigte Wasser muss der Wasseraufbereitung zugeführt werden.",
+"Sie kommen überwiegend im felsigen Gelände zum Einsatz.",
+"Sie werden bei tiefliegenden Wasserschichten bevorzugt eingesetzt.",
+"Das Grundwasser wird in einem vertikalen Schacht gesammelt und über horizontal verlaufende Leitungen abgepumpt."
+],
+"loesung": 1,
+"erklaerung": "Beim Horizontalfilterbrunnen gehen von einem senkrechten Sammelschacht sternförmig waagerechte Filterstränge ab, die einzeln absperrbar sind. Das Wasser fließt über diese Stränge in den Schacht und wird nach oben gepumpt. Einsatz: geringmächtige, oberflächennahe Grundwasserleiter, z. B. Uferfiltrat."
+},
+{
+"nr": 12,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Ein Regenrückhaltebecken ist ein Stahlbetonbauwerk in chemisch stark angreifender Umgebung. Welcher Expositionsklasse ist es zugeordnet?",
+"antworten": [
+"XC 2",
+"XD 2",
+"XS 2",
+"XF 4",
+"XA 3"
+],
+"loesung": 5,
+"erklaerung": "XA = chemischer Angriff (XA1 schwach, XA2 mäßig, XA3 stark). XC = Karbonatisierung, XD = Chloride (z. B. Tausalz), XS = Meerwasser, XF = Frost."
+},
+{
+"nr": 13,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Was hat keinen Einfluss auf die Bestimmung der Betriebsrauigkeit einer Abwasserleitung?",
+"antworten": [
+"Rauigkeit der Rohrwandungen",
+"Verlegung und Dichtung der Rohre",
+"Schächte und seitliche Zuläufe",
+"Abweichungen bei der Fertigung der Rohre",
+"Gefälle der Rohrleitung"
+],
+"loesung": 5,
+"erklaerung": "Die Betriebsrauigkeit kb fasst alle Verluste zusammen: Wandrauigkeit, Rohrstöße, Lage- und Fertigungsabweichungen, Schächte und Zuläufe (z. B. kb = 0,75 mm bzw. 1,5 mm). Das Gefälle geht separat in die Fließformel ein und beeinflusst kb nicht."
+},
+{
+"nr": 14,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage über die mechanische Reinigungsstufe einer Kläranlage trifft zu?",
+"antworten": [
+"Sie besteht aus Sieb, Rechen und Faulbecken.",
+"Die mineralischen Stoffe aus der mechanischen Reinigung werden im Faulturm von Bakterien zersetzt.",
+"Sie ist die letzte Station im Klärprozess des Abwassers.",
+"Im Sandfang wird die Fließgeschwindigkeit des Abwassers herabgesetzt.",
+"Sie sollte immer mit ausreichend Sauerstoff versetzt werden."
+],
+"loesung": 4,
+"erklaerung": "Im Sandfang wird das Abwasser auf ca. 0,3 m/s verlangsamt. So setzen sich schwere mineralische Stoffe (Sand) ab, leichte organische Stoffe aber nicht. Die mechanische Stufe (Rechen, Sandfang, Vorklärung) steht am Anfang. Sauerstoff braucht erst die biologische Stufe. Mineralische Stoffe werden nicht biologisch abgebaut."
+}
+]

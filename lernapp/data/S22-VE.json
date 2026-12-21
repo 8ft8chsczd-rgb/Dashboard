@@ -1,0 +1,182 @@
+[
+{
+"nr": 3,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Die Rohrwerkstoffe von Abwasserleitungen unterliegen gegebenenfalls besonderen Beanspruchungen. Welche Aussage trifft zu?",
+"antworten": [
+"Erddruck, Verkehrslasten und Grundwasserdruck beanspruchen die Rohrleitungen nicht, da sich der Druck bereits in den Erdschichten über den Rohren verteilt.",
+"Wasserdruck belastet die Leitungsinnenwände nur bei Freispiegelleitungen.",
+"Hohe Fließgeschwindigkeiten verringern den Abrieb der Innenwände durch die mitgeführten Geschiebestoffe.",
+"Mitgeführte mineralische Geschiebestoffe führen zu Abnutzungen der Rohrinnenwand.",
+"Chemische Stoffe im Abwasser, wie z. B. Fette, Benzin oder Schwefelsäure, greifen insbesondere Steinzeugrohre an und führen dort zu Abplatzungen."
+],
+"loesung": 4,
+"erklaerung": "Sand und Kies im Abwasser schleifen die Rohrsohle ab (Abrieb), besonders bei hohen Geschwindigkeiten. Steinzeug ist gegen chemische Angriffe sehr beständig."
+},
+{
+"nr": 4,
+"kapitel": "Abwasserbehandlung",
+"frage": "Aus welchem Grund wird dem Belebungsbecken einer Kläranlage Sauerstoff zugeführt?",
+"antworten": [
+"Sauerstoff desinfiziert das Abwasser.",
+"Sauerstoff vermindert die Belebtschlammbildung im Becken und erleichtert die Reinigung.",
+"Sauerstoff vermindert den Wasserdruck auf die Mikroorganismen und unterstützt damit die Fäulnisbildung.",
+"Sauerstoff verbessert den Korrosionsschutz der Bewehrung für die Beckenwände.",
+"Sauerstoff ist erforderlich, damit Mikroorganismen fäulnisfähige Kohlenstoffverbindungen abbauen und Stickstoffverbindungen oxidieren können."
+],
+"loesung": 5,
+"erklaerung": "Die Bakterien im Belebtschlamm arbeiten aerob: Sie bauen organische Stoffe ab und oxidieren Ammonium zu Nitrat (Nitrifikation)."
+},
+{
+"nr": 5,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aufgabe erfüllt die Trockenwetterrinne in einem Stauraumkanal?",
+"antworten": [
+"Bei Starkregenereignissen führt die Trockenwetterrinne zu größeren Fließgeschwindigkeiten und damit zum schnelleren Ablauf.",
+"Durch die Trockenwetterrinne erfolgt der Schmutzwasserabfluss mit größerer Wassertiefe.",
+"Die Trockenwetterrinne muss möglichst flach und mit geringer Tiefe ausgebildet werden, um Ablagerungen zu verhindern.",
+"Die Trockenwetterrinne kann bei großer Schmutzfracht leicht verlegt sein und muss daher oft gespült werden.",
+"Die Trockenwetterrinne soll die Schmutzfracht unterspülen, wodurch sich eine wirksame Spülwirkung einstellt."
+],
+"loesung": 2,
+"erklaerung": "In großen Profilen bündelt die schmale Rinne den kleinen Trockenwetterabfluss: größere Wassertiefe und Geschwindigkeit, weniger Ablagerungen."
+},
+{
+"nr": 6,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Was hat keinen Einfluss auf die Bestimmung der betrieblichen Rauigkeit kb (in mm) einer Abwasserleitung?",
+"antworten": [
+"Die Rauigkeit der Rohrwandungen",
+"Das Gefälle in den einzelnen Haltungen",
+"Die Verlegung und die Dichtung der Rohre",
+"Vorhandene Schächte und seitliche Zuläufe",
+"Mögliche Abweichungen bei der Fertigung der Rohre"
+],
+"loesung": 2,
+"erklaerung": "Die betriebliche Rauigkeit fasst Wandrauigkeit, Stoßfugen, Lageungenauigkeiten sowie Verluste an Schächten und Zuläufen zusammen. Das Gefälle ist eine eigene Bemessungsgröße."
+},
+{
+"nr": 7,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aussage zu Stauraumkanälen trifft zu?",
+"antworten": [
+"Die Entleerung der Stauraumkanäle erfolgt immer über Pumpwerke.",
+"Bei Stauraumkanälen mit oben liegender Mischwasserentlastung liegt die Entlastung im oberen Drittel des abschließenden Schachts.",
+"Stauraumkanäle benötigen noch zusätzliche Speicherbauwerke zur Zwischenspeicherung.",
+"Bei Stauraumkanälen mit unten liegender Entlastung liegt die Entlastung unmittelbar vor dem Drosselbauwerk.",
+"Stauraumkanäle benötigen zwingend Spülungen, um die gegebene Schleppspannung zur Vermeidung oder Beseitigung von Ablagerungen zu verringern."
+],
+"loesung": 4,
+"erklaerung": "Stauraumkanäle nutzen den Kanalquerschnitt selbst als Speicher. Bei unten liegender Entlastung (SKU) sitzt die Entlastungsschwelle am Ende des Kanals vor der Drossel; die Entleerung erfolgt meist im Freigefälle."
+},
+{
+"nr": 8,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über die Wasserkammern eines Trinkwasserbehälters ist richtig?",
+"antworten": [
+"Es sollen mindestens zwei Wasserkammern im Trinkwasserbehälter vorhanden sein.",
+"Im Versorgungsgebiet sind möglichst lange Verweilzeiten des Wassers im Behälter erforderlich, um die Keimfreiheit zu gewährleisten.",
+"Die Wasserkammern sind luftdicht abzuschließen, um die Verkeimung zu verhindern.",
+"Die Wasserkammern werden ständig über das einfallende Tageslicht belichtet, um über die UV-Strahlung der Sonne eventuell noch vorhandene Bakterien unschädlich zu machen.",
+"Auf eine Wärmedämmung eines Hochbehälters bzw. eine Erdüberdeckung bei Erdbehältern kann verzichtet werden."
+],
+"loesung": 1,
+"erklaerung": "Zwei Kammern erlauben Reinigung und Instandhaltung ohne Versorgungsunterbrechung. Kammern sind dunkel, belüftet (über Filter) und kühl; lange Verweilzeiten sind unerwünscht."
+},
+{
+"nr": 9,
+"kapitel": "Wasserversorgung",
+"frage": "Aus welchem Material besteht im Normalfall der innere Korrosionsschutz eines GJS-Rohrs (duktiles Gusseisen) in der Trinkwasserversorgung?",
+"antworten": [
+"Gipshaltige Präparate",
+"Kunstharzgetränktes Glasfasergewebe",
+"PU-Inliner",
+"Zementmörtel",
+"Kalkhydratlösung"
+],
+"loesung": 4,
+"erklaerung": "Duktile Gussrohre erhalten innen eine Zementmörtelauskleidung, außen meist eine Zink- oder Zink-Aluminium-Beschichtung."
+},
+{
+"nr": 10,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Rohrmaterial wird überwiegend für Anschlussleitungen in der Wasserversorgung verwendet?",
+"antworten": [
+"PE-HD-Rohre",
+"Graugussrohre",
+"Betonrohre",
+"Faserzementrohre",
+"PVC-Rohre"
+],
+"loesung": 1,
+"erklaerung": "Hausanschlüsse werden heute fast ausschließlich in PE-HD ausgeführt (flexibel, korrosionsfrei, schweißbar)."
+},
+{
+"nr": 11,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über die Wassergewinnung ist richtig?",
+"antworten": [
+"Wasser aus Uferfiltrat benötigt keine weiteren Aufbereitungsmaßnahmen.",
+"Seewasser wird ungefähr einen Meter unter der Wasseroberfläche entnommen.",
+"Vertikalfilterbrunnen werden eingesetzt, um das Uferfiltrat aufzunehmen.",
+"Quellwasser kann bedenkenlos entnommen und unmittelbar ins Ortsnetz eingespeist werden.",
+"Horizontalfilterbrunnen werden bei Wasserschichten eingesetzt, die nicht tief liegend und von geringer Mächtigkeit sind."
+],
+"loesung": 5,
+"erklaerung": "Horizontalfilterbrunnen erschließen flache, geringmächtige Grundwasserleiter (auch Uferfiltrat). Seewasser wird aus der Tiefe gefördert, Uferfiltrat und Quellwasser müssen geprüft und ggf. aufbereitet werden."
+},
+{
+"nr": 14,
+"kapitel": "Wasserversorgung",
+"frage": "Ermitteln Sie aus der Tabelle den täglichen Wasserverlust wV (in m³/d) für eine Netzlänge von 18 km und mittleren Wasserverlusten im ländlichen Bereich.",
+"antworten": [
+"wV = 1,35 m³/d",
+"wV = 1,80 m³/d",
+"wV = 5,63 m³/d",
+"wV = 32,40 m³/d",
+"wV = 135,00 m³/d"
+],
+"loesung": 4,
+"erklaerung": "wV = 0,075 m³/(km·h) · 18 km · 24 h/d = 32,40 m³/d.",
+"tabelle": [
+[
+"Verluste in m³/(km·h)",
+"Großstädtisch",
+"Städtisch",
+"Ländlich"
+],
+[
+"Gering",
+"< 0,15",
+"< 0,115",
+"< 0,075"
+],
+[
+"Mittel",
+"0,15",
+"0,115",
+"0,075"
+],
+[
+"Hoch",
+"> 0,15",
+"> 0,115",
+"> 0,075"
+]
+]
+},
+{
+"nr": 15,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Berechnen Sie den Schmutzwasserabfluss Qs (in l/s) für eine Gemeinde mit 4800 Einwohnern und einem Schmutzwasseranfall von w = 125 l/(E · d). Die angenommene Abflusszeit beträgt 8 h.",
+"antworten": [
+"Qs = 5,77 l/s",
+"Qs = 11,71 l/s",
+"Qs = 20,83 l/s",
+"Qs = 46,18 l/s",
+"Qs = 75,00 l/s"
+],
+"loesung": 3,
+"erklaerung": "Tagesmenge 4800 · 125 l = 600 000 l; verteilt auf 8 h = 28 800 s → Qs = 20,83 l/s."
+}
+]

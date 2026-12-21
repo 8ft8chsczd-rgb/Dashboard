@@ -1,0 +1,154 @@
+[
+{
+"nr": 3,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über Wasserversorgungsleitungen ist falsch?",
+"antworten": [
+"Alle Tiefpunkte sind mit Be- und Entlüftungsarmaturen auszustatten.",
+"Luftansammlungen in Leitungen engen den Querschnitt ein.",
+"Die Be- und Entlüftung erfolgt meistens über selbsttätig wirkende Ventile.",
+"Luftansammlungen können nach dem Entleeren von Leitungsteilen entstehen.",
+"Starke Druckschwankungen im Netz können Luftansammlungen hervorrufen."
+],
+"loesung": 1,
+"erklaerung": "Luft steigt nach oben, deshalb kommen Be- und Entlüftungsventile an die Hochpunkte. An die Tiefpunkte gehören Entleerungen bzw. Spülauslässe."
+},
+{
+"nr": 4,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über Hydranten ist falsch?",
+"antworten": [
+"Sie werden für die Bauwasserversorgung benötigt.",
+"Sie können für Feuerlöschzwecke verwendet werden.",
+"Sie werden zur Straßenreinigung genutzt.",
+"Sie werden in den Anschlussleitungen angeordnet.",
+"Sie werden für Rohrnetzspülungen verwendet."
+],
+"loesung": 4,
+"erklaerung": "Hydranten (Unter- oder Überflurhydranten) sitzen auf den Versorgungsleitungen im Straßenraum, meist alle 80–150 m. Sie dienen der Löschwasserentnahme, der Spülung und Entlüftung des Netzes sowie der Wasserentnahme für Bau und Straßenreinigung (mit Standrohr und Zähler). Anschlussleitungen führen nur zu den Häusern."
+},
+{
+"nr": 7,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage trifft auf eine Überlaufquelle zu?",
+"antworten": [
+"Gespanntes Grundwasser tritt an einer Verwerfungsstelle aus.",
+"Das Grundwasser liegt unterhalb einer undurchlässigen Deckschicht unter Spannung. Wird die Deckschicht durchbrochen, tritt es an die Oberfläche.",
+"Das Grundwasser wird aufgestaut und tritt dadurch zu Tage.",
+"Oberflächenwasser versickert als Bachwasser und kommt weiter unterhalb wieder an die Oberfläche.",
+"Die Grundwassersohle eines Grundwasserleiters tritt an die Oberfläche."
+],
+"loesung": 3,
+"erklaerung": "Bei der Überlauf- bzw. Stauquelle liegt der Grundwasserleiter in einer Mulde aus undurchlässigem Gestein. Das Wasser staut sich auf und läuft an der niedrigsten Stelle über. Antwort 1 beschreibt die Verwerfungsquelle, Antwort 2 die artesische Quelle, Antwort 5 die Schichtquelle."
+},
+{
+"nr": 10,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "In welchem Fall werden Eiprofile zur Abwasserableitung verwendet?",
+"antworten": [
+"Bei dauerhaft geringen Abwassermengen",
+"Bei dauerhaft hohen Abwassermengen",
+"Bei stark schwankenden Abwassermengen",
+"Bei geringer Bautiefe des Kanals",
+"Bei hohem Sohlgefälle"
+],
+"loesung": 3,
+"erklaerung": "Das Eiprofil ist unten schmal. Bei Trockenwetter (wenig Abwasser) bleiben Wassertiefe und Fließgeschwindigkeit dadurch ausreichend hoch, es lagert sich nichts ab. Bei Regen steht trotzdem der volle Querschnitt zur Verfügung. Typisch ist es im Mischsystem. Nachteil: große Bauhöhe."
+},
+{
+"nr": 11,
+"kapitel": "Abwasserbehandlung",
+"frage": "In der Kläranlage wird ein Schneckenhebewerk in den Abwasserstrom eingebaut. Welche Aussage trifft zu?",
+"antworten": [
+"Die Konstruktion eignet sich für sehr große Förderhöhen.",
+"Die Konstruktion eignet sich für lange Förderstrecken.",
+"Die Drehzahl der Schnecke beträgt 1.000 Umdrehungen pro Minute.",
+"Die Konstruktion wird eingesetzt bei großen Fördermengen.",
+"Das Abwasser wird in dünner Schicht auf den Spiralflächen der Schnecke nach unten geschraubt."
+],
+"loesung": 4,
+"erklaerung": "Die archimedische Förderschnecke hebt große, stark verschmutzte Wassermengen unempfindlich gegen Grobstoffe, aber nur auf geringe Höhe (ca. 5–8 m) und mit langsamer Drehzahl (ca. 20–100 U/min). Das Wasser wird nach oben gefördert."
+},
+{
+"nr": 12,
+"kapitel": "Abwasserbehandlung",
+"frage": "Warum wird im Belebungsbecken einer Kläranlage Sauerstoff zugeführt?",
+"antworten": [
+"Sauerstoff desinfiziert das Abwasser.",
+"Sauerstoff ist erforderlich, damit Mikroorganismen fäulnisfähige Kohlenstoffverbindungen abbauen und Stickstoffverbindungen oxidieren können.",
+"Sauerstoff verhindert die Belebtschlammbildung im Becken.",
+"Ohne Sauerstoff ist der Wasserdruck für die Mikroorganismen zu hoch.",
+"Sauerstoff zögert die Korrosion der Bewehrung im Becken hinaus."
+],
+"loesung": 2,
+"erklaerung": "Die Bakterien im Belebtschlamm arbeiten aerob. Sie brauchen Sauerstoff für den Abbau organischer Stoffe (Kohlenstoff) und für die Nitrifikation (Ammonium → Nitrat). Belüftet wird über Druckluft oder Oberflächenbelüfter."
+},
+{
+"nr": 13,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Angabe gehört nicht in einen Lageplan für eine Entwässerung?",
+"antworten": [
+"Linienarten zur Kennzeichnung des Abwassersystems",
+"Rohrwerkstoffe",
+"Schachtdurchmesser",
+"Haltungslängen",
+"Sohlgefälle"
+],
+"loesung": 3,
+"erklaerung": "Im Entwässerungslageplan werden die Haltungen mit Linienart bzw. Farbe (SW, RW, MW) und mit Werkstoff, DN, Länge und Gefälle beschriftet, Schächte mit Nummer, Deckel- und Sohlhöhe. Schachtdurchmesser und -aufbau stehen im Längsschnitt bzw. in der Schachtliste."
+},
+{
+"nr": 14,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Berechnen Sie für einen Ortsteil von 3.000 Einwohnern und einem Wasserbezug w von 150 L/(E · d) den Abfluss Q in L/s, wenn von einer 8-stündigen Abflusszeit ausgegangen wird.",
+"antworten": [
+"Q = 15,6 L/s",
+"Q = 18,8 L/s",
+"Q = 125,0 L/s",
+"Q = 192,0 L/s",
+"Q = 450,0 L/s"
+],
+"loesung": 1,
+"erklaerung": "Tagesmenge = 3.000 E · 150 L/(E · d) = 450.000 L/d. Abflusszeit = 8 h · 3.600 s = 28.800 s. Q = 450.000 L / 28.800 s = 15,6 L/s."
+},
+{
+"nr": 15,
+"kapitel": "Wasserversorgung",
+"frage": "Ermitteln Sie aus der Tabelle den täglichen Wasserverlust wv im Rohrnetz (in m³/d) für eine Netzlänge von 18 km und mittleren Wasserverlusten im ländlichen Bereich.",
+"antworten": [
+"wv = 1,35 m³/d",
+"wv = 1,80 m³/d",
+"wv = 32,40 m³/d",
+"wv = 46,80 m³/d",
+"wv = 432,00 m³/d"
+],
+"loesung": 3,
+"erklaerung": "Ländlich, mittel = 0,075 m³/(km · h). wv = 0,075 m³/(km · h) · 18 km · 24 h/d = 32,40 m³/d. Fehlerfalle: die 24 Stunden vergessen (→ 1,35 m³/d).",
+"tabelle": [
+[
+"Verluste in m³/(km · h)",
+"Großstädtisch",
+"Städtisch",
+"Ländlich"
+],
+[
+"Gering",
+"< 0,15",
+"< 0,11",
+"< 0,075"
+],
+[
+"Mittel",
+"0,15",
+"0,11",
+"0,075"
+],
+[
+"Hoch",
+"> 0,15",
+"> 0,11",
+"> 0,075"
+]
+]
+}
+]

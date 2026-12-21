@@ -1,0 +1,128 @@
+[
+{
+"nr": 2,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welcher der folgenden Natursteine zählt zu den Sedimentgesteinen?",
+"antworten": [
+"Granit",
+"Basalt",
+"Diabas",
+"Sandstein",
+"Quarz"
+],
+"loesung": 4,
+"erklaerung": "Sandstein entsteht durch Ablagerung und Verfestigung von Sand. Granit ist Tiefengestein, Basalt und Diabas sind Ergussgesteine, Quarz ist ein Mineral."
+},
+{
+"nr": 3,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Auf einem Schulgelände werden unter anderem Solitärbäume gepflanzt. Was versteht man darunter?",
+"antworten": [
+"Solitärbäume nennt man die Bäume einer Allee.",
+"Solitärbäume sind Bäume, die immer paarweise gepflanzt werden.",
+"Solitärbäume sind Bäume einer Rasterpflanzung.",
+"Solitärbäume bilden immer eine Reihe mit kurzem Pflanzabstand.",
+"Solitärbäume sind einzeln stehende Bäume mit markanter Erscheinung."
+],
+"loesung": 5,
+"erklaerung": "Solitär = Einzelgehölz, frei stehend gepflanzt und mehrfach verpflanzt, damit sich eine typische, gut ausgebildete Krone entwickelt."
+},
+{
+"nr": 4,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Ein Landschaftsarchitekt führt für ein Projekt die öffentliche Ausschreibung durch. Welche Aussage hierzu ist richtig?",
+"antworten": [
+"Die abgegebenen Angebote werden sofort nach dem Eingang im Büro geprüft.",
+"Für die Ausschreibungsunterlagen ist eine Schutzgebühr zu bezahlen.",
+"Verspätet eingegangene Angebote können unter Angabe von plausiblen Gründen noch berücksichtigt werden.",
+"Angebotsunterlagen können, um Manipulationen zu verhindern, nur persönlich von benannten Firmenmitgliedern abgegeben werden.",
+"Ausschreibungsunterlagen werden grundsätzlich nur an bekannte Firmen abgegeben."
+],
+"loesung": 2,
+"erklaerung": "Für Vergabeunterlagen kann ein Entgelt verlangt werden. Angebote bleiben bis zur Eröffnung verschlossen, verspätete werden ausgeschlossen, und jeder Interessent erhält die Unterlagen."
+},
+{
+"nr": 5,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Welche Aussage zu den Natursteinverbänden trifft nicht zu?",
+"antworten": [
+"An den Sichtflächen dürfen nicht mehr als drei Fugen zusammenstoßen.",
+"Keine Stoßfuge darf durch mehr als zwei Schichten verlaufen.",
+"Die Überdeckung der Stoßfugen muss beim Schichtmauerwerk mindestens 10 cm betragen.",
+"An den Ecken sind möglichst kleine Steine einzubauen.",
+"Läufer- und Binderschichten müssen sich abwechseln."
+],
+"loesung": 4,
+"erklaerung": "An Ecken und Mauerenden werden die größten Steine verbaut, weil dort die höchste Beanspruchung auftritt."
+},
+{
+"nr": 6,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Aussage zur Rammsondierung als Prüfmethode für die Lagerungsdichte des Baugrunds ist richtig?",
+"antworten": [
+"Sie ist die genaueste Prüfung.",
+"Sie ist einfach und schnell durchzuführen.",
+"Sie erfordert teure Spezialmaschinen.",
+"Sie ist mit hohem Arbeitsaufwand verbunden.",
+"Sie wird nur in Verbindung mit weiteren Laboruntersuchungen aussagekräftig."
+],
+"loesung": 2,
+"erklaerung": "Die leichte Rammsonde wird von Hand eingetrieben; gezählt werden die Schläge je 10 cm. Das geht schnell und günstig, liefert aber nur indirekte Werte."
+},
+{
+"nr": 7,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "In einem Innenhof werden Betonplatten verlegt. Welches Material ist als Bettung geeignet?",
+"antworten": [
+"Kies 32/64",
+"Schotter 0/56",
+"Splitt 8/16",
+"Splitt 2/5",
+"Quarzsand 0/2"
+],
+"loesung": 4,
+"erklaerung": "Als Bettung dienen Brechsand-Splitt-Gemische bzw. Splitte 1/3 oder 2/5 (Dicke ca. 3 bis 5 cm). Grobe Körnungen ergeben keine ebene Auflage."
+},
+{
+"nr": 8,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Rasentypen (Regelsaatgutmischungen) werden nach DIN 18917 entsprechend ihrer Nutzung unterschieden. Welcher Rasentyp wird dort nicht benannt?",
+"antworten": [
+"Zierrasen",
+"Gebrauchsrasen",
+"Freizeitrasen",
+"Strapazierrasen",
+"Landschaftsrasen"
+],
+"loesung": 3,
+"erklaerung": "DIN 18917 kennt Zier-, Gebrauchs-, Strapazier- und Landschaftsrasen. Einen „Freizeitrasen“ gibt es dort nicht."
+},
+{
+"nr": 9,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Im Leistungsverzeichnis wird für die Fundamente eines Fahrradunterstelldachs ein Beton C12/15 F1 gefordert. Was bedeutet die Angabe F1?",
+"antworten": [
+"Frostwiderstandsklasse 1",
+"Konsistenz steif",
+"Widerstandsfähigkeit gegen Tausalz",
+"Expositionsklasse F1",
+"Kornfestigkeitsklasse F1"
+],
+"loesung": 2,
+"erklaerung": "F steht für die Ausbreitmaßklasse (Konsistenz): F1 steif, F2 plastisch, F3 weich, F4 sehr weich usw. Frost-Expositionsklassen heißen XF."
+},
+{
+"nr": 11,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Für die Holzkonstruktion eines Fahrradunterstelldachs wird chemischer Holzschutz angewendet. Welche Aussage dazu ist richtig?",
+"antworten": [
+"Beim Randschutz werden die Ränder der Hölzer doppelt gestrichen.",
+"Oberflächenschutz der Hölzer wird durch Trogtränkung mit einer Eindringtiefe von ≥ 10 mm erreicht.",
+"Ölige Schutzmittel eignen sich nur für lufttrockenes Holz.",
+"Beim Vollschutz wird die komplette Oberfläche des Holzbauteils gestrichen.",
+"Die wasserlöslichen Schutzmittel (Salze) zählen nicht zum chemischen Holzschutz."
+],
+"loesung": 3,
+"erklaerung": "Ölige bzw. lösemittelhaltige Mittel dringen nur in trockenes Holz ein; wasserlösliche Salze eignen sich auch für feuchtes Holz. Vollschutz bedeutet vollständige Durchtränkung."
+}
+]

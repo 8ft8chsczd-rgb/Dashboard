@@ -1,0 +1,184 @@
+[
+{
+"nr": 1,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Die Stahlbetonbauwerke in der Ortsentwässerung werden chemisch stark angegriffen. Welcher Expositionsklasse sind sie zugeordnet?",
+"antworten": [
+"XC2",
+"XD2",
+"XS2",
+"XF4",
+"XA3"
+],
+"loesung": 5,
+"erklaerung": "XA = chemischer Angriff (XA1 schwach, XA2 mäßig, XA3 stark). XC Carbonatisierung, XD Chloride (Taumittel), XS Meerwasser, XF Frost."
+},
+{
+"nr": 2,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Bauwerk wird zum Speichern von Trinkwasser verwendet?",
+"antworten": [
+"Natürliches unterirdisches Speicherbecken",
+"Retentionsbecken",
+"Hochbehälter",
+"Abklingbecken",
+"Zylinderbrunnen"
+],
+"loesung": 3,
+"erklaerung": "Hochbehälter speichern Trinkwasser, gleichen Verbrauchsspitzen aus und erzeugen durch ihre Höhenlage den Netzdruck."
+},
+{
+"nr": 3,
+"kapitel": "Wasserversorgung",
+"frage": "Was versteht man unter dem Begriff der Notreserve bei der Dimensionierung von Speicherbehältern?",
+"antworten": [
+"Der Rest, der zum Spülen der Leitung notwendig ist",
+"Der Rest, der aus statischen Gründen im Behälter verbleiben muss",
+"Der Rest, der den Druck im Behälter aufrechterhält",
+"Der Rest, der den Druck in der Leitung aufrechterhält",
+"Der Rest, der für einen kurzfristigen Mehrbedarf notwendig ist"
+],
+"loesung": 5,
+"erklaerung": "Der Behälterinhalt besteht aus Ausgleichsvolumen, Löschwasser- und Notreserve; die Notreserve (Störreserve) deckt den Bedarf kurzfristig, z. B. bei Ausfall der Zuleitung."
+},
+{
+"nr": 4,
+"kapitel": "Wasserversorgung",
+"frage": "Welches Wasservorkommen kann in der Regel ohne weitere Aufbereitung als Trinkwasser verwendet werden?",
+"antworten": [
+"Flusswasser",
+"Quellwasser",
+"Uferfiltriertes Grundwasser",
+"Wasser aus Talsperren",
+"Wasser aus natürlichen Seen"
+],
+"loesung": 2,
+"erklaerung": "Quell- und Grundwasser sind durch die Bodenpassage meist so rein, dass sie (nach Prüfung) ohne oder mit geringer Aufbereitung genutzt werden können. Oberflächenwasser muss immer aufbereitet werden."
+},
+{
+"nr": 5,
+"kapitel": "Wasserversorgung",
+"frage": "Welcher Brunnentyp wird zur Erschließung von flachliegenden Wasserleitern eingesetzt?",
+"antworten": [
+"Sickerbrunnen",
+"Bohrbrunnen",
+"Schachtbrunnen",
+"Horizontalfilterbrunnen",
+"Vertikalfilterbrunnen"
+],
+"loesung": 4,
+"erklaerung": "Horizontalfilterbrunnen fassen mit sternförmig vorgetriebenen Filtersträngen große Wassermengen aus geringmächtigen, flachen Grundwasserleitern."
+},
+{
+"nr": 6,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welcher Faktor ist bei der Berechnung der Regenspende maßgebend?",
+"antworten": [
+"Die Regendauer",
+"Der Bodenkennwert",
+"Die Breite der Mulde",
+"Die Anzahl der Einwohner",
+"Der Nenndurchmesser des Kanals"
+],
+"loesung": 1,
+"erklaerung": "Die Regenspende r(D,n) hängt von Regendauer D und Häufigkeit n ab: Kurze Regen sind intensiver als lange."
+},
+{
+"nr": 7,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aussage zu Freispiegelleitungen ist zutreffend?",
+"antworten": [
+"Freispiegelleitungen werden maximal bis zu 50 % gefüllt.",
+"Das Schmutzwasser bzw. Regenwasser fließt durch ein natürliches Gefälle der Leitung ab.",
+"Der maximale Durchfluss wird erst bei Vollfüllung (100 %) erreicht.",
+"Freispiegelleitungen können nicht mit Hebeanlagen kombiniert werden.",
+"Aufgrund der Gefälleverhältnisse kann sich der Leitungsquerschnitt in Fließrichtung verjüngen."
+],
+"loesung": 2,
+"erklaerung": "In Freispiegelkanälen fließt das Wasser mit freier Oberfläche allein durch Schwerkraft (natürliches Gefälle). In Fließrichtung dürfen Querschnitte nicht kleiner werden. Gut zu wissen: Beim Kreisrohr liegt der größte Durchfluss bei ca. 94 % Füllhöhe und nicht bei Vollfüllung. Antwort 3 wurde deshalb gegenüber dem Original angepasst, das „größer 90 %“ lautete und damit ebenfalls zutraf."
+},
+{
+"nr": 8,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zu Gefälle und Fließgeschwindigkeit in Abwasserleitungen ist richtig?",
+"antworten": [
+"Bei zu geringer Fließgeschwindigkeit reicht die Schleppkraft des Wassers nicht aus, um Abfallstoffe zu transportieren.",
+"Das Sohlgefälle hat keinen Einfluss auf die Fließgeschwindigkeit.",
+"Das Sohlgefälle hat keinen Einfluss auf die Schleppkraft des Wassers.",
+"Bei der Rohrbemessung werden die Fließgeschwindigkeit und die Abflussmenge unabhängig von der betrieblichen Rauigkeit bestimmt (kb).",
+"Das Gefälle hat keinen Einfluss auf den Abrieb einer Rohrleitung."
+],
+"loesung": 1,
+"erklaerung": "Zu langsames Abwasser lässt Feststoffe absetzen (Ablagerungen, Geruch); zu schnelles verursacht Abrieb. Gefälle und Rauigkeit bestimmen die Geschwindigkeit."
+},
+{
+"nr": 9,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Welches Material wird zur Herstellung von Abwasserdruckleitungen am häufigsten verwendet?",
+"antworten": [
+"Steinzeug",
+"Grauguss",
+"Kunststoff",
+"Kupfer",
+"Beton"
+],
+"loesung": 3,
+"erklaerung": "Abwasserdruckleitungen werden meist aus PE-HD (oder duktilem Guss) gebaut: druckfest, korrosionsbeständig, verschweißbar."
+},
+{
+"nr": 10,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Wie wird das Verfahren genannt, bei dem ein neues Rohr in ein schadhaftes Rohr eingefügt wird?",
+"antworten": [
+"Injektionsverfahren",
+"Beschichtungsverfahren",
+"Inlining-Verfahren",
+"Repiping-Verfahren",
+"Pressverfahren"
+],
+"loesung": 3,
+"erklaerung": "Beim Inlining (Liner- bzw. Relining-Verfahren) wird ein neues Innenrohr oder ein Schlauchliner in den alten Kanal eingebracht – grabenlos."
+},
+{
+"nr": 11,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Stoffgruppe wird bei der chemischen Reinigung in einer Kläranlage häufig durch Fällung entfernt?",
+"antworten": [
+"Kohlenstoffverbindungen",
+"Stickstoffverbindungen",
+"Phosphorverbindungen",
+"Schwermetallverbindungen",
+"Chlorverbindungen"
+],
+"loesung": 3,
+"erklaerung": "Phosphat wird mit Eisen- oder Aluminiumsalzen gefällt. Kohlenstoff- und Stickstoffverbindungen werden biologisch abgebaut."
+},
+{
+"nr": 12,
+"kapitel": "Wasserversorgung",
+"frage": "Wie hoch muss ein Hochbehälter gelagert sein, wenn an der Entnahmestelle ein Druck von 2,5 bar anliegen soll und der Druckverlust in der Rohrleitung mit 0,5 bar angesetzt wird?",
+"antworten": [
+"5,0 m",
+"10,0 m",
+"15,0 m",
+"25,0 m",
+"30,0 m"
+],
+"loesung": 5,
+"erklaerung": "Benötigt werden 2,5 + 0,5 = 3,0 bar; 1 bar ≈ 10 m Wassersäule → 30 m Höhenunterschied."
+},
+{
+"nr": 13,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Der Querschnitt eines Druckrohrs zur Trinkwasserversorgung verjüngt sich von DN 500 auf DN 400. Vor der Verjüngung beträgt die Fließgeschwindigkeit v1 = 2,2 m/s. Berechnen Sie die veränderte Fließgeschwindigkeit v2 (in m/s).",
+"antworten": [
+"v2 = 1,14 m/s",
+"v2 = 1,72 m/s",
+"v2 = 3,44 m/s",
+"v2 = 4,85 m/s",
+"v2 = 5,16 m/s"
+],
+"loesung": 3,
+"erklaerung": "Kontinuität: v2 = v1 · (d1/d2)² = 2,2 · (500/400)² = 2,2 · 1,5625 = 3,44 m/s."
+}
+]

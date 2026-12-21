@@ -1,0 +1,352 @@
+[
+{
+"nr": 1,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Ihr Ausbildungsbetrieb bietet Ihnen nach bestandener Abschlussprüfung einen Arbeitsvertrag an. Welche Aussage zu den Vertragsbedingungen ist richtig?",
+"antworten": [
+"Der Vertrag gilt erst nach Ablauf der Probezeit.",
+"Der Vertrag gilt erst nach Zustimmung der Industrie- und Handelskammer (IHK).",
+"Der Arbeitsvertrag beschreibt die Rechte und Pflichten von Arbeitgeber und Arbeitnehmer.",
+"Ein Arbeitnehmer kann seinen Arbeitsvertrag einseitig ändern.",
+"Bei der Teilnahme an einem Streik ruht der Arbeitsvertrag."
+],
+"loesung": 3,
+"erklaerung": "Der Arbeitsvertrag regelt die gegenseitigen Haupt- und Nebenpflichten (Arbeitsleistung gegen Vergütung, Treue- und Fürsorgepflicht). Er gilt ab Vertragsbeginn, Änderungen nur einvernehmlich."
+},
+{
+"nr": 2,
+"kapitel": "Arbeitsvertrag & Arbeitsrecht",
+"frage": "Welche Frage des Arbeitgebers ist im Einstellungsgespräch nicht zulässig?",
+"antworten": [
+"Welches Entgelt streben Sie an?",
+"Welche beruflichen Prüfungen haben Sie abgelegt?",
+"Sind Sie Gewerkschaftsmitglied?",
+"Ist in nächster Zeit eine Kur geplant?",
+"Sind Sie bereit, Auslandsmontage zu übernehmen?"
+],
+"loesung": 3,
+"erklaerung": "Die Koalitionsfreiheit (Art. 9 GG) schützt die Gewerkschaftszugehörigkeit; danach darf vor der Einstellung nicht gefragt werden."
+},
+{
+"nr": 3,
+"kapitel": "Arbeitsschutz",
+"frage": "Welche Aufgabe hat die Gewerbeaufsicht?",
+"antworten": [
+"Festlegung der Gewerbesteuer",
+"Überwachung der Einhaltung der Arbeitsschutzbestimmungen",
+"Erforschung der Unfallursachen",
+"Erarbeitung von Unfallverhütungsvorschriften",
+"Überwachung der Einhaltung von Wettbewerbsbestimmungen"
+],
+"loesung": 2,
+"erklaerung": "Die staatliche Gewerbeaufsicht (Arbeitsschutzbehörde) kontrolliert die Einhaltung staatlicher Arbeitsschutzgesetze; Unfallverhütungsvorschriften erlassen die Berufsgenossenschaften."
+},
+{
+"nr": 4,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über die Mitgliedschaft in einem Arbeitgeberverband ist richtig?",
+"antworten": [
+"Jedes Unternehmen ist gesetzlich verpflichtet, einem Arbeitgeberverband seiner Wahl beizutreten.",
+"Die Mitgliedschaft in einem Arbeitgeberverband ist freiwillig.",
+"Mitglied in einem Arbeitgeberverband kann nur ein Inhaber eines Einzelunternehmens werden.",
+"Mitglied in einem Arbeitgeberverband kann ein Unternehmen nur werden, wenn es mehr als 20 Arbeitnehmer beschäftigt.",
+"Die Mitgliedschaft endet mit dem Tod des Geschäftsführers des Unternehmens."
+],
+"loesung": 2,
+"erklaerung": "Wegen der Koalitionsfreiheit ist die Mitgliedschaft in Arbeitgeberverbänden wie in Gewerkschaften freiwillig (anders als die Pflichtmitgliedschaft in der IHK)."
+},
+{
+"nr": 5,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Wer sind die Tarifvertragsparteien?",
+"antworten": [
+"Arbeitgeber und alle Arbeitnehmer eines Betriebs",
+"Betriebsräte und einzelne Arbeitgeber bzw. Vereinigungen von Arbeitgebern",
+"Gewerkschaften und Arbeitgeberverbände bzw. einzelne Arbeitgeber",
+"Gesamtbelegschaft und Vereinigung von Arbeitgebern",
+"Vereinigungen der Arbeitgeber, Gewerkschaften und Betriebsräte"
+],
+"loesung": 3,
+"erklaerung": "Tarifvertragsparteien sind nach § 2 TVG Gewerkschaften auf der einen und Arbeitgeberverbände oder einzelne Arbeitgeber (Haustarif) auf der anderen Seite."
+},
+{
+"nr": 6,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Der Betriebsrat ist verpflichtet, die Mitarbeiter eines Unternehmens über seine Arbeit zu informieren. Welcher Weg ist vorgeschrieben?",
+"antworten": [
+"Rundschreiben",
+"E-Mail-Verteiler",
+"Betriebsversammlung",
+"Persönliche wöchentliche Ansprache",
+"Werkszeitung"
+],
+"loesung": 3,
+"erklaerung": "Der Betriebsrat muss einmal pro Kalendervierteljahr eine Betriebsversammlung einberufen und dort einen Tätigkeitsbericht erstatten (§ 43 BetrVG)."
+},
+{
+"nr": 7,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welche Aussage über das Betriebsverfassungsgesetz (BetrVG) ist richtig?",
+"antworten": [
+"Es regelt die Zusammenarbeit zwischen Arbeitgeber und Betriebsrat im Betrieb.",
+"Es enthält Grundsätze für den Arbeitskampf der Tarifvertragsparteien.",
+"Es regelt die Mitwirkung der Arbeitnehmer in den Vorständen der Unternehmungen.",
+"Es enthält Grundsätze für die betriebliche Altersversorgung.",
+"Es regelt den Schutz besonderer Personengruppen, z. B. Schwerbehinderter, vor dem Verlust des Arbeitsplatzes."
+],
+"loesung": 1,
+"erklaerung": "Das BetrVG regelt Wahl, Aufgaben und Rechte des Betriebsrats und die vertrauensvolle Zusammenarbeit mit dem Arbeitgeber. Mitbestimmung in Aufsichtsräten regelt das MitbestG."
+},
+{
+"nr": 8,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "In welchem Fall hat der Betriebsrat weder ein Mitwirkungs- noch ein Mitbestimmungsrecht?",
+"antworten": [
+"Durchführung der Berufsausbildung",
+"Schließung der Kantine",
+"Einstellung von Arbeitnehmern",
+"Entlassung von Arbeitnehmern",
+"Festlegung der Preise für die erzeugten Güter"
+],
+"loesung": 5,
+"erklaerung": "Preisgestaltung ist eine unternehmerische Entscheidung. Bei Einstellung, Kündigung, Ausbildung und Sozialeinrichtungen wirkt der Betriebsrat mit."
+},
+{
+"nr": 9,
+"kapitel": "Berufsausbildung",
+"frage": "In welchem Fall handelt es sich um eine berufliche Fortbildung?",
+"antworten": [
+"Fahrsicherheitstraining für Auszubildende",
+"Lehrgang für Technische Produktdesigner/-innen zu Normänderungen",
+"Zweiwöchiger CAD-Lehrgang für Auszubildende",
+"Seminar für neu gewählte Betriebsräte",
+"Englischkurs zum Erwerb des mittleren Bildungsabschlusses"
+],
+"loesung": 2,
+"erklaerung": "Fortbildung setzt eine abgeschlossene Ausbildung voraus und hält die berufliche Handlungsfähigkeit aktuell (Anpassungsfortbildung). Lehrgänge für Auszubildende gehören zur Ausbildung."
+},
+{
+"nr": 10,
+"kapitel": "Wirtschaft & Markt",
+"frage": "In welchem Dokument sind umfassende Rechte und Grundsätze für die Bürger Europas festgeschrieben?",
+"antworten": [
+"Europäische Sozialcharta",
+"Bürgerliches Gesetzbuch",
+"Sozialgesetzbuch",
+"Förderprogramm Erasmus+",
+"Europäisches Gesetzbuch"
+],
+"loesung": 1,
+"erklaerung": "Die Europäische Sozialcharta des Europarats garantiert soziale Grundrechte (Arbeit, Bildung, soziale Sicherheit, Gesundheit). BGB und SGB sind deutsche Gesetze."
+},
+{
+"nr": 11,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Sie legen Geld zur Altersvorsorge auf einem Sparbuch an. Welche Aussage trifft zu?",
+"antworten": [
+"Die Ersparnisse sind nicht abgesichert.",
+"Die Zinseinkünfte sind sozialversicherungspflichtig.",
+"Bei einer Insolvenz des Geldinstituts gehen die Ersparnisse verloren.",
+"Die Ersparnisse können durch die Inflation an Wert verlieren.",
+"Die Geldinstitute sind nicht einbruchsicher."
+],
+"loesung": 4,
+"erklaerung": "Liegt der Zins unter der Inflationsrate, sinkt die Kaufkraft des Ersparten. Einlagen sind über die gesetzliche Einlagensicherung bis 100 000 € geschützt."
+},
+{
+"nr": 12,
+"kapitel": "Sozialversicherung",
+"frage": "Paul Fleissig erhält von der Agentur für Arbeit eine fehlerhafte Berechnung des Arbeitslosengelds I (ALG I). Was sollte er als erstes tun?",
+"antworten": [
+"Einen Rechtsanwalt beauftragen, Klage vor dem Arbeitsgericht zu erheben",
+"Einen Richter mit der Vertretung seiner Interessen beauftragen",
+"Beim Verwaltungsgericht Klage erheben",
+"Dem Arbeitsgericht einen schriftlichen Einspruch zuleiten",
+"Bei der Agentur für Arbeit schriftlich Widerspruch einlegen"
+],
+"loesung": 5,
+"erklaerung": "Gegen einen Bescheid wird innerhalb eines Monats Widerspruch bei der erlassenden Behörde eingelegt; erst danach ist Klage beim Sozialgericht möglich."
+},
+{
+"nr": 13,
+"kapitel": "Sozialversicherung",
+"frage": "Welche der folgenden Behauptungen über das Arbeitslosengeld I (ALG I) ist richtig?",
+"antworten": [
+"ALG I erhält derjenige Arbeitslose, der in den letzten zwei Jahren mindestens 12 Monate versicherungspflichtig beschäftigt war.",
+"ALG I wird nur dann gezahlt, wenn der Arbeitslose eine Notlage nachweisen kann.",
+"ALG I kann bei verspäteter Arbeitslosenmeldung auch rückwirkend gewährt werden.",
+"Bund und Länder finanzieren die Kosten für das ALG I.",
+"Das Einkommen des Partners wird beim Bezug von ALG I grundsätzlich angerechnet."
+],
+"loesung": 1,
+"erklaerung": "ALG I ist eine Versicherungsleistung: Anwartschaft von 12 Monaten Beschäftigung in der Rahmenfrist (damals 2 Jahre, heute 30 Monate). Es ist beitragsfinanziert und ohne Bedürftigkeitsprüfung."
+},
+{
+"nr": 14,
+"kapitel": "Sozialversicherung",
+"frage": "Warum wird die private Altersvorsorge immer wichtiger?",
+"antworten": [
+"Der sinkende Beitragssatz der gesetzlichen Rentenversicherung ermöglicht steigende Eigenvorsorge.",
+"Der Bundeszuschuss zur gesetzlichen Rentenversicherung wird gestrichen.",
+"Der günstige Darlehenszins ermöglicht die Kapitalbildung.",
+"Die Beitragszahlungen können das jetzige Rentenniveau nicht sichern.",
+"Die sinkenden Ansprüche der Arbeitnehmer erfordern steigende Eigenvorsorge."
+],
+"loesung": 5,
+"erklaerung": "Durch den demografischen Wandel sinkt das Rentenniveau der gesetzlichen Rente; die Lücke muss durch private und betriebliche Vorsorge geschlossen werden."
+},
+{
+"nr": 15,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Zu welchem Zweck erhebt der Staat Steuern?",
+"antworten": [
+"Um gleiche Vermögensverhältnisse zwischen den Bürgern herzustellen",
+"Um Staatsausgaben zu finanzieren",
+"Um gesetzwidriges Handeln zu bestrafen",
+"Um große Vermögenswerte zu enteignen",
+"Um die Kaufkraft zu stärken"
+],
+"loesung": 2,
+"erklaerung": "Steuern sind die wichtigste Einnahmequelle des Staates zur Finanzierung öffentlicher Aufgaben (Schulen, Straßen, Verwaltung, Sozialleistungen)."
+},
+{
+"nr": 16,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Welche Steuer wird direkt erhoben?",
+"antworten": [
+"Kfz-Steuer",
+"Mehrwertsteuer",
+"Kaffeesteuer",
+"Tabaksteuer",
+"Versicherungssteuer"
+],
+"loesung": 1,
+"erklaerung": "Bei direkten Steuern sind Steuerschuldner und Steuerträger dieselbe Person (Kfz-, Lohn-, Einkommensteuer); Verbrauchsteuern werden über den Preis weitergegeben."
+},
+{
+"nr": 17,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Bei welcher Produktion spielt der Produktionsfaktor Kapital die wichtigste Rolle?",
+"antworten": [
+"Industrielle Herstellung von Werkzeugmaschinen",
+"Anfertigung eines Gemäldes",
+"Einzelfertigung von Bekleidungsstücken",
+"Weinanbau",
+"Kunsthandwerkliche Herstellung von Gebrauchsgegenständen"
+],
+"loesung": 1,
+"erklaerung": "Industrielle Serienfertigung braucht hohe Investitionen in Maschinen und Anlagen (Sachkapital). Handwerk und Kunst sind arbeitsintensiv, Weinanbau bodenintensiv."
+},
+{
+"nr": 18,
+"kapitel": "Wirtschaft & Markt",
+"frage": "Welche Handlungsweise ist „unlauterer Wettbewerb“?",
+"antworten": [
+"Mehr Geld für Werbung ausgeben als in der Branche üblich",
+"Preise senken infolge rationeller Fertigungsmethoden",
+"Geschäftstätigkeit auf neue Märkte ausweiten",
+"Einen nachgeahmten Artikel als Originalprodukt vertreiben",
+"Preis für einen Markenartikel festsetzen"
+],
+"loesung": 4,
+"erklaerung": "Das UWG verbietet irreführende Handlungen wie den Vertrieb von Plagiaten als Originalware."
+},
+{
+"nr": 19,
+"kapitel": "Lohn, Steuern & Geld",
+"frage": "Ein Arbeitnehmer freut sich über eine Erhöhung seines Nettoarbeitsentgelts um 2,0 Prozent. Die Inflationsrate beträgt 3,0 Prozent. Welche Auswirkungen hat das auf seinen Reallohn?",
+"antworten": [
+"Der Reallohn steigt um 1,0 Prozent.",
+"Der Reallohn steigt um 2,0 Prozent.",
+"Der Reallohn sinkt um 1,0 Prozent.",
+"Der Reallohn sinkt um 2,0 Prozent.",
+"Der Reallohn bleibt gleich."
+],
+"loesung": 3,
+"erklaerung": "Reallohn ≈ Nominallohnänderung − Inflationsrate = 2 % − 3 % = −1 %: Die Kaufkraft sinkt."
+},
+{
+"nr": 20,
+"kapitel": "Verbraucher & Recht",
+"frage": "Aus einer Musikbörse im Internet wurde unberechtigt Musik heruntergeladen und gespeichert. Wer muss für einen eventuell entstandenen Schaden aufkommen?",
+"antworten": [
+"Da kein Kaufvertrag besteht, ist das Herunterladen kostenlos.",
+"Da keiner feststellen kann, wem der Rechner gehört, ist das Herunterladen kostenlos.",
+"Es muss derjenige zahlen, der für den Download verantwortlich ist.",
+"Es muss niemand zahlen, wenn der Nutzer minderjährig ist.",
+"Das Herunterladen von Daten aus dem Internet ist grundsätzlich kostenfrei."
+],
+"loesung": 3,
+"erklaerung": "Wer urheberrechtlich geschützte Werke unberechtigt herunterlädt oder verbreitet, haftet auf Schadensersatz."
+},
+{
+"nr": 21,
+"kapitel": "Verbraucher & Recht",
+"frage": "Der elfjährige Kevin kauft für 10 EUR einen Wertgutschein, um die Prepaidkarte seines Handys aufzuladen. Seine Eltern wissen davon nichts. In welchem Fall ist der Kaufvertrag gültig?",
+"antworten": [
+"Wenn er den Kaufpreis mit eigenem Taschengeld bezahlt",
+"Wenn er einen schriftlichen Vertrag abschließt",
+"Erst vier Wochen nach Vertragsabschluss",
+"Wenn die Wertkarte auf den Namen des Vaters ausgestellt wird",
+"Nur bei bargeldloser Zahlung"
+],
+"loesung": 1,
+"erklaerung": "„Taschengeldparagraph“ (§ 110 BGB): Verträge beschränkt Geschäftsfähiger sind wirksam, wenn sie mit Mitteln bewirkt werden, die zur freien Verfügung überlassen wurden."
+},
+{
+"nr": 22,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Als Unternehmensgründer müssen Sie sich für eine Rechtsform entscheiden. Welcher Faktor hat keinen Einfluss auf Ihre Entscheidung?",
+"antworten": [
+"Höhe des Mindestgründungskapitals",
+"Umfang der Haftung der beteiligten Personen",
+"Geschäftsführung",
+"Standort",
+"Gewinnverteilung"
+],
+"loesung": 4,
+"erklaerung": "Der Standort ist eine eigene unternehmerische Entscheidung; die Rechtsform bestimmt Haftung, Kapital, Leitung und Gewinnverteilung."
+},
+{
+"nr": 23,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Sie gründen einen Pizza-Lieferservice in der Rechtsform der GmbH. Welche Voraussetzung muss dafür erfüllt sein?",
+"antworten": [
+"Sie müssen sich vorher bei einer Krankenkasse anmelden.",
+"Sie müssen einen Mitgesellschafter finden.",
+"Sie müssen das Mindestgründungskapital aufbringen.",
+"Sie müssen vorher einen Aufsichtsrat berufen.",
+"Sie müssen sich vorher beim Finanzamt eine Steuerklasse zuweisen lassen."
+],
+"loesung": 3,
+"erklaerung": "Die GmbH benötigt ein Stammkapital von mindestens 25 000 € (bei der UG ab 1 €). Eine Ein-Personen-GmbH ist möglich, ein Aufsichtsrat meist nicht nötig."
+},
+{
+"nr": 24,
+"kapitel": "Unternehmen & Rechtsformen",
+"frage": "Welche persönliche Voraussetzung sollten Sie als Existenzgründer erfüllen?",
+"antworten": [
+"Kaufmännische Kenntnisse sind für Ihre Existenzgründung weniger wichtig.",
+"Ihnen sollte ein festes monatliches Einkommen wichtig sein.",
+"Ihnen sollte die Freizeit sehr wichtig sein.",
+"Sie sollten sich selbst Ziele setzen und diese umsetzen können.",
+"Praktische Erfahrungen in der gewählten Branche sind eher hinderlich."
+],
+"loesung": 4,
+"erklaerung": "Unternehmer brauchen Eigeninitiative, Zielstrebigkeit und Durchhaltevermögen, dazu Fach- und kaufmännisches Wissen; ein sicheres Einkommen gibt es anfangs meist nicht."
+},
+{
+"nr": 25,
+"kapitel": "Mitbestimmung & Tarifrecht",
+"frage": "Welches Grundprinzip unserer Wirtschaftsordnung verhindert, dass der Staat direkt Einfluss auf Lohnverhandlungen nimmt?",
+"antworten": [
+"Das erwerbswirtschaftliche Prinzip",
+"Der Grundsatz des Privateigentums an Produktionsmitteln",
+"Die Gewerbefreiheit",
+"Die Tarifautonomie",
+"Die Niederlassungsfreiheit"
+],
+"loesung": 4,
+"erklaerung": "Tarifautonomie (Art. 9 Abs. 3 GG): Gewerkschaften und Arbeitgeber(verbände) handeln Löhne und Arbeitsbedingungen ohne staatliche Einmischung aus."
+}
+]

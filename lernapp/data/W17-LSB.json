@@ -1,0 +1,128 @@
+[
+{
+"nr": 1,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Die Abrechnung der Bauarbeiten der Außenanlagen erfolgt mit einem Einheitspreisvertrag. Welche Aussage trifft auf diese Abrechnungsart zu?",
+"antworten": [
+"Art und Umfang der Materialien und Leistungen sind jeweils mit Einheits- und Gesamtpreis aufgelistet.",
+"Nur Gesamtpreise werden einzeln aufgeführt und zu einem Einheitspreis addiert.",
+"Die Leistungen und Materialien werden zu einem Pauschalpreis vergütet.",
+"Gewerke werden zu einem Einheitspreis zusammengeführt, aufaddiert und abgerechnet.",
+"Der Einheitspreisvertrag kommt nur bei kleineren, übersichtlichen Bauvorhaben zur Anwendung."
+],
+"loesung": 1,
+"erklaerung": "Beim Einheitspreisvertrag (Regelfall nach VOB/A) wird jede LV-Position mit Menge, Einheitspreis und Gesamtpreis angeboten; abgerechnet wird nach tatsächlich ausgeführten Mengen (Aufmaß)."
+},
+{
+"nr": 4,
+"kapitel": "Naturstein, Pflaster & Beläge",
+"frage": "Welche Aufgabe erfüllt die kapillarbrechende Schicht im Oberbau einer Pflasterfläche?",
+"antworten": [
+"Sie verhindert das Versickern von Oberflächenwasser über die gesamte Breite des Planums.",
+"Sie korrigiert die Unebenheiten der Bettung.",
+"Sie verhindert das Aufsteigen von Bodenfeuchtigkeit.",
+"Sie nimmt horizontale Kräfte auf.",
+"Sie verhindert das Eindringen von Bettungsmaterial in die Tragschicht."
+],
+"loesung": 3,
+"erklaerung": "Grobkörniges, feinkornarmes Material unterbricht die Kapillaren, sodass Wasser nicht aus dem Untergrund in den Oberbau hochsteigt (Frostschutz)."
+},
+{
+"nr": 5,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Welche Aussage über den Rindenmulch im Bereich der Pflanzflächen ist richtig?",
+"antworten": [
+"Er dient vorrangig der Gestaltung der Pflanzflächen.",
+"Er darf maximal 2 cm dick aufgetragen werden.",
+"Er entzieht dem Boden Feuchtigkeit und trägt somit zur Entwässerung des Bodens bei.",
+"Er reguliert die Nährstoffaufnahme der Pflanzen.",
+"Er schützt den Boden vor Austrocknung und Erosion."
+],
+"loesung": 5,
+"erklaerung": "Eine 5 bis 8 cm dicke Mulchschicht hält Feuchtigkeit im Boden, unterdrückt Unkraut und schützt vor Erosion."
+},
+{
+"nr": 7,
+"kapitel": "Boden & Erdarbeiten",
+"frage": "Welche Aussage zum Auftrag von Oberböden ist richtig?",
+"antworten": [
+"Dieser wird immer in einer Stärke von 70–80 cm aufgetragen.",
+"Dieser wird immer mit Sand und Torf gemischt.",
+"Dieser muss immer verdichtet werden.",
+"Dieser muss nach starker Verdichtung durch Befahren anschließend wieder gelockert werden.",
+"Dieser muss vor dem Auftrag getrocknet werden."
+],
+"loesung": 4,
+"erklaerung": "Oberboden ist verdichtungsempfindlich; er wird möglichst nicht befahren und bei Verdichtung gelockert (DIN 18915), damit Wasser, Luft und Wurzeln eindringen können."
+},
+{
+"nr": 9,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Was versteht man unter Ausgleichsflächen, die bei der Planung von Bauvorhaben (z. B. einer Schule) geschaffen werden müssen?",
+"antworten": [
+"Flächen, die als Ausgleich zwingend in unmittelbarer Nähe geschaffen werden müssen",
+"Flächen, die einen Ausgleich zum umliegenden Landschaftsbild bieten",
+"Flächen, die nur eingeschränkt bebaut werden dürfen",
+"Flächen, die einen Ausgleich zu starkem Gefälle geben",
+"Flächen, die geschaffen werden müssen, um verlorene Grünflächen zu ersetzen"
+],
+"loesung": 5,
+"erklaerung": "Nach der naturschutzrechtlichen Eingriffsregelung müssen Eingriffe in Natur und Landschaft (z. B. Versiegelung) durch Ausgleichsflächen kompensiert werden; diese können auch an anderer Stelle liegen."
+},
+{
+"nr": 10,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Bei welcher Baumart handelt es sich um einen einheimischen Laubbaum?",
+"antworten": [
+"Eberesche",
+"Lärche",
+"Douglasie",
+"Zeder",
+"Mahagoni"
+],
+"loesung": 1,
+"erklaerung": "Die Eberesche (Vogelbeere, Sorbus aucuparia) ist heimisch und laubabwerfend. Lärche, Douglasie und Zeder sind Nadelgehölze."
+},
+{
+"nr": 11,
+"kapitel": "Mauern, Holz & Bauteile",
+"frage": "Was versteht man unter Gabionen?",
+"antworten": [
+"In einem bestimmten Verlegemuster hergestellte Steinmauern",
+"In Geotextilien gewickelte Steinschüttungen",
+"Trennelemente aus Stahl und Holz",
+"Jede Art von Steinschüttungen",
+"In Drahtkörbe gefüllte Steinschüttungen"
+],
+"loesung": 5,
+"erklaerung": "Gabionen sind Drahtschotterkörbe aus verzinktem Stahlgitter, gefüllt mit Natursteinen; sie dienen als Stützmauern, Lärm- oder Sichtschutz."
+},
+{
+"nr": 12,
+"kapitel": "Pflanzen & Vegetation",
+"frage": "Was versteht man unter einem Solitärbaum?",
+"antworten": [
+"Er zeichnet sich durch eine besonders markante Blüte aus.",
+"Er kommt ohne Pflegemaßnahmen aus.",
+"Durch sein schnelles Wachstum verdrängt er andere Baumarten in seiner Nähe.",
+"Er ist immer der höchste Baum im Landschaftsbild.",
+"Er ist ein einzeln stehender Baum, der aufgrund seiner markanten Erscheinung besonders auffallend ist."
+],
+"loesung": 5,
+"erklaerung": "Solitäre werden einzeln gepflanzt und in der Baumschule mehrfach verpflanzt, damit sie eine gleichmäßige, charakteristische Krone entwickeln."
+},
+{
+"nr": 14,
+"kapitel": "Wasser & Entwässerung",
+"frage": "Welche Vorteile bietet ein Gründach gegenüber einem herkömmlichen Dach?",
+"antworten": [
+"Der Wasserabfluss des Niederschlagswassers wird erhöht.",
+"Der Wasserabfluss des Niederschlagswassers wird verlangsamt.",
+"Es besteht durch die Verdunstung eine Gefahr der Überhitzung.",
+"Durch die Begrünung wird die Staubbindung unterbunden.",
+"Durch die Begrünung wird der CO₂-O₂-Austausch künstlich herabgesetzt."
+],
+"loesung": 2,
+"erklaerung": "Substrat und Pflanzen speichern Regenwasser, verdunsten einen Teil und geben den Rest verzögert ab; dazu kühlen sie und binden Staub."
+}
+]

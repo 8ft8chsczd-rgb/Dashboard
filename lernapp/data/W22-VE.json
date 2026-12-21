@@ -1,0 +1,156 @@
+[
+{
+"nr": 1,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Wie setzt sich der Trockenwetterabfluss in der Kanalisation zusammen?",
+"antworten": [
+"Häusliches Schmutzwasser",
+"Häusliches und gewerbliches Schmutzwasser",
+"Häusliches und gewerbliches Schmutzwasser und Fremdwasser",
+"Häusliches und gewerbliches Schmutzwasser, Fremdwasser und Regenwasser",
+"Gewerbliches Schmutzwasser"
+],
+"loesung": 3,
+"erklaerung": "Qt = Schmutzwasser aus Haushalten und Gewerbe/Industrie + Fremdwasser (eindringendes Grundwasser, Fehlanschlüsse). Regenwasser gehört zum Regenwetterabfluss."
+},
+{
+"nr": 2,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage zu Wasserversorgungsleitungen ist richtig?",
+"antworten": [
+"Die Entlüftung erfolgt immer zum Tiefpunkt hin.",
+"Selbsttätige Entlüfter verursachen immer eine hohe Keimbelastung.",
+"Schaltarmaturen können auch zur Regelung des Durchflusses dienen.",
+"Die Prüfschächte dienen zur Sichtkontrolle des Trinkwassers.",
+"Luftansammlungen in den Leitungen führen zu Druckverlust."
+],
+"loesung": 5,
+"erklaerung": "Luftpolster sammeln sich an Hochpunkten, verengen den Fließquerschnitt und verursachen Druckverluste und Druckstöße. Deshalb werden Leitungen mit Steigung zu den Hochpunkten verlegt und dort entlüftet. Entleert wird an den Tiefpunkten. Absperr- (Schalt-)armaturen sind nur zum Öffnen und Schließen da, nicht zum Regeln."
+},
+{
+"nr": 3,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage über das Ringnetz in der Wasserversorgung ist richtig?",
+"antworten": [
+"Die Verbraucherstelle kann nur von einer Seite versorgt werden.",
+"Die Nenndurchmesser verringern sich kontinuierlich in der Ringleitung.",
+"Das Ringnetz enthält im Vergleich zum Verästelungsnetz viele Endstränge.",
+"Die Versorgungsdrücke im Ringnetz schwanken stark.",
+"Bei Leitungsschäden bleibt die Versorgung mit Trinkwasser gesichert."
+],
+"loesung": 5,
+"erklaerung": "Im Ringnetz wird jeder Punkt von zwei Seiten gespeist. Fällt ein Abschnitt aus, kann der Rest weiter versorgt werden. Die Drücke sind gleichmäßiger und es gibt kaum Endstränge mit stehendem Wasser. Nachteil sind die höheren Kosten."
+},
+{
+"nr": 4,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welchem Zweck dient ein Regenüberlaufbecken (RÜB) in der Ortsentwässerung?",
+"antworten": [
+"Es dient als Entlastungsbauwerk im Mischsystem mit Speichervolumen, einem Ablauf zur Kläranlage und einem Überlauf zum Vorfluter.",
+"Es dient als Speicherbecken zur langfristigen Rückhaltung des eingeleiteten Regenwassers.",
+"Es dient als Speicherbecken für Regenwasserabflussspitzen. Das Regenwasser wird vollständig dem Vorfluter zugeführt.",
+"Es dient als mechanisches Trennsystem für Regen- und Schmutzwasser.",
+"Es dient als Speicher- und Absetzraum im Trennsystem mit Becken- und Klärüberlauf."
+],
+"loesung": 1,
+"erklaerung": "Das RÜB gehört zum Mischsystem. Es speichert vor allem den stark verschmutzten Spülstoß bei Regenbeginn und leitet ihn gedrosselt zur Kläranlage. Ist das Becken voll, springt der Überlauf an und verdünntes Mischwasser fließt in den Vorfluter (Gewässer). Antwort 3 beschreibt ein Regenrückhaltebecken."
+},
+{
+"nr": 5,
+"kapitel": "Kanalbemessung & Hydraulik",
+"frage": "Welche Aussage zum Regenwasserabfluss bei der Bemessung von Rohrleitungen ist richtig?",
+"antworten": [
+"Der Regenwasserabfluss erreicht seinen Spitzenwert im Sommer.",
+"Der Regenwasserabfluss ist um ein Vielfaches niedriger als der Schmutzwasserabfluss.",
+"Der Regenwasserabfluss bleibt ohne Berücksichtigung beim Mischsystem.",
+"Der Regenwasserabfluss ist für die Bemessung unerheblich.",
+"Der Regenwasserabfluss ist um ein Vielfaches höher als der Schmutzwasserabfluss."
+],
+"loesung": 5,
+"erklaerung": "Bei Starkregen fällt in kurzer Zeit sehr viel Wasser an, z. B. 120 l/(s·ha) Regenspende gegenüber etwa 0,5–2 l/(s·ha) Schmutzwasser. Deshalb bestimmt beim Mischwasser- und Regenwasserkanal fast nur der Regenabfluss den Rohrdurchmesser."
+},
+{
+"nr": 6,
+"kapitel": "Baubetrieb & Recht",
+"frage": "Bis zu welcher Tiefe darf nach den Unfallverhütungsvorschriften in standfestem Boden ein teilweise verbauter Graben hergestellt werden?",
+"antworten": [
+"Bis 1,25 m",
+"Bis 1,50 m",
+"Bis 1,65 m",
+"Bis 1,75 m",
+"Bis 2,00 m"
+],
+"loesung": 4,
+"erklaerung": "DIN 4124: Bis 1,25 m darf senkrecht ohne Verbau gearbeitet werden; bis 1,75 m mit teilweisem Verbau bzw. Abböschung oberhalb 1,25 m; tiefer muss voll verbaut oder geböscht werden."
+},
+{
+"nr": 8,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Wodurch wird die Tragfähigkeit nichtbindiger Böden bestimmt?",
+"antworten": [
+"Frosttiefe",
+"Bodenkonsistenz",
+"Luftporenanteil",
+"Maß der inneren Reibung",
+"Wassergehalt"
+],
+"loesung": 4,
+"erklaerung": "Nichtbindige Böden (Sand, Kies) tragen über Reibung und Verzahnung der Körner (Reibungswinkel); bei bindigen Böden bestimmen Konsistenz und Kohäsion die Tragfähigkeit."
+},
+{
+"nr": 9,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage über die Abwasserbehandlung ist richtig?",
+"antworten": [
+"Nach den Pumpen werden Siebe eingebaut, um gröbere Feststoffanteile zurückzuhalten.",
+"Im Sandfang wird die Fließgeschwindigkeit des Abwassers erhöht.",
+"In das Vorklärbecken wird Belebtschlamm eingeleitet, damit sich weitere Feststoffanteile besser absetzen können.",
+"Im Belebungsbecken werden fäulnisfähige Bestandteile des Abwassers durch Bakterien und Einzeller abgebaut.",
+"Das Nachklärbecken dient der Erholung der Bakterien und Einzeller."
+],
+"loesung": 4,
+"erklaerung": "Im Belebungsbecken bauen Mikroorganismen (Belebtschlamm) unter Luftzufuhr die gelösten organischen Stoffe ab. Rechen und Siebe sitzen vor den Pumpen, damit diese nicht verstopfen. Im Sandfang wird das Wasser langsamer. Im Nachklärbecken setzt sich der Belebtschlamm ab."
+},
+{
+"nr": 10,
+"kapitel": "Kanalisation & Entwässerungssysteme",
+"frage": "Welche Aufgabe haben Revisionsschächte auf Grundstücken?",
+"antworten": [
+"Aufnahme des von der Straßenoberfläche ablaufenden Wassers",
+"Absetzen des Sands im Abwasser",
+"Reinigen des Abwassers von groben Schmutzstoffen",
+"Ermöglichen der Wartung, Kontrolle und Belüftung des Hausanschlusskanals",
+"Erhöhung der Belastbarkeit der Kanalrohre"
+],
+"loesung": 4,
+"erklaerung": "Der Revisions- bzw. Kontrollschacht liegt meist kurz hinter der Grundstücksgrenze. Über ihn lässt sich die Grundleitung bzw. der Anschlusskanal inspizieren, reinigen (spülen) und belüften. Die Straßenentwässerung übernehmen Straßenabläufe (Gullys)."
+},
+{
+"nr": 11,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Maßnahme ist kein Grund für die Trinkwasserspeicherung?",
+"antworten": [
+"Die Bereithaltung von Löschwasser",
+"Die Verhinderung von Druckschwankungen im Versorgungsnetz",
+"Der Ausgleich unterschiedlichen Wasserverbrauchs im Tagesverlauf",
+"Die Verbesserung der Wasserqualität",
+"Die Bereitstellung von Wasser für den menschlichen Genuss"
+],
+"loesung": 4,
+"erklaerung": "Hochbehälter gleichen Verbrauchsschwankungen aus, halten Löschwasser und Reserve vor und sorgen für einen gleichmäßigen Netzdruck. Die Wasserqualität verbessern sie nicht, zu lange Speicherung verschlechtert sie eher. Für die Qualität ist die Aufbereitung im Wasserwerk zuständig."
+},
+{
+"nr": 15,
+"kapitel": "Vermessung & Berechnung",
+"frage": "Ein Trinkwasserspeicher hat die Abmessungen l = 8,75 m und b = 6,50 m. Berechnen Sie die Zeit t (in h und min) zur Füllung des Trinkwasserspeichers bis zu einer Füllhöhe von 4,15 m bei einer Pumpenleistung von 17,3 l/s.",
+"antworten": [
+"t = 0 h 54,8 min",
+"t = 2 h 16,4 min",
+"t = 3 h 47,4 min",
+"t = 22 h 44,3 min",
+"t = 378 h 59,0 min"
+],
+"loesung": 3,
+"erklaerung": "Volumen: V = 8,75 · 6,50 · 4,15 = 236,03 m³ = 236 031 l. Zeit: t = 236 031 l / 17,3 l/s = 13 643 s = 3,790 h, also 3 h und 0,790 · 60 = 47,4 min."
+}
+]

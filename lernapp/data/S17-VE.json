@@ -1,0 +1,86 @@
+[
+{
+"nr": 4,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Bis zu welcher Grabentiefe darf ein Leitungsgraben mit senkrechten Wänden ohne weitere Schutzmaßnahmen hergestellt werden?",
+"antworten": [
+"0,50 m",
+"1,00 m",
+"1,25 m",
+"1,50 m",
+"1,75 m"
+],
+"loesung": 3,
+"erklaerung": "DIN 4124: Bis 1,25 m Tiefe dürfen Gräben senkrecht ohne Verbau ausgehoben werden (bei standfestem Boden und unbelastetem Rand)."
+},
+{
+"nr": 5,
+"kapitel": "Abwasserbehandlung",
+"frage": "Welche Aussage zur chemischen Reinigungsstufe in einer Kläranlage ist richtig?",
+"antworten": [
+"Es finden aerobe Prozesse statt.",
+"In dem Becken kann sich der Belebtschlamm am Boden gut absetzen.",
+"Mittels Fällungsmitteln werden organische Bestandteile eliminiert.",
+"Durch die Wasserberuhigung können sich Schwebestoffe absetzen.",
+"Gelöstes Phosphat kann aus dem Abwasser entfernt werden."
+],
+"loesung": 5,
+"erklaerung": "In der chemischen Stufe wird gelöstes Phosphat mit Eisen- oder Aluminiumsalzen ausgefällt. Organik wird biologisch abgebaut, Absetzvorgänge sind mechanisch."
+},
+{
+"nr": 6,
+"kapitel": "Rohre, Schächte & Leitungsbau",
+"frage": "Wann muss für eine Entwässerungsleitung kein Absturzbauwerk angeordnet werden?",
+"antworten": [
+"Bei Kreuzungen mit anderen Bauwerken",
+"Bei Anschluss höher liegender Kanäle",
+"An Steilstrecken",
+"Bei Querschnittsänderung mit sohlgleicher Verlegung",
+"Bei einem Geländesprung"
+],
+"loesung": 4,
+"erklaerung": "Absturzbauwerke überwinden Höhenunterschiede zwischen Zu- und Ablauf. Liegen die Sohlen auf gleicher Höhe, ist kein Absturz nötig."
+},
+{
+"nr": 8,
+"kapitel": "Wasserversorgung",
+"frage": "Berechnen Sie den Höhenunterschied Δh (in m) zwischen dem Hochbehälter und der höchsten Entnahmestelle, wenn ein Druck von 2,56 bar anliegen soll.",
+"antworten": [
+"Δh = 0,256 m",
+"Δh = 2,560 m",
+"Δh = 25,600 m",
+"Δh = 51,200 m",
+"Δh = 102,400 m"
+],
+"loesung": 3,
+"erklaerung": "1 bar entspricht etwa 10 m Wassersäule → 2,56 bar ≈ 25,6 m."
+},
+{
+"nr": 13,
+"kapitel": "Wasserversorgung",
+"frage": "Im Wasserversorgungsnetz werden duktile Gussrohre verwendet. Was bedeutet der Begriff duktil?",
+"antworten": [
+"Hohe Festigkeit bei ausreichender Zähigkeit/Verformbarkeit",
+"Große Härte bei hoher Sprödigkeit",
+"Elastizität bei guter Biegsamkeit",
+"Guter Korrosionsschutz bei wenig Rauigkeit",
+"Dichtigkeit bei hohen Drücken"
+],
+"loesung": 1,
+"erklaerung": "Duktiles Gusseisen (GJS, Kugelgraphit) ist fest und zugleich verformbar, also nicht spröde wie Grauguss."
+},
+{
+"nr": 14,
+"kapitel": "Wasserversorgung",
+"frage": "Welche Aussage trifft auf eine Überlaufquelle zu?",
+"antworten": [
+"Die Grundwassersohle eines Grundwasserleiters tritt an die freie Oberfläche.",
+"Das Grundwasser wird aufgestaut und tritt dadurch zutage.",
+"Das Grundwasser liegt unterhalb einer undurchlässigen Deckschicht unter Spannung. Wird die Deckschicht durchbrochen, tritt es an die Oberfläche.",
+"Gespanntes Grundwasser tritt an einer Verwerfungszone aus.",
+"Oberflächenwasser versickert als Bachwasser und kommt weiter unterhalb wieder an die Oberfläche."
+],
+"loesung": 2,
+"erklaerung": "Bei der Überlaufquelle staut eine undurchlässige Schicht das Grundwasser wie eine Schüssel auf, bis es überläuft. Schichtquelle: Sohle tritt zutage; artesische Quelle: gespanntes Wasser."
+}
+]
