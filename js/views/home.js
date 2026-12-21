@@ -1,9 +1,11 @@
-import { loadSubjects, loadErrors, countKnown } from '../store.js';
+import { loadSubjects, loadErrors, countKnown, getTheoryStatus, theoryCounts } from '../store.js';
 import { esc, icons, navbar, observeLargeTitle, progressColor } from '../ui.js';
 
 function tile(s) {
-  const total = s.cards.length;
-  const known = countKnown(s);
+  // Fortschritt: gekonnte Karteikarten, bei Prüfungsfragen-Fächern gelernte Fragen
+  const theory = !s.cards.length && s.theory.length;
+  const total = theory ? s.theory.length : s.cards.length;
+  const known = theory ? theoryCounts(s.theory, getTheoryStatus(s.id)).gelernt : countKnown(s);
   const pct = total ? Math.round((known / total) * 100) : 0;
   const empty = !total && !s.quiz.length;
 
@@ -13,6 +15,7 @@ function tile(s) {
       <span class="tile-name">${esc(s.name)}</span>
       ${empty ? '<span class="tile-meta">Noch keine Inhalte</span>' : ''}
       ${!total && s.quiz.length ? `<span class="tile-meta">${s.quiz.length} Quizfragen</span>` : ''}
+      ${theory ? `<span class="tile-meta">${s.theory.length} Prüfungsfragen</span>` : ''}
     </span>
     ${icons.chevronRight}
     ${total ? `<span class="tile-progress">

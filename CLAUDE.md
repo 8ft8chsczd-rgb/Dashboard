@@ -17,7 +17,8 @@ Der Nutzer lädt pro Kapitel Markdown-Dateien hoch (Karteikarten bzw. Quiz, Form
 ## Wichtige Dateien
 
 - `tools/import.mjs`: Markdown → `data/<fach>.json` (Karten, Quiz, Kapitel, Skizzen)
-- Fächer: `geotechnik` (Karten + Quiz pro Kapitel, Klausurfragen in `klausur*.md`), `allgemeinwissen-bau` (nur Quiz, Fragenkatalog `### BST-001: …` mit `> **Lösung: C**`, keine Skizzen)
+- Fächer: `geotechnik` (Karten + Quiz pro Kapitel, Klausurfragen in `klausur*.md`), `allgemeinwissen-bau` (nur Quiz, Fragenkatalog `### BST-001: …` mit `> **Lösung: C**`, keine Skizzen), `abschlusspruefung` (859 IHK-Prüfungsfragen in `pruefungsfragen.md`, Führerschein-Lernmodus)
+- Prüfungsfragen (Führerschein-Stil): Import `parseTheory` in `tools/import.mjs` (`# Bereich`, `## <ID> – Thema`, `- [x]`, `> **Erklärung:**`), Daten unter `theory`; Ansicht `js/views/theory.js` (Übersicht, Lernen, Fehler, Markiert), `js/views/simulation.js` (Prüfungssimulation). Skizzen `data/bilder/abschlusspruefung/<ID>.svg` (Frage, darf die Lösung nicht verraten) bzw. `<ID>-loesung.svg` (Erklärung), gezeichnet in `tools/skizzen/abschlusspruefung.py`. Testen: alle Fragen einmal falsch, dann zweimal richtig durchspielen (Playwright), Simulation einmal abgeben.
 - Klausurfragen: `js/views/exam.js` (Aufdecken + Selbst-Einstufen), Import `parseExam` in `tools/import.mjs`. Skizzen zu Klausuraufgaben heißen `klausur-<nr>.svg` (Frage) bzw. `klausur-<nr>-loesung.svg` (Lösung), bei doppelten Nummern in einer Datei `klausur-<gruppe>-<nr>…`; Geotechnik: `tools/skizzen/geotechnik_klausur.py`. Testen: jede Aufgabe aufdecken, Darstellung auf iPad/iPhone ansehen.
 - `tools/skizzen/`: SVG-Skizzen pro Kapitel, Baukasten `svgkit.py` (Kap. 3 hat noch einen eigenen, älteren Stil)
 - `js/views/quiz.js`: Quiz inkl. tolerantem Antwortvergleich (`normAnswer`, `clozeOk`, `calcOk`)

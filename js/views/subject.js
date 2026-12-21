@@ -5,10 +5,13 @@ import {
 import { esc, icons, navbar, observeLargeTitle, notFound } from '../ui.js';
 import { chapterRowsHtml, toggleChapter, modesText } from '../chapters.js';
 import { cardQuestionCount } from './quiz.js';
+import { renderTheoryHome } from './theory.js';
 
 export async function renderSubject(el, id) {
   const s = await getSubject(id);
   if (!s) return notFound(el);
+  // Prüfungsfragen-Fach (Führerschein-Stil): eigene Übersicht mit Bereichen und Themen
+  if (s.theory.length && !s.cards.length && !s.quiz.length && !s.exam.length) return renderTheoryHome(el, s);
 
   const base = `#/fach/${encodeURIComponent(s.id)}`;
   const hasChapters = s.chapters.length > 1;

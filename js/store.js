@@ -274,9 +274,41 @@ function normExam(raw) {
   };
 }
 
+// Prüfungsfrage (Führerschein-Stil): genau wie im Fragebogen, Antworten zum Ankreuzen
+const ANSWER_REF = /Antwort(?:en)?\s+\d/; // Erklärung nennt Antworten per Nummer → Reihenfolge nicht mischen
+function normTheory(raw) {
+  const t = lowerKeys(raw);
+  const question = pick(t, 'question', 'frage');
+  let options = pick(t, 'options', 'antworten', 'optionen', 'answers');
+  const correct = pick(t, 'correct', 'richtig', 'lösung', 'loesung');
+  if (question === undefined || !Array.isArray(options) || options.length < 2 || correct === undefined) return null;
+  options = options.map((o) => toText(o));
+  const idx = [...new Set((Array.isArray(correct) ? correct : [correct]).map((v) => toIndex(v, options)))]
+    .filter((n) => Number.isInteger(n) && n >= 0 && n < options.length)
+    .sort((a, b) => a - b);
+  if (!idx.length) return null;
+  const questionText = toText(question);
+  const explanation = toText(pick(t, 'explanation', 'erklärung', 'erklaerung', 'begründung') ?? '');
+  return {
+    id: String(t.id ?? `p${hash(questionText)}`),
+    area: String(pick(t, 'area', 'bereich') ?? '').trim(),
+    topic: String(pick(t, 'topic', 'thema', 'kapitel') ?? '').trim(),
+    question: questionText,
+    options,
+    correct: idx,
+    explanation,
+    source: String(pick(t, 'source', 'quelle') ?? '').trim(),
+    image: imgPath(pick(t, 'image', 'bild', 'skizze')),
+    explanationImage: imgPath(pick(t, 'explanationimage', 'erklaerungsbild', 'lösungsbild', 'loesungsbild')),
+    invert: bool(pick(t, 'invert', 'invertieren')),
+    shuffle: options.length > 2 && !options.some((o) => NO_SHUFFLE.test(o)) && !ANSWER_REF.test(explanation),
+  };
+}
+
 const CARD_KEYS = ['cards', 'karteikarten', 'karten', 'flashcards'];
 const QUIZ_KEYS = ['quiz', 'quizfragen', 'fragen', 'questions'];
 const EXAM_KEYS = ['exam', 'klausur', 'klausurfragen', 'klausuraufgaben', 'aufgaben'];
+const THEORY_KEYS = ['theory', 'pruefungsfragen', 'prüfungsfragen', 'pruefung', 'theorie'];
 
 function normSubject(raw, file, i) {
   const d = lowerKeys(raw);
@@ -305,7 +337,9 @@ function normSubject(raw, file, i) {
   const cards = uniqueIds(rawCards.map(normCard).filter(Boolean));
   const quiz = uniqueIds(rawQuiz.map(normQuiz).filter(Boolean));
   const exam = uniqueIds(rawExam.map(normExam).filter(Boolean));
-  for (const it of [...cards, ...quiz, ...exam]) it.invert = it.invert ?? invertImages;
+  const rawTheory = [...(pick(d, ...THEORY_KEYS) || [])];
+  const theory = uniqueIds(rawTheory.map(normTheory).filter(Boolean));
+  for (const it of [...cards, ...quiz, ...exam, ...theory]) it.invert = it.invert ?? invertImages;
 
   // Klausuraufgaben ohne Kapitel gelten für jede Kapitel-Auswahl (kein Eintrag „Ohne Kapitel“)
   const names = order.filter(Boolean);
@@ -320,8 +354,9 @@ function normSubject(raw, file, i) {
   const skippedCards = rawCards.length - cards.length;
   const skippedQuiz = rawQuiz.length - quiz.length;
   const skippedExam = rawExam.length - exam.length;
-  if (skippedCards || skippedQuiz || skippedExam) {
-    loadErrors.push(`${file}: ${[skippedCards && `${skippedCards} Karte(n)`, skippedQuiz && `${skippedQuiz} Quizfrage(n)`, skippedExam && `${skippedExam} Klausuraufgabe(n)`].filter(Boolean).join(' und ')} unvollständig – übersprungen.`);
+  const skippedTheory = rawTheory.length - theory.length;
+  if (skippedCards || skippedQuiz || skippedExam || skippedTheory) {
+    loadErrors.push(`${file}: ${[skippedCards && `${skippedCards} Karte(n)`, skippedQuiz && `${skippedQuiz} Quizfrage(n)`, skippedExam && `${skippedExam} Klausuraufgabe(n)`, skippedTheory && `${skippedTheory} Prüfungsfrage(n)`].filter(Boolean).join(' und ')} unvollständig – übersprungen.`);
   }
   return {
     id,
@@ -333,6 +368,7 @@ function normSubject(raw, file, i) {
     cards,
     quiz,
     exam,
+    theory,
   };
 }
 
@@ -453,4 +489,47 @@ export function examCounts(items, status) {
     if (v === 0 || v === 1 || v === 2) n[v] += 1; else n.neu += 1;
   }
   return n;
+}
+
+// ---------- Prüfungsfragen (Führerschein-Stil) ----------
+// Pro Frage: s = richtig in Folge, r/w = richtig/falsch insgesamt, l = letzte Antwort (1 richtig, 0 falsch), t = Zeitpunkt
+// Gelernt = THEORY_GOAL-mal hintereinander richtig; eine falsche Antwort setzt die Serie zurück.
+
+export const THEORY_GOAL = 2;
+export const getTheoryStatus = (subjectId) => new Map(Object.entries(read(`theory:${subjectId}`, {})));
+export const setTheoryStatus = (subjectId, map) => write(`theory:${subjectId}`, Object.fromEntries(map));
+
+// neu | falsch | einmal (richtig, aber noch nicht gelernt) | gelernt
+export function theoryState(st) {
+  if (!st) return 'neu';
+  if (st.l === 0) return 'falsch';
+  return st.s >= THEORY_GOAL ? 'gelernt' : 'einmal';
+}
+
+export function recordTheoryAnswer(map, id, ok) {
+  const st = { s: 0, r: 0, w: 0, ...(map.get(id) || {}) };
+  if (ok) { st.s += 1; st.r += 1; st.l = 1; } else { st.s = 0; st.w += 1; st.l = 0; }
+  st.t = Date.now();
+  map.set(id, st);
+  return st;
+}
+
+export function theoryCounts(items, map) {
+  const n = { neu: 0, falsch: 0, einmal: 0, gelernt: 0, total: items.length };
+  for (const it of items) n[theoryState(map.get(it.id))] += 1;
+  return n;
+}
+
+export const getTheoryMarks = (subjectId) => new Set(read(`theoryMarks:${subjectId}`, []));
+export const setTheoryMarks = (subjectId, set) => write(`theoryMarks:${subjectId}`, [...set]);
+
+// Prüfungssimulation: Verlauf (neueste zuerst) und eine laufende Simulation
+export const getSimHistory = (subjectId) => read(`theorySim:${subjectId}`, []);
+export function addSimResult(subjectId, entry) {
+  write(`theorySim:${subjectId}`, [entry, ...getSimHistory(subjectId)].slice(0, 30));
+}
+export const getSimRun = (subjectId) => read(`theorySimRun:${subjectId}`, null);
+export function setSimRun(subjectId, run) {
+  if (run) write(`theorySimRun:${subjectId}`, run);
+  else { try { localStorage.removeItem(`${NS}theorySimRun:${subjectId}`); } catch { /* egal */ } }
 }

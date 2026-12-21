@@ -25,8 +25,14 @@ Schlichte Lern-App für die Uni-Fächer im iOS-Look (Dark Mode). Läuft als Web-
   - Fortschrittsbalken (gewusst / teilweise / nicht gewusst / neu), Rückgängig, Mischen, Zurücksetzen, Übersicht aller Aufgaben zum gezielten Anspringen
   - Skizzen in Aufgabe und Lösung, Knopf „Karte … ansehen“ bei Verweisen
   - Quelle (aus welcher Altklausur) unter der Frage, unter der Lösung die Herkunft der Antwort mit Markierung 📘 Skript, ✅ geprüft, ✏️ überarbeitet, ⚠️ nachfragen; Fragen mit ⚠️ sind auch in der Übersicht markiert
+- **Prüfungsfragen im Führerschein-Stil** (Fach „Abschlussprüfung“, sobald ein Fach nur Prüfungsfragen hat)
+  - Übersicht mit **Prüfungsreife** (Anteil gelernter Fragen), Bereichen und Themen mit eigenem Fortschritt; antippen = dieses Thema lernen
+  - **Lernen**: Antwort(en) wählen, „Antwort prüfen“, danach Erklärung und Quelle. Eine Frage gilt als **gelernt**, wenn sie **2× hintereinander** richtig beantwortet wurde; falsch beantwortete kommen in derselben Runde nach drei anderen Fragen noch einmal. Eine Runde hat 20 Fragen: zuerst die falschen, dann gemischt einmal richtige (die ältesten zuerst) und neue.
+  - **Fehlerfragen** (zuletzt falsch beantwortet) und **Markiert** (Stern oben rechts) als eigene Lernstapel
+  - **Prüfung simulieren**: Fachteil (Straßenbau, Ver- und Entsorgung, Landschaftsbau zu gleichen Teilen), ein einzelner Bereich oder alles; 15, 30 oder 45 Fragen, 1,5 min pro Frage (abschaltbar). Fragen frei anspringen (Übersicht), am Ende Ergebnis mit **bestanden ab 80 %**, Note nach IHK-Schlüssel, Auswertung je Bereich und Liste der Fehler. Die Antworten zählen auch für den Lernstand.
+  - Antworten werden gemischt, außer die Erklärung verweist auf „Antwort 3“ o. Ä.
 
-**Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter. Klausurfragen: Leertaste = Lösung aufdecken, 1/2/3 = nicht gewusst/teilweise/gewusst.
+**Tastatur (iPad mit Tastatur / PC):** Leertaste = umdrehen, → = Kann ich, ← = Nochmal, ⌘Z = Rückgängig. Im Quiz: 1–4 bzw. A–D wählen, Enter = weiter. Klausurfragen: Leertaste = Lösung aufdecken, 1/2/3 = nicht gewusst/teilweise/gewusst. Prüfungsfragen: 1–5 wählen, Enter = prüfen/weiter, in der Simulation ←/→ = vorige/nächste Frage.
 
 ## Auf iPad / iPhone installieren
 
@@ -279,6 +285,31 @@ Alternativ als Fragenkatalog (so ist `inhalte/geotechnik/klausur.md` aufgebaut):
 - Skizzen: `data/bilder/<fach>/klausur-<nr>.svg` kommt zur Frage, `klausur-<nr>-loesung.svg` zur Lösung. Kommt dieselbe Nummer in einer Datei mehrmals vor, gehört die Gruppe dazu (`klausur-<gruppe>-<nr>…`); der Import nennt den genauen Dateinamen, wenn ein Platzhalter `*(Skizze: …)*` ohne Datei steht. Die Skizzen für `klausur.md` zeichnet `tools/skizzen/geotechnik_klausur.py`.
 - Der Fortschritt wird pro Aufgabe gespeichert (Kennung `klausur-<nr>`, bei doppelten Nummern mit Gruppe, z. B. `klausur-ws-2023-24-1`); Nummern daher nachträglich nicht ändern.
 - Abkürzungen aus den Kapitel-Dateien (z. B. `C_U`) werden in Klausurdateien nicht ersetzt, damit Begriffe wie „CU-Versuch“ so bleiben, wie sie in der Datei stehen.
+
+### Prüfungsfragen (Führerschein-Stil)
+
+Eine Datei in `inhalte/<fach>/` mit `- [ ]`/`- [x]`-Antworten (so ist `inhalte/abschlusspruefung/pruefungsfragen.md` aufgebaut):
+
+```markdown
+# Bereich a) Straßenbau
+
+## S14-STB-06 – Entwurf & Trassierung
+
+Welche Entwurfselemente werden im Lageplan verwendet?
+
+- [ ] Gerade, Kuppe, Wanne
+- [x] Gerade, Klothoide, Kreisbogen
+- [ ] …
+
+> **Erklärung:** Im Lageplan …
+>
+> *Quelle: Sommer 2014*
+```
+
+- `#` = Bereich (die erste `#`-Zeile ist der Titel der Datei, „Bereich “ am Anfang fällt weg), `## <Kennung> – <Thema>` = Frage. Die Kennung bleibt fest, an ihr hängt der Lernstand.
+- Pro Frage ein `[x]` (Einfachauswahl wie in der IHK-Prüfung); stehen mehrere `[x]`, zählt jede davon als richtig.
+- Skizzen: `data/bilder/<fach>/<Kennung>.svg` erscheint bei der Frage (darf die Lösung nicht verraten), `<Kennung>-loesung.svg` bei der Erklärung. Für die Abschlussprüfung zeichnet sie `tools/skizzen/abschlusspruefung.py`.
+- Name, Symbol und Beschreibung des Fachs stehen in `data/<fach>.json` und bleiben beim Import erhalten.
 
 ## Vorlage für Claude (Quizfragen erstellen lassen)
 

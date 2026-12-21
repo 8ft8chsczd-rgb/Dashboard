@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="305" viewBox="0 0 760 305" role="img" aria-label="Querschnitt mit Bankett 12 %">
+<title>Querschnitt mit Bankett 12 %</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ge" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#30d158"/></marker>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".38"/><circle cx="4" cy="4" r="2.4" fill="#d8bf98" fill-opacity=".55"/><circle cx="11" cy="10.5" r="2" fill="#d8bf98" fill-opacity=".55"/></pattern>
+</defs>
+<text class="t" x="30.0" y="36.0" text-anchor="start">Querschnitt (eine Seite) – Bankett</text>
+<path d="M60.0,110.0 L420.0,129.8 L420.0,157.8 L60.0,138.0 Z" fill="#48484a" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M60.0,110.0 L420.0,129.8" fill="none" stroke="#ebebf5" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M420.0,129.8 L550.0,154.8 L670.0,234.8 L670.0,264.8 L60.0,264.8 L60.0,138.0 L420.0,157.8 Z" fill="url(#grain)" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M420.0,129.8 L550.0,154.8" fill="none" stroke="#30d158" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M550.0,154.8 L670.0,234.8 L730.0,234.8" fill="none" stroke="#ebebf5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="60.0" y1="60.0" x2="60.0" y2="264.8"/>
+<text class="tk" x="66.0" y="66.0" text-anchor="start">Achse</text>
+<text class="lb" x="240.0" y="105.9" text-anchor="middle">Fahrbahn q = 2,5 %</text>
+<text class="lb gr" x="491.0" y="126.3" text-anchor="middle">Bankett</text>
+<text class="big gr" x="491.0" y="176.3" text-anchor="middle">12 %</text>
+<line x1="461.0" y1="190.3" x2="527.0" y2="198.3" stroke="#30d158" stroke-width="2.5" marker-end="url(#ge)"/>
+<text class="sm" x="626.0" y="190.8" text-anchor="start">Böschung</text>
+<text class="tk" x="30.0" y="290.0" text-anchor="start">Neigungen überhöht gezeichnet · Wasser läuft nach außen ab</text>
+</svg>

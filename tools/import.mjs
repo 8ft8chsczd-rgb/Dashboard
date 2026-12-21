@@ -23,6 +23,15 @@
 //   **Lösung:** …                               (auch „**Musterlösung:**“, „**Lösungsweg:**“)
 //   *Karte 7.4*                                 (optional: Verweis auf Karteikarten)
 //
+// Prüfungsfragen-Kataloge (erkannt an „- [x]“): Lernen wie bei der Führerschein-Theorie
+//   # Bereich a) Straßenbau                     (Bereich; die erste Überschrift ist der Titel)
+//   ## S14-STB-06 – Entwurf & Trassierung        (Nummer – Thema)
+//   Fragetext (auch Tabellen, Aufzählungen mit „–“)
+//   - [ ] falsche Antwort   - [x] richtige Antwort
+//   > **Erklärung:** …
+//   > *Quelle: Sommer 2014*
+//   Skizzen: data/bilder/<fach>/<Nummer>.svg zur Frage, <Nummer>-loesung.svg zur Erklärung
+//
 // Skizzen: data/bilder/<fach>/<Kartennummer>.svg|png|jpg|webp (z. B. 3.16.svg) kommt oben auf die Rückseite,
 // <Nummer>-vorne.* auf die Vorderseite. Ohne Datei bleibt ein Platzhalter „*(oben Skizze: …)*“ als Hinweis stehen.
 //
@@ -572,6 +581,75 @@ function parseCatalog(lines, chapters, file) {
   return out;
 }
 
+// ---------- Prüfungsfragen (Führerschein-Stil) ----------
+
+const THEORY_Q = /^##\s+(\S+)\s+[–—-]\s+(.+?)\s*$/;
+const THEORY_OPT = /^\s*[-*]\s+\[([ xX])\]\s+(.*)$/;
+const THEORY_AREA = /^#\s+(.+?)\s*$/;
+const THEORY_SRC = /^\*(?:Quelle|Herkunft):\s*(.+?)\*$/;
+
+function parseTheory(lines, file) {
+  const out = [];
+  let area = null;
+  let q = null;
+  const finish = () => {
+    if (!q) return;
+    const label = `${path.basename(file)} ${q.id}`;
+    const correct = q.options.map((o, k) => (o.ok ? k : -1)).filter((k) => k >= 0);
+    if (q.options.length < 2) warnings.push(`${label}: keine Antworten erkannt – übersprungen`);
+    else if (!correct.length) warnings.push(`${label}: keine Antwort mit [x] markiert – übersprungen`);
+    else {
+      const quote = trimBlock(q.quote);
+      let source = '';
+      const expl = quote.split('\n').filter((l) => {
+        const m = l.trim().match(THEORY_SRC);
+        if (m) source = m[1];
+        return !m;
+      }).join('\n').replace(/^\*\*Erklärung:?\*\*:?\s*/, '');
+      const image = findImage(q.id);
+      const explanationImage = findImage(`${q.id}-loesung`);
+      const item = {
+        id: q.id,
+        area: area || undefined,
+        topic: q.topic,
+        // Zeilen mit „– …“ als Aufzählung, Markdown-Zeilenumbruch (zwei Leerzeichen) entfernen
+        question: trimBlock(q.text.map((l) => l.replace(/\s+$/, '').replace(/^\s*[–—]\s+/, '- '))),
+        options: q.options.map((o) => o.text),
+        correct,
+        explanation: trimBlock(expl.split('\n')) || undefined,
+        source: source || undefined,
+        image: image || undefined,
+        explanationImage: explanationImage || undefined,
+      };
+      out.push(JSON.parse(JSON.stringify(item, (k, v) => (typeof v === 'string' ? clean(v) : v))));
+    }
+    q = null;
+  };
+  let first = true;
+  for (const line of lines) {
+    let m;
+    if ((m = line.match(THEORY_AREA))) {
+      finish();
+      // erste Überschrift = Titel der Datei, danach Bereiche („Bereich a) Straßenbau“ → „a) Straßenbau“)
+      area = first ? null : m[1].replace(/^Bereich\s+/i, '');
+      first = false;
+      continue;
+    }
+    if ((m = line.match(THEORY_Q))) {
+      finish();
+      q = { id: m[1], topic: m[2], text: [], options: [], quote: [] };
+      continue;
+    }
+    if (!q) continue;
+    if (/^#/.test(line) || /^\s*-{3,}\s*$/.test(line)) { finish(); continue; }
+    if (!q.quote.length && (m = line.match(THEORY_OPT))) { q.options.push({ ok: m[1] !== ' ', text: m[2].trim() }); continue; }
+    if (/^>/.test(line)) { q.quote.push(line.replace(/^>\s?/, '').trimEnd()); continue; }
+    if (!q.options.length) q.text.push(line);
+  }
+  finish();
+  return out;
+}
+
 // ---------- Klausuraufgaben ----------
 
 const EXAM_HEAD = /^#{2,4}\s+(?:Klausur)?(Aufgabe|Frage)\s*(\d+[a-z]?(?:\.\d+)*[a-z]?)\s*(?:[–—:.)-]\s*)?(.*?)\s*$/i;
@@ -707,12 +785,14 @@ const chapters = [];
 const cards = [];
 const quiz = [];
 const exam = [];
+const theory = [];
 files.forEach((f, k) => {
   const lines = texts[k];
   const own = ownTerms.get(groupOf(f));
   abbreviations = isExamFile(f, lines) ? parseAbbreviations(lines.slice(0, 15))
     : own ? allAbbreviations.filter(([from]) => !own.has(from)) : allAbbreviations;
   if (isExamFile(f, lines)) exam.push(...parseExam(lines, chapters, f));
+  else if (lines.some((l) => THEORY_OPT.test(l))) theory.push(...parseTheory(lines, f));
   else if (lines.some((l) => /^\*\*Vorderseite/i.test(l))) cards.push(...parseCards(lines, chapters));
   else if (lines.some((l) => QUESTION_MARK.test(l))) quiz.push(...parseQuiz(lines, chapters, f));
   else if (lines.some((l) => CATALOG_Q.test(l))) quiz.push(...parseCatalog(lines, chapters, f));
@@ -738,16 +818,18 @@ const dupes = (list) => { const ids = list.map((x) => x.id).filter(Boolean); ret
 for (const d of dupes(cards)) warnings.push(`Kartennummer ${d} kommt mehrfach vor`);
 for (const d of dupes(quiz)) warnings.push(`Frage ${d} kommt mehrfach vor`);
 for (const d of dupes(exam)) warnings.push(`Klausuraufgabe ${d} kommt mehrfach vor`);
+for (const d of dupes(theory)) warnings.push(`Prüfungsfrage ${d} kommt mehrfach vor`);
 
 const existing = fs.existsSync(outFile) ? JSON.parse(fs.readFileSync(outFile, 'utf8')) : {};
 const subject = {
   id: existing.id ?? subjectId,
   name: existing.name ?? subjectId.replace(/(^|-)(\p{L})/gu, (_, d, ch) => (d ? ' ' : '') + ch.toUpperCase()),
-  ...Object.fromEntries(Object.entries(existing).filter(([k]) => !['id', 'name', 'chapters', 'cards', 'quiz', 'exam'].includes(k))),
+  ...Object.fromEntries(Object.entries(existing).filter(([k]) => !['id', 'name', 'chapters', 'cards', 'quiz', 'exam', 'theory'].includes(k))),
   chapters,
   cards,
   quiz,
   ...(exam.length ? { exam } : {}),
+  ...(theory.length ? { theory } : {}),
 };
 fs.writeFileSync(outFile, `${JSON.stringify(subject, null, 2)}\n`);
 
@@ -765,6 +847,17 @@ console.log(`data/${subjectId}.json: ${cards.length} Karten, ${quiz.length} Quiz
 for (const ch of chapters) console.log(`  ${ch}: ${cards.filter((c) => c.topic === ch).length} Karten, ${quiz.filter((q) => q.topic === ch).length} Fragen${exam.some((e) => e.topic === ch) ? `, ${exam.filter((e) => e.topic === ch).length} Klausuraufgaben` : ''}`);
 const examGroups = [...new Set(exam.map((e) => e.source).filter(Boolean))];
 for (const g of examGroups) console.log(`  ${g}: ${exam.filter((e) => e.source === g).length} Klausuraufgaben`);
+if (theory.length) {
+  console.log(`  ${theory.length} Prüfungsfragen`);
+  const areas = [...new Set(theory.map((t) => t.area ?? ''))];
+  for (const a of areas) {
+    const inArea = theory.filter((t) => (t.area ?? '') === a);
+    const topics = [...new Set(inArea.map((t) => t.topic))];
+    console.log(`  ${a || '(ohne Bereich)'}: ${inArea.length} Fragen – ${topics.map((t) => `${t} ${inArea.filter((x) => x.topic === t).length}`).join(', ')}`);
+  }
+  const thImg = theory.filter((t) => t.image || t.explanationImage);
+  if (thImg.length) console.log(`  Skizzen: ${thImg.map((t) => t.id + (t.image ? '' : ' (Erklärung)')).join(', ')}`);
+}
 const examImg = exam.filter((e) => e.image || e.answerImage);
 if (examImg.length) console.log(`  Klausur-Skizzen: ${examImg.map((e) => e.id).join(', ')}`);
 const withImg = cards.filter((c) => c.frontImage || c.backImage);

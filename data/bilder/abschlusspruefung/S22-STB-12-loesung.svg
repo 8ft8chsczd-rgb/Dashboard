@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320.3222946668811" viewBox="0 0 680 320.3222946668811" role="img" aria-label="Dreiteiliger Korbbogen 2 : 1 : 3">
+<title>Dreiteiliger Korbbogen 2 : 1 : 3</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ae" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.7"/></marker>
+</defs>
+<text class="t" x="30.0" y="38.0" text-anchor="start">Dreiteiliger Korbbogen am Fahrbahnrand</text>
+<path d="M30.0,90.0 L200.0,90.0" fill="none" stroke="#ebebf5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200.0,90.0 L200.9,90.0 L201.9,90.0 L202.8,90.0 L203.8,90.1 L204.7,90.1 L205.7,90.1 L206.6,90.2 L207.6,90.2 L208.5,90.3 L209.5,90.4 L210.4,90.4 L211.3,90.5 L212.3,90.6 L213.2,90.7 L214.2,90.8 L215.1,90.9 L216.1,91.0 L217.0,91.2 L217.9,91.3 L218.9,91.4 L219.8,91.6 L220.7,91.7 L221.7,91.9 L222.6,92.1 L223.5,92.3 L224.5,92.4 L225.4,92.6 L226.3,92.8 L227.2,93.0 L228.2,93.2 L229.1,93.5 L230.0,93.7 L230.9,93.9 L231.8,94.2 L232.7,94.4 L233.7,94.7 L234.6,94.9 L235.5,95.2 L236.4,95.5 L237.3,95.7" fill="none" stroke="#30d158" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="200.0" y1="214.0" x2="200.0" y2="90.0"/>
+<line class="dash" x1="200.0" y1="214.0" x2="237.3" y2="95.7"/>
+<circle cx="200.0" cy="214.0" r="3.5" fill="#30d158"/>
+<path d="M237.3,95.7 L238.6,96.2 L239.8,96.6 L241.1,97.1 L242.4,97.6 L243.6,98.1 L244.8,98.7 L246.1,99.3 L247.3,99.9 L248.5,100.5 L249.6,101.2 L250.8,101.9 L252.0,102.6 L253.1,103.3 L254.2,104.1 L255.3,104.9 L256.4,105.7 L257.5,106.5 L258.5,107.4 L259.5,108.3 L260.5,109.2 L261.5,110.1 L262.5,111.0 L263.4,112.0 L264.4,113.0 L265.3,114.0 L266.1,115.0 L267.0,116.1 L267.8,117.1 L268.6,118.2 L269.4,119.3 L270.2,120.4 L270.9,121.6 L271.6,122.7 L272.3,123.9 L273.0,125.0 L273.6,126.2 L274.2,127.4 L274.8,128.7 L275.4,129.9 L275.9,131.1" fill="none" stroke="#ff9f0a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="218.6" y1="154.9" x2="237.3" y2="95.7"/>
+<line class="dash" x1="218.6" y1="154.9" x2="275.9" y2="131.1"/>
+<circle cx="218.6" cy="154.9" r="3.5" fill="#ff9f0a"/>
+<path d="M275.9,131.1 L276.6,132.8 L277.3,134.5 L277.9,136.2 L278.6,137.9 L279.2,139.7 L279.8,141.4 L280.4,143.1 L281.0,144.8 L281.5,146.6 L282.1,148.3 L282.6,150.1 L283.1,151.8 L283.6,153.6 L284.1,155.4 L284.5,157.1 L284.9,158.9 L285.4,160.7 L285.8,162.5 L286.1,164.2 L286.5,166.0 L286.9,167.8 L287.2,169.6 L287.5,171.4 L287.8,173.2 L288.1,175.0 L288.3,176.8 L288.6,178.6 L288.8,180.5 L289.0,182.3 L289.2,184.1 L289.4,185.9 L289.5,187.7 L289.6,189.5 L289.8,191.4 L289.9,193.2 L289.9,195.0 L290.0,196.8 L290.0,198.7 L290.1,200.5 L290.1,202.3" fill="none" stroke="#64d2ff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dash" x1="104.1" y1="202.3" x2="275.9" y2="131.1"/>
+<line class="dash" x1="104.1" y1="202.3" x2="290.1" y2="202.3"/>
+<circle cx="104.1" cy="202.3" r="3.5" fill="#64d2ff"/>
+<path d="M290.1,202.3 L290.1,272.3" fill="none" stroke="#ebebf5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text class="lb" x="234.3" y="69.4" text-anchor="start" style="fill:#30d158">R<tspan dy="6" font-size="72%">1</tspan><tspan dy="-6"> = 2R</tspan></text>
+<text class="lb" x="280.1" y="100.9" text-anchor="start" style="fill:#ff9f0a">R<tspan dy="6" font-size="72%">2</tspan><tspan dy="-6"> = R</tspan></text>
+<text class="lb" x="331.3" y="159.5" text-anchor="start" style="fill:#64d2ff">R<tspan dy="6" font-size="72%">3</tspan><tspan dy="-6"> = 3R</tspan></text>
+<line x1="60.0" y1="70.0" x2="150.0" y2="70.0" stroke="#ebebf5" stroke-opacity=".7" stroke-width="2.2" marker-end="url(#ae)"/>
+<text class="tk" x="60.0" y="62.0" text-anchor="start">Fahrtrichtung</text>
+<text class="tk" x="30.0" y="302.3" text-anchor="start">Mittlerer Radius → kleiner Hauptbogen → großer Radius (Schleppkurve Lkw)</text>
+</svg>

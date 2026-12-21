@@ -3,6 +3,8 @@ import { renderSubject } from './views/subject.js';
 import { renderFlashcards } from './views/flashcards.js';
 import { renderQuiz } from './views/quiz.js';
 import { renderExam } from './views/exam.js';
+import { renderTheoryLearn } from './views/theory.js';
+import { renderTheorySim } from './views/simulation.js';
 import { esc, navbar, reducedMotion } from './ui.js';
 import { openViewer } from './viewer.js';
 
@@ -12,6 +14,8 @@ const routes = [
   { re: /^\/fach\/([^/]+)\/karten\/?$/, render: renderFlashcards, depth: 2 },
   { re: /^\/fach\/([^/]+)\/quiz\/?$/, render: renderQuiz, depth: 2 },
   { re: /^\/fach\/([^/]+)\/klausur\/?$/, render: renderExam, depth: 2 },
+  { re: /^\/fach\/([^/]+)\/lernen\/([^/]+)\/?$/, render: renderTheoryLearn, depth: 2 },
+  { re: /^\/fach\/([^/]+)\/simulation\/?$/, render: renderTheorySim, depth: 2 },
 ];
 
 const app = document.getElementById('app');

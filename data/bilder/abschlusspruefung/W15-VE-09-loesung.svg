@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="462" viewBox="0 0 900 462" role="img" aria-label="Manometrische Förderhöhe">
+<title>Manometrische Förderhöhe</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".07"/><line x1="0" y1="0" x2="0" y2="14" stroke="#ac8e68" stroke-opacity=".38" stroke-width="2"/></pattern>
+</defs>
+<text class="t" x="30.0" y="36.0" text-anchor="start">Manometrische Förderhöhe</text>
+<rect x="30.0" y="210.0" width="230.0" height="16.0" fill="url(#soil)"/>
+<line class="axis" x1="30.0" y1="210.0" x2="260.0" y2="210.0"/>
+<rect x="70.0" y="210.0" width="40.0" height="150.0" fill="#2a2a2e" stroke="#ebebf5" stroke-width="2" stroke-opacity=".7"/>
+<rect x="72.0" y="300.0" width="36.0" height="58.0" fill="#64d2ff" fill-opacity=".35"/>
+<line class="" x1="60.0" y1="300.0" x2="120.0" y2="300.0" stroke="#64d2ff" stroke-width="2.5"/>
+<path d="M130.0,283.0 L150.0,283.0 L140.0,299.0 Z M132.0,306.0 L148.0,306.0 M136.0,312.0 L144.0,312.0" fill="none" stroke="#64d2ff" stroke-width="2"/>
+<text class="sm" x="30.0" y="374.0" text-anchor="start">Brunnen: 350 m ü. NHN</text>
+<circle cx="90.0" cy="330.0" r="10.0" fill="#ff9f0a"/>
+<text class="tk" x="90.0" y="335.0" text-anchor="middle" style="fill:#000;stroke:none;font-weight:700">P</text>
+<path d="M90.0,320.0 L90.0,190.0 L560.0,150.0 L560.0,140.0" fill="none" stroke="#64d2ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="540.0" y="80.0" width="140.0" height="70.0" fill="#2a2a2e" stroke="#ebebf5" stroke-width="2.5" stroke-opacity=".8"/>
+<rect x="542.0" y="120.0" width="136.0" height="28.0" fill="#64d2ff" fill-opacity=".35"/>
+<line class="" x1="542.0" y1="120.0" x2="678.0" y2="120.0" stroke="#64d2ff" stroke-width="2.5"/>
+<text class="sm" x="610.0" y="62.0" text-anchor="middle">Hochbehälter: 450 m ü. NHN</text>
+<text class="sm" x="330.0" y="194.0" text-anchor="middle" transform="rotate(-4.9 330.0 194.0)">Luftlinie 960 m</text>
+<line class="lead" x1="120.0" y1="300.0" x2="840.0" y2="300.0"/>
+<line class="lead" x1="680.0" y1="120.0" x2="740.0" y2="120.0"/>
+<line class="lead" x1="690.0" y1="74.0" x2="840.0" y2="74.0"/>
+<line class="dim" x1="722.0" y1="300.0" x2="722.0" y2="120.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="sm" x="712.0" y="240.0" text-anchor="end">h<tspan dy="6" font-size="72%">geo</tspan><tspan dy="-6"> = 100,00 m</tspan></text>
+<line class="dim" x1="722.0" y1="120.0" x2="722.0" y2="74.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="sm or" x="734.0" y="103.0" text-anchor="start">h<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6"> = 8,54 m</tspan></text>
+<line class="dim" x1="830.0" y1="300.0" x2="830.0" y2="74.0" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb or" x="840.0" y="193.0" text-anchor="start">h<tspan dy="6" font-size="72%">man</tspan></text>
+<text class="lb or" x="30.0" y="420.0" text-anchor="start">h<tspan dy="6" font-size="72%">man</tspan><tspan dy="-6"> = 100,00 m + 8,9 m/km · 0,96 km = 108,54 m</tspan></text>
+<text class="tk" x="30.0" y="446.0" text-anchor="start">Verlusthöhe h<tspan dy="6" font-size="72%">v</tspan><tspan dy="-6"> aus Rohrreibung, auf die geodätische Höhe aufgeschlagen</tspan></text>
+</svg>

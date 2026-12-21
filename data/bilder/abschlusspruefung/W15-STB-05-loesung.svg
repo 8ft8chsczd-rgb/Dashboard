@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="357" viewBox="0 0 760 357" role="img" aria-label="Straßenoberbau mit Frostschutzschicht auf dem Planum">
+<title>Straßenoberbau mit Frostschutzschicht auf dem Planum</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".38"/><circle cx="4" cy="4" r="2.4" fill="#d8bf98" fill-opacity=".55"/><circle cx="11" cy="10.5" r="2" fill="#d8bf98" fill-opacity=".55"/></pattern>
+<pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="14" height="14" fill="#ac8e68" fill-opacity=".07"/><line x1="0" y1="0" x2="0" y2="14" stroke="#ac8e68" stroke-opacity=".38" stroke-width="2"/></pattern>
+</defs>
+<text class="t" x="30.0" y="36.0" text-anchor="start">Straßenaufbau (Asphaltbauweise)</text>
+<rect x="60.0" y="70.0" width="410.0" height="22.0" fill="#3a3a3c" stroke="#2a2a2e" stroke-width="1.5"/>
+<text class="sm" x="74.0" y="88.0" text-anchor="start">Asphaltdeckschicht</text>
+<rect x="60.0" y="92.0" width="410.0" height="26.0" fill="#48484a" stroke="#2a2a2e" stroke-width="1.5"/>
+<text class="sm" x="74.0" y="112.0" text-anchor="start">Asphaltbinderschicht</text>
+<rect x="60.0" y="118.0" width="410.0" height="40.0" fill="#545458" stroke="#2a2a2e" stroke-width="1.5"/>
+<text class="sm" x="74.0" y="145.0" text-anchor="start">Asphalttragschicht</text>
+<rect x="60.0" y="158.0" width="410.0" height="74.0" fill="url(#grain)" stroke="#2a2a2e" stroke-width="1.5"/>
+<text class="sm or" x="74.0" y="202.0" text-anchor="start">Frostschutzschicht</text>
+<rect x="60.0" y="232.0" width="410.0" height="80.0" fill="url(#soil)"/>
+<line class="" x1="40.0" y1="232.0" x2="490.0" y2="232.0" stroke="#ff9f0a" stroke-width="3.5"/>
+<text class="sm br" x="74.0" y="264.0" text-anchor="start">Unterbau bzw. Untergrund</text>
+<text class="lb or" x="496.0" y="238.0" text-anchor="start">Planum</text>
+<path d="M580.0,70.0 L590.0,70.0 L590.0,232.0 L580.0,232.0" fill="none" stroke="#ebebf5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-opacity=".6"/>
+<text class="lb" x="598.0" y="157.0" text-anchor="start">Oberbau</text>
+<text class="tk" x="496.0" y="202.0" text-anchor="start">unterste Schicht</text>
+<text class="tk" x="496.0" y="220.0" text-anchor="start">des Oberbaus</text>
+<text class="tk" x="30.0" y="342.0" text-anchor="start">Frostschutzschicht: ungebunden, frostunempfindlich, kapillarbrechend – liegt direkt auf dem Planum</text>
+</svg>

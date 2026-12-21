@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-label="Podestlänge einer Außentreppe">
+<title>Podestlänge einer Außentreppe</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;fill:#ebebf5;paint-order:stroke;stroke:#2a2a2e;stroke-width:5px;stroke-linejoin:round}
+.t{font-size:22px;font-weight:600;fill-opacity:.9}
+.ax{font-size:19px;fill-opacity:.75}
+.tk{font-size:15px;fill-opacity:.6}
+.lb{font-size:19px;font-weight:600}
+.sm{font-size:16px;fill-opacity:.75}
+.big{font-size:28px;font-weight:700}
+.it{font-style:italic}
+.or{fill:#ff9f0a}
+.bl{fill:#64d2ff}
+.gr{fill:#30d158}
+.pu{fill:#bf5af2}
+.br{fill:#d8bf98}
+.axis{stroke:#ebebf5;stroke-opacity:.7;stroke-width:2;fill:none}
+.grid{stroke:#ebebf5;stroke-opacity:.08;stroke-width:1.2;fill:none}
+.grid2{stroke:#ebebf5;stroke-opacity:.18;stroke-width:1.5;fill:none}
+.dash{stroke:#ebebf5;stroke-opacity:.5;stroke-width:1.6;stroke-dasharray:6 5;fill:none}
+.read{stroke:#ff9f0a;stroke-width:2;stroke-dasharray:7 5;fill:none}
+.dim{stroke:#ebebf5;stroke-opacity:.8;stroke-width:2;fill:none}
+.lead{stroke:#ebebf5;stroke-opacity:.45;stroke-width:1.5;fill:none}
+.steel{fill:#636366;stroke:#d1d1d6;stroke-width:1.5}
+</style>
+<defs>
+<marker id="ds" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+<marker id="de" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ebebf5" fill-opacity="0.8"/></marker>
+</defs>
+<text class="t" x="30.0" y="36.0" text-anchor="start">Podest in einer Außentreppe</text>
+<path d="M40.0,330.0 L40.0,288.4 L131.0,288.4 L131.0,246.8 L222.0,246.8 L222.0,205.2 L313.0,205.2 L313.0,163.6 L573.0,163.6 L573.0,122.0 L664.0,122.0 L664.0,80.4 L755.0,80.4 L755.0,345.0 L40.0,345.0 Z" fill="#48484a" stroke="#ebebf5" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M313.0,163.6 L573.0,163.6" fill="none" stroke="#ff9f0a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line class="dim" x1="313.0" y1="123.6" x2="573.0" y2="123.6" marker-start="url(#ds)" marker-end="url(#de)"/>
+<line class="lead" x1="313.0" y1="117.6" x2="313.0" y2="159.6"/>
+<line class="lead" x1="573.0" y1="117.6" x2="573.0" y2="159.6"/>
+<text class="lb or" x="443.0" y="113.6" text-anchor="middle">l = n · 65 + a</text>
+<line class="dim" x1="222.0" y1="71.6" x2="313.0" y2="71.6" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="lb it" x="267.5" y="63.6" text-anchor="middle">a</text>
+<line class="dim" x1="313.0" y1="71.6" x2="482.0" y2="71.6" marker-start="url(#ds)" marker-end="url(#de)"/>
+<text class="sm" x="397.5" y="63.6" text-anchor="middle">1 Schritt ≈ 65 cm</text>
+<text class="sm" x="30.0" y="380.0" text-anchor="start">Beispiel: n = 1 Schritt, a = 35 cm → l = 65 + 35 = 100 cm</text>
+<text class="tk" x="30.0" y="404.0" text-anchor="start">So bleibt der Schrittrhythmus erhalten (Schrittmaß 2s + a ≈ 63–65 cm)</text>
+</svg>
